@@ -1,6 +1,6 @@
 ## Enabling the Console
 
-The console can be enabled in the WillowConfig.ini in `My Games/Borderlands 2/WillowGame/Config/`.  
+The console can be enabled in the `WillowConfig.ini` in `My Games/Borderlands 2/WillowGame/Config/`.  
 Use `Ctrl+F` or `Cmd+F` and find `[Engine.Console]`, under this you will see `ConsoleKey=` and `TypeKey=`.  
 Set these to keys of your choosing however it's best to do `ConsoleKey=Tilde` and `TypeKey=Backslash`.  
 On the QWERTY (Standard) Keyboard `Tilde` is the key left of `1` and above `TAB`, `Backlash` is the key right of `>.` and left of `Right Shift`.  
