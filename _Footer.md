@@ -1,1 +1,1 @@
-[Wiki](https://github.com/BL2CP/BLCMods/wiki) [Repo](https://bl2cp.github.io/BLCMods/) [Discord](https://discord.gg/0YjZxbVBS9b3bXUS)
+[GBX Forum](https://forums.gearboxsoftware.com/t/unofficial-community-patch-thread/1557735) | [Discord](https://discord.gg/0YjZxbVBS9b3bXUS) | [Mastermind](https://www.youtube.com/user/craig) | [Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher) | [Cheat Engine Table](https://github.com/MagicGonads/Borderlands-Cheat-Tables)
