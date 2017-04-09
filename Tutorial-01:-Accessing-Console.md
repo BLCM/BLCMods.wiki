@@ -7,7 +7,7 @@ The console can be enabled in the `willowconfig.ini` in `.../BORDERLANDSGAME/wil
 Use `Ctrl+F` or `Cmd+F` and find `[Engine.Console]`, under this you will see `ConsoleKey=` and `TypeKey=`.  
 Set these to keys of your choosing however it's best to do `ConsoleKey=Tilde` and `TypeKey=Backslash`.  
 
-On the QWERTY (Standard) Keyboard `Tilde` is the key left of `1` and above `TAB`, `Backlash` is the key right of `>.` and left of `Right Shift`.  
+On the QWERTY (Standard) Keyboard `Tilde` is the key left of `1` and above `TAB`, `Backlash` is the key above `Enter`, below 'Return' and right of `}]`.  
 
 Press the `ConsoleKey` to open the console with a log at the top of the screen, and `TypeKey` to open the console with just a command line at the bottom of the screen. 
 
