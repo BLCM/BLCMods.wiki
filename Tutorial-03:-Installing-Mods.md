@@ -17,11 +17,11 @@ Since you must run an exec command on every file, it is a good idea to organise 
 
 This master file can be created by:
 - Pasting the contents of each file onto the end of one
-(you now don't need any of the other files) 
-OR
+(you now don't need any of the other files)   
+*OR*
 - Writing a file that contains (for each on a separate line) `Exec *` for each file  
-(Doesn't handle files with names containing spaces or graves/tildes)
-OR
+(Doesn't handle files with names containing spaces or graves/tildes)   
+*OR*
 - Using [`ExecLoader.bat`](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat) to construct `Autorun`
 (Must be stored in a subfolder of `Binaries`, only for Windows)
 
