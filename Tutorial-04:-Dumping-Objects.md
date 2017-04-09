@@ -2,19 +2,19 @@ TO BE CREATED
 
 Notes:
 
-    obj dump \<object\>
+    obj dump <object>
 
 Dumps \<object\>, useful for finding properties you want to change.
 
-    obj list inside=\<path\> class=\<class\>
+    obj list inside=<path> class=<class>
 
 Lists all objects contained inside \<path\> of class \<class\>. Note that both of these properties are optional, so you can do things like
 
-    obj list inside=\<path\>
+    obj list inside=<path>
 
 Or
 
-    obj list class=\<class\>
+    obj list class=<class>
 
 The best way I've found to get started on finding an object is to do
 
