@@ -15,6 +15,18 @@ You will need to do this every time you launch the game.
 
 ## Organising Files
 
+Since you must run an exec command on every file, it is a good idea to organise the files in a way that allows the formation of a master file; A file that will execute every other file so you only need to execute one.
+
+This master file can be created by:
+- Pasting the contents of each file onto the end of one
+(you now don't need any of the other files) 
+OR
+- Writing a file that contains (for each on a separate line) `Exec *` for each file  
+(Doesn't handle files with names containing spaces)
+OR
+- Using [ExecLoader](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat) to construct Autorun
+(Must be stored in a subfolder of Binaries, only for Windows)
+
 ## Next Time...
 
 The next [Tutorials](https://github.com/BL2CP/BLCMods/wiki/Tutorial-04:-Dumping-Objects) will be on how modding works.
