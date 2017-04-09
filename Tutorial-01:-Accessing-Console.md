@@ -2,10 +2,13 @@
 
 The console can be enabled in the `willowconfig.ini` in `.../BORDERLANDSGAME/willowGame/config/`.    
 (`...` represents `documents/my games` for Windows, `library/application support` for Mac, `share/aspyr-media` for Linux)   
-`BORDERLANDSGAME` represents either `borderlands 2` or `borderlandspresequel`   
+`BORDERLANDSGAME` represents either `borderlands 2` or `borderlandspresequel`  
+ 
 Use `Ctrl+F` or `Cmd+F` and find `[Engine.Console]`, under this you will see `ConsoleKey=` and `TypeKey=`.  
 Set these to keys of your choosing however it's best to do `ConsoleKey=Tilde` and `TypeKey=Backslash`.  
+
 On the QWERTY (Standard) Keyboard `Tilde` is the key left of `1` and above `TAB`, `Backlash` is the key right of `>.` and left of `Right Shift`.  
+
 Press the `ConsoleKey` to open the console with a log at the top of the screen, and `TypeKey` to open the console with just a command line at the bottom of the screen. 
 
 ## Uses and Limitations
