@@ -12,6 +12,6 @@ If you are on Windows you can still enable all of the blocked commands using [Ch
 
 In `[Enable]>[Scripts]` check `Disable Console Say` and `Unlock Set Utility`.
 
-## Now What?
+## What about the mods?
 
 The next [Tutorial](https://github.com/BL2CP/BLCMods/wiki/Tutorial-03:-Installing-Mods) will explain how to use the console to install mods.
