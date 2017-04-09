@@ -7,7 +7,7 @@ Place any mods you want to use inside the `BORDERLANDSGAME/binaries`.
 
 ## Exec Command
 
-## ExecLoader
+## Organising Files
 
 ## Next Time...
 
