@@ -1,1 +1,1 @@
-[Wiki](https://github.com/BL2CP/BLCMods/wiki) [Repo](https://bl2cp.github.io/BLCMods/)
+[Wiki](https://github.com/BL2CP/BLCMods/wiki) [Repo](https://bl2cp.github.io/BLCMods/) [Discord](https://discord.gg/0YjZxbVBS9b3bXUS)
