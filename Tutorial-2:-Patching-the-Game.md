@@ -12,4 +12,4 @@ In `[Enable]>[Scripts]` check `Disable Console Say` and `Unlock Set Utility`.
 
 ## Next Time...
 
-The next [tutorials]() will be on how modding works.
+The next [tutorials](https://github.com/BL2CP/BLCMods/wiki/Tutorial-3:-Dumping-Objects) will be on how modding works.
