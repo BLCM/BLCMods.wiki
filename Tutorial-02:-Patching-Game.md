@@ -1,8 +1,10 @@
-TO BE CREATED
+TO BE COMPLETED
 
 ## Patching Methods
 
-### The Patcher
+### The Patcher  
+
+This method uses the [Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher)
 
 ### Hex Editing
 
