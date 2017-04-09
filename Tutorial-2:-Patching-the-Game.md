@@ -4,7 +4,7 @@ TO BE CREATED
 
 ## Hex Editing
 
-## Temporary Permissions
+## Cheat Engine (Temporary)
 
 If you are on Windows you can still enable all of the blocked commands temporarily using [Cheat Engine](https://github.com/MagicGonads/Borderlands-Cheat-Tables).
 
