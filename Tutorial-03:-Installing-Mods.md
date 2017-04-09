@@ -7,6 +7,10 @@ Place any mods you want to use inside the `BORDERLANDSGAME/binaries`.
 
 ## Exec Command
 
+Launch the game and once you are at the main menu (past any loading screens) run `Exec *`.  
+Where `*` is the filename of each file you installed to `Binaries`.
+You will need to do this every time you launch the game.
+
 ## Organising Files
 
 ## Next Time...
