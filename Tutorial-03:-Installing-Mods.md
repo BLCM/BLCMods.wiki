@@ -1,5 +1,3 @@
-TO BE CREATED
-
 ## Binaries Folder
 
 Place any mods you want to use inside the `BORDERLANDSGAME/binaries`.  
@@ -24,8 +22,8 @@ OR
 - Writing a file that contains (for each on a separate line) `Exec *` for each file  
 (Doesn't handle files with names containing spaces)
 OR
-- Using [ExecLoader](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat) to construct Autorun
-(Must be stored in a subfolder of Binaries, only for Windows)
+- Using [ExecLoader](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat) to construct `Autorun`
+(Must be stored in a subfolder of `Binaries`, only for Windows)
 
 ## Next Time...
 
