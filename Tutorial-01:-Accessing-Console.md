@@ -28,4 +28,4 @@ At this point, the console can be used in a very limited way. Here are some of t
 If you try to use a command that doesn't exist, or a command you don't have access to, it will simply type into the game chat instead of running them. 
 
 However, to patch the game we need access to `Set` command and some other extra permissions. 
-The primary method of acquiring these permissions will be explained in [Tutorial 02: Patching Game](https://github.com/BL2CP/BLCMods/wiki/Tutorial-02:-Patching-Game) .
+The primary method of acquiring these permissions will be explained in [Tutorial 02: Patching Game](https://github.com/BL2CP/BLCMods/wiki/Tutorial-02:-Patching-Game).
