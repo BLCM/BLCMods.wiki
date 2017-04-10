@@ -3,11 +3,11 @@
 
 The console can be enabled in the `willowconfig.ini` in:
 
-* `documents/my games/'X'/willowGame/config/` and for Windows.
-* `library/application support/'X'/willowGame/config/` for Mac.
-* `share/aspyr-media/'X'/willowGame/config/` for Linux.
+* `documents/my games/'X'/willowgame/config/` and for Windows.
+* `library/application support/'X'/willowgame/config/` for Mac.
+* `share/aspyr-media/'X'/willowgame/config/` for Linux.
 
-The 'X' must be replaced by either **Borderlands 2** or **Borderlands The Pre-Sequel**, depending on which game you want to work on.
+The 'X' must be replaced by either **`borderlands 2`** or **`borderlands the pre-sequel`**, depending on which game you want to work on.
  
 Once you find the file, use a text editor to access its contents. Then use `Ctrl+F` or `Cmd+F` and find `[Engine.Console]`. Under this, you will see `ConsoleKey=` and `TypeKey=`.  
 You can set these keys to any key of your choosing, however it's best to do `ConsoleKey=Tilde` and `TypeKey=Backslash`, since these keys are generally not used for anything else.  
