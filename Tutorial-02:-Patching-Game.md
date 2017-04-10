@@ -10,7 +10,7 @@ This method uses the [Patcher](https://github.com/AnotherBugworm/Borderlands2Pat
 
 ### Cheat Engine (Non-Permanent)
 
-If you are on Windows you can still enable all of the blocked commands using [Cheat Engine](https://github.com/MagicGonads/Borderlands-Cheat-Tables).
+If you are on Windows, you can still enable all of the blocked commands using [Cheat Engine](https://github.com/MagicGonads/Borderlands-Cheat-Tables).
 
 In `[Enable]>[Scripts]` check `Disable Console Say` and `Unlock Set Utility`.
 
