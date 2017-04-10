@@ -28,3 +28,4 @@ yeah that's better, now lets do the same for the mag size
 set GD_Weap_Launchers.Barrel.L_Barrel_Alien_Maliwan_Norfleet (AttributeToModify=AttributeDefinition'D_Attributes.Weapon.WeaponClipSize',ModifierType=MT_Scale,BaseModifierValue=(BaseValueConstant=9.000000,BaseValueAttribute=None,InitializationDefinition=None,BaseValueScaleConstant=1.000000))
 # Now It's Done :D
 There will be more info coming to the wiki but the best way to learn is by exploring yourself, happy modding Vault Hunters
+#### Written By 00Schmidt
