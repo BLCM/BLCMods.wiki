@@ -14,7 +14,7 @@ You can set these keys to any key of your choosing, however it's best to do `Con
 
 On the QWERTY (Standard) Keyboard `Tilde` is the key left of `1` and above `TAB`, `Backlash` is the key above `Enter`, below 'Return' and right of `}]`.  
 
-Once you've set the keys, when in-game, pressing the `ConsoleKey` will open the console with a log at the top of the screen, and pressing the `TypeKey` will open the console with just a command line at the bottom of the screen. 
+Once you've set the keys, while in-game pressing the `ConsoleKey` will open the console with a log at the top of the screen, and pressing the `TypeKey` will open the console with just a command line at the bottom of the screen. 
 
 ## Uses and Limitations
 
