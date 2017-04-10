@@ -16,7 +16,7 @@ You will need to do this every time you launch the game.
 Since you must run an exec command on every file, it is a good idea to organise the files in a way that allows the formation of a master file; A file that will execute every other file so you only need to execute one.
 
 This master file can be created by:
-- Pasting the contents of each file onto the end of one
+- Pasting the contents of each file onto the end of one   
 (you now don't need any of the other files)   
 *OR*
 - Writing a file that contains (for each on a separate line) `Exec *` for each file  
