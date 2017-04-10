@@ -9,7 +9,7 @@ The console can be enabled in the `willowconfig.ini` in:
 
 The 'X' must be replaced by either **Borderlands 2** or **Borderlands The Pre-Sequel**, depending on which game you want to work on.
  
-Once you find the file, use a text editor to access its contents. Then, use `Ctrl+F` or `Cmd+F` and find `[Engine.Console]`. Under this, you will see `ConsoleKey=` and `TypeKey=`.  
+Once you find the file, use a text editor to access its contents. Then use `Ctrl+F` or `Cmd+F` and find `[Engine.Console]`. Under this, you will see `ConsoleKey=` and `TypeKey=`.  
 You can set these keys to any key of your choosing, however it's best to do `ConsoleKey=Tilde` and `TypeKey=Backslash`, since these keys are generally not used for anything else.  
 
 On the QWERTY (Standard) Keyboard `Tilde` is the key left of `1` and above `TAB`, `Backlash` is the key above `Enter`, below 'Return' and right of `}]`.  
