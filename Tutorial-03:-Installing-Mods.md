@@ -25,6 +25,18 @@ This master file can be created by:
 - Using [`ExecLoader.bat`](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat) to construct `Autorun`   
 (Must be stored in a subfolder of `Binaries`, only for Windows)
 
+To use `ExecLoader.bat`:
+
+1. Download the file
+1. Create a new folder inside Binaries
+1. Put `ExecLoader.bat` inside it
+1. Run `ExecLoader.bat`   
+  This will create `Buffer` and `Data` folders.
+1. Place the files you want to install inside `Data`
+1. Run `ExecLoader.bat`  
+  This will create `Autorun` as well as renamed copies of the files in `Data' in 'Binaries'
+
+
 ## Learn Modding
 
 The next [Tutorials](https://github.com/BL2CP/BLCMods/wiki/Tutorial-04:-Dumping-Objects) will be on how modding works.
