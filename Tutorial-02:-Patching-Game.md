@@ -1,8 +1,9 @@
-TO BE COMPLETED
-
 # Patching Methods
+All of these methods, to my knowledge, involve changing the non-writable memory of the game's executable so that the console is unrestricted. They all use different methods to change specific values, some can work while the game is running temporarily, others work by editing the executable itself.
 
 ### Hex Editing
+This method uses a hex editor to permanently edit the executable so that the console is fully unlocked.    
+Should work for all platforms, you may need a different hex editor if on non-windows.
 
 1. Go to `BORDERLANDSGAME/Binaries/Win32`.  
 (Where `BORDERLANDSGAME` is the directory your game is installed to)
@@ -17,9 +18,9 @@ TO BE COMPLETED
 ## For Windows
 
 ### The Patcher  
-
-This method uses the [Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher)
-
+This method uses the [Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher)   
+Which will automatically hex edit the executable and set your `ConsoleKey` (as already done in Tutorial 1)
+Run the Patcher executable and follow any prompts, there should be help information given.
 
 ### Cheat Engine (Non-Permanent)
 
@@ -28,7 +29,6 @@ If you are on Windows, you can still enable all of the blocked commands using [C
 In `[Enable]>[Scripts]` check `Disable Console Say` and `Unlock Set Utility`.
 
 ## For Mac & Linux
-
 Follow this [Method](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/)
 
 ## What about the mods?
