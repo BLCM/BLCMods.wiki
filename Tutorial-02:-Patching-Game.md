@@ -1,10 +1,6 @@
 TO BE COMPLETED
 
-## Patching Methods (For Windows)
-
-### The Patcher  
-
-This method uses the [Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher)
+# Patching Methods
 
 ### Hex Editing
 
@@ -16,6 +12,14 @@ This method uses the [Patcher](https://github.com/AnotherBugworm/Borderlands2Pat
 1. Click the dropdown menu `Edit` and go to `Find and Replace`   
 (Or use `Ctrl`+`H` or `Cmd`+`H`)
 1. Set it to `Hex Values` and replace `83 C4 0C 85 C0 75 1A 6A` with `83 C4 0C 85 FF 75 1A 6A`.
+1. Save changes.
+
+## For Windows
+
+### The Patcher  
+
+This method uses the [Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher)
+
 
 ### Cheat Engine (Non-Permanent)
 
@@ -23,9 +27,9 @@ If you are on Windows, you can still enable all of the blocked commands using [C
 
 In `[Enable]>[Scripts]` check `Disable Console Say` and `Unlock Set Utility`.
 
-## Patching Methods (For Mac & Linux)
+## For Mac & Linux
 
-Following this [Method](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/)
+Follow this [Method](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/)
 
 ## What about the mods?
 
