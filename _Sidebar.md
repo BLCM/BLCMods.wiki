@@ -4,4 +4,5 @@
 - [Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher)
 - [Cheat Engine Table](https://github.com/MagicGonads/Borderlands-Cheat-Tables)
 - [Hotfix Converter](https://github.com/adudney/BL2_Converter)
+- [Hotfix Unconverter](https://github.com/adudney/BL2_Unconverter)
 - [Behaviour Parser](https://github.com/adudney/BL2_Behavior)
