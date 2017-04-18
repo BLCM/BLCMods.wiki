@@ -8,8 +8,8 @@ This method uses the [Patcher](https://github.com/AnotherBugworm/Borderlands2Pat
 
 ### Hex Editing
 
-1. Go to `BORDERLANDSGAME/Binaries/Win32`.   
-(Where `BORDERLANDSGAME` represents the directory your game is installed to)
+1. Go to `BORDERLANDSGAME/Binaries/Win32`.  
+(Where `BORDERLANDSGAME` is the directory your game is installed to)
 1. **BACK UP** `Borderlands2.exe` or `BorderlandsPreSequel.exe`.
 1. Install a [Hex Editor](http://www.hexworkshop.com/).
 1. Open `Borderlands2.exe` or `BorderlandsPreSequel.exe` in the Hex Editor.
