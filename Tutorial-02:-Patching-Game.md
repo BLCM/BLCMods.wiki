@@ -12,7 +12,9 @@ Should work for all platforms, you may need a different hex editor if on non-win
 1. Open `Borderlands2.exe` or `BorderlandsPreSequel.exe` in the Hex Editor.
 1. Click the dropdown menu `Edit` and go to `Find and Replace`   
 (Or use `Ctrl`+`H` or `Cmd`+`H`)
-1. Set it to `Hex Values` and replace `83 C4 0C 85 C0 75 1A 6A` with `83 C4 0C 85 FF 75 1A 6A`.
+1. Set it to `Hex Values`.
+1. Replace `83 C4 0C 85 C0 75 1A 6A` with `83 C4 0C 85 FF 75 1A 6A`.
+1. Replace `73 61 79` with `00 00 00`.
 1. Save changes.
 
 ## For Windows
