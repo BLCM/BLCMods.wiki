@@ -21,14 +21,17 @@ Should work for all platforms, you may need a different hex editor if on non-win
 
 ### The Patcher  
 This method uses the [Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher)   
-Which will automatically hex edit the executable and set your `ConsoleKey` (as already done in Tutorial 1)
+Which will automatically hex edit the executable and set your `ConsoleKey` (as already done in Tutorial 1)    
 Run the Patcher executable and follow any prompts, there should be help information given.
 
 ### Cheat Engine (Non-Permanent)
 
-If you are on Windows, you can still enable all of the blocked commands using [Cheat Engine](https://github.com/MagicGonads/Borderlands-Cheat-Tables/releases/tag/1.0).
+If you are on Windows, you can still enable all of the blocked commands using [Cheat Engine Scripts](https://github.com/MagicGonads/Borderlands-Cheat-Tables/releases/download/2/UnlockConsole.CT).
 
-In `[Enable]>[Scripts]` check `Disable Console Say` and `Unlock Set Utility`.
+Check `Disable Console Say` and `Unlock Set Utility`.
+
+Downloads for Cheat Engine can be found [Here](http://www.cheatengine.org/downloads.php)     
+A download without installer is available for [Cheat Engine 6.6](http://www.cheatengine.org/download/CheatEngine66_NOsetup.rar)
 
 ## For Mac & Linux
 Follow this [Method](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/)
