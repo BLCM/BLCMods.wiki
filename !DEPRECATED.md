@@ -1,4 +1,7 @@
+### This is for pages that are unorganised, incomplete, or are outdated who's authors have abandoned it.
+
 # Tutorial 4: Dumping Objects
+#### adundey
 ```
 Notes:
 
@@ -42,6 +45,7 @@ To list all objects inside the Cataclysm Package.
 ```
 
 # Tutorial 5: Getting Started With Skins
+#### 00Schmidt
 ```
 # Getting Started 
 To begin your project, first thing you must do is have a specific goal set out for your self. For this example we will simply be adding projectiles and mag size to the Norfleet, because it wasn't OP enough already ;D. 
