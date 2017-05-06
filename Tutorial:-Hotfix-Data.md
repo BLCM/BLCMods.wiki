@@ -29,3 +29,4 @@ Patch is used just like normal set lines, and are unnecessary to use most of the
 Path has some special capabilities compared to a normal set command, for example you can index arrays using square brackets.
 
 Value also has some special capabilities in TPS, if you have a + before the value and the path leads to an array, it will append onto the array. This is not possible in BL2 unfortunately.
+#### by adundey
