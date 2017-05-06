@@ -30,7 +30,9 @@ If you try to use a command that doesn't exist, or a command you don't have acce
 
 However, to patch the game we need access to `Set` command and some other extra permissions. 
 
-# Patching Methods
+# Patching Game
+
+## Patching Methods
 All of these methods, to my knowledge, involve changing the non-writable memory of the game's executable so that the console is unrestricted. They all use different methods to change specific values, some can work while the game is running temporarily, others work by editing the executable itself.
 
 ### Hex Editing
