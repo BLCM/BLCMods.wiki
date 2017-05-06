@@ -1,4 +1,3 @@
-# Getting Started
 ## Enabling the Console
 
 The console can be enabled in the `willowconfig.ini` in:
