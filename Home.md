@@ -14,5 +14,5 @@ Any wisdom you have acquired in your modding ventures you should share here for 
 
 ## Link Portal:
 
-[DAVE'S BL2 SKIN MODDING GUIDE](https://cdn.rawgit.com/BL2CP/BLCMods/bb1933f7/Borderlands%202%20mods/Dave/DAVE%27S%20BL2%20SKIN%20MODDING%20GUIDE.pdf)
+- [DAVE'S BL2 SKIN MODDING GUIDE](https://cdn.rawgit.com/BL2CP/BLCMods/bb1933f7/Borderlands%202%20mods/Dave/DAVE%27S%20BL2%20SKIN%20MODDING%20GUIDE.pdf)
  
