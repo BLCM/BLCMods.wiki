@@ -38,4 +38,4 @@ Follow this [Method](https://www.reddit.com/r/Borderlands/comments/5y35js/commun
 
 ## What about the mods?
 
-The next [Tutorial](https://github.com/BL2CP/BLCMods/wiki/Tutorial-03:-Installing-Mods) will explain how to use the console to install mods.
+The next [Tutorial](https://github.com/BL2CP/BLCMods/wiki/Installation-03:-File-Execution) will explain how to use the console to install mods.
