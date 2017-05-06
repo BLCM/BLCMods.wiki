@@ -35,8 +35,3 @@ To use `ExecLoader.bat`:
 1. Place the files you want to install inside `Data`
 1. Run `ExecLoader.bat`  
   This will create `Autorun` as well as renamed copies of the files in `Data' in 'Binaries'
-
-
-## Learn Modding
-
-The next [Tutorials](https://github.com/BL2CP/BLCMods/wiki/Tutorial-04:-Dumping-Objects) will be on how modding works.
