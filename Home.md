@@ -3,7 +3,7 @@
 
 ***Hello Vault Hunter, welcome to the BLCMods wiki!***
 
-**Get Started with installation [Tutorials](https://github.com/BL2CP/BLCMods/wiki/Tutorial-01:-Accessing-Console)!**
+**Get Started with installation [Installation](https://github.com/BL2CP/BLCMods/wiki/Installation)!**
 
 *Derch*'s Tutorial:    
 [![Derch's Install Tutorial](http://img.youtube.com/vi/HT79s6_KXqQ/0.jpg)](https://youtu.be/HT79s6_KXqQ)
