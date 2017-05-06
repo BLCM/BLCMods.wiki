@@ -1,4 +1,4 @@
-### This is for pages that are unorganised, incomplete, or are outdated who's authors have abandoned it.
+### This is for pages that are unorganised, incomplete, or are outdated. Which have been abandoned by their authors.
 
 # Tutorial 4: Dumping Objects
 #### adundey
