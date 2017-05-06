@@ -44,7 +44,7 @@ For example
 To list all objects inside the Cataclysm Package.
 ```
 
-# Tutorial 5: Getting Started With Skins
+# Tutorial 5: Mod Basics
 #### 00Schmidt
 ```
 # Getting Started 
