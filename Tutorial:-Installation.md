@@ -1,4 +1,4 @@
-# Step 1: Console Access
+# Part 1: Console Access
 
 ## Enabling the Console
 
@@ -30,7 +30,7 @@ If you try to use a command that doesn't exist, or a command you don't have acce
 
 However, to patch the game we need access to `Set` command and some other extra permissions. 
 
-# Step 2: Patching Game
+# Part 2: Patching Game
 
 ## Patching Methods
 All of these methods, to my knowledge, involve changing the non-writable memory of the game's executable so that the console is unrestricted. They all use different methods to change specific values, some can work while the game is running temporarily, others work by editing the executable itself.
@@ -75,7 +75,7 @@ Follow this [Method](https://www.reddit.com/r/Borderlands/comments/5y35js/commun
 Place any mods you want to use inside the `BORDERLANDSGAME/binaries`.  
 `BORDERLANDSGAME` represents the directory that your game was installed to.
 
-# Step 3: File Execution
+# Part 3: File Execution
 
 ## Exec Command
 
