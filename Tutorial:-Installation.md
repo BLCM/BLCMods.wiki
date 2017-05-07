@@ -48,7 +48,7 @@ Should work for all platforms, you may need a different hex editor if on non-win
 (Or use `Ctrl`+`H` or `Cmd`+`H`)
 1. Set it to `Hex Values`.
 1. Replace `83 C4 0C 85 C0 75 1A 6A` with `83 C4 0C 85 FF 75 1A 6A`.
-1. Replace `73 61 79` with `00 00 00`.
+1. Replace `73 61 79` with `00 00 00` for Borderlands 2 or `73 00 61 00 79 00` with `00 00 00 00 00 00` for BLTPS.
 1. Save changes.
 
 ### For Windows
