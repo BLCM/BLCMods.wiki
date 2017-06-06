@@ -46,7 +46,7 @@ To access `BORDERLANDSGAME`:
 1. Click Browse Local Files
 
 ## Patching Methods
-All of these methods, to my knowledge, involve changing the non-writable memory of the game's executable so that the console is unrestricted. They all use different methods to change specific values, some can work while the game is running temporarily, others work by editing the executable itself.
+All of these methods involve changing the non-writable memory of the game's executable so that the console is unrestricted. They all use different methods to change specific values, some can work while the game is running temporarily, others work by editing the executable itself.
 
 ### Hex Editing
 This method uses a hex editor to permanently edit the executable so that the console is fully unlocked.    
