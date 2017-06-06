@@ -33,7 +33,8 @@ However, to patch the game we need access to `Set` command and some other extra 
 # Part 2: Patching Game
 
 From this moment on, `BORDERLANDSGAME` will be used to mean the directory your game was installed to   
-(either `borderlands 2` or `borderlandspresequel`)
+(either `borderlands 2` or `borderlandspresequel`)   
+
 To access `BORDERLANDSGAME`: 
 1. Go to your Steam Library   
 1. Right-Click (or Ctrl+Click on Mac) on the game
