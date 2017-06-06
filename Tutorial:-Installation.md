@@ -32,7 +32,7 @@ However, to patch the game we need access to `Set` command and some other extra 
 
 # Part 2: Patching Game
 
-From this moment on, `BORDERLANDSGAME` will be used to mean the directory your game was installed to   
+From this moment on, `BORDERLANDSGAME` will be used to mean the directory your game files   
 (either `borderlands 2` or `borderlandspresequel`)   
 
 To access `BORDERLANDSGAME`: 
