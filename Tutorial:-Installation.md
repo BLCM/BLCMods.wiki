@@ -2,9 +2,9 @@
 
 ## Enabling the Console
 
-The console can be enabled in the `willowconfig.ini` in:
+The console can be enabled in the `willowinput.ini` in:
 
-* `documents/my games/'X'/willowgame/config/` and for Windows.
+* `documents/my games/'X'/willowgame/config/` for Windows.
 * `library/application support/'X'/willowgame/config/` for Mac.
 * `share/aspyr-media/'X'/willowgame/config/` for Linux.
 
