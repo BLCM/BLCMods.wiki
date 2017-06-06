@@ -32,6 +32,15 @@ However, to patch the game we need access to `Set` command and some other extra 
 
 # Part 2: Patching Game
 
+From this moment on, `BORDERLANDSGAME` will be used to mean the directory your game was installed to   
+(either `borderlands 2` or `borderlandspresequel`)
+To access `BORDERLANDSGAME`: 
+1. Go to your Steam Library   
+1. Right-Click (or Ctrl+Click on Mac) on the game
+1. Click Properties at the bottom of the list
+1. Go to the Local Files tab
+1. Click Browse Local Files
+
 ## Patching Methods
 All of these methods, to my knowledge, involve changing the non-writable memory of the game's executable so that the console is unrestricted. They all use different methods to change specific values, some can work while the game is running temporarily, others work by editing the executable itself.
 
@@ -40,7 +49,6 @@ This method uses a hex editor to permanently edit the executable so that the con
 Should work for all platforms, you may need a different hex editor if on non-windows.
 
 1. Go to `BORDERLANDSGAME/Binaries/Win32`.  
-(Where `BORDERLANDSGAME` is the directory your game is installed to)
 1. **BACK UP** `Borderlands2.exe` or `BorderlandsPreSequel.exe`.
 1. Install a [Hex Editor](http://www.hexworkshop.com/).
 1. Open `Borderlands2.exe` or `BorderlandsPreSequel.exe` in the Hex Editor.
@@ -73,7 +81,6 @@ Follow this [Method](https://www.reddit.com/r/Borderlands/comments/5y35js/commun
 ## Binaries Folder
 
 Place any mods you want to use inside the `BORDERLANDSGAME/binaries`.  
-`BORDERLANDSGAME` represents the directory that your game was installed to.
 
 # Part 3: File Execution
 
