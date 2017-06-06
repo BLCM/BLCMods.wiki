@@ -112,8 +112,8 @@ This master file can be created by:
 To use [UCP Filter Tool](https://www.dropbox.com/sh/isg9g1sj155r08z/AABIgLFZZ9bryhSjQuqMUiYsa?dl=0#):   
 *Watch this [Demonstration](https://www.youtube.com/watch?v=2WSXBABY2nk) by the tool's creator `LightChaosman`*   
 
-1. Download and place FilterTool.jar and Patch.txt in `BORDERLANDSGAME/binaries`   
-1. Open FilterTool.jar with [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)  
+1. Download and place `FilterTool.jar` and `Patch.txt` in `BORDERLANDSGAME/binaries`   
+1. Open `FilterTool.jar` with [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)  
 1.   
 1.    
 1.   
@@ -122,7 +122,7 @@ To use [UCP Filter Tool](https://www.dropbox.com/sh/isg9g1sj155r08z/AABIgLFZZ9br
 To use [`ExecLoader.bat`](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat):
 
 1. Download the file
-1. Create a new folder inside Binaries
+1. Create a new folder inside `BORDERLANDSGAME/Binaries`
 1. Put `ExecLoader.bat` inside it
 1. Run `ExecLoader.bat`   
   This will create `Buffer` and `Data` folders.
