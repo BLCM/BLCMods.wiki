@@ -40,7 +40,7 @@ From this moment on, `BORDERLANDSGAME` will be used to mean the directory your g
 
 To access `BORDERLANDSGAME`: 
 1. Go to your Steam Library   
-1. Right-Click (or Ctrl+Click on Mac) on the game
+1. Right-Click on the game
 1. Click Properties at the bottom of the list
 1. Go to the Local Files tab
 1. Click Browse Local Files
