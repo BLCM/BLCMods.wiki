@@ -124,7 +124,7 @@ To use [UCP Filter Tool](https://www.dropbox.com/sh/isg9g1sj155r08z/AABIgLFZZ9br
  Add mods through `Developer tools>Import mods folder`, a `mods` folder will be created in `Binaries`, put mods in this 
  folder then use the button again.
 1. If you wish, use `File>Change default patch` to change the master file.
-1. Press `File>Save patch` and the master file will be created
+1. Press `File>Save patch` and the master file will be created.
 
 To use [`ExecLoader.bat`](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat):
 
