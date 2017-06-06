@@ -128,4 +128,4 @@ To use [`ExecLoader.bat`](https://github.com/BL2CP/BLCMods/blob/master/ExecLoade
   This will create `Buffer` and `Data` folders.
 1. Place the files you want to install inside `Data`
 1. Run `ExecLoader.bat`  
-  This will create `Autorun` as well as renamed copies of the files in `Data' in 'Binaries'
+  This will create `Autorun` as well as renamed copies of the files in `Data` in `Binaries`
