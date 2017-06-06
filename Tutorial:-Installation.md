@@ -118,10 +118,13 @@ To use [UCP Filter Tool](https://www.dropbox.com/sh/isg9g1sj155r08z/AABIgLFZZ9br
 
 1. Download and place `FilterTool.jar` and `Patch.txt` in `BORDERLANDSGAME/binaries`   
 1. Open `FilterTool.jar` with [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)  
-1.   
-1.    
-1.   
-1.   
+1. Check/uncheck features according to your preferences  
+1. Add mods through `Developer tools>Add single mod`, this will open a folder browser, select a mod.   
+ *OR*   
+ Add mods through `Developer tools>Import mods folder`, a `mods` folder will be created in `Binaries`, put mods in this 
+ folder then use the button again.
+1. If you wish, use `File>Change default patch` to change the master file.
+1. Press `File>Save patch` and the master file will be created
 
 To use [`ExecLoader.bat`](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat):
 
