@@ -90,13 +90,11 @@ A download without installer is available for [Cheat Engine 6.6](http://www.chea
 ### For Mac & Linux
 Follow this [Method](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/)
 
-## Binaries Folder
-
-Place any mods you want to use inside the `BORDERLANDSGAME/binaries`.  
-
 # Part 3: File Execution
 
 ## Exec Command
+
+Place any mods you want to use inside the BORDERLANDSGAME/binaries.
 
 Launch the game and once you are at the main menu (past any loading screens) run `Exec *`.  
 Where `*` is the filename of each file you installed to `BORDERLANDSGAME/binaries`.
