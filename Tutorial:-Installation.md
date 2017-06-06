@@ -103,10 +103,23 @@ This master file can be created by:
 - Writing a file that contains (for each on a separate line) `Exec *` for each file  
 (Doesn't handle files with names containing spaces or graves)   
 *OR*
+- Using [UCP Filter Tool](https://www.dropbox.com/sh/isg9g1sj155r08z/AABIgLFZZ9bryhSjQuqMUiYsa?dl=0#) to customise your patch install and install mods through a unified graphical user interface.   
+(Not entirely integrated for Presequel, Requires [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html))   
+*OR*
 - Using [`ExecLoader.bat`](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat) to construct `Autorun`   
 (Must be stored in a subfolder of `Binaries`, only for Windows)
 
-To use `ExecLoader.bat`:
+To use [UCP Filter Tool](https://www.dropbox.com/sh/isg9g1sj155r08z/AABIgLFZZ9bryhSjQuqMUiYsa?dl=0#):   
+*Watch this [Demonstration](https://www.youtube.com/watch?v=2WSXBABY2nk) by the tool's creator LightChaosman*   
+
+1.   
+1.   
+1.   
+1.    
+1.   
+1.   
+
+To use [`ExecLoader.bat`](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat):
 
 1. Download the file
 1. Create a new folder inside Binaries
