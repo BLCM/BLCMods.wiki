@@ -67,7 +67,7 @@ Should work for all platforms, you may need a different hex editor if on non-win
 
 #### The Patcher  
 This method uses the [Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher)   
-Which will automatically hex edit the executable and set your `ConsoleKey` (as already done in Tutorial 1)    
+Which will automatically hex edit the executable and set your `ConsoleKey` (as already done in Part 1)    
 Run the Patcher executable and follow any prompts, there should be help information given.
 
 #### Cheat Engine (Non-Permanent)
