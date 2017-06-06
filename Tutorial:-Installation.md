@@ -119,6 +119,8 @@ This master file can be created by:
 - Using [`ExecLoader.bat`](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat) to construct `Autorun`   
 (Must be stored in a subfolder of `Binaries`, only for Windows)
 
+#### UCP Filter Tool
+
 To use [UCP Filter Tool](https://www.dropbox.com/sh/isg9g1sj155r08z/AABIgLFZZ9bryhSjQuqMUiYsa?dl=0#):   
 *Watch this [Demonstration](https://www.youtube.com/watch?v=2WSXBABY2nk) by the tool's creator `LightChaosman`*   
 
@@ -132,6 +134,7 @@ To use [UCP Filter Tool](https://www.dropbox.com/sh/isg9g1sj155r08z/AABIgLFZZ9br
 1. If you wish, use `File>Change default patch` to change the master file.
 1. Press `File>Save patch` and the master file will be updated.
 
+#### ExecLoader
 To use [`ExecLoader.bat`](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat):
 
 1. Download the file
