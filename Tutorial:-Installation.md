@@ -74,7 +74,15 @@ Run the Patcher executable and follow any prompts, there should be help informat
 
 If you are on Windows, you can still enable all of the blocked commands using [Cheat Engine Scripts](https://github.com/MagicGonads/Borderlands-Cheat-Tables/releases/download/2/UnlockConsole.CT).
 
-Check `Disable Console Say` and `Unlock Set Utility`.
+1. Open `UnlockConsole.CT` in Cheat Engine     
+1. Once either Borderlands 2 or Borderlands: The Pre-Sequel is running.
+1. Click the monitor icon in the top left in Cheat Engine
+1. Select `Borderlands2.exe` or `BorderlandsPreSequel.exe` in the process list
+1. Click `Open`
+1. Check `Disable Console Say` and `Unlock Set Utility`.  
+1. Close Cheat Engine
+
+This must be repeated every time you use mods, so it is non-permanent.
 
 Downloads for Cheat Engine can be found [Here](http://www.cheatengine.org/downloads.php)     
 A download without installer is available for [Cheat Engine 6.6](http://www.cheatengine.org/download/CheatEngine66_NOsetup.rar)
