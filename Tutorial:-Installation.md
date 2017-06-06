@@ -10,7 +10,10 @@ The console can be enabled in the `willowinput.ini` in:
 
 The 'X' must be replaced by either **`borderlands 2`** or **`borderlands the pre-sequel`**, depending on which game you want to work on.
  
-Once you find the file, use a text editor to access its contents. Then use `Ctrl+F` or `Cmd+F` and find `[Engine.Console]`. Under this, you will see `ConsoleKey=` and `TypeKey=`.  
+Once you find the file, use a text editor to access its contents. 
+* Use `Edit>Find` or `Ctrl`+`F` or `Cmd`+`F` and find `[Engine.Console]`.   
+* Under this, you will see `ConsoleKey=` and `TypeKey=`.  
+
 You can set these keys to any key of your choosing, however it's best to do `ConsoleKey=Tilde` and `TypeKey=Backslash`, since these keys are generally not used for anything else.  
 
 On the QWERTY (Standard) Keyboard `Tilde` is the key left of `1` and above `TAB`, `Backlash` is the key above `Enter`, below 'Return' and right of `}]`.  
@@ -33,7 +36,7 @@ However, to patch the game we need access to `Set` command and some other extra 
 # Part 2: Patching Game
 
 From this moment on, `BORDERLANDSGAME` will be used to mean the directory your game files   
-(either `borderlands 2` or `borderlandspresequel`)   
+(either **`borderlands 2`** or **`borderlandspresequel`**)   
 
 To access `BORDERLANDSGAME`: 
 1. Go to your Steam Library   
