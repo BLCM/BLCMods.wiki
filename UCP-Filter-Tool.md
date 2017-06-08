@@ -93,5 +93,3 @@ And enables the set command to be used outside of offline mode.
 ### Structural Edits
 
 ### Content Edits
-
-### Misc Options
