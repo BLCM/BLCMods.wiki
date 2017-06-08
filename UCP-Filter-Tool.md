@@ -1,8 +1,6 @@
-# Introduction
+*This Page is dedicated to the [UCP Filter Tool](https://www.dropbox.com/sh/vhxs0m6dfxcj5g2/AAD_cV44eKinJR-bNBtD7R1Pa) by **LightChaosman**.*
 
-This Page is dedicated to the [UCP Filter Tool](https://www.dropbox.com/sh/vhxs0m6dfxcj5g2/AAD_cV44eKinJR-bNBtD7R1Pa) by **LightChaosman**.
-
-The tool can be used to:
+The UCP Filter Tool can be used to:
 - Set keys to open the console.
 - Unlock full usage of the console.
 - Use Profiles.
@@ -15,14 +13,34 @@ The tool can be used to:
 - [Version 1](https://youtu.be/2WSXBABY2nk)
 - [Version 2](https://youtu.be/zJ4qI4U_lE0)
 
-# Unlocking Console
+### Java Runtime Environment
 
-# Configuring Patch
+This tool requires [Java Runtime Environment](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)   
+If you don't have it already:
+1. Go to [Oracle's Site](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) and download the version that matches your operating system.   
+  (if you're unsure what OS architecture you have (`x64` or `x86`) then go with the `x86` version)
+1. Run the `exe` or `tar.gz` that you downloaded, and follow prompts given.
 
-# Installing Mods
+### Download and Install
 
-# Structural Edits
+1. Go to the [Dropbox](https://www.dropbox.com/sh/vhxs0m6dfxcj5g2/AAD_cV44eKinJR-bNBtD7R1Pa)
+1. Click **Download** in the top right, and select `Direct Download`
+1. Open the `FilterTool 2.0.zip` and extract `FilterTool.jar` and `Patch.txt` to either:
+- A folder somewhere on your computer    
+  (you will need to specify the location of `Borderlands2.exe` or `BorderlandsPreSequel.exe` in this case)
+- Your Borderlands 2 Binaries Folder   
+  (usually `Steam\steamapps\common\Borderlands 2\Binaries`)
+- Your Borderlands: The Pre-Sequel Binaries Folder   
+  (usually `Steam\steamapps\common\BorderlandsPreSequel\Binaries`)
 
-# Content Edits
+### Unlocking Console
 
-# Misc Options
+### Configuring Patch
+
+### Installing Mods
+
+### Structural Edits
+
+### Content Edits
+
+### Misc Options
