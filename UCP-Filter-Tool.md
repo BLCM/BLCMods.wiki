@@ -17,7 +17,9 @@ The UCP Filter Tool can be used to:
 
 This tool requires **[Java Runtime Environment](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)**   
 If you don't have it already:
-1. Go to [Oracle's Site](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) and download the version that matches your operating system.   
+1. Go to [Oracle's Site](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
+1. Check Accept License Agreement ([Oracle Binary Code License Agreement for Java SE](http://www.oracle.com/technetwork/java/javase/terms/license/index.html))
+1. Download the version that matches your operating system.   
   (if you're unsure what OS architecture you have (`x64` or `x86`) then go with the `x86` version)
 1. Run the `exe` or `tar.gz` that you downloaded, and follow prompts given.
 
