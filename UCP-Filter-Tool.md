@@ -4,9 +4,9 @@ for **Borderlands 2** and **Borderlands: The Pre-Sequel***
 The UCP Filter Tool can be used to:
 - Set keys to open the console.
 - Unlock full usage of the console.
-- Use Profiles.
 - Customise features of the patch.
 - Import mods.
+- Have Profiles.
 - Organise Mods and subdivide features.
 - Edit and create mods.
    
