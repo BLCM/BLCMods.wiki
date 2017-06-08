@@ -40,11 +40,10 @@ If you don't have it already:
 
 1. Open `FilterTool.jar` with **Java(TM) Platform SE Binary**  
   (This was added to your context menu when you installed Java Runtime Environment)
-1. An opening message displays, outlining various features:
-
+1. A welcome message displays, outlining various features.
+![Opening Message](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro00.png)
 1. *If you did not install the tool to either of your Binaries folders*  
 A window will open for you to select both `Borderlands2.exe` and `BorderlandsPreSequel.exe` on your computer.
-[My Unicorn](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro00.png)
 
 ### Unlocking Console
 
