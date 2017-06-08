@@ -38,12 +38,23 @@ If you don't have it already:
 
 ### Launching Program
 
-1. Open `FilterTool.jar` with **Java(TM) Platform SE Binary**  
+- Open `FilterTool.jar` with **Java(TM) Platform SE binary**  
   (This was added to your context menu when you installed Java Runtime Environment)
-1. A welcome message displays, outlining various features.
-![Opening Message](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro00.png)
-1. *If you did not install the tool to either of your Binaries folders*  
-A window will open for you to select both `Borderlands2.exe` and `BorderlandsPreSequel.exe` on your computer.
+
+On the first launch of the program:
+
+- A welcome message displays, outlining various features.
+![Welcome](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro00.png)
+
+- A window appears where you can select options to be performed automatically.   
+![Select options](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro01.png)
+
+- *If you did not install the tool to either of your Binaries folders and have selected hexediting*  
+A window will open for you to select both `Borderlands2.exe` and `BorderlandsPreSequel.exe` on your computer.   
+
+- The actions you have selected will be completed through a series of windows.   
+  (Hexedit BL2 -> Hexedit TPS -> ConsoleKey BL2 -> ConsoleKey TPS)
+
 
 ### Unlocking Console
 
