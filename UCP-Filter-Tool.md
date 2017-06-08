@@ -1,4 +1,5 @@
-*This Page is dedicated to the **[UCP Filter Tool](https://www.dropbox.com/sh/vhxs0m6dfxcj5g2/AAD_cV44eKinJR-bNBtD7R1Pa)** by **LightChaosman** for **Borderlands 2** and **Borderlands: The Pre-Sequel**.*
+*This Page is dedicated to the **[UCP Filter Tool](https://www.dropbox.com/sh/vhxs0m6dfxcj5g2/AAD_cV44eKinJR-bNBtD7R1Pa)** by **LightChaosman**    
+for **Borderlands 2** and **Borderlands: The Pre-Sequel***
 
 The UCP Filter Tool can be used to:
 - Set keys to open the console.
@@ -29,11 +30,21 @@ If you don't have it already:
 1. Click **Download** in the top right, and select *Direct Download*
 1. Open the `FilterTool 2.0.zip` and extract `FilterTool.jar` and `Patch.txt` to either:
 - A folder somewhere on your computer    
-  (when launching the program you will need to specify the location of `Borderlands2.exe` or `BorderlandsPreSequel.exe`)
+  (when launching the program you will need to specify the location of `Borderlands2.exe` and `BorderlandsPreSequel.exe`)
 - Your **Borderlands 2** Binaries Folder   
   (usually `Steam\steamapps\common\Borderlands 2\Binaries`)
 - Your **Borderlands: The Pre-Sequel** Binaries Folder   
   (usually `Steam\steamapps\common\BorderlandsPreSequel\Binaries`)
+
+### Launching Program
+
+1. Open `FilterTool.jar` with **Java(TM) Platform SE Binary**  
+  (This was added to your context menu when you installed Java Runtime Environment)
+1. An opening message displays, outlining various features:
+
+1. *If you did not install the tool to either of your Binaries folders*  
+A window will open for you to select both `Borderlands2.exe` and `BorderlandsPreSequel.exe` on your computer.
+[My Unicorn](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro00.png)
 
 ### Unlocking Console
 
