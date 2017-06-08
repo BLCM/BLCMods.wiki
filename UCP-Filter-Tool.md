@@ -30,7 +30,6 @@ If you do not want to install JRE, many features that this tool provides can be 
 
 1. Go to the [Dropbox](https://www.dropbox.com/sh/vhxs0m6dfxcj5g2/AAD_cV44eKinJR-bNBtD7R1Pa)
 1. Click **Download** in the top right, and select *Direct download*
-- For TPS, download this [Patch](https://raw.githubusercontent.com/BL2CP/BLCMods/master/Pre%20Sequel%20Mods/Community%20Patch/CommunityPatch) and replace the `Patch.txt` from the zip with it.
 3. Open the `FilterTool 2.0.zip` and extract `FilterTool.jar` and `Patch.txt` to either:
 - A folder somewhere on your computer    
   (may need to specify the location of `Borderlands2.exe` and `BorderlandsPreSequel.exe`)
@@ -39,7 +38,9 @@ If you do not want to install JRE, many features that this tool provides can be 
 - Your **Borderlands: The Pre-Sequel** Binaries Folder   
   (usually `Steam\steamapps\common\BorderlandsPreSequel\Binaries`)
 
-4. Open `FilterTool.jar` with **Java(TM) Platform SE binary**  
+  *If you wish to use the patch for TPS, replace `Patch.txt` with this [Patch](https://raw.githubusercontent.com/BL2CP/BLCMods/master/Pre%20Sequel%20Mods/Community%20Patch/CommunityPatch)*
+
+5. Open `FilterTool.jar` with **Java(TM) Platform SE binary**  
   (This was added to your context menu when you installed Java Runtime Environment)
 
 ### Unlocking Console
@@ -61,22 +62,22 @@ A window will open for you to select `Borderlands2.exe` and/or `BorderlandsPreSe
   (Hexedit BL2 -> Hexedit TPS -> ConsoleKey BL2 -> ConsoleKey TPS)
 
 Setting a key for the console allows it to be opened.   
-The keys to choose from are `Tilde` and `F6`.   
-`Tilde` on the QWERTY (Standard) Keyboard is left of `1` and above `TAB`.
+- The keys to choose from are `Tilde` and `F6`.   
+- `Tilde` on the QWERTY (Standard) Keyboard is left of `1` and above `TAB`.
 
-Hex editing the games allows the console to be used for mods;   
-It removes the limitation that most commands will be said into chat.  
-And enables the set command to be used outside of offline mode.   
+Hex editing the games allows the console to be used for mods since it   
+- Removes the limitation that most commands will be said into chat.  
+- Enables the set command to be used outside of offline mode.   
 
 ### Configuring Patch
 
 - This is the window that will now appear every time the tool is launched.    
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro02.png)  
 
-- At this moment, the TPS Community Patch has not been made in a way that supports configuration, so the following, excluding the final point, does not apply.
-
 - In this window, features of the patch can be disabled and enabled as you please.   
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro03.png)
+ *However, at this moment, the TPS Community Patch has not been made in a way that automatically supports configuration*   
+ *This can be manually set, as will be shown in [Structural Edits](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#structural-edits)*
 
 - When you're done, you can save the patch in `File>Save patch` or `CTRL`+`S`   
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro04.png) 
