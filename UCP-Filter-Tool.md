@@ -6,7 +6,7 @@ The UCP Filter Tool can be used to:
 - Unlock full usage of the console.
 - Customise features of the patch.
 - Import mods.
-- Have Profiles.
+- Have profiles.
 - Organise Mods and subdivide features.
 - Edit and create mods.
    
