@@ -32,7 +32,7 @@ If you do not want to install JRE, many features that this tool provides can be 
 1. Click **Download** in the top right, and select *Direct Download*
 1. Open the `FilterTool 2.0.zip` and extract `FilterTool.jar` and `Patch.txt` to either:
 - A folder somewhere on your computer    
-  (when launching the program you will need to specify the location of `Borderlands2.exe` and `BorderlandsPreSequel.exe`)
+  (later you may need to specify the location of `Borderlands2.exe` and `BorderlandsPreSequel.exe`)
 - Your **Borderlands 2** Binaries Folder   
   (usually `Steam\steamapps\common\Borderlands 2\Binaries`)
 - Your **Borderlands: The Pre-Sequel** Binaries Folder   
