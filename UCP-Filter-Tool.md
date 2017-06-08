@@ -69,26 +69,23 @@ And enables the set command to be used outside of offline mode.
 
 ### Configuring Patch
 
-- This is the window that will now appear every time the tool is launched. 
+- This is the window that will now appear every time the tool is launched.    
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro02.png)  
 
 - In this window, features of the patch can be disabled and enabled as you please.   
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro03.png)
 
-- When you're done, you can save the patch in `File>Save Patch`   
+- When you're done, you can save the patch in `File>Save patch` or `CTRL`+`S`   
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro04.png) 
 
-- If you wish, you can save the patch as another file.   
+- If you wish, you can save the patch as another file in `File>Save to file` or `CTRL`+`SHIFT`+`S`    
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro05.png) 
 
 - Or change the patch that is opened every time the tool starts up.   
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro06.png) 
 
-- You can open any patch you like, and it will be the one that is saved by `CTRL`+`S`.   
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro07.png) 
-
 - Once you've saved your patch, to run it in the game open the console and type `Exec ` then the filename of the patch you saved, by default, this is `Patch.txt`.   
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro08.png) 
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro07.png) 
 
 ### Installing Mods
 
