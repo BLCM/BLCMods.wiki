@@ -36,27 +36,26 @@ If you don't have it already:
 - Your **Borderlands: The Pre-Sequel** Binaries Folder   
   (usually `Steam\steamapps\common\BorderlandsPreSequel\Binaries`)
 
-### Launching Program
-
-- Open `FilterTool.jar` with **Java(TM) Platform SE binary**  
+4. Open `FilterTool.jar` with **Java(TM) Platform SE binary**  
   (This was added to your context menu when you installed Java Runtime Environment)
+
+### Unlocking Console
 
 On the first launch of the program:
 
 - A welcome message displays, outlining various features.
-![Welcome](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro00.png)
+![Welcome](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro00.png)   
+  (This can be accessed again from `Help>Show first time message`)
 
-- A window appears where you can select options to be performed automatically.   
-![Select options](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro01.png)
+- A window appears where you can select actions to be performed automatically, check all of them.   
+![Select options](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro01.png)   
+  (This can be accessed again from `Setup tools>Automatically hex-edit files and enable console`)
 
-- *If you did not install the tool to either of your Binaries folders and have selected hexediting*  
-A window will open for you to select both `Borderlands2.exe` and `BorderlandsPreSequel.exe` on your computer.   
+- *For the games you have selected to hex edit, if you did not install the tool to either of your Binaries folders*  
+A window will open for you to select `Borderlands2.exe` and/or `BorderlandsPreSequel.exe` on your computer.   
 
 - The actions you have selected will be completed through a series of windows.   
   (Hexedit BL2 -> Hexedit TPS -> ConsoleKey BL2 -> ConsoleKey TPS)
-
-
-### Unlocking Console
 
 ### Configuring Patch
 
