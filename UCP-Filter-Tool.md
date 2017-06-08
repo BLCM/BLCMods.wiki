@@ -100,7 +100,7 @@ Hex editing the games allows the console to be used for mods since it
 - A mod folder can be used to import mods as well. It will be created if it does not exist.
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro10.png)
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro11.png)
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro12.png)
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UPCFT%20Intro12.png)
 
 ### Structural Edits
 
