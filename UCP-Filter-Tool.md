@@ -102,15 +102,15 @@ Hex editing the games allows the console to be used for mods since it
   It will be created if it does not exist.
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro10.png)
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro11.png)
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UPCFT%20Intro12.png)
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro12.png)
 
 These mods can be checked and unchecked just as the features of the patch can be.   
 Some mods go better with particular mods, and not so good with others, yet you may still want to have them all.
 
 - You can create profiles to save different variants on the same patch in `Profiles>New profile`.  
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UPCFT%20Intro09.png)  
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UPCFT%20Intro15.png)  
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UPCFT%20Intro16.png)  
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro09.png)  
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro15.png)  
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro16.png)  
 
 If mods conflict with each other, the mod that is loaded last will take priority over the area of conflict.   
 This can be controlled using [Structural Edits](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#structural-edits)
