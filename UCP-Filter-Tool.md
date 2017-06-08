@@ -30,7 +30,8 @@ If you do not want to install JRE, many features that this tool provides can be 
 
 1. Go to the [Dropbox](https://www.dropbox.com/sh/vhxs0m6dfxcj5g2/AAD_cV44eKinJR-bNBtD7R1Pa)
 1. Click **Download** in the top right, and select *Direct download*
-1. Open the `FilterTool 2.0.zip` and extract `FilterTool.jar` and `Patch.txt` to either:
+- For TPS, download this [Patch](https://raw.githubusercontent.com/BL2CP/BLCMods/master/Pre%20Sequel%20Mods/Community%20Patch/CommunityPatch) and replace the `Patch.txt` from the zip with it.
+3. Open the `FilterTool 2.0.zip` and extract `FilterTool.jar` and `Patch.txt` to either:
 - A folder somewhere on your computer    
   (may need to specify the location of `Borderlands2.exe` and `BorderlandsPreSequel.exe`)
 - Your **Borderlands 2** Binaries Folder   
@@ -71,6 +72,8 @@ And enables the set command to be used outside of offline mode.
 
 - This is the window that will now appear every time the tool is launched.    
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro02.png)  
+
+- At this moment, the TPS Community Patch has not been made in a way that supports configuration, so the following, excluding the final point, does not apply.
 
 - In this window, features of the patch can be disabled and enabled as you please.   
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro03.png)
