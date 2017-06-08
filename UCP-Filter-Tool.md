@@ -95,7 +95,8 @@ Hex editing the games allows the console to be used for mods since it
 ### Importing Mods
 
 - Mods can be imported in `Developer tools>Add single mod`, and will be added to the patch.
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro09.png) 
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro13.png)
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro14.png)  
 
 - A mod folder can be used to import mods as well. It will be created if it does not exist.
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro10.png)
