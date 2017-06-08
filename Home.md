@@ -15,6 +15,6 @@
 - [Tutorial: Installation](https://github.com/BL2CP/BLCMods/wiki/Tutorial:-Installation)
 - [Tutorial: Mod Basics](https://github.com/BL2CP/BLCMods/wiki/Tutorial:-Mod-Basics)
 - [Tutorial: Hotfix Data](https://github.com/BL2CP/BLCMods/wiki/Tutorial:-Hotfix-Data)
-- [UCP Filter Tool](https://www.dropbox.com/sh/vhxs0m6dfxcj5g2/AAD_cV44eKinJR-bNBtD7R1Pa?dl=0)
+- [UCP Filter Tool](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool)
 
 ![SirUnmei](https://cdn.discordapp.com/attachments/105243502295711744/300525493361573888/unknown.png?)
