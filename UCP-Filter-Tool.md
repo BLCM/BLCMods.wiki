@@ -45,11 +45,11 @@ On the first launch of the program:
 
 - A welcome message displays, outlining various features.
 ![Welcome](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro00.png)   
-  (This can be accessed again from `Help>Show first time message`)
+  (To access again use `Help>Show first time message`)
 
 - A window appears where you can select actions to be performed automatically, check all of them.   
 ![Select options](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro01.png)   
-  (This can be accessed again from `Setup tools>Automatically hex-edit files and enable console`)
+  (To access again use `Setup tools>Automatically hex-edit files and enable console`)
 
 - *For the games you have selected to hex edit, if you did not install the tool to either of your Binaries folders*  
 A window will open for you to select `Borderlands2.exe` and/or `BorderlandsPreSequel.exe` on your computer.   
