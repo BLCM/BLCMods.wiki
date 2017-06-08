@@ -1,4 +1,4 @@
-*This Page is dedicated to the [UCP Filter Tool](https://www.dropbox.com/sh/vhxs0m6dfxcj5g2/AAD_cV44eKinJR-bNBtD7R1Pa) by **LightChaosman**.*
+*This Page is dedicated to the **[UCP Filter Tool](https://www.dropbox.com/sh/vhxs0m6dfxcj5g2/AAD_cV44eKinJR-bNBtD7R1Pa)** by **LightChaosman** for **Borderlands 2** and **Borderlands: The Pre-Sequel**.*
 
 The UCP Filter Tool can be used to:
 - Set keys to open the console.
@@ -9,13 +9,13 @@ The UCP Filter Tool can be used to:
 - Organise Mods and subdivide features.
 - Edit and create mods.
    
-[LightChaosman](https://www.youtube.com/channel/UCgJ6TA5sZ_Rwc1LPDYbQT1Q) has produced two demonstrations of the tool (as of 08.06.2017):
+**[LightChaosman](https://www.youtube.com/channel/UCgJ6TA5sZ_Rwc1LPDYbQT1Q)** has produced two demonstrations of the tool (as of 08.06.2017):
 - [Version 1](https://youtu.be/2WSXBABY2nk)
 - [Version 2](https://youtu.be/zJ4qI4U_lE0)
 
 ### Java Runtime Environment
 
-This tool requires [Java Runtime Environment](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)   
+This tool requires **[Java Runtime Environment](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)**   
 If you don't have it already:
 1. Go to [Oracle's Site](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) and download the version that matches your operating system.   
   (if you're unsure what OS architecture you have (`x64` or `x86`) then go with the `x86` version)
@@ -24,13 +24,13 @@ If you don't have it already:
 ### Download and Install
 
 1. Go to the [Dropbox](https://www.dropbox.com/sh/vhxs0m6dfxcj5g2/AAD_cV44eKinJR-bNBtD7R1Pa)
-1. Click **Download** in the top right, and select `Direct Download`
+1. Click **Download** in the top right, and select *Direct Download*
 1. Open the `FilterTool 2.0.zip` and extract `FilterTool.jar` and `Patch.txt` to either:
 - A folder somewhere on your computer    
-  (you will need to specify the location of `Borderlands2.exe` or `BorderlandsPreSequel.exe` in this case)
-- Your Borderlands 2 Binaries Folder   
+  (when launching the program you will need to specify the location of `Borderlands2.exe` or `BorderlandsPreSequel.exe` in this case)
+- Your **Borderlands 2** Binaries Folder   
   (usually `Steam\steamapps\common\Borderlands 2\Binaries`)
-- Your Borderlands: The Pre-Sequel Binaries Folder   
+- Your **Borderlands: The Pre-Sequel** Binaries Folder   
   (usually `Steam\steamapps\common\BorderlandsPreSequel\Binaries`)
 
 ### Unlocking Console
