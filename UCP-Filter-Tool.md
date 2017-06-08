@@ -69,6 +69,9 @@ And enables the set command to be used outside of offline mode.
 
 ### Configuring Patch
 
+- Once the initial launch is complete a window which will now appear every time the tool is launched.
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro02.png)  
+
 ### Installing Mods
 
 ### Structural Edits
