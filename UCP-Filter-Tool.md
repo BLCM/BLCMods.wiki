@@ -77,7 +77,7 @@ Hex editing the games allows the console to be used for mods since it
 - In this window, features of the patch can be disabled and enabled as you please.   
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro03.png)
  *The TPS Community Patch has not been made in a way that automatically supports configuration*   
- *This can be manually set, as will be shown in [Structural Edits](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#structural-edits)*
+ *This can be manually set, as will be shown with [Structural Edits](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#structural-edits)*
 
 - When you're done, you can save the patch in `File>Save patch` or `CTRL`+`S`   
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro04.png) 
@@ -103,6 +103,14 @@ Hex editing the games allows the console to be used for mods since it
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro10.png)
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro11.png)
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UPCFT%20Intro12.png)
+
+These mods can be checked and unchecked just as the features of the patch can be.   
+
+If mods conflict with each other, the mod that is loaded last will take priority over the area of conflict.   
+This can be controlled using [Structural Edits](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#structural-edits)
+
+Unless the mod is made in such a way to be automatically categorised when imported it will not be configurable yet.    
+This can be added manually using [Content Edits](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#structural-edits)
 
 ### Structural Edits
 
