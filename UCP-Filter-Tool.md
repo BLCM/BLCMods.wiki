@@ -81,7 +81,7 @@ And enables the set command to be used outside of offline mode.
 - If you wish, you can save the patch as another file in `File>Save to file` or `CTRL`+`SHIFT`+`S`    
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro05.png) 
 
-- Or change the patch that is opened every time the tool starts up in `File>Change default patch` 
+- Or change the patch that is opened by default in `File>Change default patch` 
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro06.png) 
 
 - Once you've saved your patch, to run it in the game open the console and type `Exec ` then the filename of the patch you saved, by default, this is `Patch.txt`.   
