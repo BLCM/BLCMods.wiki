@@ -59,6 +59,14 @@ A window will open for you to select `Borderlands2.exe` and/or `BorderlandsPreSe
 - The actions you have selected will be completed through a series of windows.   
   (Hexedit BL2 -> Hexedit TPS -> ConsoleKey BL2 -> ConsoleKey TPS)
 
+Setting a key for the console allows it to be opened.   
+The keys to choose from are `Tilde` and `F6`.   
+`Tilde` on the QWERTY (Standard) Keyboard is left of `1` and above `TAB`.
+
+Hex editing the games allows the console to be used for mods;   
+It removes the limitation that most commands will be said into chat.  
+And enables the set command to be used outside of offline mode.   
+
 ### Configuring Patch
 
 ### Installing Mods
