@@ -24,7 +24,7 @@ If you don't have it already:
   (if you're unsure what OS architecture you have (`x64` or `x86`) then go with the `x86` version)
 1. Run the `exe` or `tar.gz` that you downloaded, and follow prompts given.
 
-### Download and Install
+### Installation
 
 1. Go to the [Dropbox](https://www.dropbox.com/sh/vhxs0m6dfxcj5g2/AAD_cV44eKinJR-bNBtD7R1Pa)
 1. Click **Download** in the top right, and select *Direct Download*
