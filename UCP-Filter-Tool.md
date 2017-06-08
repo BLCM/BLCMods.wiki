@@ -85,7 +85,7 @@ And enables the set command to be used outside of offline mode.
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro06.png) 
 
 - Once you've saved your patch, to run it in the game open the console and type `Exec ` then the filename of the patch you saved, by default, this is `Patch.txt`.   
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro07.png) 
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro07.png)![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro08.png)  
 
 ### Importing Mods
 
