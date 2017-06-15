@@ -1,4 +1,4 @@
-Most of what is covered in this tutorial is able to be done via [UCP Filter Tool](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool)
+Most of the steps described below are automated by the [UCP Filter Tool](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool)
 
 # Part 1: Console Access
 
