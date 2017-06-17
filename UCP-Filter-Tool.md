@@ -2,13 +2,13 @@
 for **Borderlands 2** and **Borderlands: The Pre-Sequel***
 
 The UCP Filter Tool can be used to:
-- [Set keys to open the console](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#unlocking-console).
-- [Unlock full usage of the console](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#unlocking-console) (Not for Mac OS).
+- [Set keys to open the console](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#unlocking-console).
+- [Unlock full usage of the console](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#unlocking-console) (Not for Mac OS).
 - [Customise features of the patch](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#configuring-patch).
-- [Import mods](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#importing-mods).
-- [Have profiles](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#importing-mods).
-- [Organise Mods and subdivide features](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#structural-edits).
-- [Edit and create mods](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#content-edits).
+- [Import mods](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#importing-mods).
+- [Have profiles](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#importing-mods).
+- [Organise Mods and subdivide features](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#structural-edits).
+- [Edit and create mods](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#content-edits).
    
 **[LightChaosman](https://www.youtube.com/channel/UCgJ6TA5sZ_Rwc1LPDYbQT1Q)** has produced two demonstrations of the tool (as of 08.06.2017):
 - [Version 1](https://youtu.be/2WSXBABY2nk)
@@ -24,7 +24,7 @@ If you don't have it already:
   (if you're unsure what OS architecture you have (`x64` or `x86`) then go with the `x86` version)
 1. Run the `exe` or `tar.gz` that you downloaded, and follow prompts given.
 
-If you do not want to install JRE, many features that this tool provides can be [done manually](https://github.com/BL2CP/BLCMods/wiki/Tutorial:-Installation)
+If you do not want to install JRE, many features that this tool provides can be [done manually](https://github.com/BLCM/BLCMods/wiki/Tutorial:-Installation)
 
 ### Installation
 
@@ -38,7 +38,7 @@ If you do not want to install JRE, many features that this tool provides can be 
 - Your **Borderlands: The Pre-Sequel** Binaries Folder   
   (usually `Steam\steamapps\common\BorderlandsPreSequel\Binaries`)
 
-  *If you wish to use the patch for TPS, replace `Patch.txt` with this [Patch](https://raw.githubusercontent.com/BL2CP/BLCMods/master/Pre%20Sequel%20Mods/Community%20Patch/CommunityPatch)*
+  *If you wish to use the patch for TPS, replace `Patch.txt` with this [Patch](https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Community%20Patch/CommunityPatch)*
 
 5. Open `FilterTool.jar` with **Java(TM) Platform SE binary**  
   (This was added to your context menu when you installed Java Runtime Environment)
@@ -48,11 +48,11 @@ If you do not want to install JRE, many features that this tool provides can be 
 On the first launch of the program:
 
 - A welcome message displays, outlining various features.
-![Welcome](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro00.png)   
+![Welcome](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro00.png)   
   (To access again use `Help>Show first time message`)
 
 - A window appears where you can select actions to be performed, check all of them.   
-![Select options](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro01.png)   
+![Select options](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro01.png)   
   (To access again use `Setup tools>Automatically hex-edit files and enable console`)
 
 - *For the games you have selected to hex edit, if you did not install the tool to either of your Binaries folders*  
@@ -72,51 +72,51 @@ Hex editing the games allows the console to be used for mods since it
 ### Configuring Patch
 
 - This is the window that will now appear every time the tool is launched.    
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro02.png)  
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro02.png)  
 
 - In this window, features of the patch can be disabled and enabled as you please.   
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro03.png)
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro03.png)
  *The TPS Community Patch has not been made in a way that automatically supports configuration*   
  *This can be manually set, as will be shown with [Structural Edits](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#structural-edits)*
 
 - When you're done, you can save the patch in `File>Save patch` or `CTRL`+`S`   
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro04.png) 
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro04.png) 
 
 - If you wish, you can save the patch as another file in `File>Save to file` or `CTRL`+`SHIFT`+`S`    
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro05.png) 
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro05.png) 
 
 - Or change the patch that is opened by default in `File>Change default patch` 
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro06.png) 
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro06.png) 
 
 - Once you've saved your patch, to run it in the game open the console and type `Exec ` then the filename of the patch you saved, by default, this is `Patch.txt`.   
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro07.png)   
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro08.png)  
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro07.png)   
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro08.png)  
 
 ### Importing Mods
 
 - Mods can be imported in `Developer tools>Add single mod`, and will be added to the patch.
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro13.png)
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro14.png)  
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro13.png)
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro14.png)  
 
 - A mod folder can be used to import mods in `Developer tools>Import mods folder`.    
   It will be created if it does not exist.
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro10.png)
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro11.png)
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro12.png)
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro10.png)
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro11.png)
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro12.png)
 
 These mods can be checked and unchecked just as the features of the patch can be.   
 Some mods go better with particular mods, and not so good with others, yet you may still want to have them all.
 
 - You can create profiles to save different variants on the same patch in `Profiles>New profile`.  
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro09.png)  
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro15.png)  
-![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BL2CP/BLCMods/master/wikiresources/UCPFT%20Intro16.png)  
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro09.png)  
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro15.png)  
+![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro16.png)  
 
 If mods conflict with each other, the mod that is loaded last will take priority over the area of conflict.   
-This can be controlled using [Structural Edits](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#structural-edits)
+This can be controlled using [Structural Edits](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#structural-edits)
 
 Unless the mod is made in such a way to be automatically categorised when imported it will not be configurable yet.    
-This can be added manually using [Content Edits](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#structural-edits)
+This can be added manually using [Content Edits](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#structural-edits)
 
 ### Structural Edits
 
