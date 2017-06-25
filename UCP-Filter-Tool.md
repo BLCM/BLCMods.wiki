@@ -2,7 +2,7 @@
 for **Borderlands 2** and **Borderlands: The Pre-Sequel***
 
 The UCP Filter Tool can be used to:
-- [Set keys to open the console](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#unlocking-console)  (Not for Mac OS).
+- [Set keys to open the console](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#unlocking-console)  (Not for Mac OS or Linux).
 - [Unlock full usage of the console](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#unlocking-console) (Not for Mac OS).
 - [Customise features of the patch](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#configuring-patch).
 - [Import mods](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#importing-mods).
