@@ -1,7 +1,7 @@
 - [GBX Forum](https://forums.gearboxsoftware.com/t/unofficial-community-patch-thread/1557735)
 - [Discord](https://discord.gg/0YjZxbVBS9b3bXUS)
 - [Mastermind](https://www.youtube.com/user/craig)
-- [Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher)
+- [Patcher](https://github.com/bugworm/BorderlandsPatcher)
 - [Cheat Engine Table](https://github.com/MagicGonads/Borderlands-Cheat-Tables)
 - [Hotfix Converter](https://github.com/adudney/BL2_Converter)
 - [Hotfix Unconverter](https://github.com/adudney/BL2_Unconverter)
