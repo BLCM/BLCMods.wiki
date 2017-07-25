@@ -7,3 +7,4 @@
 - [Hotfix Unconverter](https://github.com/adudney/BL2_Unconverter)
 - [Behaviour Parser](https://github.com/adudney/BL2_Behavior)
 - [UCP Filter Tool](https://www.dropbox.com/sh/vhxs0m6dfxcj5g2/AAD_cV44eKinJR-bNBtD7R1Pa?dl=0)
+- [Cody's Stuff](https://github.com/c0dycode/BL2ModStuff)
