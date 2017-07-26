@@ -28,7 +28,7 @@ If you do not want to install JRE, many features that this tool provides can be 
 
 ### Installation
 
-1. Go to the [Dropbox](https://www.dropbox.com/sh/vhxs0m6dfxcj5g2/AAD_cV44eKinJR-bNBtD7R1Pa)
+1. Go to the [Dropbox](https://www.dropbox.com/sh/bva2028ban8u1hs/AAAwiSZmV3a7dn6yFdzuZkwoa?dl=0)
 1. Click **Download** in the top right, and select *Direct download*
 3. Open the `FilterTool 2.0.zip` and extract `FilterTool.jar` and `Patch.txt` to either:
 - A folder somewhere on your computer    
