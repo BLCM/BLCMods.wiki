@@ -1,8 +1,6 @@
 Most of the steps described below are automated by the [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool)
 
-Aside from unlocking the default console or organising files, most of the steps below are automated by [C0dyCode's Autohotkey Script](https://github.com/c0dycode/BL2ModStuff/tree/master/Autoexec#installation)
-
-[Console Commands](https://steamcommunity.com/linkfilter/?url=https://github.com/magicGonads/Borderlands-Cheat-Tables/releases)
+Aside from unlocking the default console or organising files, most of the steps below are automated by [C0dyCode's Autohotkey Script](https://github.com/c0dycode/BL2ModStuff/tree/master/Autoexec)
 
 # Part 1: Console Access
 
@@ -27,6 +25,8 @@ On the QWERTY (Standard) Keyboard `Tilde` is the key left of `1` and above `TAB`
 Once you've set the keys, while in-game pressing the `ConsoleKey` will open the console with a log at the top of the screen, and pressing the `TypeKey` will open the console with just a command line at the bottom of the screen. 
 
 ## Uses and Limitations
+
+Here is a list of [Console Commands](https://steamcommunity.com/linkfilter/?url=https://github.com/magicGonads/Borderlands-Cheat-Tables/releases)
 
 At this point, the console can be used in a very limited way. Here are some of the commands that can be used:  
 * `Shot`
