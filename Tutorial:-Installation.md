@@ -1,5 +1,7 @@
 Most of the steps described below are automated by the [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool)
 
+[Console Commands](https://steamcommunity.com/linkfilter/?url=https://github.com/magicGonads/Borderlands-Cheat-Tables/releases)
+
 # Part 1: Console Access
 
 ## Enabling the Console
