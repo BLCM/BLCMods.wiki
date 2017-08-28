@@ -1,5 +1,7 @@
 Most of the steps described below are automated by the [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool)
 
+Aside from unlocking the default console or organising files, most of the steps below are automated by [C0dyCode's Autohotkey Script](https://github.com/c0dycode/BL2ModStuff/tree/master/Autoexec#installation)
+
 [Console Commands](https://steamcommunity.com/linkfilter/?url=https://github.com/magicGonads/Borderlands-Cheat-Tables/releases)
 
 # Part 1: Console Access
