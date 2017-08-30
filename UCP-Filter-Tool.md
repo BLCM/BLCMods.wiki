@@ -114,11 +114,13 @@ Some mods go better with particular mods, and not so good with others, yet you m
 
 If mods conflict with each other, the mod that is loaded last will take priority over the area of conflict.   
 This can be controlled using structural edits from `Developer tools>Enable structural edits`.    
-You can now drag around categories to change the load order, create new categories and move them into other categories to better organise mods.
+You can now drag around categories to change the load order.    
+Create new categories and move them into other categories to better organise mods.
 
 Unless the mod is made in such a way to be automatically categorised when imported it will not be configurable yet.    
 This can be added manually using content edits from `Developer tools>Enable content edits`.    
-If you open the folder from the mod you will see a list of all the lines of code, you can create a new category using structural edits and move these lines of codes into toggleable categories.
+If you open the folder from the mod you will see a list of all the lines of code;    
+you can create a new category using structural edits and move these lines of codes into toggleable categories.
 
 ### Creating Mods
 
