@@ -113,11 +113,7 @@ Some mods go better with particular mods, and not so good with others, yet you m
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro16.png)  
 
 If mods conflict with each other, the mod that is loaded last will take priority over the area of conflict.   
-This can be controlled using [Structural Edits](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#structural-edits)
+This can be controlled using structural edits.
 
 Unless the mod is made in such a way to be automatically categorised when imported it will not be configurable yet.    
-This can be added manually using [Content Edits](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#structural-edits)
-
-### Structural Edits
-
-### Content Edits
+This can be added manually using content edits.
