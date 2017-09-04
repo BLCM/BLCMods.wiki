@@ -8,7 +8,7 @@ The UCP Filter Tool can be used to:
 - [Import mods](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#importing-mods).
 - [Have profiles](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#importing-mods).
 - [Organise Mods and subdivide features](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#structural-edits).
-- [Edit and create mods](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#content-edits).
+- [Edit and create mods](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool#creating-mods).
    
 **[LightChaosman](https://www.youtube.com/channel/UCgJ6TA5sZ_Rwc1LPDYbQT1Q)** has produced two demonstrations of the tool (as of 08.06.2017):
 - [Version 1](https://youtu.be/2WSXBABY2nk)
