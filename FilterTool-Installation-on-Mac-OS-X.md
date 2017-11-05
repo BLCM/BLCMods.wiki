@@ -110,15 +110,15 @@ Some mods go better with particular mods, and not so good with others, but you c
 
 ### Moving and Editing Mods; Load Order
 
-If mods conflict with each other, the mod that is loaded last will take priority over the area of conflict.   
-This can be controlled using structural edits from `Developer tools>Enable structural edits`.    
-You can now drag around categories to change the load order.    
-Create new categories and move them into other categories to better organise mods.
+- If mods conflict with each other, the mod that is loaded last will take priority over the area of conflict.
+- This can be controlled using structural edits from `Developer tools>Enable structural edits`.    
+- You can now drag around categories to change the load order.    
+- Create new categories and move them into other categories to better organize mods.
 
-Unless the mod is made in such a way to be automatically categorised when imported it will not be configurable yet.    
-This can be added manually using content edits from `Developer tools>Enable content edits`.    
-If you open the folder from the mod you will see a list of all the lines of code. They will be hidden unless you uncheck `Developer tools>Hide actual code`.    
-You can create a new category using structural edits and move these lines of codes into toggleable categories.
+- Certain mods will not be configurable automatically. (very small mods, or some older mods)    
+- This can be added manually using content edits from `Developer tools>Enable content edits`.    
+- If you expand a mod's folder, you will see a list of all the lines of code. They will be hidden unless you uncheck `Developer tools>Hide actual code`.    
+- You can create a new category using structural edits and move these lines of codes into toggleable categories.
 
 ### Hotfixes
 
@@ -127,3 +127,7 @@ Before FilterTool, applying hotfixes was much riskier and more complicated than 
 ### Language/Font Mods
 
 For these mods you should follow the creator's instructions, which should be in the description at the top of the mod, or in a `readme.md` located in their github folder.
+
+### Content Editing
+
+To be continued
