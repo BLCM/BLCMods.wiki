@@ -128,11 +128,11 @@ Some mods go better with particular mods, and not so good with others, but you c
 
 ### Hotfixes
 
-Before FilterTool, applying hotfixes was much riskier and more complicated than applying normal mods/patches. With FilterTool, you can load these hotfixes into your patch just like any other mod. It will automatically apply the proper code.
+Before FilterTool, applying hotfixes was much riskier and more complicated than applying normal mods/patches. With FilterTool, you can load these hotfixes into your patch just like any other mod. It will automatically apply the proper code structure.
 
 ### Language/Font Mods
 
-For these mods you should follow the creator's instructions, which should be in the description at the top of the mod, or in a `readme.md` located in their github folder.
+For these mods you should follow the creator's instructions, which should be in the description at the top of the mod.txt, or in a `readme.md` located in their github folder.
 
 ### Content Editing
 
