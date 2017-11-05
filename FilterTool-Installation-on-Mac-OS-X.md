@@ -74,7 +74,6 @@ Replacing `engine.upk` with the pre-edited file from the Reddit thread should wo
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro03.png)
 
  *The TPS Community Patch has not been made in a way that automatically supports configuration*   
- *This can be manually set, as will be shown with [Structural Edits](https://github.com/BL2CP/BLCMods/wiki/FilterTool-Installation-on-Mac-OS-X#structural-edits)*
 
 - When you're done, you can save the patch in `File>Save patch` or `CMD`+`S`   
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro04.png) 
@@ -102,12 +101,14 @@ Replacing `engine.upk` with the pre-edited file from the Reddit thread should wo
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro12.png)
 
 These mods can be checked and unchecked just as the features of the patch can be.   
-Some mods go better with particular mods, and not so good with others, yet you may still want to have them all.
+Some mods go better with particular mods, and not so good with others, but you can keep all of them simultaneously and just turn them on or off when you want to. You can also turn off individual features of certain mods. If you download a gun mod, it will likely have a section for the stats/attributes, and a separate section for the skin. If you expand that mod's folder by clicking the drop-down arrow next to it, you can see each section and uncheck individual boxes. Using this feature, you can easily customize many mods to your personal liking.
 
 - You can create profiles to save different variants on the same patch in `Profiles>New profile`.  
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro09.png)  
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro15.png)  
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro16.png)  
+
+### Moving and Editing Mods; Load Order
 
 If mods conflict with each other, the mod that is loaded last will take priority over the area of conflict.   
 This can be controlled using structural edits from `Developer tools>Enable structural edits`.    
@@ -116,5 +117,13 @@ Create new categories and move them into other categories to better organise mod
 
 Unless the mod is made in such a way to be automatically categorised when imported it will not be configurable yet.    
 This can be added manually using content edits from `Developer tools>Enable content edits`.    
-If you open the folder from the mod you will see a list of all the lines of code;    
-you can create a new category using structural edits and move these lines of codes into toggleable categories.
+If you open the folder from the mod you will see a list of all the lines of code. They will be hidden unless you uncheck `Developer tools>Hide actual code`.    
+You can create a new category using structural edits and move these lines of codes into toggleable categories.
+
+### Hotfixes
+
+Before FilterTool, applying hotfixes was much riskier and more complicated than applying normal mods/patches. With FilterTool, you can load these hotfixes into your patch just like any other mod. It will automatically apply the proper code.
+
+### Language/Font Mods
+
+For these mods you should follow the creator's instructions, which should be in the description at the top of the mod, or in a `readme.md` located in their github folder.
