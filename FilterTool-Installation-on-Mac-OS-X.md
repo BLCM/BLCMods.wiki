@@ -40,12 +40,14 @@ If you do not want to install JRE, many features that this tool provides can be 
 - `java -XX:MaxHeapFreeRatio=50 -jar /Users/yourusername/Library/Application\ Support/Steam/steamapps/common/Borderlands\ 2/Borderlands2.app/Contents/GameData/Binaries/FilterTool.jar`
 - Hit `enter`
 6. That should start up FilterTool. **DO NOT close the Terminal window while FilterTool is running**.
-7. If you're using FilterTool for the TPS patch, use the following code instead. A `FilterTool.jar` and `Patch.txt` _must_ be inside your TPS Binaries folder for this to work. Make things easier by simply duplicating `FilterTool.jar` so that you have one .jar for TPS, and another for BL2. Keep in mind that both .jars will refer to the same mods\ folder. So, for example, when switching from TPS to BL2 in FilterTool, make sure you move your TPS mods\ folder somewhere else for the time being, and move your BL2 mods\ folder over. Terminal command:
+
+7. If you're using FilterTool for the TPS patch, use the following code instead (`FilterTool.jar` and `Patch.txt` _must_ be inside your TPS Binaries folder for this to work):
 - `java -XX:MaxHeapFreeRatio=50 -jar /Users/yourusername/Library/Application\ Support/Steam/steamapps/common/BorderlandsPreSequel/BorderlandsPreSequel.app/Contents/GameData/Binaries/FilterTool.jar`
+- Make things easier by simply duplicating `FilterTool.jar` so that you have one .jar for TPS, and another for BL2. Keep in mind that both .jars will refer to the same mods folder when importing mods. So, for example, when switching from TPS to BL2 in FilterTool, make sure you move your TPS mods folder somewhere else for the time being, and move your BL2 mods folder over. Or else you'll end up importing TPS mods into your BL2 patch.
 
 ### Unlocking Console
 
-- Now a welcome message should come up, and after that it will ask you if you want to automatically replace `engine.upk` and enable console. These features did not work for me (10.3.1 High Sierra), so I used the manual method from the [UCP Linux/Mac Reddit thread](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/). The auto hex-edit feature likely failed because the folder structure is different on Mac, but you can try anyway.
+- Now that you've entered the Terminal command, Java should start up and be visible on your dock. A welcome message should come up, and after that it will ask you if you want to automatically replace `engine.upk` and enable console. These features did not work for me (10.3.1 High Sierra), so I used the manual method from the [UCP Linux/Mac Reddit thread](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/). The auto hex-edit feature likely failed because the folder structure is different on Mac, but you can try anyway.
 - In case it fails, be prepared to follow the Reddit thread's instructions for replacing `engine.upk` and editing `WillowInput.ini`. Keep in mind that `WillowInput.ini` is located in the BL2 Application Support folder, _not_ the Steam Application Support folder.
 - The correct paths for `engine.upk` and `WillowInput.ini` are listed in a [comment](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/dencu7p/) in the reddit thread.
 
