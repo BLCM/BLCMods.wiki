@@ -14,6 +14,8 @@ The UCP Filter Tool can be used to:
 - [Version 1](https://youtu.be/2WSXBABY2nk)
 - [Version 2](https://youtu.be/zJ4qI4U_lE0)
 
+### Mac Instructions are different: [FilterTool Installation on OS X](https://github.com/BLCM/BLCMods/wiki/FilterTool-Installation-on-Mac-OS-X)
+
 ### Java Runtime Environment
 
 This tool requires **[Java Runtime Environment](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)**   
