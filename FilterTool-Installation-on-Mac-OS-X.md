@@ -3,6 +3,8 @@ for **Borderlands 2** and **Borderlands: The Pre-Sequel***
 
 *Thanks to **MagicGonads** for writing the Windows instructions. There are only a couple extra steps for Mac.*
 
+If you have any problems with this installation, you can message me (@LORDSATAN) on shadow's discord server.
+
 ### Java Runtime Environment
 
 This tool requires **[Java Runtime Environment](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)**   
