@@ -32,14 +32,16 @@ If you do not want to install JRE, many features that this tool provides can be 
 - Your **Borderlands 2** Binaries Folder   
   (`/Users/yourusername/Library/Application Support/Steam/steamapps/common/Borderlands 2/Borderlands2.app/Contents/GameData/Binaries/`)
 - Or your **Borderlands: The Pre-Sequel** Binaries Folder   
-  (`/Users/yourusername/Library/Application Support/Steam/steamapps/common/BorderlandsPreSequel/Borderlands: The Pre-Sequel.app/Contents/GameData/Binaries/`)
+  (`/Users/yourusername/Library/Application Support/Steam/steamapps/common/BorderlandsPreSequel/BorderlandsPreSequel.app/Contents/GameData/Binaries/`)
 
   *If you wish to use the patch for TPS, replace `Patch.txt` with this [Patch](https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Community%20Patch/CommunityPatch)*
 
 5. Open `Terminal`. Paste this code in (replacing `/yourusername/` with the name of your User folder):
 - `java -XX:MaxHeapFreeRatio=50 -jar /Users/yourusername/Library/Application\ Support/Steam/steamapps/common/Borderlands\ 2/Borderlands2.app/Contents/GameData/Binaries/FilterTool.jar`
 - Hit `enter`
-6. That should start up FilterTool.
+6. That should start up FilterTool. **DO NOT close the Terminal window while FilterTool is running**.
+7. If you're using FilterTool for the TPS patch, use the following code instead. A `FilterTool.jar` and `Patch.txt` _must_ be inside your TPS Binaries folder for this to work. Make things easier by simply duplicating `FilterTool.jar` so that you have one .jar for TPS, and another for BL2. Keep in mind that both .jars will refer to the same mods\ folder. So, for example, when switching from TPS to BL2 in FilterTool, make sure you move your TPS mods\ folder somewhere else for the time being, and move your BL2 mods\ folder over. Terminal command:
+- `java -XX:MaxHeapFreeRatio=50 -jar /Users/yourusername/Library/Application\ Support/Steam/steamapps/common/BorderlandsPreSequel/BorderlandsPreSequel.app/Contents/GameData/Binaries/FilterTool.jar`
 
 ### Unlocking Console
 
