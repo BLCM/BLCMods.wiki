@@ -72,9 +72,61 @@ One final note: many of the pools here which are meant to provide shields in the
 <tr><td><b>6%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Artifacts</tt> (plus a bunch of Eridium+money)</td></tr>
 </table>
 
+![GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlEpic](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dahlepic.png)
+
+**Main Loot Definition Classes:** `GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlEpic`  
+`GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlEpic_BearerBadNews`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+**Regular Version:**
+<table>
+<tr><td><b>31%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt><br>
+  <tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Pistols</tt></td></tr>
+<tr><td><b>16%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Pistols</tt><br>
+  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt></td></tr>
+<tr><td><b>9%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Launchers</tt></td></tr>
+<tr><td><b>8%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Items</tt></td></tr>
+<tr><td><b>8%</b></td><td><i>(<b>NOTE:</b> There is an error in this pool which prevents it from actually being used)</i><br>
+<tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields</tt></td></tr>
+<tr><td><b>8%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt></td></tr>
+<tr><td><b>8%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_ClassMods</tt></td></tr>
+<tr><td><b>5%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt><br>
+  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields</tt><br>
+  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt></td></tr>
+<tr><td><b>5%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Artifacts</tt> (plus a bunch of Eridium+money)</td></tr>
+</table>
+
+**Roland's Chest:**
+
+<table>
+<tr><td><b>33%</b></td><td><tt>1x GD_Itempools.WeaponPools.Pool_Weapons_All_04_Rare</tt><br>
+  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt><br>
+  <tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Pistols</tt></td></tr>
+<tr><td><b>16%</b></td><td><tt>1x GD_Itempools.WeaponPools.Pool_Weapons_Pistols_04_Rare</tt><br>
+  <tt>3x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Pistols</tt><br>
+  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt></td></tr>
+<tr><td><b>10%</b></td><td><tt>1x GD_Itempools.WeaponPools.Pool_Weapons_Launchers_04_Rare</tt><br>
+  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Launchers</tt></td></tr>
+<tr><td><b>9%</b></td><td><tt>1x GD_Itempools.ShieldPools.Pool_Shields_All_04_Rare</tt><br>
+  <tt>3x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Items</tt></td></tr>
+<tr><td><b>9%</b></td><td><i>(<b>NOTE:</b> There is an error in this pool which prevents it from actually being used)</i><br>
+<tt>1x GD_Itempools.ShieldPools.Pool_Shields_All_04_Rare</tt><br>
+  <tt>3x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields</tt></td></tr>
+<tr><td><b>9%</b></td><td><tt>1x GD_Itempools.GrenadeModPools.Pool_GrenadeMods_04_Rare</tt><br>
+  <tt>3x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt></td></tr>
+<tr><td><b>9%</b></td><td><tt>1x GD_Itempools.ClassModPools.Pool_ClassMod_04_Rare</tt><br>
+  <tt>3x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_ClassMods</tt></td></tr>
+<tr><td><b>5%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt></br>
+  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields</tt><br>
+  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</pre></tt></td></tr>
+</table>
+
 # (some copy+paste bits for during editing)
 
 <i>(<b>NOTE:</b> There is an error in this pool which prevents it from actually being used)</i><br>
+
+*(defined directly, must use hotfix on main loot definition class)*
 
 ![](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/banditchest.png)
 
