@@ -191,7 +191,25 @@ One final note: many of the pools here which are meant to provide shields in the
 <tr><td><b>7%</b></td><td><tt>3x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Artifacts</pre></tt></td></tr>
 </table>
 
+![GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlWeaponChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dahlweaponchest.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlWeaponChest`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.WeaponChestWhiteLoot` *(can change with `set`)*
+
+*(Same as above)*
+
+![GD_Balance_Treasure.ChestGrades.ObjectGrade_HypWeaponChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/hypweaponchest.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.ChestGrades.ObjectGrade_HypWeaponChest`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.WeaponChestWhiteLoot` *(can change with `set`)*
+
+*(Same as above)*
+
 # (some copy+paste bits for during editing)
+
+*(Same as above)*
 
 <i>(<b>NOTE:</b> There is an error in this pool which prevents it from actually being used)</i><br>
 
