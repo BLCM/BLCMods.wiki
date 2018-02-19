@@ -282,6 +282,25 @@ One final note: many of the pools here which are meant to provide shields in the
 <tr><td><b>13%</b></td><td><tt>1x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_Launchers</tt></td></tr>
 </table>
 
+![](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dicechest.png)
+
+**Main Loot Definition Class:** `GD_Aster_Lootables.Balance.ObjectGrade_DiceChest`
+
+**Actual Loot Pool:** *n/a*
+
+This one pulls from many various pools, based on the die roll.  The most interesting ones are probably:
+
+* `GD_Aster_ItemPools.DiceChestPools.Pool_DiceChest_1_VeryLowRoll_Longs`
+* `GD_Aster_ItemPools.DiceChestPools.Pool_DiceChest_2_LowRoll_Longs`
+* `GD_Aster_ItemPools.DiceChestPools.Pool_DiceChest_2_LowRoll_Pistols`
+* `GD_Aster_ItemPools.DiceChestPools.Pool_DiceChest_3_HighRoll_Longs`
+* `GD_Aster_ItemPools.DiceChestPools.Pool_DiceChest_4_VeryHighRoll_Launchers`
+* `GD_Aster_ItemPools.DiceChestPools.Pool_DiceChest_4_VeryHighRoll_Longs`
+* `GD_Aster_ItemPools.DiceChestPools.Pool_DiceChest_4_VeryHighRoll_Pistols`
+* `GD_Aster_ItemPools.DiceChestPools.Pool_DiceChest_5_LegendaryRoll_Longs`
+
+I think that the "VeryHighRoll" pools only trigger on a single 20, and "LegendaryRoll" only triggers on a double-20.
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
