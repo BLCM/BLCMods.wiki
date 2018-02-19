@@ -604,21 +604,29 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 `GD_Flax_Lootables.Balance.Balance_JackOLantern_PumplingSpawn`
 
 **NOTE:** The actual drops are defined inside these BPDs, though:
-* `GD_Flax_Lootables.IOs.IO_JackOLantern:BehaviorProviderDefinition_1.Behavior_SpawnItems_0`
+* `GD_Flax_Lootables.IOs.IO_JackOLantern:BehaviorProviderDefinition_1.Behavior_SpawnItems_0`  
 * `GD_Flax_Lootables.IOs.IO_JackOLantern:BehaviorProviderDefinition_1.Behavior_SpawnItems_1`
 
 **Actual Loot Pool:** *(real definition is in BPD; direct definition is present, but not used.  Must be hotfixed)*
 
-# (some copy+paste bits for during editing)
+![GD_Nasturtium_Lootables.Balance.Balance_Balloons](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/balloons.png)
 
-*(Same as above)*
+**Main Loot Definition Class:** `GD_Nasturtium_Lootables.Balance.Balance_Balloons`
 
-<i>(<b>NOTE:</b> There is an error in this pool which prevents it from actually being used)</i><br>
+**NOTE:** The actual drops are defined inside these BPDs, though:
+* `GD_Nasturtium_Lootables.IOs.IO_Balloons:BehaviorProviderDefinition_1.Behavior_SpawnItems_7`
 
-*(defined directly, must use hotfix on main loot definition class)*
+**Actual Loot Pool:** *(real definition is in BPD; direct definition is present, but not used.  Must be hotfixed)*
 
-![](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/banditchest.png)
+![GD_Nasturtium_Lootables.Balance.Balance_EasterEgg1?](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/egg.png)
 
-**Main Loot Definition Class:** ``
+**Main Loot Definition Classes:** `GD_Nasturtium_Lootables.Balance.Balance_EasterEgg1`  
+`GD_Nasturtium_Lootables.Balance.Balance_EasterEgg2`  
+`GD_Nasturtium_Lootables.Balance.Balance_EasterEgg3`
 
-**Actual Loot Pool:** `` *(can change with `set`)*
+**NOTE:** The actual drops are defined inside these BPDs, though:
+* `GD_Nasturtium_Lootables.IOs.IO_EasterEgg1:BehaviorProviderDefinition_1.Behavior_SpawnItems_24`
+* `GD_Nasturtium_Lootables.IOs.IO_EasterEgg2:BehaviorProviderDefinition_1.Behavior_SpawnItems_28`
+* `GD_Nasturtium_Lootables.IOs.IO_EasterEgg3:BehaviorProviderDefinition_1.Behavior_SpawnItems_32`
+
+**Actual Loot Pool:** *(real definition is in BPD; direct definition is present, but not used.  Must be hotfixed)*
