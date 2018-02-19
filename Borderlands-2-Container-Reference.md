@@ -231,6 +231,29 @@ One final note: many of the pools here which are meant to provide shields in the
 
 *(Same as above)*
 
+![GD_Aster_Lootables.Balance.ObjectGrade_MimicChest_NoMimic](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/mimicnomimic.png)
+
+**Main Loot Definition Class:** `GD_Aster_Lootables.Balance.ObjectGrade_MimicChest_NoMimic`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+<table>
+<tr><td><b>31%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Weapons_LongGuns</tt><br>
+  <tt>2x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Weapons_Pistols</tt></td></tr>
+<tr><td><b>16%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Weapons_Pistols</tt></td></tr>
+<tr><td><b>9%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Weapons_Launchers</tt></td></tr>
+<tr><td><b>8%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Items</tt></td></tr>
+<tr><td><b>8%</b></td><td><i>(<b>NOTE:</b> There is an error in this pool which prevents it from actually being used)</i><br>
+<tt>4x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Shields</tt></td></tr>
+<tr><td><b>8%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_GrenadeMods</tt></td></tr>
+<tr><td><b>8%</b></td><td><tt>4x GD_Aster_ItemPools.ClassModPools.Pool_ClassMod_00_Aster</tt></td></tr>
+<tr><td><b>5%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Weapons_LongGuns</tt><br>
+  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Shields</tt><br>
+  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_GrenadeMods</tt></td></tr>
+<tr><td><b>5%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Artifacts</tt> (+eridium, cash)</td></tr>
+</table>
+
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
