@@ -540,7 +540,7 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_MiniFridge`
 
-**Actual Loot Pools:** `GD_Itempools.ListDefs.HealthODDSLootables` *(can change with `set`)*
+**Actual Loot Pools:** `GD_Itempools.ListDefs.HealthODDSLootables` *(can change with `set`)*  
 *(also has some loot specified directly, which would have to be hotfixed)*
 
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlSmallBox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dahlsmallbox.png)
@@ -559,6 +559,36 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlCooler](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dahlcooler.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlCooler`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionMinibox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/hyperionminibox.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionMinibox`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionSmallbox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/hyperionsmallbox.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionSmallbox`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Ammo](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/piratechestammo.png)
+
+**Main Loot Definition Class:** `GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Ammo`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Sage_Lootables.Balance.ObjectGrade_TribalHyperionBox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/sagehypweaponchest.png)
+
+**Main Loot Definition Class:** `GD_Sage_Lootables.Balance.ObjectGrade_TribalHyperionBox`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Allium_Lootables.Balance.Balance_Stove](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/stove.png)
+
+**Main Loot Definition Class:** `GD_Allium_Lootables.Balance.Balance_Stove`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
