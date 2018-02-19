@@ -477,7 +477,7 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionAmmo](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/hyperionammo.png)
 
-**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionAmmo`
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionAmmo`  
 `GD_Balance_Treasure.LootableGradesTrap.MidgetHyperion.ObjectGrade_HyperionAmmo_MidgetHyperion`
 
 **Actual Loot Pool:** `GD_Itempools.ListDefs.AmmoCrateLoot_Hyp` *(can change with `set`)*
@@ -509,8 +509,8 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_LaundryMachine](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/laundrymachine.png)
 
-**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_LaundryMachine`
-`GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_LaundryMachine_MidgetBandit`
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_LaundryMachine`  
+`GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_LaundryMachine_MidgetBandit`  
 `GD_Balance_Treasure.LootableGradesTrap.MidgetHyperion.ObjectGrade_LaundryMachine_MidgetHyperion`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
@@ -524,8 +524,8 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_Toilet](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/toilet.png)
 
-**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Toilet`
-`GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_Toilet_MidgetBandit`
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Toilet`  
+`GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_Toilet_MidgetBandit`  
 `GD_Balance_Treasure.LootableGradesTrap.MidgetHyperion.ObjectGrade_Toilet_MidgetHyperion`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
@@ -533,6 +533,32 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_Safe](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/safe.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Safe`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_MiniFridge](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/minifridge.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_MiniFridge`
+
+**Actual Loot Pools:** `GD_Itempools.ListDefs.HealthODDSLootables` *(can change with `set`)*
+*(also has some loot specified directly, which would have to be hotfixed)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlSmallBox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dahlsmallbox.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlSmallBox`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Cooler](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/banditcooler.png)
+
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Cooler`
+`GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_BanditCooler_MidgetBandit`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlCooler](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dahlcooler.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlCooler`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
