@@ -117,7 +117,7 @@ One final note: many of the pools here which are meant to provide shields in the
   <tt>3x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt></td></tr>
 <tr><td><b>9%</b></td><td><tt>1x GD_Itempools.ClassModPools.Pool_ClassMod_04_Rare</tt><br>
   <tt>3x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_ClassMods</tt></td></tr>
-<tr><td><b>5%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt></br>
+<tr><td><b>5%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt><br>
   <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields</tt><br>
   <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt></td></tr>
 </table>
