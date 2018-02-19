@@ -47,3 +47,22 @@ Also, note that some of these pools also have non-100% chances to spawn on each 
             1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods
  5% chance: 2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Artifacts (plus a bunch of Eridium+money)
 ```
+
+![GD_Balance_Treasure.ChestGrades.ObjectGrade_BanditChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/banditchest.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.ChestGrades.ObjectGrade_BanditChest`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.EpicChestBanditLoot` *(can change with `set`)*
+
+```
+34% chance: 2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns
+17% chance: 4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Pistols
+10% chance: 1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Launchers
+ 9% chance: 4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields
+ 9% chance: 4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods
+ 9% chance: 4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_ClassMods
+ 6% chance: 2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns
+            1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields
+            1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods
+ 6% chance: 2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Artifacts (plus a bunch of Eridium+money)
+```
