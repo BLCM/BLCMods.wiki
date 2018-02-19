@@ -427,6 +427,28 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 
 *(Same as above)*
 
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_BugMorphPile](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/varkid.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_BugMorphPile`
+
+**HOWEVER:** Unlike all the other standard Piles, the link to the loot drop happens in a `BehaviorProviderDefinition` object, via: `GD_Balance_Treasure.InteractiveObjects.InteractiveObj_BugMorphPile:BehaviorProviderDefinition_13.Behavior_SpawnItems_25`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.StandardPileLoot` *(can change with `set`)*
+
+*(Same as above)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_BullyMongPile_AlwaysHealth](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/bullymong.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_BullyMongPile_AlwaysHealth`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.StandardPileLoot_AlwaysHealth` *(can change with `set`)*
+
+*(This pool looks like it's actually no different from the non-`AlwaysHealth` pile pool...)*
+
+<table>     
+<tr><td><b>100%</b></td><td><tt>1x GD_Itempools.Treasure_NestPools.Pool_Nest_Items</tt> (plus health, ammo, skins)</td></tr>
+</table>
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
