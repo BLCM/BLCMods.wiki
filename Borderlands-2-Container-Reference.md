@@ -207,6 +207,30 @@ One final note: many of the pools here which are meant to provide shields in the
 
 *(Same as above)*
 
+![GD_Balance_Treasure.ChestGrades.ObjectGrade_BanditWeaponChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/banditpotty.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.ChestGrades.ObjectGrade_BanditWeaponChest`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.WeaponChestBanditLoot` *(can change with `set`)*
+
+<table>
+<tr><td><b>34%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Weapons_LongGuns</tt></td></tr>
+<tr><td><b>17%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Weapons_Pistols</tt></td></tr>
+<tr><td><b>11%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Weapons_Launchers</tt></td></tr>
+<tr><td><b>11%</b></td><td><tt>3x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Shields</tt></td></tr>
+<tr><td><b>11%</b></td><td><tt>3x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_GrenadeMods</tt></td></tr>
+<tr><td><b>11%</b></td><td><tt>3x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_ClassMods</tt></td></tr>
+<tr><td><b>4%</b></td><td><tt>3x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Artifacts</tt></td></tr>
+</table>
+
+![GD_Sage_Lootables.Balance.ObjectGrade_TribalChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/tribalchest.png)
+
+**Main Loot Definition Class:** `GD_Sage_Lootables.Balance.ObjectGrade_TribalChest`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.WeaponChestBanditLoot` *(can change with `set`)*
+
+*(Same as above)*
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
