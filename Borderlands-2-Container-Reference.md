@@ -26,6 +26,8 @@ The probabilities given below should be more-or-less accurate, though I'm still 
 
 Also, note that some of these pools also have non-100% chances to spawn on each of its defined spawn point.  So some of these which say "`2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns`" or whatever may not always spawn two of them, depending on how the RNG feels at the time.
 
+One final note: many of the pools here which are meant to provide shields in the "epic" chests actually have an error in the Shields pool which prevents that pool from ever actually being used.  The specific error is that they include the item `GD_Itempools.BuffDrinkPools.Pool_BuffDrinks_Euphoria`, which cannot be spawned in-game.
+
 # Containers Which Mostly Pull from the Epic Chest Pools
 
 ![GD_Balance_Treasure.ChestGrades.ObjectGrade_TreasureChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/epicchestred.png)
