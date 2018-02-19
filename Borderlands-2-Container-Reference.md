@@ -392,6 +392,18 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 <tr><td>"VeryRare" + 100</td><td><tt>1x GD_Itempools.AmmoAndResourcePools.Pool_Crystal</tt></td></tr>
 </table>
 
+# Containers Using "StandardPileLoot"
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Propane](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/propane.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Propane`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.StandardPileLoot` *(can change with `set`)*
+
+<table>     
+<tr><td><b>100%</b></td><td><tt>1x GD_Itempools.Treasure_NestPools.Pool_Nest_Items</tt> (plus health, ammo, skins)</td></tr>
+</table>
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
