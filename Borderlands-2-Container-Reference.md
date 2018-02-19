@@ -376,6 +376,22 @@ I think that the "VeryHighRoll" pools only trigger on a single 20, and "Legendar
 <tr><td><b>0.05%</b></td><td>(customization)</td></tr>
 </table>
 
+![GD_Aster_Lootables.Balance.ObjectGrade_Urn](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/urn.png)
+
+**Main Loot Definition Class:** `GD_Aster_Lootables.Balance.ObjectGrade_Urn`
+
+**Actual Loot Pool:** `GD_Aster_ItemPools.ListDefs.UrnLoot` *(must be hotfixed)*
+
+I have no idea what the actual numbers are here.  There's some `BaseValueConstant` fiddling which remains entirely opaque to me.
+
+<table>
+<tr><td>"VeryCommon"</td><td><tt>1x GD_Itempools.Treasure_NestPools.Pool_Nest_Items</tt> (+ammo, health, etc)<br>
+  Very small chance for <tt>GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Artifacts</tt>, based on
+  <tt>GD_Itempools.DropWeights.DropODDS_GunsAndGear</tt></td></tr>
+<tr><td>"Uncommon" + 100</td><td>(money, eridium)</td></tr>
+<tr><td>"VeryRare" + 100</td><td><tt>1x GD_Itempools.AmmoAndResourcePools.Pool_Crystal</tt></td></tr>
+</table>
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
