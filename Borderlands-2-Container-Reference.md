@@ -453,7 +453,34 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 
 I hadn't bothered to actually grab the drop pools from these, since I'm personally only interested in gear drops.
 
-*(this section forthcoming, actually, pending sleep)*
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlAmmo](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dahlammo.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlAmmo`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.AmmoCrateLoot` *(can change with `set`)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_MilitaryCrate](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/militarycrate.png)
+
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_MilitaryCrate`  
+`GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_MilitaryCrate_MidgetBandit`  
+`GD_Balance_Treasure.LootableGradesTrap.MidgetHyperion.ObjectGrade_MilitaryCrate_MidgetHyperion`  
+`GD_Balance_Treasure.LootableGradesUnique.ObjectGrade_MilitaryCrate_Bagman` *(only in The Holy Spirits)*
+
+**Actual Loot Pools:** `GD_Itempools.ListDefs.AmmoCrateLoot` *(can change with `set`)*  
+*("Bagman" crate specified directly and must be hotfixed)*
+
+![GD_Aster_Lootables.Balance.ObjectGrade_AmmoChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/asterammochest.png)
+
+**Main Loot Definition Class:** `GD_Aster_Lootables.Balance.ObjectGrade_AmmoChest`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.AmmoCrateLoot` *(can change with `set`)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionAmmo](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/hyperionammo.png)
+
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionAmmo`
+`GD_Balance_Treasure.LootableGradesTrap.MidgetHyperion.ObjectGrade_HyperionAmmo_MidgetHyperion`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.AmmoCrateLoot_Hyp` *(can change with `set`)*
 
 # (some copy+paste bits for during editing)
 
