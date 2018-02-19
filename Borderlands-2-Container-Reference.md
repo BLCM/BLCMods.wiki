@@ -592,6 +592,23 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
+![GD_Allium_Lootables.Balance.Balance_Xmas_Present](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/present.png)
+
+**Main Loot Definition Class:** `GD_Allium_Lootables.Balance.Balance_Xmas_Present`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Flax_Lootables.Balance.Balance_JackOLantern](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/jackolantern.png)
+
+**Main Loot Definition Classes:** `GD_Flax_Lootables.Balance.Balance_JackOLantern`
+`GD_Flax_Lootables.Balance.Balance_JackOLantern_PumplingSpawn`
+
+**NOTE:** The actual drops are defined inside these BPDs, though:
+* `GD_Flax_Lootables.IOs.IO_JackOLantern:BehaviorProviderDefinition_1.Behavior_SpawnItems_0`
+* `GD_Flax_Lootables.IOs.IO_JackOLantern:BehaviorProviderDefinition_1.Behavior_SpawnItems_1`
+
+**Actual Loot Pool:** *(real definition is in BPD; direct definition is present, but not used.  Must be hotfixed)*
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
