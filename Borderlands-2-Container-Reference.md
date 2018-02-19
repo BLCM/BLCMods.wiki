@@ -156,6 +156,22 @@ One final note: many of the pools here which are meant to provide shields in the
 <tr><td><b>6%</b></td><td>Eridium, etc.</td></tr>
 </table>
 
+![GD_Allium_Lootables.Balance.Balance_LootCar](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/lootcar.png)
+
+**Main Loot Definition Class:** `GD_Allium_Lootables.Balance.Balance_LootCar`
+
+**Actual Loot Pool:** `GD_Allium_Lootables.ListDefs.LootCarLA` *(must be hotfixed)*
+
+<table>
+<tr><td><b>100%</b></td><td><tt>2x GD_Allium_Lootables.ListDefs.Pool_EridiumOrCustomization</tt><br>
+  <tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Pistols</tt><br>
+  <tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt><br>
+  <tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt><br>
+  <tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Launchers</tt><br>
+  <tt>6x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields</tt><br>
+  <tt>8x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_ClassMods</tt><br>
+  <tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Artifacts</tt></td></tr>
+</table>
 
 # (some copy+paste bits for during editing)
 
