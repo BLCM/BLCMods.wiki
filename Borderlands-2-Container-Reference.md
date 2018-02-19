@@ -364,6 +364,18 @@ I think that the "VeryHighRoll" pools only trigger on a single 20, and "Legendar
 <tr><td><b>50%</b></td><td><tt>1x GD_Itempools.LootablePools.Pool_Dumpster_Guns</tt> (plus ammo/cash)</tr></td>
 </table>
 
+![GD_Aster_Lootables.Balance.ObjectGrade_CashChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/astercashchest.png)
+
+**Main Loot Definition Class:** `GD_Aster_Lootables.Balance.ObjectGrade_CashChest`
+
+**Actual Loot Pool:** `GD_Aster_ItemPools.ListDefs.CashChestLoot` *(must be hotfixed)*
+
+<table>
+<tr><td><b>100%</b></td><td>(cash+ammo)</td></tr>
+<tr><td><b>0.05%</b></td><td><tt>1x GD_Aster_ItemPools.ClassModPools.Pool_ClassMod_00_Aster</tt></td></tr>
+<tr><td><b>0.05%</b></td><td>(customization)</td></tr>
+</table>
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
