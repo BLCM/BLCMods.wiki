@@ -2,7 +2,7 @@ This page is a reference of the containers found in Borderlands 2 (and associate
 
 # Overview
 
-Containers in BL2/TPS have various attachment points defined on the container's 3D model, generally named like `Ammo1`, `Ammo2`, `Gun1`, `Gun2`, `Grenade1`, etc.  The `InteractiveObjectBalanceDefinition` object for each container is where the definitions are which say what items should get attached where.  For instance, the object `GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlEpic` (the gigantic red Dahl chest) has the following named loot configurations:
+Containers in BL2/TPS have various attachment points defined on the container's 3D model, generally named like `Ammo1`, `Ammo2`, `Gun1`, `Gun2`, `Grenade1`, etc.  The `InteractiveObjectBalanceDefinition` object for each container is where the game says what items should get attached where.  For instance, the object `GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlEpic` (the gigantic red Dahl chest) has the following named loot configurations:
 
 * TreasureChest_2guns2Pistols
 * TreasureChest_4Pistols1Long
