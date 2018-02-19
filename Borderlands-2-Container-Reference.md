@@ -404,6 +404,29 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 <tr><td><b>100%</b></td><td><tt>1x GD_Itempools.Treasure_NestPools.Pool_Nest_Items</tt> (plus health, ammo, skins)</td></tr>
 </table>
 
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_BanditGasTank](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/banditgastank.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_BanditGasTank`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.StandardPileLoot` *(twice!)* *(can change with `set`)*
+
+*(Same as above)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_BullyMongPile](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/piles.png)
+
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_BullyMongPile`  
+`GD_Balance_Treasure.LootableGrades.ObjectGrade_JunkPile`  
+`GD_Balance_Treasure.LootableGrades.ObjectGrade_SkagPile`  
+`GD_Balance_Treasure.LootableGrades.ObjectGrade_SpiderantPile`  
+`GD_Balance_Treasure.LootableGrades.ObjectGrade_StalkerPile`  
+`GD_Balance_Treasure.LootableGrades.ObjectGrade_StalkerPileCeiling`  
+`GD_Balance_Treasure.LootableGrades.ObjectGrade_StalkerPilePillar`  
+`GD_Aster_Lootables.Balance.ObjectGrade_SpiderCocoon`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.StandardPileLoot` *(can change with `set`)*
+
+*(Same as above)*
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
