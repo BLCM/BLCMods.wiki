@@ -173,6 +173,24 @@ One final note: many of the pools here which are meant to provide shields in the
   <tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Artifacts</tt></td></tr>
 </table>
 
+# Containers Which Mostly Pull From The Regular Chest Pools
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_MetalCrate](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/weaponchestwhite.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_MetalCrate`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.WeaponChestWhiteLoot` *(can change with `set`)*
+
+<table>
+<tr><td><b>33%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Weapons_LongGuns</tt></td></tr>
+<tr><td><b>16%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Weapons_Pistols</tt></td></tr>
+<tr><td><b>12%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Weapons_Launchers</tt></td></tr>
+<tr><td><b>11%</b></td><td><tt>3x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Shields</tt></td></tr>
+<tr><td><b>11%</b></td><td><tt>3x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_GrenadeMods</tt></td></tr>
+<tr><td><b>11%</b></td><td><tt>3x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_ClassMods</tt></td></tr>
+<tr><td><b>7%</b></td><td><tt>3x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Artifacts</pre></tt></td></tr>
+</table>
+
 # (some copy+paste bits for during editing)
 
 <i>(<b>NOTE:</b> There is an error in this pool which prevents it from actually being used)</i><br>
