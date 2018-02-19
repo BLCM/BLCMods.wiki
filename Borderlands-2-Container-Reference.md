@@ -119,7 +119,23 @@ One final note: many of the pools here which are meant to provide shields in the
   <tt>3x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_ClassMods</tt></td></tr>
 <tr><td><b>5%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt></br>
   <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields</tt><br>
-  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</pre></tt></td></tr>
+  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt></td></tr>
+</table>
+
+![GD_Balance_Treasure.ChestGrades.ObjectGrade_HyperionChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/hyperionchest.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.ChestGrades.ObjectGrade_HyperionChest`
+
+**Actual Loot Pool:** `GD_Itempools.ListDefs.EpicChestHyperionLoot` *(can change with `set`)*
+
+<table>
+<tr><td><b>36%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt></td></tr>
+<tr><td><b>18%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Pistols</tt></td></tr>
+<tr><td><b>11%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Launchers</tt></td></tr>
+<tr><td><b>10%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields</tt></td></tr>
+<tr><td><b>10%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt></td></tr>
+<tr><td><b>10%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_ClassMods</tt></td></tr>
+<tr><td><b>6%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Artifacts</tt> (plus a bunch of Eridium+money)</td></tr>
 </table>
 
 # (some copy+paste bits for during editing)
