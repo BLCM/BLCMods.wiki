@@ -303,7 +303,7 @@ This one pulls from many various pools, based on the die roll.  The most interes
 
 I think that the "VeryHighRoll" pools only trigger on a single 20, and "LegendaryRoll" only triggers on a double-20.
 
-# Smaller Custom Containers
+# Smaller Custom Containers Which At Least Occasionally Drop Loot
 
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_StorageLocker](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/storagelocker.png)
 
