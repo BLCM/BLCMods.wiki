@@ -449,6 +449,12 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 <tr><td><b>100%</b></td><td><tt>1x GD_Itempools.Treasure_NestPools.Pool_Nest_Items</tt> (plus health, ammo, skins)</td></tr>
 </table>
 
+# Containers Which Only Drop Ammo/Money/etc (No Gear)
+
+I hadn't bothered to actually grab the drop pools from these, since I'm personally only interested in gear drops.
+
+*(this section forthcoming, actually, pending sleep)*
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
