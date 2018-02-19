@@ -301,6 +301,31 @@ This one pulls from many various pools, based on the die roll.  The most interes
 
 I think that the "VeryHighRoll" pools only trigger on a single 20, and "LegendaryRoll" only triggers on a double-20.
 
+# Smaller Custom Containers
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_StorageLocker](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/storagelocker.png)
+
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_StorageLocker`  
+`GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_StorageLocker_MidgetBandit`  
+`GD_Balance_Treasure.LootableGradesTrap.MidgetHyperion.ObjectGrade_StorageLocker_MidgetHyperion`
+
+**Actual Loot Pool:**
+* Main Class: `GD_Itempools.ListDefs.StorageLockerLoot` *(can change with `set`)*
+* Loot Midget Versions: *(defined directly, must use hotfix on main loot definition class)*
+
+**Main Class:** *(have not actually looked at the loot midget pools)*
+
+<table>
+<tr><td><b>83%</b></td><td>Cash+Ammo</td></tr>
+<tr><td><b>2%</b></td><td>Eridium Stick</td></tr>
+<tr><td><b>0.41%</b></td><td>Eridium Bar</td></tr>
+<tr><td><b>6%</b></td><td><tt>1x GD_Itempools.LootablePools.Pool_Locker_Items_SMGsAndPistols</tt></td></tr>
+<tr><td><b>5%</b></td><td><tt>1x GD_Itempools.ShieldPools.Pool_Shields_All</tt></td></tr>
+<tr><td><b>3%</b></td><td><tt>1x GD_Itempools.GrenadeModPools.Pool_GrenadeMods_All</tt></td></tr>
+<tr><td><b>0.41%</b></td><td><tt>1x GD_Itempools.LootablePools.Pool_Locker_Items_SMGsAndPistols</tt><br>
+  <tt>1x GD_Itempools.GrenadeModPools.Pool_GrenadeMods_All</tt></td></tr>
+</table>
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
