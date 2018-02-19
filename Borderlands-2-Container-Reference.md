@@ -507,6 +507,35 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_LaundryMachine](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/laundrymachine.png)
+
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_LaundryMachine`
+`GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_LaundryMachine_MidgetBandit`
+`GD_Balance_Treasure.LootableGradesTrap.MidgetHyperion.ObjectGrade_LaundryMachine_MidgetHyperion`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Cashbox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/cashbox.png)
+
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Cashbox`
+`GD_Balance_Treasure.LootableGrades.ObjectGrade_Cashbox_CashOnly`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Toilet](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/toilet.png)
+
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Toilet`
+`GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_Toilet_MidgetBandit`
+`GD_Balance_Treasure.LootableGradesTrap.MidgetHyperion.ObjectGrade_Toilet_MidgetHyperion`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Safe](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/safe.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Safe`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
