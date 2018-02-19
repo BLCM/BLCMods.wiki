@@ -348,6 +348,22 @@ I think that the "VeryHighRoll" pools only trigger on a single 20, and "Legendar
 <tr><td><b>GD_Itempools.DropWeights.DropODDS_Health, +500 base</b></td><td>Health</td></tr>
 </table>
 
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Dumpster](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dumpster.png)
+
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Dumpster`  
+`GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_Dumpster_MidgetBandit`  
+`GD_Balance_Treasure.LootableGradesTrap.BugMorph.ObjectGrade_Dumpster_BugMorph`  
+`GD_Balance_Treasure.LootableGradesTrap.MidgetHyperion.ObjectGrade_Dumpster_MidgetHyperion`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+**Main Class:** *(have not actually looked at the loot midget pools)*
+
+<table>
+<tr><td><b>50%</b></td><td><tt>1x GD_Itempools.LootablePools.Pool_Dumpster_Guns</tt> (plus ammo/cash)</tr></td>
+<tr><td><b>50%</b></td><td><tt>1x GD_Itempools.LootablePools.Pool_Dumpster_Guns</tt> (plus ammo/cash)</tr></td>
+</table>
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
