@@ -482,6 +482,31 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 
 **Actual Loot Pool:** `GD_Itempools.ListDefs.AmmoCrateLoot_Hyp` *(can change with `set`)*
 
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Ammo](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/banditammo.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Ammo`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Mailbox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/mailbox.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Mailbox`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_MailboxBandit](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/mailboxbandit.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_MailboxBandit`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_StrongBox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/strongbox.png)
+
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_StrongBox`
+`GD_Balance_Treasure.LootableGrades.ObjectGrade_StrongBox_CashOnly`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
