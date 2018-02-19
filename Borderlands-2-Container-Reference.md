@@ -34,7 +34,8 @@ Also, note that some of these pools also have non-100% chances to spawn on each 
 
 **Actual Loot Pool:** `GD_Itempools.ListDefs.EpicChestRedLoot` *(can change with `set`)*
 
-```31% chance: 2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns
+```
+31% chance: 2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns
 16% chance: 4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Pistols
  9% chance: 1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Launchers
  8% chance: 4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Items
@@ -44,4 +45,5 @@ Also, note that some of these pools also have non-100% chances to spawn on each 
  5% chance: 2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns
             1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields
             1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods
- 5% chance: 2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Artifacts (plus a bunch of Eridium+money)```
+ 5% chance: 2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Artifacts (plus a bunch of Eridium+money)
+```
