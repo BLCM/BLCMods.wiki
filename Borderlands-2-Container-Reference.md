@@ -132,11 +132,30 @@ One final note: many of the pools here which are meant to provide shields in the
 <tr><td><b>36%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt></td></tr>
 <tr><td><b>18%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Pistols</tt></td></tr>
 <tr><td><b>11%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Launchers</tt></td></tr>
-<tr><td><b>10%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields</tt></td></tr>
+<tr><td><b>10%</b></td><td><i>(<b>NOTE:</b> There is an error in this pool which prevents it from actually being used)</i><br>
+<tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields</tt></td></tr>
 <tr><td><b>10%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt></td></tr>
 <tr><td><b>10%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_ClassMods</tt></td></tr>
 <tr><td><b>6%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Artifacts</tt> (plus a bunch of Eridium+money)</td></tr>
 </table>
+
+![GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Epic](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/piratechestepic.png)
+
+**Main Loot Definition Class:** `GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Epic`
+
+**Actual Loot Pool:** `GD_Orchid_ItemPools.ListDefs.PirateChestEpicLoot` *(must be hotfixed)*
+
+<table>
+<tr><td><b>36%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt></td></tr>
+<tr><td><b>13%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Pistols</tt></td></tr>
+<tr><td><b>10%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Launchers</tt></td></tr>
+<tr><td><b>8%</b></td><td><tt>3x GD_Itempools.ArtifactPools.Pool_ArtifactsReward</tt></td></tr>
+<tr><td><b>9%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields</tt></td></tr>
+<tr><td><b>9%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt></td></tr>
+<tr><td><b>9%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_ClassMods</tt></td></tr>
+<tr><td><b>6%</b></td><td>Eridium, etc.</td></tr>
+</table>
+
 
 # (some copy+paste bits for during editing)
 
