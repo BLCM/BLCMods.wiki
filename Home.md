@@ -16,5 +16,6 @@
 - [Tutorial: Mod Basics](https://github.com/BLCM/BLCMods/wiki/Tutorial:-Mod-Basics)
 - [Tutorial: Hotfix Data](https://github.com/BLCM/BLCMods/wiki/Tutorial:-Hotfix-Data)
 - [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool)
+- [Borderlands 2 Container Reference](https://github.com/BLCM/BLCMods/wiki/Borderlands-2-Container-Reference)
 
 ![SirUnmei](https://cdn.discordapp.com/attachments/105243502295711744/300525493361573888/unknown.png?)
