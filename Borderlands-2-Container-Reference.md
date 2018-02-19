@@ -328,6 +328,26 @@ I think that the "VeryHighRoll" pools only trigger on a single 20, and "Legendar
   <tt>1x GD_Itempools.GrenadeModPools.Pool_GrenadeMods_All</tt></td></tr>
 </table>
 
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Cardboard_Box](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/cardboardbox.png)
+
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Cardboard_Box`  
+`GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_CardboardBox_MidgetBandit`  
+`GD_Balance_Treasure.LootableGradesTrap.MidgetHyperion.ObjectGrade_CardboardBox_MidgetHyperion`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+**Main Class:** *(have not actually looked at the loot midget pools)*
+
+*(note that the weights here are actually a bit off - I have no idea what the actual number is for that health drop, so take these with a grain of salt)*
+
+<table>
+<tr><td><b>87%</b></td><td>Ammo</td></tr>
+<tr><td><b>9%</b></td><td><tt>1x GD_Itempools.WeaponPools.Pool_Weapons_Pistols</tt></td></tr>
+<tr><td><b>4%</b></td><td>Eridium Stick</td></tr>
+<tr><td><b>0.43%</b></td><td>Eridium Bar</td></tr>
+<tr><td><b>GD_Itempools.DropWeights.DropODDS_Health, +500 base</b></td><td>Health</td></tr>
+</table>
+
 # (some copy+paste bits for during editing)
 
 *(Same as above)*
