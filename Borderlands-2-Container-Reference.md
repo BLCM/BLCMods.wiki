@@ -22,7 +22,7 @@ All of the container `InteractiveObjectBalanceDefinition` objects are only loade
 
 # Notes
 
-The probabilities given below should be more-or-less accurate, though I'm still not totally sure about the exact math behind it.
+The probabilities given below should be more-or-less accurate, though I'm still not totally sure about the exact math behind it.  All ammo/health/etc has been ignored here -- this list is only focusing on gear.  There's a few places where non-gear loot pools get mentioned, simply because they're part of the decision chain, but they're definitely not the focus.
 
 Also, note that some of these pools also have non-100% chances to spawn on each of its defined spawn point.  So some of these which say "`2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns`" or whatever may not always spawn two of them, depending on how the RNG feels at the time.
 
