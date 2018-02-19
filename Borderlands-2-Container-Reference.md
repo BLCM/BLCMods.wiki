@@ -253,6 +253,34 @@ One final note: many of the pools here which are meant to provide shields in the
 <tr><td><b>5%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Artifacts</tt> (+eridium, cash)</td></tr>
 </table>
 
+# Containers With Mostly Custom Pools
+
+![GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_EndGame](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/piratechestendgame.png)
+
+**Main Loot Definition Class:** `GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_EndGame`
+
+**Actual Loot Pool:** `GD_Orchid_ItemPools.ListDefs.PirateChestEndGameLoot` *(must be hotfixed)*
+
+<table>
+<tr><td><b>32%</b></td><td><tt>2x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_LongGuns</tt></td></tr>
+<tr><td><b>7%</b></td><td><tt>1x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_LongGuns</tt><br>
+  <tt>2x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_Shields</tt></td></tr>
+<tr><td><b>7%</b></td><td><tt>1x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_LongGuns</tt><br>
+  <tt>2x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_ClassMods</tt></td></tr>
+<tr><td><b>7%</b></td><td><tt>1x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_LongGuns</tt><br>
+  <tt>2x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_GrenadeMods</tt></td></tr>
+<tr><td><b>7%</b></td><td><tt>1x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_LongGuns</tt><br>
+  <tt>2x GD_Itempools.ArtifactPools.Pool_ArtifactsReward</tt></td></tr>
+<tr><td><b>6%</b></td><td><tt>2x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_Pistols</tt><br>
+  <tt>2x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_Shields</tt></td></tr>
+<tr><td><b>6%</b></td><td><tt>2x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_Pistols</tt><br>
+  <tt>2x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_ClassMods</tt></td></tr>
+<tr><td><b>6%</b></td><td><tt>2x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_Pistols</tt><br>
+  <tt>2x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_GrenadeMods</tt></td></tr>
+<tr><td><b>6%</b></td><td><tt>2x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_Pistols</tt><br>
+  <tt>2x GD_Itempools.ArtifactPools.Pool_ArtifactsReward</tt></td></tr>
+<tr><td><b>13%</b></td><td><tt>1x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_Launchers</tt></td></tr>
+</table>
 
 # (some copy+paste bits for during editing)
 
