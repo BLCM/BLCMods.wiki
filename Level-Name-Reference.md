@@ -1,10 +1,10 @@
-When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the level name so that the patch only tries to apply itself for that level.  The level name is optional, so this may not come up very often, but many of the level classnames used in Borderlands aren't totally obvious.  So, this is a reference for what the class names are, for use in those `SparkLevelPatchEntry` hotfixes!
+When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the package name so that the patch only tries to apply itself for that level.  The package name is optional, so this may not come up very often, but many of the level names used in Borderlands aren't totally obvious.  So, this is a reference for what the package names are, for use in those `SparkLevelPatchEntry` hotfixes!
 
 *(only have the main BL2 maps in here at the moment, could use expansion to DLCs+TPS)*
 
 # Borderlands 2 (Main Game)
 
-Level Name | Class Name
+Level Name | Package Name
 --- | ---
 Arid Nexus - Badlands | `Stockade_P`
 Arid Nexus - Boneyard | `Fyrestone_P`
