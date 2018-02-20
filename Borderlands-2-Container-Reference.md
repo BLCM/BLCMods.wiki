@@ -449,6 +449,15 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 <tr><td><b>100%</b></td><td><tt>1x GD_Itempools.Treasure_NestPools.Pool_Nest_Items</tt> (plus health, ammo, skins)</td></tr>
 </table>
 
+![GD_FrozenNPC.LootableGrades.ObjectGrade_FrozenNPC_1](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/frozennpc.png)
+
+**Main Loot Definition Class:** `GD_FrozenNPC.LootableGrades.ObjectGrade_FrozenNPC_1`
+
+**Actual Loot Pools:** `GD_Itempools.ListDefs.StandardPileLoot` *(can change with `set`)*  
+*(also defines a small cash drop directly, which would have to be hotfixed)*
+
+*(Same as above)*
+
 # Containers Which Only Drop Ammo/Money/etc (No Gear)
 
 I hadn't bothered to actually grab the drop pools from these, since I'm personally only interested in gear drops.
