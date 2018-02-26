@@ -32,7 +32,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
 
 # Containers Which Mostly Pull from the Epic Chest Pools
 
-![GD_Balance_Treasure.ChestGrades.ObjectGrade_TreasureChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/epicchestred.png)
+![GD_Balance_Treasure.ChestGrades.ObjectGrade_TreasureChest](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/epicchestred.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.ChestGrades.ObjectGrade_TreasureChest`
 
@@ -53,7 +53,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
 <tr><td><b>5%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Artifacts</tt> (plus a bunch of Eridium+money)</td></tr>
 </table>
 
-![GD_Balance_Treasure.ChestGrades.ObjectGrade_BanditChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/banditchest.png)
+![GD_Balance_Treasure.ChestGrades.ObjectGrade_BanditChest](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/banditchest.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.ChestGrades.ObjectGrade_BanditChest`
 
@@ -74,7 +74,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
 <tr><td><b>6%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Artifacts</tt> (plus a bunch of Eridium+money)</td></tr>
 </table>
 
-![GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlEpic](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dahlepic.png)
+![GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlEpic](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/dahlepic.png)
 
 **Main Loot Definition Classes:** `GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlEpic`  
 `GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlEpic_BearerBadNews`
@@ -124,7 +124,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
   <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt></td></tr>
 </table>
 
-![GD_Balance_Treasure.ChestGrades.ObjectGrade_HyperionChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/hyperionchest.png)
+![GD_Balance_Treasure.ChestGrades.ObjectGrade_HyperionChest](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/hyperionchest.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.ChestGrades.ObjectGrade_HyperionChest`
 
@@ -141,7 +141,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
 <tr><td><b>6%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Artifacts</tt> (plus a bunch of Eridium+money)</td></tr>
 </table>
 
-![GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Epic](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/piratechestepic.png)
+![GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Epic](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/piratechestepic.png)
 
 **Main Loot Definition Class:** `GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Epic`
 
@@ -158,7 +158,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
 <tr><td><b>6%</b></td><td>Eridium, etc.</td></tr>
 </table>
 
-![GD_Allium_Lootables.Balance.Balance_LootCar](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/lootcar.png)
+![GD_Allium_Lootables.Balance.Balance_LootCar](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/lootcar.png)
 
 **Main Loot Definition Class:** `GD_Allium_Lootables.Balance.Balance_LootCar`
 
@@ -177,7 +177,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
 
 # Containers Which Mostly Pull From The Regular Chest Pools
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_MetalCrate](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/weaponchestwhite.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_MetalCrate](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/weaponchestwhite.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_MetalCrate`
 
@@ -193,7 +193,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
 <tr><td><b>7%</b></td><td><tt>3x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Artifacts</pre></tt></td></tr>
 </table>
 
-![GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlWeaponChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dahlweaponchest.png)
+![GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlWeaponChest](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/dahlweaponchest.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlWeaponChest`
 
@@ -201,7 +201,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
 
 *(Same as above)*
 
-![GD_Balance_Treasure.ChestGrades.ObjectGrade_HypWeaponChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/hypweaponchest.png)
+![GD_Balance_Treasure.ChestGrades.ObjectGrade_HypWeaponChest](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/hypweaponchest.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.ChestGrades.ObjectGrade_HypWeaponChest`
 
@@ -209,7 +209,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
 
 *(Same as above)*
 
-![GD_Balance_Treasure.ChestGrades.ObjectGrade_BanditWeaponChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/banditpotty.png)
+![GD_Balance_Treasure.ChestGrades.ObjectGrade_BanditWeaponChest](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/banditpotty.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.ChestGrades.ObjectGrade_BanditWeaponChest`
 
@@ -225,7 +225,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
 <tr><td><b>4%</b></td><td><tt>3x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Artifacts</tt></td></tr>
 </table>
 
-![GD_Sage_Lootables.Balance.ObjectGrade_TribalChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/tribalchest.png)
+![GD_Sage_Lootables.Balance.ObjectGrade_TribalChest](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/tribalchest.png)
 
 **Main Loot Definition Class:** `GD_Sage_Lootables.Balance.ObjectGrade_TribalChest`
 
@@ -233,7 +233,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
 
 *(Same as above)*
 
-![GD_Aster_Lootables.Balance.ObjectGrade_MimicChest_NoMimic](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/mimicnomimic.png)
+![GD_Aster_Lootables.Balance.ObjectGrade_MimicChest_NoMimic](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/mimicnomimic.png)
 
 **Main Loot Definition Class:** `GD_Aster_Lootables.Balance.ObjectGrade_MimicChest_NoMimic`
 
@@ -257,7 +257,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
 
 # Containers With Mostly Custom Pools
 
-![GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_EndGame](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/piratechestendgame.png)
+![GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_EndGame](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/piratechestendgame.png)
 
 **Main Loot Definition Class:** `GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_EndGame`
 
@@ -284,7 +284,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
 <tr><td><b>13%</b></td><td><tt>1x GD_Orchid_ItemPools.EndGame.Pool_PirateChest_EndGame_Launchers</tt></td></tr>
 </table>
 
-![](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dicechest.png)
+![](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/dicechest.png)
 
 **Main Loot Definition Class:** `GD_Aster_Lootables.Balance.ObjectGrade_DiceChest`
 
@@ -305,7 +305,7 @@ I think that the "VeryHighRoll" pools only trigger on a single 20, and "Legendar
 
 # Smaller Custom Containers Which At Least Occasionally Drop Loot
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_StorageLocker](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/storagelocker.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_StorageLocker](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/storagelocker.png)
 
 **Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_StorageLocker`  
 `GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_StorageLocker_MidgetBandit`  
@@ -328,7 +328,7 @@ I think that the "VeryHighRoll" pools only trigger on a single 20, and "Legendar
   <tt>1x GD_Itempools.GrenadeModPools.Pool_GrenadeMods_All</tt></td></tr>
 </table>
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_Cardboard_Box](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/cardboardbox.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Cardboard_Box](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/cardboardbox.png)
 
 **Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Cardboard_Box`  
 `GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_CardboardBox_MidgetBandit`  
@@ -348,7 +348,7 @@ I think that the "VeryHighRoll" pools only trigger on a single 20, and "Legendar
 <tr><td><b>GD_Itempools.DropWeights.DropODDS_Health, +500 base</b></td><td>Health</td></tr>
 </table>
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_Dumpster](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dumpster.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Dumpster](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/dumpster.png)
 
 **Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Dumpster`  
 `GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_Dumpster_MidgetBandit`  
@@ -364,7 +364,7 @@ I think that the "VeryHighRoll" pools only trigger on a single 20, and "Legendar
 <tr><td><b>50%</b></td><td><tt>1x GD_Itempools.LootablePools.Pool_Dumpster_Guns</tt> (plus ammo/cash)</tr></td>
 </table>
 
-![GD_Aster_Lootables.Balance.ObjectGrade_CashChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/astercashchest.png)
+![GD_Aster_Lootables.Balance.ObjectGrade_CashChest](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/astercashchest.png)
 
 **Main Loot Definition Class:** `GD_Aster_Lootables.Balance.ObjectGrade_CashChest`
 
@@ -376,7 +376,7 @@ I think that the "VeryHighRoll" pools only trigger on a single 20, and "Legendar
 <tr><td><b>0.05%</b></td><td>(customization)</td></tr>
 </table>
 
-![GD_Aster_Lootables.Balance.ObjectGrade_Urn](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/urn.png)
+![GD_Aster_Lootables.Balance.ObjectGrade_Urn](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/urn.png)
 
 **Main Loot Definition Class:** `GD_Aster_Lootables.Balance.ObjectGrade_Urn`
 
@@ -394,7 +394,7 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 
 # Containers Using "StandardPileLoot"
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_Propane](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/propane.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Propane](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/propane.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Propane`
 
@@ -404,7 +404,7 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 <tr><td><b>100%</b></td><td><tt>1x GD_Itempools.Treasure_NestPools.Pool_Nest_Items</tt> (plus health, ammo, skins)</td></tr>
 </table>
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_BanditGasTank](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/banditgastank.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_BanditGasTank](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/banditgastank.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_BanditGasTank`
 
@@ -412,7 +412,7 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 
 *(Same as above)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_BullyMongPile](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/piles.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_BullyMongPile](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/piles.png)
 
 **Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_BullyMongPile`  
 `GD_Balance_Treasure.LootableGrades.ObjectGrade_JunkPile`  
@@ -427,7 +427,7 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 
 *(Same as above)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_BugMorphPile](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/varkid.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_BugMorphPile](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/varkid.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_BugMorphPile`
 
@@ -437,7 +437,7 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 
 *(Same as above)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_BullyMongPile_AlwaysHealth](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/bullymong.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_BullyMongPile_AlwaysHealth](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/bullymong.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_BullyMongPile_AlwaysHealth`
 
@@ -449,7 +449,7 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 <tr><td><b>100%</b></td><td><tt>1x GD_Itempools.Treasure_NestPools.Pool_Nest_Items</tt> (plus health, ammo, skins)</td></tr>
 </table>
 
-![GD_FrozenNPC.LootableGrades.ObjectGrade_FrozenNPC_1](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/frozennpc.png)
+![GD_FrozenNPC.LootableGrades.ObjectGrade_FrozenNPC_1](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/frozennpc.png)
 
 **Main Loot Definition Class:** `GD_FrozenNPC.LootableGrades.ObjectGrade_FrozenNPC_1`
 
@@ -462,13 +462,13 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 
 I hadn't bothered to actually grab the drop pools from these, since I'm personally only interested in gear drops.
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlAmmo](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dahlammo.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlAmmo](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/dahlammo.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlAmmo`
 
 **Actual Loot Pool:** `GD_Itempools.ListDefs.AmmoCrateLoot` *(can change with `set`)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_MilitaryCrate](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/militarycrate.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_MilitaryCrate](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/militarycrate.png)
 
 **Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_MilitaryCrate`  
 `GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_MilitaryCrate_MidgetBandit`  
@@ -478,45 +478,45 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 **Actual Loot Pools:** `GD_Itempools.ListDefs.AmmoCrateLoot` *(can change with `set`)*  
 *("Bagman" crate specified directly and must be hotfixed)*
 
-![GD_Aster_Lootables.Balance.ObjectGrade_AmmoChest](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/asterammochest.png)
+![GD_Aster_Lootables.Balance.ObjectGrade_AmmoChest](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/asterammochest.png)
 
 **Main Loot Definition Class:** `GD_Aster_Lootables.Balance.ObjectGrade_AmmoChest`
 
 **Actual Loot Pool:** `GD_Itempools.ListDefs.AmmoCrateLoot` *(can change with `set`)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionAmmo](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/hyperionammo.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionAmmo](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/hyperionammo.png)
 
 **Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionAmmo`  
 `GD_Balance_Treasure.LootableGradesTrap.MidgetHyperion.ObjectGrade_HyperionAmmo_MidgetHyperion`
 
 **Actual Loot Pool:** `GD_Itempools.ListDefs.AmmoCrateLoot_Hyp` *(can change with `set`)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Ammo](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/banditammo.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Ammo](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/banditammo.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Ammo`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_Mailbox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/mailbox.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Mailbox](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/mailbox.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Mailbox`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_MailboxBandit](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/mailboxbandit.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_MailboxBandit](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/mailboxbandit.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_MailboxBandit`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_StrongBox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/strongbox.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_StrongBox](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/strongbox.png)
 
 **Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_StrongBox`
 `GD_Balance_Treasure.LootableGrades.ObjectGrade_StrongBox_CashOnly`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_LaundryMachine](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/laundrymachine.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_LaundryMachine](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/laundrymachine.png)
 
 **Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_LaundryMachine`  
 `GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_LaundryMachine_MidgetBandit`  
@@ -524,14 +524,14 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_Cashbox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/cashbox.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Cashbox](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/cashbox.png)
 
 **Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Cashbox`
 `GD_Balance_Treasure.LootableGrades.ObjectGrade_Cashbox_CashOnly`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_Toilet](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/toilet.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Toilet](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/toilet.png)
 
 **Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Toilet`  
 `GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_Toilet_MidgetBandit`  
@@ -539,75 +539,75 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_Safe](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/safe.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Safe](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/safe.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Safe`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_MiniFridge](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/minifridge.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_MiniFridge](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/minifridge.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_MiniFridge`
 
 **Actual Loot Pools:** `GD_Itempools.ListDefs.HealthODDSLootables` *(can change with `set`)*  
 *(also has some loot specified directly, which would have to be hotfixed)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlSmallBox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dahlsmallbox.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlSmallBox](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/dahlsmallbox.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlSmallBox`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Cooler](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/banditcooler.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Cooler](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/banditcooler.png)
 
 **Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Cooler`
 `GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_BanditCooler_MidgetBandit`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlCooler](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/dahlcooler.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlCooler](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/dahlcooler.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlCooler`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionMinibox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/hyperionminibox.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionMinibox](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/hyperionminibox.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionMinibox`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionSmallbox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/hyperionsmallbox.png)
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionSmallbox](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/hyperionsmallbox.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionSmallbox`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Ammo](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/piratechestammo.png)
+![GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Ammo](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/piratechestammo.png)
 
 **Main Loot Definition Class:** `GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Ammo`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Sage_Lootables.Balance.ObjectGrade_TribalHyperionBox](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/sagehypweaponchest.png)
+![GD_Sage_Lootables.Balance.ObjectGrade_TribalHyperionBox](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/sagehypweaponchest.png)
 
 **Main Loot Definition Class:** `GD_Sage_Lootables.Balance.ObjectGrade_TribalHyperionBox`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Allium_Lootables.Balance.Balance_Stove](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/stove.png)
+![GD_Allium_Lootables.Balance.Balance_Stove](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/stove.png)
 
 **Main Loot Definition Class:** `GD_Allium_Lootables.Balance.Balance_Stove`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Allium_Lootables.Balance.Balance_Xmas_Present](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/present.png)
+![GD_Allium_Lootables.Balance.Balance_Xmas_Present](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/present.png)
 
 **Main Loot Definition Class:** `GD_Allium_Lootables.Balance.Balance_Xmas_Present`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Flax_Lootables.Balance.Balance_JackOLantern](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/jackolantern.png)
+![GD_Flax_Lootables.Balance.Balance_JackOLantern](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/jackolantern.png)
 
 **Main Loot Definition Classes:** `GD_Flax_Lootables.Balance.Balance_JackOLantern`
 `GD_Flax_Lootables.Balance.Balance_JackOLantern_PumplingSpawn`
@@ -618,7 +618,7 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 
 **Actual Loot Pool:** *(real definition is in BPD; direct definition is present, but not used.  Must be hotfixed)*
 
-![GD_Nasturtium_Lootables.Balance.Balance_Balloons](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/balloons.png)
+![GD_Nasturtium_Lootables.Balance.Balance_Balloons](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/balloons.png)
 
 **Main Loot Definition Class:** `GD_Nasturtium_Lootables.Balance.Balance_Balloons`
 
@@ -627,7 +627,7 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 
 **Actual Loot Pool:** *(real definition is in BPD; direct definition is present, but not used.  Must be hotfixed)*
 
-![GD_Nasturtium_Lootables.Balance.Balance_EasterEgg1?](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/egg.png)
+![GD_Nasturtium_Lootables.Balance.Balance_EasterEgg1?](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/egg.png)
 
 **Main Loot Definition Classes:** `GD_Nasturtium_Lootables.Balance.Balance_EasterEgg1`  
 `GD_Nasturtium_Lootables.Balance.Balance_EasterEgg2`  
