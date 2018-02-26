@@ -1,8 +1,10 @@
 When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the package name so that the patch only tries to apply itself for that level.  The package name is optional, so this may not come up very often, but many of the level names used in Borderlands aren't totally obvious.  So, this is a reference for what the package names are, for use in those `SparkLevelPatchEntry` hotfixes!
 
-*(only have the main BL2 maps in here at the moment, could use expansion to DLCs+TPS)*
+*(TODO: TPS maps)*
 
-# Borderlands 2 (Main Game)
+# Borderlands 2
+
+## Main Game
 
 Level Name | Package Name
 --- | ---
@@ -43,3 +45,65 @@ Tundra Express | `TundraExpress_P`
 Vault of the Warrior | `Boss_Volcano_P`
 Wildlife Exploitation Preserve | `PandoraPark_P`
 Windshear Waste | `Glacial_P`
+
+## Captain Scarlett and Her Pirate's Booty
+
+Level Name | Package Name
+--- | ---
+Hayter's Folly | `Orchid_Caves_P`
+Leviathan's Lair | `Orchid_WormBelly_P`
+Magnys Lighthouse | `Orchid_Spire_P`
+Oasis | `Orchid_OasisTown_P`
+Rustyards | `Orchid_ShipGraveyard_P`
+Washburne Refinery | `Orchid_Refinery_P`
+Wurmwater | `Orchid_SaltFlats_P`
+
+## Mr. Torgue's Campaign of Carnage
+
+Level Name | Package Name
+--- | ---
+Arena *(final boss)* | `Iris_DL1_TAS_P`
+Arena *(normal)* | `Iris_DL1_P`
+Badass Crater Bar | `Iris_Moxxi_P`
+Badass Crater of Badassitude | `Iris_Hub_P`
+Beatdown | `Iris_DL2_P`
+Forge | `Iris_DL3_P`
+Pyro Pete's Bar | `Iris_DL2_Interior_P`
+Southern Raceway | `Iris_Hub2_P`
+
+## Sir Hammerlock’s Big Game Hunt
+
+Level Name | Package Name
+--- | ---
+Ardorton Station | `Sage_PowerStation_P`
+Candlerakk's Crag | `Sage_Cliffs_P`
+H.S.S. Terminus | `Sage_HyperionShip_P`
+Hunter's Grotto | `Sage_Underground_P`
+Scylla's Grove | `Sage_RockForest_P`
+
+## Tiny Tina's Assault on Dragon Keep
+
+Level Name | Package Name
+--- | ---
+Dark Forest | `Dark_Forest_P`
+Dragon Keep | `CastleKeep_P`
+Flamerock Refuge | `Village_P`
+Hatred's Shadow | `CastleExterior_P`
+Immortal Woods | `Dead_Forest_P`
+Lair of Infinite Agony | `Dungeon_P`
+Mines of Avarice | `Mines_P`
+Murderlin's Temple | `TempleSlaughter_P`
+Unassuming Docks | `Docks_P`
+Winged Storm | `DungeonRaid_P`
+
+## Headhunter / UVHM2 Packs
+
+Level Name | Package Name
+--- | ---
+Gluttony Gulch *(The Horrible Hunger of the Ravenous Wattle Gobbler)* | `Hunger_P`
+Hallowed Hollow *(T.K. Baha's Bloody Harvest)* | `Pumpkin_Patch_P`
+Marcus's Mercenary Shop *(How Marcus Saved Mercenary Day)* | `Xmas_P`
+Raid on Digistruct Peak *(Digistruct Peak Challenge)*| `TestingZone_P`
+Rotgut Distillery *(Mad Moxxi and the Wedding Day Massacre)* | `Distillery_P`
+Wam Bam Island *(Sir Hammerlock vs. the Son of Crawmerax)* | `Easter_P`
+
