@@ -2,7 +2,7 @@
 
 # Tutorial 4: Dumping Objects
 ***adundey***
-```
+
 Notes:
 
     obj dump <object>
@@ -42,4 +42,3 @@ For example
     obj list inside=GD_Siren_Skills.Cataclysm
 
 To list all objects inside the Cataclysm Package.
-```
