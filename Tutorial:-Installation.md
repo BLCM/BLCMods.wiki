@@ -1,6 +1,10 @@
 Most of the steps described below are automated by the [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool)
 
 Aside from unlocking the default console or organising files, most of the steps below are automated by [C0dyCode's Autohotkey Script](https://github.com/c0dycode/BL2ModStuff/tree/master/Autoexec)
+# For those of you who prefer video tutorials
+*Derch*'s Tutorial:    
+[![Derch's Install Tutorial](http://img.youtube.com/vi/HT79s6_KXqQ/0.jpg)](https://youtu.be/HT79s6_KXqQ)
+
 
 # Part 1: Console Access
 
