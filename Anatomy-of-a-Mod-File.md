@@ -2,7 +2,7 @@ Most of what's in this page isn't something that you actually need to know about
 
 # Set versus Hotfix
 
-This is well-covered elsewhere, but it may be worth reiterating here.  There are two kinds of statement which make up Borderlands mods: `set` statements, and hotfixes.
+This is well-covered elsewhere, but it may be worth reiterating here.  There are two kinds of statements which make up Borderlands mods: `set` statements, and hotfixes.
 
 ## "set" statements
 
