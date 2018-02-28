@@ -62,13 +62,15 @@ When you use `exec <filename>` from the Borderlands console, the engine will ope
 
         #<Emulate Four-Player Difficulty>
 
+            # Make the game think we're playing co-op
+
             set WillowCoopGameInfo NumPlayers 4
 
         #</Emulate Four-Player Difficulty>
 
     #</Game Tweaks>
 
-All the extra XML-like stuff around the `set` command are basically ignored by Borderlands (most likely it's technically attempting to run the XMLish lines as command but failing, since they're not valid commands).
+All the extra XML-like stuff around the `set` command are basically ignored by Borderlands (most likely it's technically attempting to run the XMLish lines as command but failing, since they're not valid commands).  Likewise, comments like the one shown above get ignored/failed as well.  (Using a `#` mark in front of comments is entirely optional, and many mod authors don't bother with it.)
 
 ## Wait, what about hotfixes?
 
@@ -79,3 +81,31 @@ If Borderlands only really understands `set` commands, how do hotfixes get into 
     set Transient.SparkServiceConfiguration_6 Values (",WillowCoopGameInfo,NumPlayers,,4")
 
 So the name of the hotfix ends up in a `Keys` property of `Transient.SparkServiceConfiguration_6`, and the hotfix data itself ends up in the `Values` property.
+
+So what happens when we have more than one hotfix?  Essentially you'd end up concatenating all the keys and values within those two `set` statements, like so:
+
+    set Transient.SparkServiceConfiguration_6 Keys ("SparkLevelPatchEntry-FourPlayerScaling1", "SparkLevelPatchEntry-BetterWeaponChance1")
+
+    set Transient.SparkServiceConfiguration_6 Values (",WillowCoopGameInfo,NumPlayers,,4", ",GD_Itempools.GeneralItemPools.Pool_GunsAndGear,BalancedItems[0].Probability.BaseValueScaleConstant,,2")
+
+As you can probably imagine, these arrays can become quite unwieldy.  FilterTool/BLCMM takes care of dealing with all those details for you, so you never have to set anything in `Transient.SparkServiceConfiguration_6` yourself.  If you take a look at the last few statements of UCP's `Patch.txt`, you'll see how useful it is.
+
+## Other FilterTool/BLCMM mod contents
+
+Despite the actual functional hotfix `set` statements being stored at the bottom of the file, FilterTool/BLCMM continues to keep track of where the hotfixes are defined up in the main XMLish area of the patch file.  A full patch file with a hotfix might look like this:
+
+    #<Game Tweaks>
+
+        #<Emulate Four-Player Difficulty>
+
+            #<hotfix><key>"SparkLevelPatchEntry-FourPlayerScaling1"</key><value>",WillowCoopGameInfo,NumPlayers,,4"</value><on>
+
+        #</Emulate Four-Player Difficulty>
+
+    #</Game Tweaks>
+
+    set Transient.SparkServiceConfiguration_6 Keys ("SparkLevelPatchEntry-FourPlayerScaling1")
+
+    set Transient.SparkServiceConfiguration_6 Values (",WillowCoopGameInfo,NumPlayers,,4")
+
+As with any other non-`set` line, that XMLish hotfix definition at the top is completely ignored by Borderlands, and it's just there to help FT/BLCMM keep track of where the hotfix "lives".  If you were to toggle a hotfix off in the FT/BLCMM GUI, the `<on>` at the end of that line would switch to `<off>`, and the key/value entries in the `set` statements at the bottom would be altered to remove the disabled hotfix, which is what would *acutally* disable the hotfix.
