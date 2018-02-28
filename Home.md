@@ -5,6 +5,7 @@
 ## User Resources
 **Get started by [Enabling the console](https://github.com/BLCM/BLCMods/wiki/Tutorial:-Installation)!**
 - [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool)
+- [Linux Setup Gotchas](https://github.com/BLCM/BLCMods/wiki/Linux-Setup-Gotchas)
 
 ## Modders Resources:
 ***Any wisdom you have acquired in your modding ventures please share here for others to learn from.***
