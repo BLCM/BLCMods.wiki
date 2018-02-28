@@ -118,9 +118,9 @@ The above examples of hotfix configuration in patch files shows the format of "o
 
     set Transient.SparkServiceConfiguration_0 ConfigurationGroup Default
 
-    set Transient.SparkServiceConfiguration_0 Keys ( "KeyName1", ... )
+    set Transient.SparkServiceConfiguration_0 Keys ("KeyName1",...)
 
-    set Transient.SparkServiceConfiguration_0 Values ( "ValueData1", ... )
+    set Transient.SparkServiceConfiguration_0 Values ("ValueData1",...)
 
     set Transient.GearboxAccountData_1 Services (Transient.SparkServiceConfiguration_0)
 
