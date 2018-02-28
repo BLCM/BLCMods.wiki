@@ -50,9 +50,9 @@ Hotfixes also have an associated name, which must be unique for each hotfix, and
 
 Hotfix Type | Name Format
 --- | ---
-Patch | `SparkLevelPatchEntry-*CustomName*`
-OnDemand | `SparkOnDemandPatchEntry-*CustomName*`
-Level | `SparkLevelPatchEntry-*CustomName*`
+Patch | `SparkLevelPatchEntry-CustomName`
+OnDemand | `SparkOnDemandPatchEntry-CustomName`
+Level | `SparkLevelPatchEntry-CustomName`
 
 # What Borderlands Sees
 
