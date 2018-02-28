@@ -14,7 +14,7 @@ This is a rather bizarre issue, due to some cross-platform differences between W
 
 Basically, when looking for DLC on your hard drive, Borderlands looks inside the `steamassets/dlc` directory and loads the mods in the order they're given by the kernel. On Windows, the filesystem driver will return the directories in alphabetical order by default. On Linux, the order of the directories is effectively random. (When looking at a directory listing via `ls` on Linux, the `ls` command does the sorting for you. If you want to see the "native" order in which the directory entries are given, you can run "`ls -U`" or "`ls --sort=none`".)
 
-As the engine loads these DLC, some of the property names loaded get dynamically-assigned number suffixes, and what numbers get assigned depends on what order the DLC is loaded. Mods which try to edit these values need to hardcode a number to use -- any mod written/tested on Windows is going to be using the numbers you get by sorting the directories alphabetically. For instance, the internal part list collection for one class mod from the Dragon Keep DLC has this property name:
+As the engine loads these DLC, some of the property names get dynamically-assigned number suffixes, and what numbers get assigned depends on what order the DLC is loaded. Mods which try to edit these values need to hardcode a number to use -- any mod written/tested on Windows is going to be using the numbers you get by sorting the directories alphabetically. For instance, the internal part list collection for one class mod from the Dragon Keep DLC has this property name:
 
     GD_Aster_ItemGrades.ClassMods.BalDef_ClassMod_Aster_Assassin:ItemPartListCollectionDefinition_28
 
