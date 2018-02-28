@@ -80,7 +80,7 @@ If Borderlands only really understands `set` commands, how do hotfixes get into 
 
     set Transient.SparkServiceConfiguration_6 Values (",WillowCoopGameInfo,NumPlayers,,4")
 
-So the name of the hotfix ends up in a `Keys` property of `Transient.SparkServiceConfiguration_6`, and the hotfix data itself ends up in the `Values` property.
+So the name of the hotfix ends up in `Transient.SparkServiceConfiguration_6`, in the `Keys` property, and the hotfix data itself ends up in the `Values` property.
 
 So what happens when we have more than one hotfix?  Essentially you'd end up concatenating all the keys and values within those two `set` statements, like so:
 
