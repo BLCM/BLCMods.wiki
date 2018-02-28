@@ -125,3 +125,9 @@ The above examples of hotfix configuration in patch files shows the format of "o
     set Transient.GearboxAccountData_1 Services (Transient.SparkServiceConfiguration_0)
 
 So, very nearly the same thing, but with a slightly different object name, and a few extra statements surrounding the hotfix data.
+
+## Using multiple mod files
+
+Hotfixes are one of the main reasons why using multiple mods in different files isn't recommended.  If you have two mod files with hotfixes, you're going to have two mod files which have the same `set Transient.SparkServiceConfiguration_6` statements at the end.  Even though the hotfixes appear in the main body of the mods, the only actual statement that Borderlands cares about is those end `set` statements.  So in this case, the second mod file's hotfixes would *completely* overwrite the first mod file's hotfixes.
+
+Again, if you use FilterTool/BLCMM to manage multiple mods, all of this is taken care of for you.  If for whatever reason you don't want to use that tool, you'd have to manually merge in those `set` statements to include hotfixes from all your mods (while making sure that the hotfix keys remain unique).
