@@ -98,7 +98,10 @@ Downloads for Cheat Engine can be found [Here](http://www.cheatengine.org/downlo
 A download without installer is available for [Cheat Engine 6.6](http://www.cheatengine.org/download/CheatEngine66_NOsetup.rar)
 
 ### For Mac & Linux
+
 Follow this [Method](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/)
+
+A more detailed step-by-step on Linux (which mostly applies to Mac as well) can be found here: http://apocalyptech.com/games/bl-modding/
 
 # Part 3: File Execution
 
