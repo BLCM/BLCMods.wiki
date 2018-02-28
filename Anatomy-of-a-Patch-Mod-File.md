@@ -46,6 +46,36 @@ One of the advantages of a hotfix is that we can modify a single specific part o
 
     ,GD_Itempools.GeneralItemPools.Pool_GunsAndGear,BalancedItems[0].Probability.BaseValueScaleConstant,,2
 
+Hotfixes also have an associated name, which must be unique for each hotfix, and there is a necessary prefix depending on the hotfix type:
+
+Hotfix Type | Name Format
+--- | ---
+Patch | `SparkLevelPatchEntry-*CustomName*`
+OnDemand | `SparkOnDemandPatchEntry-*CustomName*`
+Level | `SparkLevelPatchEntry-*CustomName*`
+
 # What Borderlands Sees
 
+When you use `exec <filename>` from the Borderlands console, the engine will open the specified filename and attempt to execute each line in the patch file.  One important thing to know here is that pretty much the **only** useful command that Borderlands can process at this point are `set` commands.  If you take a look at a patch file, you may see a bunch of other cruft around the actual statements.  For example, you may see a patch file which looks like:
 
+    #<Game Tweaks>
+
+        #<Emulate Four-Player Difficulty>
+
+            set WillowCoopGameInfo NumPlayers 4
+
+        #</Emulate Four-Player Difficulty>
+
+    #</Game Tweaks>
+
+All the extra XML-like stuff around the `set` command are basically ignored by Borderlands (most likely it's technically attempting to run the XMLish lines as command but failing, since they're not valid commands).
+
+## Wait, what about hotfixes?
+
+If Borderlands only really understands `set` commands, how do hotfixes get into the system?  This is where a tool like FilterTool/BLCMM is extraordinarily helpful.  To actually register a hotfix with Borderlands, there are two special `set` commands which happen, and you'll see these at the very end of the UCP patch file, for instance.  If we use our hotfix example from above and say that its name is `SparkLevelPatchEntry-FourPlayerScaling1`, the statements you see will look like:
+
+    set Transient.SparkServiceConfiguration_6 Keys ("SparkLevelPatchEntry-FourPlayerScaling1")
+
+    set Transient.SparkServiceConfiguration_6 Values (",WillowCoopGameInfo,NumPlayers,,4")
+
+So the name of the hotfix ends up in a `Keys` property of `Transient.SparkServiceConfiguration_6`, and the hotfix data itself ends up in the `Values` property.
