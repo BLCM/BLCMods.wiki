@@ -15,7 +15,7 @@
 - [Tutorial: Getting started making your own mods](https://github.com/BLCM/BLCMods/wiki/Tutorial:-Mod-Basics)
 - [Tutorial: Whats a Hotfix and why do we use it?](https://github.com/BLCM/BLCMods/wiki/Tutorial:-Hotfix-Data)
 - [Tutorial: DAVE'S BL2 SKIN MODDING GUIDE](https://cdn.rawgit.com/BLCM/BLCMods/bb1933f7/Borderlands%202%20mods/Dave/DAVE%27S%20BL2%20SKIN%20MODDING%20GUIDE.pdf)
-- [Anatomy of a Patch/Mod File](https://github.com/BLCM/BLCMods/wiki/Anatomy-of-a-Patch-Mod-File)
+- [Anatomy of a Mod File](https://github.com/BLCM/BLCMods/wiki/Anatomy-of-a-Patch-Mod-File)
 - Data Reference Pages
   - [Level Name Reference](https://github.com/BLCM/BLCMods/wiki/Level-Name-Reference) *(for use in `SparkLevelPatchEntry` hotfixes)*
   - [Borderlands 2 Container Reference](https://github.com/BLCM/BLCMods/wiki/Borderlands-2-Container-Reference)
