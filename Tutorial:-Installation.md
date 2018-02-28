@@ -14,7 +14,7 @@ The console can be enabled in the `willowinput.ini` in:
 
 * `documents/my games/'X'/willowgame/config/` for Windows.
 * `library/application support/'X'/willowgame/config/` for Mac.
-* `share/aspyr-media/'X'/willowgame/config/` for Linux.
+* `~/.local/share/aspyr-media/'X'/willowgame/config/` for Linux.
 
 The 'X' must be replaced by either **`borderlands 2`** or **`borderlands the pre-sequel`**, depending on which game you want to work on.
  
