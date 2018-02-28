@@ -109,3 +109,19 @@ Despite the actual functional hotfix `set` statements being stored at the bottom
     set Transient.SparkServiceConfiguration_6 Values (",WillowCoopGameInfo,NumPlayers,,4")
 
 As with any other non-`set` line, that XMLish hotfix definition at the top is completely ignored by Borderlands, and it's just there to help FT/BLCMM keep track of where the hotfix "lives".  If you were to toggle a hotfix off in the FT/BLCMM GUI, the `<on>` at the end of that line would switch to `<off>`, and the key/value entries in the `set` statements at the bottom would be altered to remove the disabled hotfix, which is what would *acutally* disable the hotfix.
+
+## Online vs. Offline
+
+The above examples of hotfix configuration in patch files shows the format of "online" Patch files, intended to be used with Borderlands sessions which talk over the internet to Gearbox.  There's an alternate version of the end-file `set` commands which are used for "Offline" sessions, because they don't support the same thing.  An end-of-file stanza on an offline patch file will look like this, and includes more than just the two `set` commands:
+
+    set Transient.SparkServiceConfiguration_0 ServiceName Micropatch
+
+    set Transient.SparkServiceConfiguration_0 ConfigurationGroup Default
+
+    set Transient.SparkServiceConfiguration_0 Keys ( "KeyName1", ... )
+
+    set Transient.SparkServiceConfiguration_0 Values ( "ValueData1", ... )
+
+    set Transient.GearboxAccountData_1 Services (Transient.SparkServiceConfiguration_0)
+
+So, very nearly the same thing, but with a slightly different object name, and a few extra statements surrounding the hotfix data.
