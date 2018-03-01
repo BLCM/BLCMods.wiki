@@ -1,7 +1,5 @@
 When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the package name so that the patch only tries to apply itself for that level.  The package name is optional, so this may not come up very often, but many of the level names used in Borderlands aren't totally obvious.  So, this is a reference for what the package names are, for use in those `SparkLevelPatchEntry` hotfixes!
 
-*(TODO: TPS maps)*
-
 # Borderlands 2
 
 ## Main Game
@@ -107,3 +105,53 @@ Raid on Digistruct Peak *(Digistruct Peak Challenge)*| `TestingZone_P`
 Rotgut Distillery *(Mad Moxxi and the Wedding Day Massacre)* | `Distillery_P`
 Wam Bam Island *(Sir Hammerlock vs. the Son of Crawmerax)* | `Easter_P`
 
+# Borderlands: The Pre-Sequel
+
+## Main Game
+
+Level Name | Package Name
+--- | ---
+Abandoned Training Facility | `MoonSlaughter_P`
+Concordia | `Spaceport_P`
+Crisis Scar | `ComFacility_P`
+Eleseer | `InnerCore_P`
+Eye of Helios | `LaserBoss_P`
+Helios Station | `MoonShotIntro_P`
+Hyperion Hub of Heroism | `CentralTerminal_P`
+Jack's Office | `JacksOffice_P`
+Lunar Launching Station | `Laser_P`
+Meriff's Office | `Meriff_P`
+Outfall Pumping Station | `Digsite_Rk5arena_P`
+Outlands Canyon | `Outlands_P2`
+Outlands Spur | `Outlands_P`
+Pity's Fall | `Wreck_P`
+Regolith Range | `Deadsurface_P`
+Research and Development | `RandDFacility_P`
+Serenity's Waste | `Moonsurface_P`
+Stanton's Liver | `StantonsLiver_P`
+Sub-Level 13 | `Sublevel13_P`
+Titan Industrial Facility | `DahlFactory_P`
+Titan Robot Production Plant | `DahlFactory_Boss`
+Triton Flats | `Moon_P`
+Tycho's Ribs | `Access_P`
+Veins of Helios | `InnerHull_P`
+Vorago Solitude | `Digsite_P`
+
+## Claptastic Voyage
+
+Level Name | Package Name
+--- | ---
+Cluster 00773 P4ND0R4 | `Ma_LeftCluster_P`
+Cluster 99002 0V3RL00K | `Ma_RightCluster_P`
+Cortex | `Ma_SubBoss_P`
+Deck 13 1/2 | `Ma_Deck13_P`
+Deck 13.5 | `Ma_FinalBoss_P`
+Motherlessboard | `Ma_Motherboard_P`
+Nexus | `Ma_Nexus_P`
+Subconscious | `Ma_Subconscious_P`
+
+## Holodome Onslaught
+
+Level Name | Package Name
+--- | ---
+Holodome | `Eridian_Slaughter_P`
