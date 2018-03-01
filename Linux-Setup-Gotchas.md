@@ -8,6 +8,17 @@ FilterTool's successor, BLCMM, will support automatically patching `engine.upk` 
 
 Once BLCMM is released (which should be pretty soon, as of February 28, 2018), most of that URL will become pretty obsolete, since BLCMM will take care of it for you.
 
+# Case-Sensitivity Issues
+
+When you type `exec <filename>` at the console to load up a patch file, on Linux the engine will automatically convert the filename to all-lowercase, so the patch you're trying to execute *must* have an all-lowercase filename to match.  This can be somewhat confusing, since the error message you'll see at the console will retain the case as you typed it in, rather than the lowercase version.
+
+Since FilterTool/BLCMM both expect the default filename to be `Patch.txt` (with a capital "P"), one way to make everything happy is just to create a symlink in your `binaries` dir, like so:
+
+    lrwxrwxrwx  1 pez pez        9 Feb  9 16:55 patch -> Patch.txt
+    -rw-r--r--  1 pez pez  3520596 Feb 28 20:48 Patch.txt
+
+That way, FT/BLCMM can continue to use `Patch.txt` for the filename, and you'll be able to just type `exec patch` from the console to load your patches.
+
 # DLC Directory Ordering Issues
 
 This is a rather bizarre issue, due to some cross-platform differences between Windows and Linux, and because of some behaviors of the Borderlands engine.
