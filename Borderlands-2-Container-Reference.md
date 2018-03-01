@@ -124,6 +124,29 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
   <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt></td></tr>
 </table>
 
+![GD_Lobelia_DahlDigi.LootableGradesUnique.ObjectGrade_DalhEpicCrate_Digi](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/digidahl.png)
+
+**Main Loot Definition Classes:** `GD_Lobelia_DahlDigi.LootableGradesUnique.ObjectGrade_DalhEpicCrate_Digi`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+<table>
+<tr><td><b>31%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt><br>
+  <tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Pistols</tt></td></tr>
+<tr><td><b>16%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Pistols</tt><br>
+  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt></td></tr>
+<tr><td><b>9%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_Launchers</tt></td></tr>
+<tr><td><b>8%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Items</tt></td></tr>
+<tr><td><b>8%</b></td><td><i>(<b>NOTE:</b> There is an error in this pool which prevents it from actually being used)</i><br>
+<tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields</tt></td></tr>
+<tr><td><b>8%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt></td></tr>
+<tr><td><b>8%</b></td><td><tt>4x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_ClassMods</tt></td></tr>
+<tr><td><b>5%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt><br>
+  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Shields</tt><br>
+  <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt></td></tr>
+<tr><td><b>5%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Artifacts</tt> (plus a bunch of Eridium+money)</td></tr>
+</table>
+
 ![GD_Balance_Treasure.ChestGrades.ObjectGrade_HyperionChest](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/hyperionchest.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.ChestGrades.ObjectGrade_HyperionChest`
@@ -390,6 +413,24 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
   <tt>GD_Itempools.DropWeights.DropODDS_GunsAndGear</tt></td></tr>
 <tr><td>"Uncommon" + 100</td><td>(money, eridium)</td></tr>
 <tr><td>"VeryRare" + 100</td><td><tt>1x GD_Itempools.AmmoAndResourcePools.Pool_Crystal</tt></td></tr>
+</table>
+
+![GD_Lobelia_CardboardCutout.Balance.ObjectGrade_CardboardCutout](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/jackcutout.png)
+
+*(in Digistruct Peak, not Opportunity)*
+
+**Main Loot Definition Class:** `GD_Lobelia_CardboardCutout.Balance.ObjectGrade_CardboardCutout`
+
+**Actual Loot Pool:** `GD_Lobelia_CardboardCutout.ListDefs.CardboardCutoutLoot` *(must be hotfixed)*
+
+I have no idea what the actual numbers are here.  There's some `BaseValueConstant` fiddling which remains entirely opaque to me.
+
+<table>
+<tr><td>"VeryCommon"</td><td><tt>1x GD_Itempools.Treasure_NestPools.Pool_Nest_Items</tt> (+ammo, health, etc)<br>
+  Very small chance for <tt>GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Artifacts</tt>, based on
+  <tt>GD_Itempools.DropWeights.DropODDS_GunsAndGear</tt></td></tr>
+<tr><td>"Uncommon" + 100</td><td>(money, eridium, crystal)</td></tr>
+<tr><td>"VeryRare" + 100</td><td><tt>2x GD_Itempools.AmmoAndResourcePools.Pool_Crystal</tt></td></tr>
 </table>
 
 # Containers Using "StandardPileLoot"
