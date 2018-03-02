@@ -7,10 +7,19 @@
 - [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool)
 - [Linux Setup Gotchas](https://github.com/BLCM/BLCMods/wiki/Linux-Setup-Gotchas)
 
-## Modders Resources:
+## Tools
+
+- [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool) - Highly recommended mod management tool.  You want to be using this to manage your mods, both for authors and users.
+- [Borderlands Hex Multitool](https://github.com/c0dycode/Borderlands-Hex-Multitool) - Patches Borderlands to do things like raise the maximum character level, backpack size, money, etc.  
+- [Unreal Package Decompressor](http://www.gildor.org/downloads) - Required if you want to dig into Borderlands's UPK content directly
+- [UE Explorer](http://eliotvu.com/portfolio/view/21/ue-explorer) - Lets you browse around Borderlands UPK files directly; very useful if the data you're looking for isn't already bundled with FilterTool.  Requires that the UPKs be decompressed with the Unreal Package Decompressor first.
+- [FilterTool Explorer](https://github.com/apocalyptech/ft-explorer) - Provides a tree-like view into FilterTool's bundled object information, like UE Explorer does, but without needing to deal with UPKs.
+- [Behavior Parser](https://github.com/adudney/BL2_Behavior) - Utility to help parse "`BehaviorProviderDefinition`" structures inside Borderlands data.
+
+## Modder's Resources: Information/HOWTOs/Tutorials
+
 ***Any wisdom you have acquired in your modding ventures please share here for others to learn from.***
 
-- [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool)
 - [Tutorial: Enabling console](https://github.com/BLCM/BLCMods/wiki/Tutorial:-Installation)
 - [Tutorial: Getting started making your own mods](https://github.com/BLCM/BLCMods/wiki/Tutorial:-Mod-Basics)
 - [Tutorial: Whats a Hotfix and why do we use it?](https://github.com/BLCM/BLCMods/wiki/Tutorial:-Hotfix-Data)
