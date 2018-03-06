@@ -1,5 +1,5 @@
 - [GBX Forum](https://forums.gearboxsoftware.com/t/unofficial-community-patch-thread/1557735)
-- [Discord](https://discord.gg/0YjZxbVBS9b3bXUS)
+- [Discord](https://discord.gg/shadowevil)
 - [Mastermind](https://www.youtube.com/user/craig)
 - [Patcher](https://github.com/bugworm/BorderlandsPatcher)
 - [Cheat Engine Table](https://github.com/MagicGonads/Borderlands-Cheat-Tables)
