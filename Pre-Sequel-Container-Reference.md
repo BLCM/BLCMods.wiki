@@ -492,6 +492,14 @@ No loot, will contain: ammo, health
 
 No loot, will contain: ammo
 
+![GD_Ma_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Ammo_Marigold](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containerstps/ma_banditammo.png)
+
+**Main Loot Definition Class:** `GD_Ma_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Ammo_Marigold`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+No loot, will contain: ammo
+
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlCooler](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containerstps/dahlcooler.png)
 
 **Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlCooler`
@@ -511,6 +519,14 @@ No loot, will contain: health, money, moonstone
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
 No loot, will contain: money, moonstone
+
+![GD_Ma_Balance_Treasure.LootableGrades.ObjectGrade_StrongBox_CashOnly_Marigold](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containerstps/ma_strongbox_cash.png)
+
+**Main Loot Definition Class:** `GD_Ma_Balance_Treasure.LootableGrades.ObjectGrade_StrongBox_CashOnly_Marigold`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+No loot, will contain: money
 
 ![GD_Meteorites.Balance.ObjectGrade_Meteorite_LootPile_Small](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containerstps/meteoritesmall.png)
 
@@ -596,22 +612,6 @@ No loot, will contain: ammo, health, money, moonstone
 **NOTE:** The health drops in this pool become more likely when the player is injured.
 
 No loot, will contain: health, money, moonstone
-
-![GD_Ma_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Ammo_Marigold](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containerstps/ma_banditammo.png)
-
-**Main Loot Definition Class:** `GD_Ma_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Ammo_Marigold`
-
-**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
-
-No loot, will contain: ammo
-
-![GD_Ma_Balance_Treasure.LootableGrades.ObjectGrade_StrongBox_CashOnly_Marigold](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containerstps/ma_strongbox_cash.png)
-
-**Main Loot Definition Class:** `GD_Ma_Balance_Treasure.LootableGrades.ObjectGrade_StrongBox_CashOnly_Marigold`
-
-**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
-
-No loot, will contain: money
 
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_Mailbox](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containerstps/mailbox.png)
 
