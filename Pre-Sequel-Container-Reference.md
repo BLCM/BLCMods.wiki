@@ -624,3 +624,27 @@ No loot, will contain: health, money, moonstone
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
 No loot, will contain: ammo, moonstone
+
+# Other Special Containers
+
+Various maps have some special or mission-specific containers.  This isn't necessarily an exhaustive list, but:
+
+**Cluster Overlook:** `GD_Ma_Population_Treasure.TreasureChestsUnique.Balance_HiddenStash_02` - Gives the Heartfull Splodger.
+
+**Crisis Scar:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Toilet` - The only toilet in the game!  Found in a jail cell near RedBelly's arena.  This isn't actually accessible without a noclip cheat, or map editing, though.
+
+**Hall of Heroism:** `gd_co_hot_head_data.InteractiveObjects.InteractiveObj_HypWeaponChest_Custom`
+
+**Motherlessboard:** `GD_Ma_Population_Treasure.TreasureChestsUnique.Balance_HiddenStash_03` - Gives the M0RQ shield.
+
+**Nexus:** `GD_Ma_Side_SpywareData.Population.Balance_SpywareChest`  
+`GD_Ma_Chapter02_Data.ChestGrades.ObjectGrade_HypWeaponChest_FileSearch_Glitched`
+
+**Pity's Fall:** `GD_Balance_Treasure.ChestGradesUnique.Balance_Chest_ZarpedonsStash`
+
+**Research and Development:** `GD_Co_Side_RocketSurgeryData.ChestGrades.ObjectGrade_HypWeaponChest_Ice`  
+`GD_Co_Side_PickingUp_Data.ChestGrades.ObjectGrade_HypWeaponChest_Laser`
+
+**Subconscious:** `GD_Ma_Population_Treasure.TreasureChestsUnique.Balance_HiddenStash_01` - Gives the Cutie Killer, at the ene of The Sum of Some Fears
+
+**Triton Flats:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_MilitaryCrate_OzKitsOnly`
