@@ -320,6 +320,8 @@ Any mention of `MoonItems` in the pools means Oz Kits.
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
+**NOTE:** The *actual* chances for loot drops in here is a bit small, even though technicaly all its loot configurations could spawn a gun.
+
 <table>
 <tr><td><b>50%</b></td><td><tt>1x GD_Itempools.LootablePools.Pool_Dumpster_Guns</tt></td></tr>
 <tr><td><b>50%</b></td><td><tt>1x GD_Itempools.LootablePools.Pool_Dumpster_Guns</tt></td></tr>
@@ -330,6 +332,8 @@ Any mention of `MoonItems` in the pools means Oz Kits.
 **Main Loot Definition Class:** `GD_Ma_Balance_Treasure.LootableGrades.ObjectGrade_Dumpster_Marigold`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+**NOTE:** The *actual* chances for loot drops in here is a bit small, even though technicaly all its loot configurations could spawn a gun.
 
 <table>
 <tr><td><b>50%</b></td><td><tt>1x GD_Itempools.LootablePools.Pool_Dumpster_Guns</tt></td></tr>
