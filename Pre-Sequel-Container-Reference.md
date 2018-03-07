@@ -583,16 +583,6 @@ No loot, will contain: ammo, health, money, moonstone
 
 No loot, will contain: ammo, health, money, moonstone
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionMinibox](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containerstps/hyperionminibox.png)
-
-**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionMinibox`
-
-**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
-
-**NOTE:** The health drops in this pool become more likely when the player is injured.
-
-No loot, will contain: health, money, moonstone
-
 ![GD_Ma_Balance_Treasure.LootableGrades.ObjectGrade_HyperionSmallbox_Marigold](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containerstps/ma_hyperionsmallbox.png)
 
 **Main Loot Definition Class:** `GD_Ma_Balance_Treasure.LootableGrades.ObjectGrade_HyperionSmallbox_Marigold`
@@ -602,6 +592,16 @@ No loot, will contain: health, money, moonstone
 **NOTE:** The health drops in this pool become more likely when the player is injured.
 
 No loot, will contain: ammo, health, money, moonstone
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionMinibox](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containerstps/hyperionminibox.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_HyperionMinibox`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+**NOTE:** The health drops in this pool become more likely when the player is injured.
+
+No loot, will contain: health, money, moonstone
 
 ![GD_Ma_Balance_Treasure.LootableGrades.ObjectGrade_HyperionMinibox_Marigold](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containerstps/ma_hyperionminibox.png)
 
