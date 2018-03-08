@@ -48,6 +48,6 @@ What I've done on my own system is to just resign myself to using NTFS. The Bord
     # Borderlands 2 DLC Modding Nonsense
     /dev/mapper/vg-bl2dlc  /usr/local/games/Steam/SteamApps/common/Borderlands\0402/steamassets/dlc   ntfs    uid=1000,gid=1000,umask=022   1 2
 
-Note the special string "`\040`" in the pathname, required because there's a space in the directory name. Adjust the device name, path, UID/GID/unmask, etc, to suit your circumstances. Make sure that the dir is mounted properly and that the DLC data is in there, and you should be good to go. You can use "`ls -U`" in the DLC directory to verify that they're showing up in alphabetical order now.
+Note the special string "`\040`" in the pathname, required because there's a space in the directory name. Adjust the device name, path, UID/GID/umask, etc, to suit your circumstances. Make sure that the dir is mounted properly and that the DLC data is in there, and you should be good to go. You can use "`ls -U`" in the DLC directory to verify that they're showing up in alphabetical order now.
 
 So... yeah. That is quite weird, and I suspect not a lot of folks are going to be willing to do something like that to their system, just to support some game mods. Still, if you're looking for 100% mod compatibility inside Linux, this is a step you'll have to deal with.
