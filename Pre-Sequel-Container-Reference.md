@@ -434,9 +434,11 @@ Any mention of `MoonItems` in the pools means Oz Kits.
 
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlAmmo](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containerstps/dahlammo.png)
 
-**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlAmmo`
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlAmmo`  
+`GD_EridianSlaughterData.LootableGrades.ObjectGrade_DahlAmmoPet`  
 
-**Actual Loot Pool:** `GD_Itempools.ListDefs.AmmoCrateLoot` *(can change with `set`)*
+**Actual Loot Pools:** `GD_Itempools.ListDefs.AmmoCrateLoot` *(can change with `set`)*  
+`GD_EridianSlaughterData.ListDefs.AmmoCrateLootPet` *(must use hotfix)*  
 
 No loot, will contain: ammo
 
