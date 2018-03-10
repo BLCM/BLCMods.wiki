@@ -38,7 +38,7 @@ When writing custom loot pools or playing with these kinds of stanzas in mods, t
         BaseValueScaleConstant=1.000000 
     )
 
-or
+or:
 
     Probability=( 
         BaseValueConstant=1.000000, 
@@ -46,6 +46,16 @@ or
         InitializationDefinition=None, 
         BaseValueScaleConstant=50.000000 
     )
+
+or even:
+
+    Probability=( 
+        BaseValueConstant=10.000000, 
+        BaseValueAttribute=None, 
+        InitializationDefinition=None, 
+        BaseValueScaleConstant=5.000000 
+    )
+
 
 In practice, you'll generally set BVC to the number you want, and leave the BVSC at `1`.
 
