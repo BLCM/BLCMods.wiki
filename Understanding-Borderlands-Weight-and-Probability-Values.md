@@ -108,3 +108,21 @@ Object | Weight
 `GD_Balance.Weighting.Weight_1_Common_RareMod` | *(varies depending on Vault Hunter Relic)*
 
 So, back to our first example, Pistols have a weight of 10, and SMGs have a weight of 5, so pistols will spawn from that pool 66% of the time, and SMGs the remaining 33%.
+
+# BaseValueAttribute
+
+The other thing you may see is stanzas which use BVA to apply some trickier logic to the weights/probabilities.  For instance, Knuckledragger has a loot pool which is defined like so:
+
+    ( 
+        ItemPool=ItemPoolDefinition'GD_Itempools.Runnables.Pool_Knuckledragger', 
+        PoolProbability=( 
+            BaseValueConstant=0.000000, 
+            BaseValueAttribute=AttributeDefinition'GD_Itempools.DropWeights.DropODDS_BossUniques', 
+            InitializationDefinition=None, 
+            BaseValueScaleConstant=1.000000 
+        ) 
+    )
+
+Like the weighting values which use ID, BVA objects tend to completely override the BVC, so if you're using a BVA, the BVC in the stanza gets completely ignored.  For `GD_Itempools.DropWeights.DropODDS_BossUniques`, it's a pretty simple object -- it just always resolves to the value `0.100000`.  So in this case, KnuckleDragger has a 10% chance of dropping loot from `GD_Itempools.Runnables.Pool_Knuckledragger` (which happens to be the Hornet).
+
+Other BVAs can get more complicated.
