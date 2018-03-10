@@ -124,7 +124,7 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
   <tt>1x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_GrenadeMods</tt></td></tr>
 </table>
 
-![GD_Lobelia_DahlDigi.LootableGradesUnique.ObjectGrade_DalhEpicCrate_Digi](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/digidahl.png)
+![GD_Lobelia_DahlDigi.LootableGradesUnique.ObjectGrade_DalhEpicCrate_Digi](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/digidahl.png)
 
 **Main Loot Definition Classes:** `GD_Lobelia_DahlDigi.LootableGradesUnique.ObjectGrade_DalhEpicCrate_Digi`
 
@@ -415,7 +415,7 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 <tr><td>"VeryRare" + 100</td><td><tt>1x GD_Itempools.AmmoAndResourcePools.Pool_Crystal</tt></td></tr>
 </table>
 
-![GD_Lobelia_CardboardCutout.Balance.ObjectGrade_CardboardCutout](https://github.com/apocalyptech/BLCMods/blob/master/wikiresources/containers/jackcutout.png)
+![GD_Lobelia_CardboardCutout.Balance.ObjectGrade_CardboardCutout](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/jackcutout.png)
 
 *(in Digistruct Peak, not Opportunity)*
 
