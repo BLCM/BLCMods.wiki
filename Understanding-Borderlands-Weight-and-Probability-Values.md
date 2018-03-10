@@ -115,7 +115,7 @@ Object | Weight
 `GD_Balance.Weighting.Weight_4_Rare` | 1
 `GD_Balance.Weighting.Weight_5_VeryRare` | 0.1
 `GD_Balance.Weighting.Weight_6_Legendary` | 0.01
-`GD_Balance.Weighting.Weight_1_Common_RareMod` | *(varies depending on Vault Hunter Relic)*
+`GD_Balance.Weighting.Weight_1_Common_RareMod` | *(varies depending on [Vault Hunter's Relic](http://borderlands.wikia.com/wiki/Vault_Hunter's_Relic))*
 
 So, back to our first example, Pistols have a weight of 10, and SMGs have a weight of 5, so pistols will spawn from that pool 66% of the time, and SMGs the remaining 33%.
 
