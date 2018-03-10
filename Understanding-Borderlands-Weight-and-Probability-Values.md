@@ -175,3 +175,18 @@ That `DropODDS_Health` object is pretty interesting.  Here's the relevant bits:
 Once again, we see that familiar stanza being used for all the values.  So it's looking at player health, specifically at a threshhold of 40% (`ResourceThreshold`).  When the player's health is above 40%, this object will resolve to `0.03`, or 3% (inside `AboveThresholdWeight`).  If the player's health is *below* 40%, though, the object will resolve to somewhere inbetween `0.1` and `0.25`, or 10%-25% (`MinBelowThresholdWeight` and `MaxBelowThresholdWeight`).  *(I'm not totally sure what the exact numbers will be in that case -- it may scale based on the full health level, perhaps)*.
 
 The upshot, of course, is that the Mini Fridge is more likely to contain health if the player is badly injured, and less likely if not.  That object's final value takes over the BVC of the original `Weight` section, and then the BVSC multiplies it by 500.  So the total weight of that pool when the user is at full health is `0.03 * 500 = 15`, and at most will be `0.25 * 500 = 125`.
+
+There are other objects in `GD_Itempools.DropWeights.DropODDS_*` which do similar calculations based on ammo count, etc, which is how the game starts providing extra ammo for particular gun types, when you start getting low, etc.
+
+# Other considerations
+
+You will doubtless notice this on your own, of course, but these stanzas are used in a *lot* of places throughout the Borderlands 2/TPS data, including in places which aren't specifically tied to probabilities or weights.  It's used for the `Quantity` field on all drop pools -- `GD_Itempools.AmmoAndResourcePools.Pool_Ammo_Grenades_BoomBoom` for instance, which is used to drop grenade ammo from Boom Bewm, is defined like so:
+
+    Quantity=( 
+        BaseValueConstant=1.000000, 
+        BaseValueAttribute=AttributeDefinition'D_Attributes.GameProperties.NumberOfPlayers', 
+        InitializationDefinition=None, 
+        BaseValueScaleConstant=3.000000 
+    )
+
+So that pool will drop three grenade ammo per player in the game.  (As usual, the BVC is ignored because BVA is in use.)
