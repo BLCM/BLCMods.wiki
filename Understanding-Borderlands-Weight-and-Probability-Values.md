@@ -125,4 +125,43 @@ The other thing you may see is stanzas which use BVA to apply some trickier logi
 
 Like the weighting values which use ID, BVA objects tend to completely override the BVC, so if you're using a BVA, the BVC in the stanza gets completely ignored.  For `GD_Itempools.DropWeights.DropODDS_BossUniques`, it's a pretty simple object -- it just always resolves to the value `0.100000`.  So in this case, KnuckleDragger has a 10% chance of dropping loot from `GD_Itempools.Runnables.Pool_Knuckledragger` (which happens to be the Hornet).
 
-Other BVAs can get more complicated.
+Other BVAs can get more complicated.  The Mini-Fridges commonly found in Bandit areas in BL2 contain a possible loot drop which has the following probability:
+
+    Weight=( 
+        BaseValueConstant=1.000000, 
+        BaseValueAttribute=AttributeDefinition'GD_Itempools.DropWeights.DropODDS_Health', 
+        InitializationDefinition=None, 
+        BaseValueScaleConstant=500.000000 
+    ), 
+
+That `DropODDS_Health` object is pretty interesting.  Here's the relevant bits:
+
+    Resource=ResourceDefinition'D_Resources.Health'
+    ResourceThreshold=( 
+        BaseValueConstant=0.400000, 
+        BaseValueAttribute=None, 
+        InitializationDefinition=None, 
+        BaseValueScaleConstant=1.000000 
+    )
+    AboveThresholdWeight=( 
+        BaseValueConstant=0.030000, 
+        BaseValueAttribute=None, 
+        InitializationDefinition=None, 
+        BaseValueScaleConstant=1.000000 
+    )
+    MinBelowThresholdWeight=( 
+        BaseValueConstant=0.100000, 
+        BaseValueAttribute=None, 
+        InitializationDefinition=None, 
+        BaseValueScaleConstant=1.000000 
+    )
+    MaxBelowThresholdWeight=( 
+        BaseValueConstant=0.250000, 
+        BaseValueAttribute=None, 
+        InitializationDefinition=None, 
+        BaseValueScaleConstant=1.000000 
+    )
+
+Once again, we see that familiar stanza being used for all the values.  So it's looking at player health, specifically at a threshhold of 40%.  When the player's health is above 40%, this object will resolve to `0.03`, or 3% (inside `AboveThresholdWeight`).  If the player's health is *below* 40%, though, the object will resolve to somewhere inbetween `0.1` and `0.25`, or 10%-25%.  *(I'm not totally sure what the exact numbers will be in that case -- it may scale based on the full health level, perhaps)*.
+
+The upshot, of course, is that the Mini Fridge is more likely to contain health if the player is badly injured, and less likely if not.  That object's final value takes over the BVC of the original `Weight` section, and then the BVSC multiplies it by 500.  So the total weight of that pool when the user is at full health is `0.03 * 500 = 15`, and at most will be `0.25 * 500 = 125`.
