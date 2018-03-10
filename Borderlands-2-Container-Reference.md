@@ -1,5 +1,7 @@
 This page is a reference of the containers found in Borderlands 2 (and associated DLC), and the classes/objects used to determine what loot gets generated when opening the container.
 
+*(TODO: should probably itemize the `PopulationDefinition` objects for each of these)*
+
 # Overview
 
 Containers in BL2/TPS have various attachment points defined on the container's 3D model, generally named like `Ammo1`, `Ammo2`, `Gun1`, `Gun2`, `Grenade1`, etc.  The `InteractiveObjectBalanceDefinition` object for each container is where the game says what items should get attached where.  For instance, the object `GD_Balance_Treasure.ChestGrades.ObjectGrade_DahlEpic` (the gigantic red Dahl chest) has the following named loot configurations:
