@@ -344,11 +344,11 @@ I think that the "VeryHighRoll" pools only trigger on a single 20, and "Legendar
 
 <table>
 <tr><td><b>83%</b></td><td>Cash+Ammo</td></tr>
-<tr><td><b>2%</b></td><td>Eridium Stick</td></tr>
-<tr><td><b>0.41%</b></td><td>Eridium Bar</td></tr>
 <tr><td><b>6%</b></td><td><tt>1x GD_Itempools.LootablePools.Pool_Locker_Items_SMGsAndPistols</tt></td></tr>
 <tr><td><b>5%</b></td><td><tt>1x GD_Itempools.ShieldPools.Pool_Shields_All</tt></td></tr>
 <tr><td><b>3%</b></td><td><tt>1x GD_Itempools.GrenadeModPools.Pool_GrenadeMods_All</tt></td></tr>
+<tr><td><b>2%</b></td><td>Eridium Stick</td></tr>
+<tr><td><b>0.41%</b></td><td>Eridium Bar</td></tr>
 <tr><td><b>0.41%</b></td><td><tt>1x GD_Itempools.LootablePools.Pool_Locker_Items_SMGsAndPistols</tt><br>
   <tt>1x GD_Itempools.GrenadeModPools.Pool_GrenadeMods_All</tt></td></tr>
 </table>
