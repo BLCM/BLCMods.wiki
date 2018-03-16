@@ -363,14 +363,14 @@ I think that the "VeryHighRoll" pools only trigger on a single 20, and "Legendar
 
 **Main Class:** *(have not actually looked at the loot midget pools)*
 
-*(note that the weights here are actually a bit off - I have no idea what the actual number is for that health drop, so take these with a grain of salt)*
+**NOTE:** The health drops in this pool become more likely when the player is injured.
 
 <table>
-<tr><td><b>87%</b></td><td>Ammo</td></tr>
-<tr><td><b>9%</b></td><td><tt>1x GD_Itempools.WeaponPools.Pool_Weapons_Pistols</tt></td></tr>
-<tr><td><b>4%</b></td><td>Eridium Stick</td></tr>
-<tr><td><b>0.43%</b></td><td>Eridium Bar</td></tr>
-<tr><td><b>GD_Itempools.DropWeights.DropODDS_Health, +500 base</b></td><td>Health</td></tr>
+<tr><td><b>83%</b></td><td>(ammo)</td></tr>
+<tr><td><b>8%</b></td><td><tt>1x GD_Itempools.WeaponPools.Pool_Weapons_Pistols</tt></td></tr>
+<tr><td><b>6%</b></td><td>(health)</td></tr>
+<tr><td><b>2%</b></td><td>(eridium stick)</td></tr>
+<tr><td><b>0.41%</b></td><td>(eridium bar)</td></tr>
 </table>
 
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_Dumpster](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/dumpster.png)
@@ -407,14 +407,11 @@ I think that the "VeryHighRoll" pools only trigger on a single 20, and "Legendar
 
 **Actual Loot Pool:** `GD_Aster_ItemPools.ListDefs.UrnLoot` *(must be hotfixed)*
 
-I have no idea what the actual numbers are here.  There's some `BaseValueConstant` fiddling which remains entirely opaque to me.
-
 <table>
-<tr><td>"VeryCommon"</td><td><tt>1x GD_Itempools.Treasure_NestPools.Pool_Nest_Items</tt> (+ammo, health, etc)<br>
-  Very small chance for <tt>GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Artifacts</tt>, based on
-  <tt>GD_Itempools.DropWeights.DropODDS_GunsAndGear</tt></td></tr>
-<tr><td>"Uncommon" + 100</td><td>(money, eridium)</td></tr>
-<tr><td>"VeryRare" + 100</td><td><tt>1x GD_Itempools.AmmoAndResourcePools.Pool_Crystal</tt></td></tr>
+<tr><td><b>95%</b></td><td><tt>1x GD_Itempools.Treasure_NestPools.Pool_Nest_Items</tt> (+ammo, health, etc)<br>
+Very small chance for <tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Artifacts</tt></td></tr>
+<tr><td><b>5%</b></td><td>(money (including crystals), eridium)</td></tr>
+<tr><td><b>0.05%</b></td><td>(crystals (money))</td></tr>
 </table>
 
 ![GD_Lobelia_CardboardCutout.Balance.ObjectGrade_CardboardCutout](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/jackcutout.png)
@@ -425,14 +422,11 @@ I have no idea what the actual numbers are here.  There's some `BaseValueConstan
 
 **Actual Loot Pool:** `GD_Lobelia_CardboardCutout.ListDefs.CardboardCutoutLoot` *(must be hotfixed)*
 
-I have no idea what the actual numbers are here.  There's some `BaseValueConstant` fiddling which remains entirely opaque to me.
-
 <table>
-<tr><td>"VeryCommon"</td><td><tt>1x GD_Itempools.Treasure_NestPools.Pool_Nest_Items</tt> (+ammo, health, etc)<br>
-  Very small chance for <tt>GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Artifacts</tt>, based on
-  <tt>GD_Itempools.DropWeights.DropODDS_GunsAndGear</tt></td></tr>
-<tr><td>"Uncommon" + 100</td><td>(money, eridium, crystal)</td></tr>
-<tr><td>"VeryRare" + 100</td><td><tt>2x GD_Itempools.AmmoAndResourcePools.Pool_Crystal</tt></td></tr>
+<tr><td><b>95%</b></td><td><tt>1x GD_Itempools.Treasure_NestPools.Pool_Nest_Items</tt> (+ammo, health, etc)<br>
+Very small chance for <tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Artifacts</tt></td></tr>
+<tr><td><b>5%</b></td><td>(money (including crystals), eridium)</td></tr>
+<tr><td><b>0.05%</b></td><td>(crystals (money))</td></tr>
 </table>
 
 # Containers Using "StandardPileLoot"
@@ -588,6 +582,17 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
+<table>
+<tr><td><b>65%</b></td><td>(money)</td></tr>
+<tr><td><b>6%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_GrenadeMods</tt></td></tr>
+<tr><td><b>6%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Shields</tt><br>
+<tt>1x GD_Itempools.ArtifactPools.Pool_ArtifactsAll</tt></td></tr>
+<tr><td><b>6%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Weapons_Pistols</tt></td></tr>
+<tr><td><b>6%</b></td><td>(eridium stick, money)</td></tr>
+<tr><td><b>6%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_GrenadeMods</tt></td></tr>
+<tr><td><b>3%</b></td><td>(eridium bar, money)</td></tr>
+</table>
+
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_MiniFridge](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/minifridge.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_MiniFridge`
@@ -607,6 +612,16 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 `GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_BanditCooler_MidgetBandit`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+<table>
+<tr><td><b>32%</b></td><td>(money)</td></tr>
+<tr><td><b>26%</b></td><td>(money)</td></tr>
+<tr><td><b>26%</b></td><td>(ammo)</td></tr>
+<tr><td><b>13%</b></td><td><tt>1x GD_Itempools.WeaponPools.Pool_Weapons_Pistols</tt></td></tr>
+<tr><td><b>1%</b></td><td>(rocket ammo)</td></tr>
+<tr><td><b>1%</b></td><td>(eridium stick)</td></tr>
+<tr><td><b>0.26%</b></td><td>(eridium bar)</td></tr>
+</table>
 
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlCooler](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/dahlcooler.png)
 
