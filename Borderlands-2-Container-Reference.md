@@ -389,6 +389,40 @@ I think that the "VeryHighRoll" pools only trigger on a single 20, and "Legendar
 <tr><td><b>50%</b></td><td><tt>1x GD_Itempools.LootablePools.Pool_Dumpster_Guns</tt> (plus ammo/cash)</tr></td>
 </table>
 
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Cooler](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/banditcooler.png)
+
+**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Cooler`
+`GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_BanditCooler_MidgetBandit`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+<table>
+<tr><td><b>32%</b></td><td>(money)</td></tr>
+<tr><td><b>26%</b></td><td>(money)</td></tr>
+<tr><td><b>26%</b></td><td>(ammo)</td></tr>
+<tr><td><b>13%</b></td><td><tt>1x GD_Itempools.WeaponPools.Pool_Weapons_Pistols</tt></td></tr>
+<tr><td><b>1%</b></td><td>(rocket ammo)</td></tr>
+<tr><td><b>1%</b></td><td>(eridium stick)</td></tr>
+<tr><td><b>0.26%</b></td><td>(eridium bar)</td></tr>
+</table>
+
+![GD_Balance_Treasure.LootableGrades.ObjectGrade_Safe](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/safe.png)
+
+**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Safe`
+
+**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
+
+<table>
+<tr><td><b>65%</b></td><td>(money)</td></tr>
+<tr><td><b>6%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_GrenadeMods</tt></td></tr>
+<tr><td><b>6%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Shields</tt><br>
+<tt>1x GD_Itempools.ArtifactPools.Pool_ArtifactsAll</tt></td></tr>
+<tr><td><b>6%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Weapons_Pistols</tt></td></tr>
+<tr><td><b>6%</b></td><td>(eridium stick, money)</td></tr>
+<tr><td><b>6%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_GrenadeMods</tt></td></tr>
+<tr><td><b>3%</b></td><td>(eridium bar, money)</td></tr>
+</table>
+
 ![GD_Aster_Lootables.Balance.ObjectGrade_CashChest](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/astercashchest.png)
 
 **Main Loot Definition Class:** `GD_Aster_Lootables.Balance.ObjectGrade_CashChest`
@@ -576,23 +610,6 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_Safe](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/safe.png)
-
-**Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Safe`
-
-**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
-
-<table>
-<tr><td><b>65%</b></td><td>(money)</td></tr>
-<tr><td><b>6%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_GrenadeMods</tt></td></tr>
-<tr><td><b>6%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Shields</tt><br>
-<tt>1x GD_Itempools.ArtifactPools.Pool_ArtifactsAll</tt></td></tr>
-<tr><td><b>6%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_Weapons_Pistols</tt></td></tr>
-<tr><td><b>6%</b></td><td>(eridium stick, money)</td></tr>
-<tr><td><b>6%</b></td><td><tt>1x GD_Itempools.Treasure_ChestPools.Pool_WeaponChest_GrenadeMods</tt></td></tr>
-<tr><td><b>3%</b></td><td>(eridium bar, money)</td></tr>
-</table>
-
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_MiniFridge](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/minifridge.png)
 
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_MiniFridge`
@@ -605,23 +622,6 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 **Main Loot Definition Class:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlSmallBox`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
-
-![GD_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Cooler](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/banditcooler.png)
-
-**Main Loot Definition Classes:** `GD_Balance_Treasure.LootableGrades.ObjectGrade_Bandit_Cooler`
-`GD_Balance_Treasure.LootableGradesTrap.MidgetBandit.ObjectGrade_BanditCooler_MidgetBandit`
-
-**Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
-
-<table>
-<tr><td><b>32%</b></td><td>(money)</td></tr>
-<tr><td><b>26%</b></td><td>(money)</td></tr>
-<tr><td><b>26%</b></td><td>(ammo)</td></tr>
-<tr><td><b>13%</b></td><td><tt>1x GD_Itempools.WeaponPools.Pool_Weapons_Pistols</tt></td></tr>
-<tr><td><b>1%</b></td><td>(rocket ammo)</td></tr>
-<tr><td><b>1%</b></td><td>(eridium stick)</td></tr>
-<tr><td><b>0.26%</b></td><td>(eridium bar)</td></tr>
-</table>
 
 ![GD_Balance_Treasure.LootableGrades.ObjectGrade_DahlCooler](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/dahlcooler.png)
 
