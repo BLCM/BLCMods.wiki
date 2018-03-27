@@ -51,3 +51,8 @@ What I've done on my own system is to just resign myself to using NTFS. The Bord
 Note the special string "`\040`" in the pathname, required because there's a space in the directory name. Adjust the device name, path, UID/GID/umask, etc, to suit your circumstances. Make sure that the dir is mounted properly and that the DLC data is in there, and you should be good to go. You can use "`ls -U`" in the DLC directory to verify that they're showing up in alphabetical order now.
 
 So... yeah. That is quite weird, and I suspect not a lot of folks are going to be willing to do something like that to their system, just to support some game mods. Still, if you're looking for 100% mod compatibility inside Linux, this is a step you'll have to deal with.
+
+# Problems with connecting to SHIFT
+On some distros (Arch Linux for example), SSL sertificates is stored in `/etc/ssl` rather than `/usr/lib/ssl`. This will cause problems while connecting to SHIFT. Simple solution is to create a symlink:
+`ln -s /etc/ssl /usr/lib/ssl`
+But it can cause troubles, so the best way to handle this is to launch game with `SSL_CERT_DIR=/etc/ssl/certs`. Source: https://wiki.archlinux.org/index.php/Steam/Game-specific_troubleshooting#Logging_into_SHiFT
