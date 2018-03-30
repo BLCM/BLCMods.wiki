@@ -1,5 +1,14 @@
 Most of what's in this page isn't something that you actually need to know about when writing mods (and it's entirely extraneous if you're only *using* mods), but it may be of interest to folks who want to know how mod files work, and how hotfixes interact with "regular" commands, etc.
 
+* [Set versus Hotfix](#set-versus-hotfix)
+  * ["set" statements](#set-statements)
+  * [Hotfixes](#hotfixes)
+* [What Borderlands Sees](#what-borderlands-sees)
+  * [Wait, what about hotfixes?](#wait-what-about-hotfixes)
+* [Other FilterTool/BLCMM mod contents](#other-filtertoolblcmm-mod-contents)
+* [Online vs. Offline](#online-vs-offline)
+* [Using multiple mod files](#using-multiple-mod-files)
+
 # Set versus Hotfix
 
 This is well-covered elsewhere, but it may be worth reiterating here.  There are two kinds of statements which make up Borderlands mods: `set` statements, and hotfixes.
