@@ -1,5 +1,17 @@
 When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the package name so that the patch only tries to apply itself for that level.  The package name is optional, so this may not come up very often, but many of the level names used in Borderlands aren't totally obvious.  So, this is a reference for what the package names are, for use in those `SparkLevelPatchEntry` hotfixes!
 
+* [Borderlands 2](#borderlands-2)
+  * [Main Game](#main-game)
+  * [Captain Scarlett and Her Pirate's Booty](#captain-scarlett-and-her-pirates-booty)
+  * [Mr. Torgue's Campaign of Carnage](#mr-torgues-campaign-of-carnage)
+  * [Sir Hammerlock’s Big Game Hunt](#sir-hammerlocks-big-game-hunt)
+  * [Tiny Tina's Assault on Dragon Keep](#tiny-tinas-assault-on-dragon-keep)
+  * [Headhunter / UVHM2 Packs](#headhunter--uvhm2-packs)
+* [Borderlands: The Pre-Sequel](#borderlands-the-pre-sequel)
+  * [Main Game](#main-game-1)
+  * [Claptastic Voyage](#claptastic-voyage)
+  * [Holodome Onslaught](#holodome-onslaught)
+
 # Borderlands 2
 
 ## Main Game
