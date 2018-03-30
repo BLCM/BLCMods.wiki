@@ -1,5 +1,10 @@
 There are a few caveats which bear mentioning when using mods on Borderlands 2/TPS under Linux.
 
+* [Game Patching](#game-patching)
+* [Case-Sensitivity Issues](#case-sensitivity-issues)
+* [DLC Directory Ordering Issues](#dlc-directory-ordering-issues)
+* [Problems with connecting to SHIFT](#problems-with-connecting-to-shift)
+
 # Game Patching
 
 In order to enable the console, which is required to run the mods, Windows users can use FilterTool to handle automatic patching of the main .EXE file.  This isn't possible on Linux *(or at least nobody's yet taken the time to figure out an equivalent)*, so Linux (and Mac) users must instead edit their `engine.upk` files manually.
