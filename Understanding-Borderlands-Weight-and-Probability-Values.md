@@ -1,5 +1,10 @@
 Before diving into this, it's recommended to have a general understanding of how Borderlands 2/TPS handles weighted probabilities -- a good primer on that can be found on Gearbox's blog in a post named [The Borderlands 2 Loot System](http://www.gearboxsoftware.com/2013/09/inside-the-box-the-borderlands-2-loot-system/) by Paul Hellquist.
 
+* [Basics](#basics)
+* [InitializationDefinition](#initializationdefinition)
+* [BaseValueAttribute](#basevalueattribute)
+* [Other considerations](#other-considerations)
+
 # Basics
 
 Loot pools in Borderlands are generally defined using a `BalancedItems` array which looks like this, taken from Borderlands 2's `GD_Itempools.LootablePools.Pool_Locker_Items_SMGsAndPistols`:
