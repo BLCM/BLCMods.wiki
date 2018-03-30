@@ -1,6 +1,17 @@
 This page is a reference of the containers found in Borderlands 2 (and associated DLC), and the classes/objects used to determine what loot gets generated when opening the container.
 
-*(TODO: should probably itemize the `PopulationDefinition` objects for each of these)*
+* [Overview](#overview)
+* [Notes](#notes)
+* [Containers Which Mostly Pull from the Epic Chest Pools](#containers-which-mostly-pull-from-the-epic-chest-pools)
+* [Containers Which Mostly Pull From The Regular Chest Pools](#containers-which-mostly-pull-from-the-regular-chest-pools)
+* [Containers With Mostly Custom Pools](#containers-with-mostly-custom-pools)
+* [Smaller Custom Containers Which At Least Occasionally Drop Loot](#smaller-custom-containers-which-at-least-occasionally-drop-loot)
+* [Containers Using "StandardPileLoot"](#containers-using-standardpileloot)
+* [Containers Which Only Drop Ammo/Money/etc (No Gear)](#containers-which-only-drop-ammomoneyetc-no-gear)
+
+**TODO:**
+* Itemize the `PopulationDefinition` objects for each of these
+* Enumerate the valid attachment slots for each container
 
 # Overview
 
