@@ -73,6 +73,13 @@ Should work for all platforms, you may need a different hex editor if on non-win
 1. Replace `73 00 61 00 79 00` with `00 00 00 00 00 00`.
 1. Save changes.
 
+### UCP Filter Tool
+To patch the game using [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool):
+
+1. Download and place `FilterTool.jar` in `BORDERLANDSGAME/binaries`   
+1. Open `FilterTool.jar` with [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)  
+1. Follow automated prompts to patch the game
+
 ### For Windows
 
 #### The Patcher  
@@ -127,15 +134,14 @@ This master file can be created by:
 (Doesn't handle files with names containing spaces or graves)   
 *OR*
 - Using [UCP Filter Tool](https://www.dropbox.com/sh/isg9g1sj155r08z/AABIgLFZZ9bryhSjQuqMUiYsa?dl=0#) to customise your patch install and install mods through a unified graphical user interface.   
-(Not entirely integrated for Presequel, Requires [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html))   
+(Requires [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html))   
 *OR*
 - Using [`ExecLoader.bat`](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat) to construct `Autorun`   
 (Must be stored in a subfolder of `Binaries`, only for Windows)
 
-#### UCP Filter Tool
+#### UCP Filter Tool 
 
-To use [UCP Filter Tool](https://www.dropbox.com/sh/isg9g1sj155r08z/AABIgLFZZ9bryhSjQuqMUiYsa?dl=0#):   
-*Watch this [Demonstration](https://www.youtube.com/watch?v=2WSXBABY2nk) by the tool's creator `LightChaosman`*   
+To use [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool) for organising files:
 
 1. Download and place `FilterTool.jar` and `Patch.txt` in `BORDERLANDSGAME/binaries`   
 1. Open `FilterTool.jar` with [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)  
