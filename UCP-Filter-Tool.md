@@ -78,8 +78,6 @@ Hex editing the games allows the console to be used for mods since it
 
 - In this window, features of the patch can be disabled and enabled as you please.   
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro03.png)
- *The TPS Community Patch has not been made in a way that automatically supports configuration*   
- *This can be manually set, as will be shown with [Structural Edits](https://github.com/BL2CP/BLCMods/wiki/UCP-Filter-Tool#structural-edits)*
 
 - When you're done, you can save the patch in `File>Save patch` or `CTRL`+`S`   
 ![UCP Filter Tool|v2.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/UCPFT%20Intro04.png) 
