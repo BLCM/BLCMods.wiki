@@ -1,0 +1,624 @@
+One challenge with modding Borderlands 2/TPS is that we cannot add any new objects to the game -- only edit existing ones.  One problem with this is if you're trying to add custom drops to an enemy which didn't previously have a custom drop pool.
+
+Fortunately, the way Gearbox set up the item pools for Skins/Heads, many of those item pools are superfluous and can be re-used.  This is what the UCP section `Loot Pool & Drop Changes -> Skinpool Fixes (Don't uncheck this)` does.  It "flattens" out the drop pool structure for skins/heads to free up 610 individual pools, which can then be used by any mod without causing weird side-effects in the main game.
+
+This page is intended to serve as a registry for which mods are using which loot pool - if two mods try to use the same pool, they'll be in conflict, and only one of the mods would be running correctly.  So, the thought is that any mod using one of these freed pools would make a note of it here.
+
+At the moment, there is only UCP catalogued here, so it could use some population.
+
+# The Loot Pools
+
+A pool without any note on the righthand side should be open for use!
+
+Pool Name | Used In
+--- | ---
+`GD_CustomItemPools_allium.Assassin.AlliumTGHeads` |
+`GD_CustomItemPools_allium.Assassin.AlliumTGSkins` |
+`GD_CustomItemPools_allium.Assassin.AlliumXmasHeads` |
+`GD_CustomItemPools_allium.Assassin.AlliumXmasSkins` |
+`GD_CustomItemPools_allium.Mechro.AlliumTGHeads` |
+`GD_CustomItemPools_allium.Mechro.AlliumTGSkins` |
+`GD_CustomItemPools_allium.Mechro.AlliumXmasHeads` |
+`GD_CustomItemPools_allium.Mechro.AlliumXmasSkins` |
+`GD_CustomItemPools_allium.Mercenary.AlliumTGHeads` |
+`GD_CustomItemPools_allium.Mercenary.AlliumTGSkins` |
+`GD_CustomItemPools_allium.Mercenary.AlliumXmasHeads` |
+`GD_CustomItemPools_allium.Mercenary.AlliumXmasSkins` |
+`GD_CustomItemPools_allium.Psycho.AlliumTGHeads` |
+`GD_CustomItemPools_allium.Psycho.AlliumTGSkins` |
+`GD_CustomItemPools_allium.Psycho.AlliumXmasHeads` |
+`GD_CustomItemPools_allium.Psycho.AlliumXmasSkins` |
+`GD_CustomItemPools_allium.Siren.AlliumTGHeads` |
+`GD_CustomItemPools_allium.Siren.AlliumTGSkins` |
+`GD_CustomItemPools_allium.Siren.AlliumXmasHeads` |
+`GD_CustomItemPools_allium.Siren.AlliumXmasSkins` |
+`GD_CustomItemPools_allium.Soldier.AlliumTGHeads` |
+`GD_CustomItemPools_allium.Soldier.AlliumTGSkins` |
+`GD_CustomItemPools_allium.Soldier.AlliumXmasHeads` |
+`GD_CustomItemPools_allium.Soldier.AlliumXmasSkins` |
+`GD_CustomItemPools_Aster.Assassin.AsterHead` |
+`GD_CustomItemPools_Aster.Assassin.AsterSkin` |
+`GD_CustomItemPools_Aster.Mechro.AsterHead` |
+`GD_CustomItemPools_Aster.Mechro.AsterSkin` |
+`GD_CustomItemPools_Aster.Mercenary.AsterHead` |
+`GD_CustomItemPools_Aster.Mercenary.AsterSkin` |
+`GD_CustomItemPools_Aster.Psycho.AsterHead` |
+`GD_CustomItemPools_Aster.Psycho.AsterSkin` |
+`GD_CustomItemPools_Aster.Siren.AsterHead` |
+`GD_CustomItemPools_Aster.Siren.AsterSkin` |
+`GD_CustomItemPools_Aster.Soldier.AsterHead` |
+`GD_CustomItemPools_Aster.Soldier.AsterSkin` |
+`GD_CustomItemPools_Flax.Assassin.FlaxPumpkinHeads` |
+`GD_CustomItemPools_Flax.Assassin.FlaxSkins` |
+`GD_CustomItemPools_Flax.Mechro.FlaxPumpkinHeads` |
+`GD_CustomItemPools_Flax.Mechro.FlaxSkins` |
+`GD_CustomItemPools_Flax.Mercenary.FlaxPumpkinHeads` |
+`GD_CustomItemPools_Flax.Mercenary.FlaxSkins` |
+`GD_CustomItemPools_Flax.Psycho.FlaxPumpkinHeads` |
+`GD_CustomItemPools_Flax.Psycho.FlaxSkins` |
+`GD_CustomItemPools_Flax.Siren.FlaxPumpkinHeads` |
+`GD_CustomItemPools_Flax.Siren.FlaxSkins` |
+`GD_CustomItemPools_Flax.Soldier.FlaxPumpkinHeads` |
+`GD_CustomItemPools_Flax.Soldier.FlaxSkins` |
+`GD_CustomItemPools_Iris.Assassin.IrisHeads` |
+`GD_CustomItemPools_Iris.Mechro.IrisHeads` |
+`GD_CustomItemPools_Iris.Mercenary.IrisHeads` |
+`GD_CustomItemPools_Iris.Siren.IrisHeads` |
+`GD_CustomItemPools_Iris.Soldier.IrisHeads` |
+`GD_CustomItemPools_Lilac.Psycho.BanditCommon` |
+`GD_CustomItemPools_Lilac.Psycho.BanditEpic` |
+`GD_CustomItemPools_Lilac.Psycho.BanditUncommon` |
+`GD_CustomItemPools_Lilac.Psycho.Black` |
+`GD_CustomItemPools_Lilac.Psycho.BlueBold` |
+`GD_CustomItemPools_Lilac.Psycho.BlueBoldAccent` |
+`GD_CustomItemPools_Lilac.Psycho.BlueNinja` |
+`GD_CustomItemPools_Lilac.Psycho.BluePale` |
+`GD_CustomItemPools_Lilac.Psycho.BluePattern` |
+`GD_CustomItemPools_Lilac.Psycho.CyanBold` |
+`GD_CustomItemPools_Lilac.Psycho.CyanBoldAccent` |
+`GD_CustomItemPools_Lilac.Psycho.CyanNinja` |
+`GD_CustomItemPools_Lilac.Psycho.CyanPale` |
+`GD_CustomItemPools_Lilac.Psycho.CyanPattern` |
+`GD_CustomItemPools_Lilac.Psycho.DahlCommon` |
+`GD_CustomItemPools_Lilac.Psycho.DahlEpic` |
+`GD_CustomItemPools_Lilac.Psycho.DahlUncommon` |
+`GD_CustomItemPools_Lilac.Psycho.Gearbox` |
+`GD_CustomItemPools_Lilac.Psycho.Gray` |
+`GD_CustomItemPools_Lilac.Psycho.GreenBold` |
+`GD_CustomItemPools_Lilac.Psycho.GreenBoldAccent` |
+`GD_CustomItemPools_Lilac.Psycho.GreenNinja` |
+`GD_CustomItemPools_Lilac.Psycho.GreenPale` |
+`GD_CustomItemPools_Lilac.Psycho.GreenPattern` |
+`GD_CustomItemPools_Lilac.Psycho.Handsome` |
+`GD_CustomItemPools_Lilac.Psycho.Head1` |
+`GD_CustomItemPools_Lilac.Psycho.Head10` |
+`GD_CustomItemPools_Lilac.Psycho.Head2` |
+`GD_CustomItemPools_Lilac.Psycho.Head3` |
+`GD_CustomItemPools_Lilac.Psycho.Head4` |
+`GD_CustomItemPools_Lilac.Psycho.Head5` |
+`GD_CustomItemPools_Lilac.Psycho.Head6` |
+`GD_CustomItemPools_Lilac.Psycho.Head7` |
+`GD_CustomItemPools_Lilac.Psycho.Head8` |
+`GD_CustomItemPools_Lilac.Psycho.Head9` |
+`GD_CustomItemPools_Lilac.Psycho.HyperionCommon` |
+`GD_CustomItemPools_Lilac.Psycho.HyperionEpic` |
+`GD_CustomItemPools_Lilac.Psycho.HyperionUncommon` |
+`GD_CustomItemPools_Lilac.Psycho.IrisHeads` |
+`GD_CustomItemPools_Lilac.Psycho.JakobsCommon` |
+`GD_CustomItemPools_Lilac.Psycho.JakobsEpic` |
+`GD_CustomItemPools_Lilac.Psycho.JakobsUncommon` |
+`GD_CustomItemPools_Lilac.Psycho.MaliwanCommon` |
+`GD_CustomItemPools_Lilac.Psycho.MaliwanEpic` |
+`GD_CustomItemPools_Lilac.Psycho.MaliwanUncommon` |
+`GD_CustomItemPools_Lilac.Psycho.MinecraftHeads` |
+`GD_CustomItemPools_Lilac.Psycho.MinecraftSkins` |
+`GD_CustomItemPools_Lilac.Psycho.OrangeBold` |
+`GD_CustomItemPools_Lilac.Psycho.OrangeBoldAccent` |
+`GD_CustomItemPools_Lilac.Psycho.OrangeNinja` |
+`GD_CustomItemPools_Lilac.Psycho.OrangePale` |
+`GD_CustomItemPools_Lilac.Psycho.OrangePattern` |
+`GD_CustomItemPools_Lilac.Psycho.OrchidHeads` |
+`GD_CustomItemPools_Lilac.Psycho.PinkBold` |
+`GD_CustomItemPools_Lilac.Psycho.PinkNinja` |
+`GD_CustomItemPools_Lilac.Psycho.PinkPale` |
+`GD_CustomItemPools_Lilac.Psycho.PinkPandoracorn` |
+`GD_CustomItemPools_Lilac.Psycho.PurpleBold` |
+`GD_CustomItemPools_Lilac.Psycho.PurpleDark` |
+`GD_CustomItemPools_Lilac.Psycho.PurpleNinja` |
+`GD_CustomItemPools_Lilac.Psycho.PurplePale` |
+`GD_CustomItemPools_Lilac.Psycho.RedBold` |
+`GD_CustomItemPools_Lilac.Psycho.RedBoldAccent` |
+`GD_CustomItemPools_Lilac.Psycho.RedNinja` |
+`GD_CustomItemPools_Lilac.Psycho.RedPale` |
+`GD_CustomItemPools_Lilac.Psycho.RedPattern` |
+`GD_CustomItemPools_Lilac.Psycho.SageHead` |
+`GD_CustomItemPools_Lilac.Psycho.SageSkin` |
+`GD_CustomItemPools_Lilac.Psycho.TedioreCommon` |
+`GD_CustomItemPools_Lilac.Psycho.TedioreEpic` |
+`GD_CustomItemPools_Lilac.Psycho.TedioreUncommon` |
+`GD_CustomItemPools_Lilac.Psycho.TorgueCommon` |
+`GD_CustomItemPools_Lilac.Psycho.TorgueEpic` |
+`GD_CustomItemPools_Lilac.Psycho.TorgueUncommon` |
+`GD_CustomItemPools_Lilac.Psycho.VladofCommon` |
+`GD_CustomItemPools_Lilac.Psycho.VladofEpic` |
+`GD_CustomItemPools_Lilac.Psycho.VladofUncommon` |
+`GD_CustomItemPools_Lilac.Psycho.White` |
+`GD_CustomItemPools_Lilac.Psycho.YellowBold` |
+`GD_CustomItemPools_Lilac.Psycho.YellowBoldAccent` |
+`GD_CustomItemPools_Lilac.Psycho.YellowNinja` |
+`GD_CustomItemPools_Lilac.Psycho.YellowPale` |
+`GD_CustomItemPools_Lilac.Psycho.YellowPattern` |
+`GD_CustomItemPools_Lobelia.Assassin.LobeliaHead` |
+`GD_CustomItemPools_Lobelia.Assassin.LobeliaSkin` |
+`GD_CustomItemPools_Lobelia.Mechro.LobeliaHead` |
+`GD_CustomItemPools_Lobelia.Mechro.LobeliaSkin` |
+`GD_CustomItemPools_Lobelia.Mercenary.LobeliaHead` |
+`GD_CustomItemPools_Lobelia.Mercenary.LobeliaSkin` |
+`GD_CustomItemPools_Lobelia.Psycho.LobeliaHead` |
+`GD_CustomItemPools_Lobelia.Psycho.LobeliaSkin` |
+`GD_CustomItemPools_Lobelia.Siren.LobeliaHead` |
+`GD_CustomItemPools_Lobelia.Siren.LobeliaSkin` |
+`GD_CustomItemPools_Lobelia.Soldier.LobeliaHead` |
+`GD_CustomItemPools_Lobelia.Soldier.LobeliaSkin` |
+`GD_CustomItemPools_MainGame.Assassin.BanditCommon` | UCP (Add Heart Breaker to Blue)
+`GD_CustomItemPools_MainGame.Assassin.BanditEpic` | UCP (Add Love Thumper, etc, to Henry #1)
+`GD_CustomItemPools_MainGame.Assassin.BanditUncommon` | UCP (Add Torgue Legendaries, etc, to Piston)
+`GD_CustomItemPools_MainGame.Assassin.Black` | UCP (Add Shredifier to Bonehead)
+`GD_CustomItemPools_MainGame.Assassin.BlueBold` | UCP (Add Sham to DJ Tanner)
+`GD_CustomItemPools_MainGame.Assassin.BlueBoldAccent` | UCP (Add Skyrocket to Boom Bewm)
+`GD_CustomItemPools_MainGame.Assassin.BlueNinja` | UCP (Add Sloth to Drunk Threshers)
+`GD_CustomItemPools_MainGame.Assassin.BluePale` | UCP (Add Hive to Roscoe)
+`GD_CustomItemPools_MainGame.Assassin.BluePattern` |
+`GD_CustomItemPools_MainGame.Assassin.Borderlands1Head` |
+`GD_CustomItemPools_MainGame.Assassin.Borderlands1Skin` |
+`GD_CustomItemPools_MainGame.Assassin.CyanBold` | UCP (Add Kitten, etc, to Motor Momma)
+`GD_CustomItemPools_MainGame.Assassin.CyanBoldAccent` | UCP (Add Rapier to Grendel)
+`GD_CustomItemPools_MainGame.Assassin.CyanNinja` | UCP (Add Scorpio to Fiona)
+`GD_CustomItemPools_MainGame.Assassin.CyanPale` | UCP (Add Landscaper to Sigmand)
+`GD_CustomItemPools_MainGame.Assassin.CyanPattern` | UCP (Add Veritas to Ikaroa)
+`GD_CustomItemPools_MainGame.Assassin.DahlCommon` | UCP (Add Aequitas to Moby)
+`GD_CustomItemPools_MainGame.Assassin.DahlEpic` | UCP (Add Chulainn to Fire Crak'n)
+`GD_CustomItemPools_MainGame.Assassin.DahlUncommon` | UCP (Add Triquetra to Rue)
+`GD_CustomItemPools_MainGame.Assassin.DigitalEdHeads` | UCP (Add Stomper to Dribbles)
+`GD_CustomItemPools_MainGame.Assassin.DigitalEdSkins` | UCP (Add Lucrative Opporunity to Max)
+`GD_CustomItemPools_MainGame.Assassin.Gearbox` | UCP (Add CHOPPER to Der Monstrositat)
+`GD_CustomItemPools_MainGame.Assassin.Gray` | UCP (Add Evil Smasher to Mortar)
+`GD_CustomItemPools_MainGame.Assassin.GreenBold` | UCP (Add Evil Smasher to Moretus)
+`GD_CustomItemPools_MainGame.Assassin.GreenBoldAccent` | UCP (Add Bonus Package, etc, to Strip)
+`GD_CustomItemPools_MainGame.Assassin.GreenNinja` | UCP (Add Bitch, etc, to Rose)
+`GD_CustomItemPools_MainGame.Assassin.GreenPale` | UCP (Add Orc to Warlord Slog)
+`GD_CustomItemPools_MainGame.Assassin.GreenPattern` | UCP (Add Volcano to Geary)
+`GD_CustomItemPools_MainGame.Assassin.Handsome` |
+`GD_CustomItemPools_MainGame.Assassin.Head1` | UCP (Add Buffalo to Dukino's Mom)
+`GD_CustomItemPools_MainGame.Assassin.Head10` | UCP (Add Buffalo to Digi Dukino's Mom)
+`GD_CustomItemPools_MainGame.Assassin.Head2` | UCP (Add Trespasser to Son of Mothrakk)
+`GD_CustomItemPools_MainGame.Assassin.Head3` | UCP (Add Pitchfork, etc, to Prospector Zeke #1)
+`GD_CustomItemPools_MainGame.Assassin.Head4` | UCP (Add Roaster to Smash-Head)
+`GD_CustomItemPools_MainGame.Assassin.Head5` | UCP (Add Bunny to Mister Boney Pants Guy)
+`GD_CustomItemPools_MainGame.Assassin.Head6` | UCP (Add Jolly Roger to Deckhand)
+`GD_CustomItemPools_MainGame.Assassin.Head7` | UCP (Add Octo to Old Slappy)
+`GD_CustomItemPools_MainGame.Assassin.Head8` | UCP (Add Orphan Maker to Tinkles)
+`GD_CustomItemPools_MainGame.Assassin.Head9` | UCP (Add RokSalt to Flinter)
+`GD_CustomItemPools_MainGame.Assassin.HyperionCommon` | UCP (Add Tidal Wave, etc, to Saturn)
+`GD_CustomItemPools_MainGame.Assassin.HyperionEpic` | UCP (Add Tidal Wave, etc, to Digi Saturn)
+`GD_CustomItemPools_MainGame.Assassin.HyperionUncommon` | UCP (Add SWORDSPLOSION!!! to Unmotivated Golem)
+`GD_CustomItemPools_MainGame.Assassin.JakobsCommon` | UCP (Add Sledge's Shotgun to BLNG Loader)
+`GD_CustomItemPools_MainGame.Assassin.JakobsEpic` | UCP (Add Thunderball Fists, etc, to Flay)
+`GD_CustomItemPools_MainGame.Assassin.JakobsUncommon` | UCP (Add Bad Touch to P3RV-E)
+`GD_CustomItemPools_MainGame.Assassin.MaliwanCommon` | UCP (Add Bane to Mad Dog)
+`GD_CustomItemPools_MainGame.Assassin.MaliwanEpic` | UCP (Add Crit to Arguk the Butcher)
+`GD_CustomItemPools_MainGame.Assassin.MaliwanUncommon` | UCP (Add HellFire, etc, to Fuse)
+`GD_CustomItemPools_MainGame.Assassin.MinecraftHeads` |
+`GD_CustomItemPools_MainGame.Assassin.MinecraftSkins` |
+`GD_CustomItemPools_MainGame.Assassin.OrangeBold` | UCP (Add Nasty Surprise, etc, to Axel)
+`GD_CustomItemPools_MainGame.Assassin.OrangeBoldAccent` | UCP (Add Captain Blades Midnight Star, etc, to H3RL-E
+`GD_CustomItemPools_MainGame.Assassin.OrangeNinja` | UCP (Add Deputy's Badge, etc, to Garret)
+`GD_CustomItemPools_MainGame.Assassin.OrangePale` | UCP (Add Love Thumper, etc, to Henry #2)
+`GD_CustomItemPools_MainGame.Assassin.OrangePattern` | UCP (Add Flame of the Firehawk, etc, to Cynder)
+`GD_CustomItemPools_MainGame.Assassin.PinkBold` | UCP (Add Fire Bee to Sully the Blacksmith)
+`GD_CustomItemPools_MainGame.Assassin.PinkNinja` | UCP (Add Moxxis Endowment to Mobley)
+`GD_CustomItemPools_MainGame.Assassin.PinkPale` | UCP (Add Moxxis Endowment to Gettle)
+`GD_CustomItemPools_MainGame.Assassin.PinkPandoracorn` | UCP (Add Sheriffs Badge, etc, to Annie)
+`GD_CustomItemPools_MainGame.Assassin.PurpleBold` | UCP (Add Teapot to Madame Von Bartlesby)
+`GD_CustomItemPools_MainGame.Assassin.PurpleDark` | UCP (Add Twister to Dexiduous)
+`GD_CustomItemPools_MainGame.Assassin.PurpleNinja` | UCP (Make Dragons Drop 4 Gemstone Guns)
+`GD_CustomItemPools_MainGame.Assassin.PurplePale` | UCP (Add Deputy's Badge, etc, to Deputy Winger)
+`GD_CustomItemPools_MainGame.Assassin.RedBold` | UCP (Add Emperor to the Skeleton Kings)
+`GD_CustomItemPools_MainGame.Assassin.RedBoldAccent` | UCP (Add Fibber to Mimics)
+`GD_CustomItemPools_MainGame.Assassin.RedNinja` | UCP (Add Sand Hawk to Benny the Booster)
+`GD_CustomItemPools_MainGame.Assassin.RedPale` | UCP (Add Pimpernel to Toothless Terry)
+`GD_CustomItemPools_MainGame.Assassin.RedPattern` | UCP (Add Rubi to Colin Zaford)
+`GD_CustomItemPools_MainGame.Assassin.TedioreCommon` | UCP (Add Kiss of Death to Bridget Hodunk)
+`GD_CustomItemPools_MainGame.Assassin.TedioreEpic` | UCP (Buff Pot O' Gold)
+`GD_CustomItemPools_MainGame.Assassin.TedioreUncommon` |
+`GD_CustomItemPools_MainGame.Assassin.TorgueCommon` | UCP (Add Pitchfork, etc, to Prospector Zeke #2)
+`GD_CustomItemPools_MainGame.Assassin.TorgueEpic` |
+`GD_CustomItemPools_MainGame.Assassin.TorgueUncommon` |
+`GD_CustomItemPools_MainGame.Assassin.VladofCommon` |
+`GD_CustomItemPools_MainGame.Assassin.VladofEpic` |
+`GD_CustomItemPools_MainGame.Assassin.VladofUncommon` |
+`GD_CustomItemPools_MainGame.Assassin.White` |
+`GD_CustomItemPools_MainGame.Assassin.YellowBold` |
+`GD_CustomItemPools_MainGame.Assassin.YellowBoldAccent` |
+`GD_CustomItemPools_MainGame.Assassin.YellowNinja` |
+`GD_CustomItemPools_MainGame.Assassin.YellowPale` |
+`GD_CustomItemPools_MainGame.Assassin.YellowPattern` | UCP (Add Deliverance to Bad Maw)
+`GD_CustomItemPools_MainGame.Mercenary.BanditCommon` |
+`GD_CustomItemPools_MainGame.Mercenary.BanditEpic` |
+`GD_CustomItemPools_MainGame.Mercenary.BanditUncommon` |
+`GD_CustomItemPools_MainGame.Mercenary.Black` |
+`GD_CustomItemPools_MainGame.Mercenary.BlueBold` |
+`GD_CustomItemPools_MainGame.Mercenary.BlueBoldAccent` |
+`GD_CustomItemPools_MainGame.Mercenary.BlueNinja` |
+`GD_CustomItemPools_MainGame.Mercenary.BluePale` |
+`GD_CustomItemPools_MainGame.Mercenary.BluePattern` |
+`GD_CustomItemPools_MainGame.Mercenary.Borderlands1Head` |
+`GD_CustomItemPools_MainGame.Mercenary.Borderlands1Skin` |
+`GD_CustomItemPools_MainGame.Mercenary.CyanBold` |
+`GD_CustomItemPools_MainGame.Mercenary.CyanBoldAccent` |
+`GD_CustomItemPools_MainGame.Mercenary.CyanNinja` |
+`GD_CustomItemPools_MainGame.Mercenary.CyanPale` |
+`GD_CustomItemPools_MainGame.Mercenary.CyanPattern` |
+`GD_CustomItemPools_MainGame.Mercenary.DahlCommon` |
+`GD_CustomItemPools_MainGame.Mercenary.DahlEpic` |
+`GD_CustomItemPools_MainGame.Mercenary.DahlUncommon` |
+`GD_CustomItemPools_MainGame.Mercenary.DigitalEdHeads` |
+`GD_CustomItemPools_MainGame.Mercenary.DigitalEdSkins` |
+`GD_CustomItemPools_MainGame.Mercenary.Gearbox` |
+`GD_CustomItemPools_MainGame.Mercenary.Gray` |
+`GD_CustomItemPools_MainGame.Mercenary.GreenBold` |
+`GD_CustomItemPools_MainGame.Mercenary.GreenBoldAccent` |
+`GD_CustomItemPools_MainGame.Mercenary.GreenNinja` |
+`GD_CustomItemPools_MainGame.Mercenary.GreenPale` |
+`GD_CustomItemPools_MainGame.Mercenary.GreenPattern` |
+`GD_CustomItemPools_MainGame.Mercenary.Handsome` |
+`GD_CustomItemPools_MainGame.Mercenary.Head1` |
+`GD_CustomItemPools_MainGame.Mercenary.Head10` |
+`GD_CustomItemPools_MainGame.Mercenary.Head2` |
+`GD_CustomItemPools_MainGame.Mercenary.Head3` |
+`GD_CustomItemPools_MainGame.Mercenary.Head4` |
+`GD_CustomItemPools_MainGame.Mercenary.Head5` |
+`GD_CustomItemPools_MainGame.Mercenary.Head6` |
+`GD_CustomItemPools_MainGame.Mercenary.Head7` |
+`GD_CustomItemPools_MainGame.Mercenary.Head8` |
+`GD_CustomItemPools_MainGame.Mercenary.Head9` |
+`GD_CustomItemPools_MainGame.Mercenary.HyperionCommon` |
+`GD_CustomItemPools_MainGame.Mercenary.HyperionEpic` |
+`GD_CustomItemPools_MainGame.Mercenary.HyperionUncommon` |
+`GD_CustomItemPools_MainGame.Mercenary.JakobsCommon` |
+`GD_CustomItemPools_MainGame.Mercenary.JakobsEpic` |
+`GD_CustomItemPools_MainGame.Mercenary.JakobsUncommon` |
+`GD_CustomItemPools_MainGame.Mercenary.MaliwanCommon` |
+`GD_CustomItemPools_MainGame.Mercenary.MaliwanEpic` |
+`GD_CustomItemPools_MainGame.Mercenary.MaliwanUncommon` | UCP (Add Bitch to Sinkhole)
+`GD_CustomItemPools_MainGame.Mercenary.MinecraftHeads` |
+`GD_CustomItemPools_MainGame.Mercenary.MinecraftSkins` |
+`GD_CustomItemPools_MainGame.Mercenary.OrangeBold` |
+`GD_CustomItemPools_MainGame.Mercenary.OrangeBoldAccent` |
+`GD_CustomItemPools_MainGame.Mercenary.OrangeNinja` |
+`GD_CustomItemPools_MainGame.Mercenary.OrangePale` |
+`GD_CustomItemPools_MainGame.Mercenary.OrangePattern` |
+`GD_CustomItemPools_MainGame.Mercenary.PinkBold` |
+`GD_CustomItemPools_MainGame.Mercenary.PinkNinja` |
+`GD_CustomItemPools_MainGame.Mercenary.PinkPale` |
+`GD_CustomItemPools_MainGame.Mercenary.PinkPandoracorn` |
+`GD_CustomItemPools_MainGame.Mercenary.PurpleBold` |
+`GD_CustomItemPools_MainGame.Mercenary.PurpleDark` |
+`GD_CustomItemPools_MainGame.Mercenary.PurpleNinja` |
+`GD_CustomItemPools_MainGame.Mercenary.PurplePale` |
+`GD_CustomItemPools_MainGame.Mercenary.RedBold` |
+`GD_CustomItemPools_MainGame.Mercenary.RedBoldAccent` |
+`GD_CustomItemPools_MainGame.Mercenary.RedNinja` |
+`GD_CustomItemPools_MainGame.Mercenary.RedPale` |
+`GD_CustomItemPools_MainGame.Mercenary.RedPattern` |
+`GD_CustomItemPools_MainGame.Mercenary.TedioreCommon` |
+`GD_CustomItemPools_MainGame.Mercenary.TedioreEpic` |
+`GD_CustomItemPools_MainGame.Mercenary.TedioreUncommon` |
+`GD_CustomItemPools_MainGame.Mercenary.TorgueCommon` |
+`GD_CustomItemPools_MainGame.Mercenary.TorgueEpic` |
+`GD_CustomItemPools_MainGame.Mercenary.TorgueUncommon` |
+`GD_CustomItemPools_MainGame.Mercenary.VladofCommon` |
+`GD_CustomItemPools_MainGame.Mercenary.VladofEpic` |
+`GD_CustomItemPools_MainGame.Mercenary.VladofUncommon` |
+`GD_CustomItemPools_MainGame.Mercenary.White` |
+`GD_CustomItemPools_MainGame.Mercenary.YellowBold` |
+`GD_CustomItemPools_MainGame.Mercenary.YellowBoldAccent` |
+`GD_CustomItemPools_MainGame.Mercenary.YellowNinja` |
+`GD_CustomItemPools_MainGame.Mercenary.YellowPale` |
+`GD_CustomItemPools_MainGame.Mercenary.YellowPattern` |
+`GD_CustomItemPools_MainGame.Siren.BanditCommon` |
+`GD_CustomItemPools_MainGame.Siren.BanditEpic` |
+`GD_CustomItemPools_MainGame.Siren.BanditUncommon` |
+`GD_CustomItemPools_MainGame.Siren.Black` |
+`GD_CustomItemPools_MainGame.Siren.BlueBold` |
+`GD_CustomItemPools_MainGame.Siren.BlueBoldAccent` |
+`GD_CustomItemPools_MainGame.Siren.BlueNinja` |
+`GD_CustomItemPools_MainGame.Siren.BluePale` |
+`GD_CustomItemPools_MainGame.Siren.BluePattern` |
+`GD_CustomItemPools_MainGame.Siren.Borderlands1Head` |
+`GD_CustomItemPools_MainGame.Siren.Borderlands1Skin` |
+`GD_CustomItemPools_MainGame.Siren.CyanBold` |
+`GD_CustomItemPools_MainGame.Siren.CyanBoldAccent` |
+`GD_CustomItemPools_MainGame.Siren.CyanNinja` |
+`GD_CustomItemPools_MainGame.Siren.CyanPale` |
+`GD_CustomItemPools_MainGame.Siren.CyanPattern` |
+`GD_CustomItemPools_MainGame.Siren.DahlCommon` |
+`GD_CustomItemPools_MainGame.Siren.DahlEpic` |
+`GD_CustomItemPools_MainGame.Siren.DahlUncommon` |
+`GD_CustomItemPools_MainGame.Siren.DigitalEdHeads` |
+`GD_CustomItemPools_MainGame.Siren.DigitalEdSkins` |
+`GD_CustomItemPools_MainGame.Siren.Gearbox` |
+`GD_CustomItemPools_MainGame.Siren.Gray` |
+`GD_CustomItemPools_MainGame.Siren.GreenBold` |
+`GD_CustomItemPools_MainGame.Siren.GreenBoldAccent` |
+`GD_CustomItemPools_MainGame.Siren.GreenNinja` |
+`GD_CustomItemPools_MainGame.Siren.GreenPale` |
+`GD_CustomItemPools_MainGame.Siren.GreenPattern` |
+`GD_CustomItemPools_MainGame.Siren.Handsome` |
+`GD_CustomItemPools_MainGame.Siren.Head1` |
+`GD_CustomItemPools_MainGame.Siren.Head10` |
+`GD_CustomItemPools_MainGame.Siren.Head2` |
+`GD_CustomItemPools_MainGame.Siren.Head3` |
+`GD_CustomItemPools_MainGame.Siren.Head4` |
+`GD_CustomItemPools_MainGame.Siren.Head5` |
+`GD_CustomItemPools_MainGame.Siren.Head6` |
+`GD_CustomItemPools_MainGame.Siren.Head7` |
+`GD_CustomItemPools_MainGame.Siren.Head8` |
+`GD_CustomItemPools_MainGame.Siren.Head9` |
+`GD_CustomItemPools_MainGame.Siren.HyperionCommon` |
+`GD_CustomItemPools_MainGame.Siren.HyperionEpic` |
+`GD_CustomItemPools_MainGame.Siren.HyperionUncommon` |
+`GD_CustomItemPools_MainGame.Siren.JakobsCommon` |
+`GD_CustomItemPools_MainGame.Siren.JakobsEpic` |
+`GD_CustomItemPools_MainGame.Siren.JakobsUncommon` |
+`GD_CustomItemPools_MainGame.Siren.MaliwanCommon` |
+`GD_CustomItemPools_MainGame.Siren.MaliwanEpic` |
+`GD_CustomItemPools_MainGame.Siren.MaliwanUncommon` |
+`GD_CustomItemPools_MainGame.Siren.MinecraftHeads` |
+`GD_CustomItemPools_MainGame.Siren.MinecraftSkins` |
+`GD_CustomItemPools_MainGame.Siren.OrangeBold` |
+`GD_CustomItemPools_MainGame.Siren.OrangeBoldAccent` |
+`GD_CustomItemPools_MainGame.Siren.OrangeNinja` |
+`GD_CustomItemPools_MainGame.Siren.OrangePale` |
+`GD_CustomItemPools_MainGame.Siren.OrangePattern` |
+`GD_CustomItemPools_MainGame.Siren.PinkBold` |
+`GD_CustomItemPools_MainGame.Siren.PinkNinja` |
+`GD_CustomItemPools_MainGame.Siren.PinkPale` |
+`GD_CustomItemPools_MainGame.Siren.PinkPandoracorn` |
+`GD_CustomItemPools_MainGame.Siren.PurpleBold` |
+`GD_CustomItemPools_MainGame.Siren.PurpleDark` |
+`GD_CustomItemPools_MainGame.Siren.PurpleNinja` |
+`GD_CustomItemPools_MainGame.Siren.PurplePale` |
+`GD_CustomItemPools_MainGame.Siren.RedBold` |
+`GD_CustomItemPools_MainGame.Siren.RedBoldAccent` |
+`GD_CustomItemPools_MainGame.Siren.RedNinja` |
+`GD_CustomItemPools_MainGame.Siren.RedPale` |
+`GD_CustomItemPools_MainGame.Siren.RedPattern` |
+`GD_CustomItemPools_MainGame.Siren.TedioreCommon` |
+`GD_CustomItemPools_MainGame.Siren.TedioreEpic` |
+`GD_CustomItemPools_MainGame.Siren.TedioreUncommon` |
+`GD_CustomItemPools_MainGame.Siren.TorgueCommon` |
+`GD_CustomItemPools_MainGame.Siren.TorgueEpic` |
+`GD_CustomItemPools_MainGame.Siren.TorgueUncommon` |
+`GD_CustomItemPools_MainGame.Siren.VladofCommon` |
+`GD_CustomItemPools_MainGame.Siren.VladofEpic` |
+`GD_CustomItemPools_MainGame.Siren.VladofUncommon` |
+`GD_CustomItemPools_MainGame.Siren.White` |
+`GD_CustomItemPools_MainGame.Siren.YellowBold` |
+`GD_CustomItemPools_MainGame.Siren.YellowBoldAccent` |
+`GD_CustomItemPools_MainGame.Siren.YellowNinja` |
+`GD_CustomItemPools_MainGame.Siren.YellowPale` |
+`GD_CustomItemPools_MainGame.Siren.YellowPattern` |
+`GD_CustomItemPools_MainGame.Soldier.BanditCommon` |
+`GD_CustomItemPools_MainGame.Soldier.BanditEpic` |
+`GD_CustomItemPools_MainGame.Soldier.BanditUncommon` |
+`GD_CustomItemPools_MainGame.Soldier.Black` |
+`GD_CustomItemPools_MainGame.Soldier.BlueBold` |
+`GD_CustomItemPools_MainGame.Soldier.BlueBoldAccent` |
+`GD_CustomItemPools_MainGame.Soldier.BlueNinja` |
+`GD_CustomItemPools_MainGame.Soldier.BluePale` |
+`GD_CustomItemPools_MainGame.Soldier.BluePattern` |
+`GD_CustomItemPools_MainGame.Soldier.Borderlands1Head` |
+`GD_CustomItemPools_MainGame.Soldier.Borderlands1Skin` |
+`GD_CustomItemPools_MainGame.Soldier.CyanBold` |
+`GD_CustomItemPools_MainGame.Soldier.CyanBoldAccent` |
+`GD_CustomItemPools_MainGame.Soldier.CyanNinja` |
+`GD_CustomItemPools_MainGame.Soldier.CyanPale` |
+`GD_CustomItemPools_MainGame.Soldier.CyanPattern` |
+`GD_CustomItemPools_MainGame.Soldier.DahlCommon` |
+`GD_CustomItemPools_MainGame.Soldier.DahlEpic` |
+`GD_CustomItemPools_MainGame.Soldier.DahlUncommon` |
+`GD_CustomItemPools_MainGame.Soldier.DigitalEdHeads` |
+`GD_CustomItemPools_MainGame.Soldier.DigitalEdSkins` |
+`GD_CustomItemPools_MainGame.Soldier.Gearbox` |
+`GD_CustomItemPools_MainGame.Soldier.Gray` |
+`GD_CustomItemPools_MainGame.Soldier.GreenBold` |
+`GD_CustomItemPools_MainGame.Soldier.GreenBoldAccent` |
+`GD_CustomItemPools_MainGame.Soldier.GreenNinja` |
+`GD_CustomItemPools_MainGame.Soldier.GreenPale` |
+`GD_CustomItemPools_MainGame.Soldier.GreenPattern` |
+`GD_CustomItemPools_MainGame.Soldier.Handsome` |
+`GD_CustomItemPools_MainGame.Soldier.Head1` |
+`GD_CustomItemPools_MainGame.Soldier.Head10` |
+`GD_CustomItemPools_MainGame.Soldier.Head2` |
+`GD_CustomItemPools_MainGame.Soldier.Head3` |
+`GD_CustomItemPools_MainGame.Soldier.Head4` |
+`GD_CustomItemPools_MainGame.Soldier.Head5` |
+`GD_CustomItemPools_MainGame.Soldier.Head6` |
+`GD_CustomItemPools_MainGame.Soldier.Head7` |
+`GD_CustomItemPools_MainGame.Soldier.Head8` |
+`GD_CustomItemPools_MainGame.Soldier.Head9` |
+`GD_CustomItemPools_MainGame.Soldier.HyperionCommon` |
+`GD_CustomItemPools_MainGame.Soldier.HyperionEpic` |
+`GD_CustomItemPools_MainGame.Soldier.HyperionUncommon` |
+`GD_CustomItemPools_MainGame.Soldier.JakobsCommon` |
+`GD_CustomItemPools_MainGame.Soldier.JakobsEpic` |
+`GD_CustomItemPools_MainGame.Soldier.JakobsUncommon` |
+`GD_CustomItemPools_MainGame.Soldier.MaliwanCommon` |
+`GD_CustomItemPools_MainGame.Soldier.MaliwanEpic` |
+`GD_CustomItemPools_MainGame.Soldier.MaliwanUncommon` |
+`GD_CustomItemPools_MainGame.Soldier.MinecraftHeads` |
+`GD_CustomItemPools_MainGame.Soldier.MinecraftSkins` |
+`GD_CustomItemPools_MainGame.Soldier.OrangeBold` |
+`GD_CustomItemPools_MainGame.Soldier.OrangeBoldAccent` |
+`GD_CustomItemPools_MainGame.Soldier.OrangeNinja` |
+`GD_CustomItemPools_MainGame.Soldier.OrangePale` |
+`GD_CustomItemPools_MainGame.Soldier.OrangePattern` |
+`GD_CustomItemPools_MainGame.Soldier.PinkBold` |
+`GD_CustomItemPools_MainGame.Soldier.PinkNinja` |
+`GD_CustomItemPools_MainGame.Soldier.PinkPale` |
+`GD_CustomItemPools_MainGame.Soldier.PinkPandoracorn` |
+`GD_CustomItemPools_MainGame.Soldier.PurpleBold` |
+`GD_CustomItemPools_MainGame.Soldier.PurpleDark` |
+`GD_CustomItemPools_MainGame.Soldier.PurpleNinja` |
+`GD_CustomItemPools_MainGame.Soldier.PurplePale` |
+`GD_CustomItemPools_MainGame.Soldier.RedBold` |
+`GD_CustomItemPools_MainGame.Soldier.RedBoldAccent` |
+`GD_CustomItemPools_MainGame.Soldier.RedNinja` |
+`GD_CustomItemPools_MainGame.Soldier.RedPale` |
+`GD_CustomItemPools_MainGame.Soldier.RedPattern` |
+`GD_CustomItemPools_MainGame.Soldier.TedioreCommon` |
+`GD_CustomItemPools_MainGame.Soldier.TedioreEpic` |
+`GD_CustomItemPools_MainGame.Soldier.TedioreUncommon` |
+`GD_CustomItemPools_MainGame.Soldier.TorgueCommon` |
+`GD_CustomItemPools_MainGame.Soldier.TorgueEpic` |
+`GD_CustomItemPools_MainGame.Soldier.TorgueUncommon` |
+`GD_CustomItemPools_MainGame.Soldier.VladofCommon` |
+`GD_CustomItemPools_MainGame.Soldier.VladofEpic` |
+`GD_CustomItemPools_MainGame.Soldier.VladofUncommon` |
+`GD_CustomItemPools_MainGame.Soldier.White` |
+`GD_CustomItemPools_MainGame.Soldier.YellowBold` |
+`GD_CustomItemPools_MainGame.Soldier.YellowBoldAccent` |
+`GD_CustomItemPools_MainGame.Soldier.YellowNinja` |
+`GD_CustomItemPools_MainGame.Soldier.YellowPale` |
+`GD_CustomItemPools_MainGame.Soldier.YellowPattern` |
+`GD_CustomItemPools_nasturtium.Assassin.NasturtiumEasterHeads` |
+`GD_CustomItemPools_nasturtium.Assassin.NasturtiumEasterSkins` |
+`GD_CustomItemPools_nasturtium.Assassin.NasturtiumVdayHeads` |
+`GD_CustomItemPools_nasturtium.Assassin.NasturtiumVdaySkins` |
+`GD_CustomItemPools_nasturtium.Mechro.NasturtiumEasterHeads` |
+`GD_CustomItemPools_nasturtium.Mechro.NasturtiumEasterSkins` |
+`GD_CustomItemPools_nasturtium.Mechro.NasturtiumVdayHeads` |
+`GD_CustomItemPools_nasturtium.Mechro.NasturtiumVdaySkins` |
+`GD_CustomItemPools_nasturtium.Mercenary.NasturtiumEasterHeads` |
+`GD_CustomItemPools_nasturtium.Mercenary.NasturtiumEasterSkins` |
+`GD_CustomItemPools_nasturtium.Mercenary.NasturtiumVdayHeads` |
+`GD_CustomItemPools_nasturtium.Mercenary.NasturtiumVdaySkins` |
+`GD_CustomItemPools_nasturtium.Psycho.NasturtiumEasterHeads` |
+`GD_CustomItemPools_nasturtium.Psycho.NasturtiumEasterSkins` |
+`GD_CustomItemPools_nasturtium.Psycho.NasturtiumVdayHeads` |
+`GD_CustomItemPools_nasturtium.Psycho.NasturtiumVdaySkins` |
+`GD_CustomItemPools_nasturtium.Siren.NasturtiumEasterHeads` |
+`GD_CustomItemPools_nasturtium.Siren.NasturtiumEasterSkins` |
+`GD_CustomItemPools_nasturtium.Siren.NasturtiumVdayHeads` |
+`GD_CustomItemPools_nasturtium.Siren.NasturtiumVdaySkins` |
+`GD_CustomItemPools_nasturtium.Soldier.NasturtiumEasterHeads` |
+`GD_CustomItemPools_nasturtium.Soldier.NasturtiumEasterSkins` |
+`GD_CustomItemPools_nasturtium.Soldier.NasturtiumVdayHeads` |
+`GD_CustomItemPools_nasturtium.Soldier.NasturtiumVdaySkins` |
+`GD_CustomItemPools_Orchid.Assassin.OrchidHeads` |
+`GD_CustomItemPools_Orchid.Mechro.OrchidHeads` |
+`GD_CustomItemPools_Orchid.Mercenary.OrchidHeads` |
+`GD_CustomItemPools_Orchid.Siren.OrchidHeads` |
+`GD_CustomItemPools_Orchid.Soldier.OrchidHeads` |
+`GD_CustomItemPools_Peony.Assassin.PeonyHeads` |
+`GD_CustomItemPools_Peony.Assassin.PeonySkins` |
+`GD_CustomItemPools_Peony.Mechro.PeonyHeads` |
+`GD_CustomItemPools_Peony.Mechro.PeonySkins` |
+`GD_CustomItemPools_Peony.Mercenary.PeonyHeads` |
+`GD_CustomItemPools_Peony.Mercenary.PeonySkins` |
+`GD_CustomItemPools_Peony.Psycho.PeonyHeads` |
+`GD_CustomItemPools_Peony.Psycho.PeonySkins` |
+`GD_CustomItemPools_Peony.Siren.PeonyHeads` |
+`GD_CustomItemPools_Peony.Siren.PeonySkins` |
+`GD_CustomItemPools_Peony.Soldier.PeonyHeads` |
+`GD_CustomItemPools_Peony.Soldier.PeonySkins` |
+`GD_CustomItemPools_Sage.Assassin.SageHead` |
+`GD_CustomItemPools_Sage.Assassin.SageSkin` |
+`GD_CustomItemPools_Sage.Mechro.SageHead` |
+`GD_CustomItemPools_Sage.Mechro.SageSkin` |
+`GD_CustomItemPools_Sage.Mercenary.SageHead` |
+`GD_CustomItemPools_Sage.Mercenary.SageSkin` |
+`GD_CustomItemPools_Sage.Siren.SageHead` |
+`GD_CustomItemPools_Sage.Siren.SageSkin` |
+`GD_CustomItemPools_Sage.Soldier.SageHead` |
+`GD_CustomItemPools_Sage.Soldier.SageSkin` |
+`GD_CustomItemPools_tulip.Mechro.BanditCommon` |
+`GD_CustomItemPools_tulip.Mechro.BanditEpic` |
+`GD_CustomItemPools_tulip.Mechro.BanditUncommon` |
+`GD_CustomItemPools_tulip.Mechro.Black` |
+`GD_CustomItemPools_tulip.Mechro.BlueBold` |
+`GD_CustomItemPools_tulip.Mechro.BlueBoldAccent` |
+`GD_CustomItemPools_tulip.Mechro.BlueNinja` |
+`GD_CustomItemPools_tulip.Mechro.BluePale` |
+`GD_CustomItemPools_tulip.Mechro.BluePattern` |
+`GD_CustomItemPools_tulip.Mechro.CyanBold` |
+`GD_CustomItemPools_tulip.Mechro.CyanBoldAccent` |
+`GD_CustomItemPools_tulip.Mechro.CyanNinja` |
+`GD_CustomItemPools_tulip.Mechro.CyanPale` |
+`GD_CustomItemPools_tulip.Mechro.CyanPattern` |
+`GD_CustomItemPools_tulip.Mechro.DahlCommon` |
+`GD_CustomItemPools_tulip.Mechro.DahlEpic` |
+`GD_CustomItemPools_tulip.Mechro.DahlUncommon` |
+`GD_CustomItemPools_tulip.Mechro.Gearbox` |
+`GD_CustomItemPools_tulip.Mechro.Gray` |
+`GD_CustomItemPools_tulip.Mechro.GreenBold` |
+`GD_CustomItemPools_tulip.Mechro.GreenBoldAccent` |
+`GD_CustomItemPools_tulip.Mechro.GreenNinja` |
+`GD_CustomItemPools_tulip.Mechro.GreenPale` |
+`GD_CustomItemPools_tulip.Mechro.GreenPattern` |
+`GD_CustomItemPools_tulip.Mechro.Handsome` |
+`GD_CustomItemPools_tulip.Mechro.Head1` |
+`GD_CustomItemPools_tulip.Mechro.Head2` |
+`GD_CustomItemPools_tulip.Mechro.Head3` |
+`GD_CustomItemPools_tulip.Mechro.Head4` |
+`GD_CustomItemPools_tulip.Mechro.Head5` |
+`GD_CustomItemPools_tulip.Mechro.Head6` |
+`GD_CustomItemPools_tulip.Mechro.Head7` |
+`GD_CustomItemPools_tulip.Mechro.Head8` |
+`GD_CustomItemPools_tulip.Mechro.Head9` |
+`GD_CustomItemPools_tulip.Mechro.HyperionCommon` |
+`GD_CustomItemPools_tulip.Mechro.HyperionEpic` |
+`GD_CustomItemPools_tulip.Mechro.HyperionUncommon` |
+`GD_CustomItemPools_tulip.Mechro.JakobsCommon` |
+`GD_CustomItemPools_tulip.Mechro.JakobsEpic` |
+`GD_CustomItemPools_tulip.Mechro.JakobsUncommon` |
+`GD_CustomItemPools_tulip.Mechro.MaliwanCommon` |
+`GD_CustomItemPools_tulip.Mechro.MaliwanEpic` |
+`GD_CustomItemPools_tulip.Mechro.MaliwanUncommon` |
+`GD_CustomItemPools_tulip.Mechro.MinecraftHeads` |
+`GD_CustomItemPools_tulip.Mechro.MinecraftSkins` |
+`GD_CustomItemPools_tulip.Mechro.OrangeBold` |
+`GD_CustomItemPools_tulip.Mechro.OrangeBoldAccent` |
+`GD_CustomItemPools_tulip.Mechro.OrangeNinja` |
+`GD_CustomItemPools_tulip.Mechro.OrangePale` |
+`GD_CustomItemPools_tulip.Mechro.OrangePattern` |
+`GD_CustomItemPools_tulip.Mechro.PinkBold` |
+`GD_CustomItemPools_tulip.Mechro.PinkNinja` |
+`GD_CustomItemPools_tulip.Mechro.PinkPale` |
+`GD_CustomItemPools_tulip.Mechro.PinkPandoracorn` |
+`GD_CustomItemPools_tulip.Mechro.PurpleBold` |
+`GD_CustomItemPools_tulip.Mechro.PurpleDark` |
+`GD_CustomItemPools_tulip.Mechro.PurpleNinja` |
+`GD_CustomItemPools_tulip.Mechro.PurplePale` |
+`GD_CustomItemPools_tulip.Mechro.RedBold` |
+`GD_CustomItemPools_tulip.Mechro.RedBoldAccent` |
+`GD_CustomItemPools_tulip.Mechro.RedNinja` |
+`GD_CustomItemPools_tulip.Mechro.RedPale` |
+`GD_CustomItemPools_tulip.Mechro.RedPattern` |
+`GD_CustomItemPools_tulip.Mechro.TedioreCommon` |
+`GD_CustomItemPools_tulip.Mechro.TedioreEpic` |
+`GD_CustomItemPools_tulip.Mechro.TedioreUncommon` |
+`GD_CustomItemPools_tulip.Mechro.TorgueCommon` |
+`GD_CustomItemPools_tulip.Mechro.TorgueEpic` |
+`GD_CustomItemPools_tulip.Mechro.TorgueUncommon` |
+`GD_CustomItemPools_tulip.Mechro.VladofCommon` |
+`GD_CustomItemPools_tulip.Mechro.VladofEpic` |
+`GD_CustomItemPools_tulip.Mechro.VladofUncommon` |
+`GD_CustomItemPools_tulip.Mechro.White` |
+`GD_CustomItemPools_tulip.Mechro.YellowBold` |
+`GD_CustomItemPools_tulip.Mechro.YellowBoldAccent` |
+`GD_CustomItemPools_tulip.Mechro.YellowNinja` |
+`GD_CustomItemPools_tulip.Mechro.YellowPale` |
+`GD_CustomItemPools_tulip.Mechro.YellowPattern` |
+`GD_ItemPools_Shop.WeaponPools.Shoppool_FeaturedItem_WeaponMachine_Skins` |
