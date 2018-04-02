@@ -621,4 +621,4 @@ Pool Name | Used In
 `GD_CustomItemPools_tulip.Mechro.YellowNinja` |
 `GD_CustomItemPools_tulip.Mechro.YellowPale` |
 `GD_CustomItemPools_tulip.Mechro.YellowPattern` |
-`GD_ItemPools_Shop.WeaponPools.Shoppool_FeaturedItem_WeaponMachine_Skins` |
+`GD_ItemPools_Shop.WeaponPools. Shoppool_FeaturedItem_WeaponMachine_Skins` |
