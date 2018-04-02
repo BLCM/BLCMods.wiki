@@ -8,6 +8,8 @@ Aside from unlocking the default console or organising files, most of the steps 
 
 # Part 1: Console Access
 
+This part is automated by the [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool), included in part 2
+
 ## Enabling the Console
 
 The console can be enabled in the `willowinput.ini` in:
@@ -103,6 +105,13 @@ This must be repeated every time you use mods, so it is non-permanent.
 
 Downloads for Cheat Engine can be found [Here](http://www.cheatengine.org/downloads.php)     
 A download without installer is available for [Cheat Engine 6.6](http://www.cheatengine.org/download/CheatEngine66_NOsetup.rar)
+
+#### Autohotkey (Non-Permanent)
+
+The autohotkey script will enable developer commands and bypass the sanity check in addition to regularly patching the game
+To use [C0dyCode's Autohotkey Script](https://github.com/c0dycode/BL2ModStuff/tree/master/Autoexec) to patch the game:
+1. Download an appropriate version of the Autohotkey script
+1. Follow https://github.com/c0dycode/BL2ModStuff/tree/master/Autoexec#installation 
 
 ### For Mac & Linux
 
