@@ -60,7 +60,9 @@ To access `BORDERLANDSGAME`:
 ## Patching Methods
 All of these methods involve changing the non-writable memory of the game's executable so that the console is unrestricted. They all use different methods to change specific values, some can work while the game is running temporarily, others work by editing the executable itself.
 
-### Hex Editing
+### For Windows
+
+#### Hex Editing
 This method uses a hex editor to permanently edit the executable so that the console is fully unlocked.    
 Should work for all platforms, you may need a different hex editor if on non-windows.
 
@@ -75,14 +77,12 @@ Should work for all platforms, you may need a different hex editor if on non-win
 1. Replace `73 00 61 00 79 00` with `00 00 00 00 00 00`.
 1. Save changes.
 
-### UCP Filter Tool
+#### UCP Filter Tool
 To patch the game using [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool):
 
 1. Download and place `FilterTool.jar` in `BORDERLANDSGAME/binaries`   
 1. Open `FilterTool.jar` with [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)  
 1. Follow automated prompts to patch the game
-
-### For Windows
 
 #### The Patcher  
 This method uses the [Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher)   
