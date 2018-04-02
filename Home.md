@@ -5,6 +5,7 @@
 ## User Resources
 **Get started by [[Enabling the console|Tutorial:-Installation]]!**
 - [[UCP Filter Tool]]
+  - [Unofficial Community Patch Setup / Installation FAQ](https://docs.google.com/document/d/17bwfQXWavBDiQuthxueXbRzB7LIx37Ki1a4-P-0qBW8)
 - [[Linux Setup Gotchas]]
 
 ## Tools
