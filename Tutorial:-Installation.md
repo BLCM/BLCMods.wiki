@@ -108,7 +108,8 @@ A download without installer is available for [Cheat Engine 6.6](http://www.chea
 
 #### Autohotkey (Non-Permanent)
 
-The autohotkey script will enable developer commands and bypass the sanity check in addition to regularly patching the game
+The autohotkey script will enable developer commands and bypass the sanity check in addition to regularly patching the game.    It will also automatically execute the patch file so you don't have to type it. Must be run every time you wish to use patched features or mods.      
+
 To use [C0dyCode's Autohotkey Script](https://github.com/c0dycode/BL2ModStuff/tree/master/Autoexec) to patch the game:
 1. Download an appropriate version of the Autohotkey script
 1. Follow [Cody's instructions](https://github.com/c0dycode/BL2ModStuff/tree/master/Autoexec#installation)
