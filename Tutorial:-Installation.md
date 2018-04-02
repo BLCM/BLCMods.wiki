@@ -8,7 +8,7 @@ Aside from unlocking the default console or organising files, most of the steps 
 
 # Part 1: Console Access
 
-This part is automated by the [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool), included in part 2
+This part is automated by the [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool), included in [Part 2](https://github.com/BLCM/BLCMods/wiki/Tutorial:-Installation#ucp-filter-tool)
 
 ## Enabling the Console
 
