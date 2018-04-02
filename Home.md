@@ -28,7 +28,7 @@
 - [Tutorial: DAVE'S BL2 SKIN MODDING GUIDE](https://cdn.rawgit.com/BLCM/BLCMods/bb1933f7/Borderlands%202%20mods/Dave/DAVE%27S%20BL2%20SKIN%20MODDING%20GUIDE.pdf)
 - [[Anatomy of a Patch/Mod File|Anatomy-of-a-Mod-File]]
 - [[Understanding Borderlands Weight and Probability Values]]
-- [[Custom Skin/Head Pool Registry]]
+- [[Custom Skin and Head Pool Registry]]
 - Data Reference Pages
   - [[Level Name Reference]] *(for use in `SparkLevelPatchEntry` hotfixes)*
   - [[Borderlands 2 Container Reference]]
