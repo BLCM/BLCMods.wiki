@@ -65,12 +65,12 @@ Pool Name | Used In
 `GD_CustomItemPools_Iris.Mercenary.IrisHeads` |
 `GD_CustomItemPools_Iris.Siren.IrisHeads` |
 `GD_CustomItemPools_Iris.Soldier.IrisHeads` |
-`GD_CustomItemPools_Lilac.Psycho.BanditCommon` |
+`GD_CustomItemPools_Lilac.Psycho.BanditCommon` | Hemaxhu's Better Quests
 `GD_CustomItemPools_Lilac.Psycho.BanditEpic` |
-`GD_CustomItemPools_Lilac.Psycho.BanditUncommon` |
-`GD_CustomItemPools_Lilac.Psycho.Black` |
-`GD_CustomItemPools_Lilac.Psycho.BlueBold` |
-`GD_CustomItemPools_Lilac.Psycho.BlueBoldAccent` |
+`GD_CustomItemPools_Lilac.Psycho.BanditUncommon` | Hemaxhu's Better Quests
+`GD_CustomItemPools_Lilac.Psycho.Black` | Hemaxhu's Better Quests
+`GD_CustomItemPools_Lilac.Psycho.BlueBold` | Hemaxhu's Better Quests
+`GD_CustomItemPools_Lilac.Psycho.BlueBoldAccent` | Hemaxhu's Better Quests
 `GD_CustomItemPools_Lilac.Psycho.BlueNinja` |
 `GD_CustomItemPools_Lilac.Psycho.BluePale` |
 `GD_CustomItemPools_Lilac.Psycho.BluePattern` |
@@ -79,7 +79,7 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.CyanNinja` |
 `GD_CustomItemPools_Lilac.Psycho.CyanPale` |
 `GD_CustomItemPools_Lilac.Psycho.CyanPattern` |
-`GD_CustomItemPools_Lilac.Psycho.DahlCommon` |
+`GD_CustomItemPools_Lilac.Psycho.DahlCommon` | Hemaxhu's Better Quests
 `GD_CustomItemPools_Lilac.Psycho.DahlEpic` |
 `GD_CustomItemPools_Lilac.Psycho.DahlUncommon` |
 `GD_CustomItemPools_Lilac.Psycho.Gearbox` |
@@ -136,7 +136,7 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.TedioreCommon` |
 `GD_CustomItemPools_Lilac.Psycho.TedioreEpic` |
 `GD_CustomItemPools_Lilac.Psycho.TedioreUncommon` |
-`GD_CustomItemPools_Lilac.Psycho.TorgueCommon` |
+`GD_CustomItemPools_Lilac.Psycho.TorgueCommon` | Hemaxhu's Better Quests
 `GD_CustomItemPools_Lilac.Psycho.TorgueEpic` |
 `GD_CustomItemPools_Lilac.Psycho.TorgueUncommon` |
 `GD_CustomItemPools_Lilac.Psycho.VladofCommon` |
@@ -488,10 +488,10 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.VladofUncommon` |
 `GD_CustomItemPools_MainGame.Soldier.White` |
 `GD_CustomItemPools_MainGame.Soldier.YellowBold` |
-`GD_CustomItemPools_MainGame.Soldier.YellowBoldAccent` |
-`GD_CustomItemPools_MainGame.Soldier.YellowNinja` |
-`GD_CustomItemPools_MainGame.Soldier.YellowPale` |
-`GD_CustomItemPools_MainGame.Soldier.YellowPattern` |
+`GD_CustomItemPools_MainGame.Soldier.YellowBoldAccent` | Hemaxhu's Better Quests
+`GD_CustomItemPools_MainGame.Soldier.YellowNinja` | Hemaxhu's Better Quests
+`GD_CustomItemPools_MainGame.Soldier.YellowPale` | Hemaxhu's Better Quests
+`GD_CustomItemPools_MainGame.Soldier.YellowPattern` | Hemaxhu's Better Quests
 `GD_CustomItemPools_nasturtium.Assassin.NasturtiumEasterHeads` |
 `GD_CustomItemPools_nasturtium.Assassin.NasturtiumEasterSkins` |
 `GD_CustomItemPools_nasturtium.Assassin.NasturtiumVdayHeads` |
@@ -558,7 +558,7 @@ Pool Name | Used In
 `GD_CustomItemPools_tulip.Mechro.CyanPale` |
 `GD_CustomItemPools_tulip.Mechro.CyanPattern` |
 `GD_CustomItemPools_tulip.Mechro.DahlCommon` |
-`GD_CustomItemPools_tulip.Mechro.DahlEpic` |
+`GD_CustomItemPools_tulip.Mechro.DahlEpic` | Hemaxhu's Better Quests
 `GD_CustomItemPools_tulip.Mechro.DahlUncommon` |
 `GD_CustomItemPools_tulip.Mechro.Gearbox` |
 `GD_CustomItemPools_tulip.Mechro.Gray` |
