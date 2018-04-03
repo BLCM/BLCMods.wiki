@@ -82,7 +82,7 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.DahlCommon` | Hemaxhu's Better Quests
 `GD_CustomItemPools_Lilac.Psycho.DahlEpic` |
 `GD_CustomItemPools_Lilac.Psycho.DahlUncommon` |
-`GD_CustomItemPools_Lilac.Psycho.Gearbox` |
+`GD_CustomItemPools_Lilac.Psycho.Gearbox` | AngrierPat's Deputy Badge
 `GD_CustomItemPools_Lilac.Psycho.Gray` |
 `GD_CustomItemPools_Lilac.Psycho.GreenBold` |
 `GD_CustomItemPools_Lilac.Psycho.GreenBoldAccent` |
@@ -347,7 +347,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.DahlUncommon` |
 `GD_CustomItemPools_MainGame.Siren.DigitalEdHeads` |
 `GD_CustomItemPools_MainGame.Siren.DigitalEdSkins` |
-`GD_CustomItemPools_MainGame.Siren.Gearbox` |
+`GD_CustomItemPools_MainGame.Siren.Gearbox` | AngrierPat's Fire Bee
 `GD_CustomItemPools_MainGame.Siren.Gray` |
 `GD_CustomItemPools_MainGame.Siren.GreenBold` |
 `GD_CustomItemPools_MainGame.Siren.GreenBoldAccent` |
@@ -560,7 +560,7 @@ Pool Name | Used In
 `GD_CustomItemPools_tulip.Mechro.DahlCommon` |
 `GD_CustomItemPools_tulip.Mechro.DahlEpic` | Hemaxhu's Better Quests
 `GD_CustomItemPools_tulip.Mechro.DahlUncommon` |
-`GD_CustomItemPools_tulip.Mechro.Gearbox` |
+`GD_CustomItemPools_tulip.Mechro.Gearbox` | AngrierPat's Pandemic Bullyrott
 `GD_CustomItemPools_tulip.Mechro.Gray` |
 `GD_CustomItemPools_tulip.Mechro.GreenBold` |
 `GD_CustomItemPools_tulip.Mechro.GreenBoldAccent` |
