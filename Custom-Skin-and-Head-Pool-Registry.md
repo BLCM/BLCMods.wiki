@@ -4,7 +4,7 @@ Fortunately, the way Gearbox set up the item pools for Skins/Heads, many of thos
 
 This page is intended to serve as a registry for which mods are using which loot pool - if two mods try to use the same pool, they'll be in conflict, and only one of the mods would be running correctly.  So, the thought is that any mod using one of these freed pools would make a note of it here.
 
-At the moment, there is only UCP catalogued here, so it could use some population.
+The large modpacks/standalone mods FFYLands 2 and BL2Reborn aren't catalogued here, since it doesn't really make sense to do so.
 
 # The Loot Pools
 
