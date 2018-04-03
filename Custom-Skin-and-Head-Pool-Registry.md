@@ -243,14 +243,14 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.YellowNinja` |
 `GD_CustomItemPools_MainGame.Assassin.YellowPale` |
 `GD_CustomItemPools_MainGame.Assassin.YellowPattern` | UCP (Add Deliverance to Bad Maw)
-`GD_CustomItemPools_MainGame.Mercenary.BanditCommon` | Hemaxhu's More Chests on Pandora
+`GD_CustomItemPools_MainGame.Mercenary.BanditCommon` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.BanditEpic` |
 `GD_CustomItemPools_MainGame.Mercenary.BanditUncommon` |
-`GD_CustomItemPools_MainGame.Mercenary.Black` | Hemaxhu's More Chests on Pandora
-`GD_CustomItemPools_MainGame.Mercenary.BlueBold` | Hemaxhu's More Chests on Pandora
+`GD_CustomItemPools_MainGame.Mercenary.Black` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
+`GD_CustomItemPools_MainGame.Mercenary.BlueBold` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.BlueBoldAccent` |
 `GD_CustomItemPools_MainGame.Mercenary.BlueNinja` |
-`GD_CustomItemPools_MainGame.Mercenary.BluePale` | Hemaxhu's More Chests on Pandora
+`GD_CustomItemPools_MainGame.Mercenary.BluePale` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.BluePattern` |
 `GD_CustomItemPools_MainGame.Mercenary.Borderlands1Head` |
 `GD_CustomItemPools_MainGame.Mercenary.Borderlands1Skin` |
@@ -258,8 +258,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.CyanBoldAccent` |
 `GD_CustomItemPools_MainGame.Mercenary.CyanNinja` |
 `GD_CustomItemPools_MainGame.Mercenary.CyanPale` |
-`GD_CustomItemPools_MainGame.Mercenary.CyanPattern` | Hemaxhu's More Chests on Pandora
-`GD_CustomItemPools_MainGame.Mercenary.DahlCommon` | Hemaxhu's More Chests on Pandora
+`GD_CustomItemPools_MainGame.Mercenary.CyanPattern` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
+`GD_CustomItemPools_MainGame.Mercenary.DahlCommon` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.DahlEpic` |
 `GD_CustomItemPools_MainGame.Mercenary.DahlUncommon` |
 `GD_CustomItemPools_MainGame.Mercenary.DigitalEdHeads` |
