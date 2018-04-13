@@ -1,6 +1,7 @@
 There are a few caveats which bear mentioning when using mods on Borderlands 2/TPS under Linux.
 
 * [Game Patching](#game-patching)
+* [Run Patches From The "Loading" Screen!](#run-patches-from-the-loading-screen)
 * [Case-Sensitivity Issues](#case-sensitivity-issues)
 * [DLC Directory Ordering Issues](#dlc-directory-ordering-issues)
 * [Problems with connecting to SHIFT](#problems-with-connecting-to-shift)
@@ -12,6 +13,17 @@ In order to enable the console, which is required to run the mods, Windows users
 FilterTool's successor, BLCMM, will support automatically patching `engine.upk` on both Mac and Linux, so I'm not including instructions here for doing so.  Detailed instructions *can* be found here, though: http://apocalyptech.com/games/bl-modding/
 
 Once BLCMM is released (which should be pretty soon, as of February 28, 2018), most of that URL will become pretty obsolete, since BLCMM will take care of it for you.
+
+# Run Patches From The "Loading" Screen!
+
+Windows users are able to run patches from the main menu, but the Linux (and Mac) ports work a little differently, and it won't actually work properly if you try from there.  Instead, you need to do it from the "Press any key" screen, which just has the Borderlands logo and that phrase.  Complicating matters slightly is that you *do* have to go into the main menu first, in order to have all the DLC content loaded and available for patching.  So, in order to execute patches when first starting up, this is the procedure:
+
+1. When you get to the "Press any key" screen, hit a key to go to the main menu
+2. Once at the main menu, wait for a few seconds for the game to establish a connection to Gearbox.  In BL2, you may see a very slight glitch in the character animation when that happens.  In TPS, there's actually some text notifications letting you know that it's attempting the connection, and another message once it succeeds/fails.
+3. Hit `Esc` and then "Yes" to get back out to the Title screen.
+4. From there, you can pull down the terminal and `exec patch.txt` to load your patches.
+
+If you need to re-execute any patches or anything later, be sure to go all the way back out to the title screen again.
 
 # Case-Sensitivity Issues
 
