@@ -38,7 +38,7 @@ That way, FT/BLCMM can continue to use `Patch.txt` for the filename, and you'll 
 
 # DLC Directory Ordering Issues
 
-This is a rather bizarre issue, due to some cross-platform differences between Windows and Linux, and because of some behaviors of the Borderlands engine.
+This is a rather bizarre issue, due to some cross-platform differences between Windows and Linux, and because of some behaviors of the Borderlands engine.  It's worth noting that this issue doesn't actually affect much - you'll miss out on some statements which modify gun parts, mostly - so don't sweat it if you don't want to deal with this.
 
 Basically, when looking for DLC on your hard drive, Borderlands looks inside the `steamassets/dlc` directory and loads the mods in the order they're given by the kernel. On Windows, the filesystem driver will return the directories in alphabetical order by default. On Linux, the order of the directories is effectively random. (When looking at a directory listing via `ls` on Linux, the `ls` command does the sorting for you. If you want to see the "native" order in which the directory entries are given, you can run "`ls -U`" or "`ls --sort=none`".)
 
