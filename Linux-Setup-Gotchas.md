@@ -12,7 +12,7 @@ In order to enable the console, which is required to run the mods, Windows users
 
 FilterTool's successor, BLCMM, will support automatically patching `engine.upk` on both Mac and Linux, so I'm not including instructions here for doing so.  Detailed instructions *can* be found here, though: http://apocalyptech.com/games/bl-modding/
 
-Once BLCMM is released (which should be pretty soon, as of February 28, 2018), most of that URL will become pretty obsolete, since BLCMM will take care of it for you.
+Once BLCMM is released (which should be pretty soon, as of April, 2018), most of that URL will become pretty obsolete, since BLCMM will take care of it for you.
 
 # Run Mods From The "Title" Screen!
 
