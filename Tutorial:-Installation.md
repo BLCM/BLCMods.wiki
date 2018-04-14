@@ -162,15 +162,3 @@ To use [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool) f
  folder then use the button again.
 1. If you wish, use `File>Change default patch` to change the master file.
 1. Press `File>Save patch` and the master file will be updated.
-
-#### ExecLoader
-To use [`ExecLoader.bat`](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat):
-
-1. Download the file
-1. Create a new folder inside `BORDERLANDSGAME/Binaries`
-1. Put `ExecLoader.bat` inside it
-1. Run `ExecLoader.bat`   
-  This will create `Buffer` and `Data` folders.
-1. Place the files you want to install inside `Data`
-1. Run `ExecLoader.bat`  
-  This will create `Autorun` as well as renamed copies of the files in `Data` in `Binaries`
