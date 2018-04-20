@@ -8,7 +8,7 @@
 **Get started by [[Enabling the console|Tutorial:-Installation]]!**
 - [[UCP Filter Tool]]
   - [Unofficial Community Patch Setup / Installation FAQ](https://docs.google.com/document/d/17bwfQXWavBDiQuthxueXbRzB7LIx37Ki1a4-P-0qBW8)
-- [[Linux Setup Gotchas]]
+- [[Linux and Mac Setup Gotchas]]
 
 ## Tools
 - [[UCP Filter Tool]] - Highly recommended mod management tool.  You want to be using this to manage your mods, both for authors and users.
