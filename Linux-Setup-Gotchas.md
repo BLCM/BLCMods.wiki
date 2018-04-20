@@ -1,0 +1,1 @@
+This has been moved to [[Linux and Mac Setup Gotchas]].
