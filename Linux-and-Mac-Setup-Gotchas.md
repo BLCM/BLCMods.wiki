@@ -1,12 +1,12 @@
-There are a few caveats which bear mentioning when using mods on Borderlands 2/TPS under Linux.
+There are a few caveats which bear mentioning when using mods on Borderlands 2/TPS under Linux and Mac.
 
-* [Game Patching](#game-patching)
-* [Run Mods From The "Title" Screen!](#run-mods-from-the-title-screen)
-* [Case-Sensitivity Issues](#case-sensitivity-issues)
-* [DLC Directory Ordering Issues](#dlc-directory-ordering-issues)
-* [Problems with connecting to SHIFT](#problems-with-connecting-to-shift)
+* [Linux/Mac: Game Patching](#linuxmac-game-patching)
+* [Linux/Mac: Run Mods From The "Title" Screen!](#linuxmac-run-mods-from-the-title-screen)
+* [Linux: Case-Sensitivity Issues](#linux-case-sensitivity-issues)
+* [Linux: DLC Directory Ordering Issues](#linux-dlc-directory-ordering-issues)
+* [Linux: Problems with connecting to SHIFT](#linux-problems-with-connecting-to-shift)
 
-# Game Patching
+# Linux/Mac: Game Patching
 
 In order to enable the console, which is required to run the mods, Windows users can use FilterTool to handle automatic patching of the main .EXE file.  This isn't possible on Linux *(or at least nobody's yet taken the time to figure out an equivalent)*, so Linux (and Mac) users must instead edit their `engine.upk` files manually.
 
@@ -14,7 +14,7 @@ FilterTool's successor, BLCMM, will support automatically patching `engine.upk` 
 
 Once BLCMM is released (which should be pretty soon, as of April, 2018), most of that URL will become pretty obsolete, since BLCMM will take care of it for you.
 
-# Run Mods From The "Title" Screen!
+# Linux/Mac: Run Mods From The "Title" Screen!
 
 Windows users are able to run mods from the main menu, but the Linux (and Mac) ports work a little differently, and it won't actually work properly if you try from there.  Instead, you need to do it from the "Press any key" screen, which just has the Borderlands logo and that phrase.  Complicating matters slightly is that you *do* have to go into the main menu first, in order to have all the DLC content loaded and available for patching.  So, in order to execute mods when first starting up, this is the procedure:
 
@@ -25,7 +25,7 @@ Windows users are able to run mods from the main menu, but the Linux (and Mac) p
 
 If you need to re-execute any patches or anything later, be sure to go all the way back out to the title screen again.
 
-# Case-Sensitivity Issues
+# Linux: Case-Sensitivity Issues
 
 When you type `exec <filename>` at the console to load up a patch file, on Linux the engine will automatically convert the filename to all-lowercase, so the patch you're trying to execute *must* have an all-lowercase filename to match.  This can be somewhat confusing, since the error message you'll see at the console will retain the case as you typed it in, rather than the lowercase version.
 
@@ -36,7 +36,7 @@ Since FilterTool/BLCMM both expect the default filename to be `Patch.txt` (with 
 
 That way, FT/BLCMM can continue to use `Patch.txt` for the filename, and you'll be able to just type `exec patch` from the console to load your patches.
 
-# DLC Directory Ordering Issues
+# Linux: DLC Directory Ordering Issues
 
 This is a rather bizarre issue, due to some cross-platform differences between Windows and Linux, and because of some behaviors of the Borderlands engine.  It's worth noting that this issue doesn't actually affect much - you'll miss out on some statements which modify gun parts, mostly - so don't sweat it if you don't want to deal with this.
 
@@ -69,7 +69,7 @@ Note the special string "`\040`" in the pathname, required because there's a spa
 
 So... yeah. That is quite weird, and I suspect not a lot of folks are going to be willing to do something like that to their system, just to support some game mods. Still, if you're looking for 100% mod compatibility inside Linux, this is a step you'll have to deal with.
 
-# Problems with connecting to SHIFT
+# Linux: Problems with connecting to SHIFT
 On some distros (Arch Linux for example), SSL sertificates is stored in `/etc/ssl` rather than `/usr/lib/ssl`. This will cause problems while connecting to SHIFT. Simple solution is to create a symlink:
 `ln -s /etc/ssl /usr/lib/ssl`
 But it can cause troubles, so the best way to handle this is to launch game with `SSL_CERT_DIR=/etc/ssl/certs`. Source: https://wiki.archlinux.org/index.php/Steam/Game-specific_troubleshooting#Logging_into_SHiFT
