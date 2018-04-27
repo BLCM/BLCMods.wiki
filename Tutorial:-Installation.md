@@ -84,6 +84,12 @@ To patch the game using [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/U
 1. Open `FilterTool.jar` with [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)  
 1. Follow automated prompts to patch the game
 
+#### Hex Multitool
+![This method uses c0dycode's [Hex Multitool](https://github.com/c0dycode/Borderlands-Hex-Multitool) ](https://raw.githubusercontent.com/c0dycode/Borderlands-Hex-Multitool/master/Images/UI.png)
+Does basically the same as the UCP Filter Tool but doesn't offer any mod organizing.
+Also has some additional patches like maximum currency, level and turning off sanity checks.
+Run the Multiool executable, select your `Borderlands2.exe` and/or `BorderlandsPreSequel.exe`, select your prefered options and click apply.
+
 #### The Patcher  
 This method uses the [Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher)   
 Which will automatically hex edit the executable and set your `ConsoleKey` (as already done in Part 1)    
