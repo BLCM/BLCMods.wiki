@@ -132,23 +132,6 @@ Where `*` is the filename of each file you installed to `BORDERLANDSGAME/binarie
 The extension must also be included (usually `.txt`, sometimes there is no extension)  
 You will need to do this every time you launch the game.
 
-## Organising Files
-
-Since you must run an exec command on every file, it is a good idea to organise the files in a way that allows the formation of a master file; A file that will execute every other file so you only need to execute one.
-
-This master file can be created by:
-- Pasting the contents of each file onto the end of one   
-(you now don't need any of the other files)   
-*OR*
-- Writing a file that contains (for each on a separate line) `Exec *` for each file  
-(Doesn't handle files with names containing spaces or graves)   
-*OR*
-- Using [UCP Filter Tool](https://www.dropbox.com/sh/isg9g1sj155r08z/AABIgLFZZ9bryhSjQuqMUiYsa?dl=0#) to customise your patch install and install mods through a unified graphical user interface.   
-(Requires [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html))   
-*OR*
-- Using [`ExecLoader.bat`](https://github.com/BL2CP/BLCMods/blob/master/ExecLoader.bat) to construct `Autorun`   
-(Must be stored in a subfolder of `Binaries`, only for Windows)
-
 #### UCP Filter Tool 
 
 To use [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool) for organising files:
