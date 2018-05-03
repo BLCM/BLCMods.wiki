@@ -1,6 +1,6 @@
 **NOTE:** This page is pre-release, details are subject to change, and BLCMM has **not** been released yet.  This may just get folded into a main documentation page for BLCMM when that eventually happens, just wanted to get this down and in the wiki for the time being...
 
-In general, BLCMM works just like FilterTool did, and the differences in functionality should in general be very obvious and straightforward.  There's a few differences which may bear pointing out for people already familiar with FilterTool who are migrating to BLCMM, though:
+In general, BLCMM works just like FilterTool did, and the differences in functionality should be mostly obvious and straightforward.  There's a few differences which may bear pointing out for people already familiar with FilterTool who are migrating to BLCMM, though:
 
 * BLCMM does not get installed into BL2 or TPS's "binaries" folder.  It lives in its own installation directory and can be used to manage both BL2 and TPS patch files/mods.
 
