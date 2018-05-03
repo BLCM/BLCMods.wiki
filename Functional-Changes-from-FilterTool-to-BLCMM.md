@@ -14,8 +14,8 @@ In general, BLCMM works just like FilterTool did, and the differences in functio
   * Cyan: top-level folder, and "mods" folder.
   * Blue: hotfixes
   * Purple: "mutually exclusive" category, in which only a single option can be active at a time
-  * Dark Green: A statement which is overridden by another statement later in the file
-  * Light Green: The statement which overrode a previous one.
+  * Dark Green: A statement which is overwritten by another statement later in the file
+  * Light Green: The statement which is overwriting a previous one.
   * Red: syntax errors which will not be processed correctly by Borderlands
   * Orange: Content errors which might not be processed correctly by Borderlands
   * Magenta: Style warnings which work in Borderlands but are not recommended
