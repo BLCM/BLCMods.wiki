@@ -4,7 +4,7 @@ In general, BLCMM works just like FilterTool did, and the differences in functio
 
 * BLCMM does not get installed into BL2 or TPS's "binaries" folder.  It lives in its own installation directory and the same BLCMM install can be used to manage both BL2 and TPS patch files/mods.
 
-  * There is no longer a "default" patch file configured in BLCMM's settings.  Instead, the app will remember up to ten files which were opened in the past, and provide those via a "Recent" menu.
+* There is no longer a "default" patch file configured in BLCMM's settings.  Instead, the app will remember up to ten files which were opened in the past, and provide those via a "Recent" menu.
 
 * Users who use the "Import mods folder" functionality should note that the names used to import mods has changed slightly since FilterTool, and re-importing the same mods folder as before may result in duplicate mods.  It's recommended to delete your mods folder inside BLCMM once, before using "Import mods folder" for the first time in BLCMM.  (Subsequent uses of "Import mods folder" will work fine without having to do anything special.)
 
