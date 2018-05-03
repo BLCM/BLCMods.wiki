@@ -10,7 +10,7 @@ In general, BLCMM works just like FilterTool did, and the differences in functio
 
 * The native file format that BLCMM saves in has been updated considerably.  The file is still directly executable by Borderlands, but it will look rather different to anyone looking at the saved file in a text editor.  BLCMM can still export into the FilterTool-style format if desired, and BLCMM can read FilterTool-style patches with no problems.
 
-* Hotfix files, of the sort that can be processed by [[adudney's hotfix converter|https://github.com/adudney/BL2_Converter]] can now be imported directly into BLCMM, rather than having to convert them.
+* Original-style Hotfix files, of the sort that can be processed by [[adudney's hotfix converter|https://github.com/adudney/BL2_Converter]] can now be imported directly into BLCMM, rather than having to convert them.
 
 * Color highlighting has been added to the main tree.  *(Need to post examples of these)*
   * Cyan: top-level folder, and "mods" folder.
