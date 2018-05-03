@@ -20,4 +20,6 @@ In general, BLCMM works just like FilterTool did, and the differences in functio
   * Orange: Content errors which might not be processed correctly by Borderlands
   * Magenta: Style warnings which work in Borderlands but are not recommended
 
-* "Import single mod" has been moved to the File menu
+* Moved functionality:
+  * "Import single mod" has been moved to the File menu
+  * The Content and Structural edit checkboxes have been moved from the "tools" menu to the "Settings" dialog.
