@@ -6,6 +6,8 @@ In general, BLCMM works just like FilterTool did, and the differences in functio
 
   * There is no longer a "default" patch file configured in BLCMM's settings.  Instead, the app will remember up to ten files which were opened in the past, and provide those via a "Recent" menu.
 
+* Users who use the "Import mods folder" functionality should note that the names used to import mods has changed slightly since FilterTool, and re-importing the same mods folder as before may result in duplicate mods.  It's recommended to delete your mods folder inside BLCMM once, before using "Import mods folder" for the first time in BLCMM.  (Subsequent uses of "Import mods folder" will work fine without having to do anything special.)
+
 * The native file format that BLCMM saves in has been updated considerably.  The file is still directly executable by Borderlands, but it will look rather different to anyone looking at the saved file in a text editor.  BLCMM can still export into the FilterTool-style format if desired, though.
 
 * Hotfix files, of the sort that can be processed by [[adudney's hotfix converter|https://github.com/adudney/BL2_Converter]] can now be imported directly into BLCMM, rather than having to convert them.
@@ -21,5 +23,5 @@ In general, BLCMM works just like FilterTool did, and the differences in functio
   * Magenta: Style warnings which work in Borderlands but are not recommended
 
 * Moved functionality:
-  * "Import single mod" has been moved to the File menu
+  * "Import single mod", "Import mods folder", and "Import zip folder" have been moved to the File menu
   * The Content and Structural edit checkboxes have been moved from the "tools" menu to the "Settings" dialog.
