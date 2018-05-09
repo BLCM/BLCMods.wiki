@@ -31,6 +31,7 @@
 ***
 - [[Understanding Borderlands Weight and Probability Values]]
 - [[Custom Skin and Head Pool Registry]]
+- [[Custom SkinCOM/SkinGrenade/SkinRelic/SkinShield Registry|Custom SkinCOM Registry]]
 ***
 - Data Reference Pages
   - [[Level Name Reference]] *(for use in `SparkLevelPatchEntry` hotfixes)*
