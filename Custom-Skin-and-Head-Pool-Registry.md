@@ -12,8 +12,8 @@ A pool without any note on the righthand side should be open for use!
 
 Pool Name | Used In
 --- | ---
-`GD_CustomItemPools_allium.Assassin.AlliumTGHeads` |
-`GD_CustomItemPools_allium.Assassin.AlliumTGSkins` |
+`GD_CustomItemPools_allium.Assassin.AlliumTGHeads` | Aaron0000 sekrit project
+`GD_CustomItemPools_allium.Assassin.AlliumTGSkins` | Aaron0000 sekrit project
 `GD_CustomItemPools_allium.Assassin.AlliumXmasHeads` |
 `GD_CustomItemPools_allium.Assassin.AlliumXmasSkins` |
 `GD_CustomItemPools_allium.Mechro.AlliumTGHeads` |
