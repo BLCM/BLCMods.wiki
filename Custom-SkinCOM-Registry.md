@@ -1,6 +1,6 @@
 See also: [[Custom Skin and Head Pool Registry]]
 
-One newish modding technique (as of May 2018) is to convert Skin/Head resources in Borderlands 2/TPS into other types of items.  The most common right now is Class Mods, though technically any kind of item can be created based on a skin.  (Weapons cannot be created via this method, since they are a different data type in the game.)
+One newish modding technique (or at least a technique which hasn't been widely used, prior to May 2018) is to convert Skin/Head resources in Borderlands 2/TPS into other types of items.  The most common right now is Class Mods, though technically any kind of item can be created based on a skin.  (Weapons cannot be created via this method, since they are a different data type in the game.)
 
 Much like the [[Custom Skin and Head Pool Registry]], as the use of SkinCOMs and the like become more prevalent, it might be useful to have a registry of what mods have laid claim to which skins/heads, so that's what this page is for.  If you're a mod author using a skin or head to create one of these newfangled items, add it to this page so that we don't end up with conflicts between mods.
 
