@@ -16,8 +16,8 @@ Pool Name | Used In
 --- | ---
 `GD_CustomItemPools_allium.Assassin.AlliumTGHeads` | Aaron0000's Slayer of Crawmerax COM
 `GD_CustomItemPools_allium.Assassin.AlliumTGSkins` | Aaron0000's Slayer of Seraphs COM
-`GD_CustomItemPools_allium.Assassin.AlliumXmasHeads` |
-`GD_CustomItemPools_allium.Assassin.AlliumXmasSkins` |
+`GD_CustomItemPools_allium.Assassin.AlliumXmasHeads` | Apocalyptech (unreleased)
+`GD_CustomItemPools_allium.Assassin.AlliumXmasSkins` | Apocalyptech (unreleased)
 `GD_CustomItemPools_allium.Mechro.AlliumTGHeads` |
 `GD_CustomItemPools_allium.Mechro.AlliumTGSkins` |
 `GD_CustomItemPools_allium.Mechro.AlliumXmasHeads` |
