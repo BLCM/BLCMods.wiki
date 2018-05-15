@@ -139,8 +139,8 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.TedioreEpic` |
 `GD_CustomItemPools_Lilac.Psycho.TedioreUncommon` |
 `GD_CustomItemPools_Lilac.Psycho.TorgueCommon` | Hemaxhu's Better Quests
-`GD_CustomItemPools_Lilac.Psycho.TorgueEpic` |
-`GD_CustomItemPools_Lilac.Psycho.TorgueUncommon` |
+`GD_CustomItemPools_Lilac.Psycho.TorgueEpic` | Apocalyptech (unreleased)
+`GD_CustomItemPools_Lilac.Psycho.TorgueUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_Lilac.Psycho.VladofCommon` |
 `GD_CustomItemPools_Lilac.Psycho.VladofEpic` |
 `GD_CustomItemPools_Lilac.Psycho.VladofUncommon` |
@@ -234,8 +234,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.TedioreEpic` | UCP (Buff Pot O' Gold)
 `GD_CustomItemPools_MainGame.Assassin.TedioreUncommon` |
 `GD_CustomItemPools_MainGame.Assassin.TorgueCommon` | UCP (Add Pitchfork, etc, to Prospector Zeke #2)
-`GD_CustomItemPools_MainGame.Assassin.TorgueEpic` |
-`GD_CustomItemPools_MainGame.Assassin.TorgueUncommon` |
+`GD_CustomItemPools_MainGame.Assassin.TorgueEpic` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Assassin.TorgueUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Assassin.VladofCommon` |
 `GD_CustomItemPools_MainGame.Assassin.VladofEpic` |
 `GD_CustomItemPools_MainGame.Assassin.VladofUncommon` |
@@ -317,8 +317,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.TedioreEpic` |
 `GD_CustomItemPools_MainGame.Mercenary.TedioreUncommon` |
 `GD_CustomItemPools_MainGame.Mercenary.TorgueCommon` |
-`GD_CustomItemPools_MainGame.Mercenary.TorgueEpic` |
-`GD_CustomItemPools_MainGame.Mercenary.TorgueUncommon` |
+`GD_CustomItemPools_MainGame.Mercenary.TorgueEpic` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Mercenary.TorgueUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Mercenary.VladofCommon` |
 `GD_CustomItemPools_MainGame.Mercenary.VladofEpic` |
 `GD_CustomItemPools_MainGame.Mercenary.VladofUncommon` |
@@ -400,8 +400,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.TedioreEpic` |
 `GD_CustomItemPools_MainGame.Siren.TedioreUncommon` |
 `GD_CustomItemPools_MainGame.Siren.TorgueCommon` |
-`GD_CustomItemPools_MainGame.Siren.TorgueEpic` |
-`GD_CustomItemPools_MainGame.Siren.TorgueUncommon` |
+`GD_CustomItemPools_MainGame.Siren.TorgueEpic` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Siren.TorgueUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Siren.VladofCommon` |
 `GD_CustomItemPools_MainGame.Siren.VladofEpic` |
 `GD_CustomItemPools_MainGame.Siren.VladofUncommon` |
@@ -483,8 +483,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.TedioreEpic` |
 `GD_CustomItemPools_MainGame.Soldier.TedioreUncommon` |
 `GD_CustomItemPools_MainGame.Soldier.TorgueCommon` |
-`GD_CustomItemPools_MainGame.Soldier.TorgueEpic` |
-`GD_CustomItemPools_MainGame.Soldier.TorgueUncommon` |
+`GD_CustomItemPools_MainGame.Soldier.TorgueEpic` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Soldier.TorgueUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Soldier.VladofCommon` |
 `GD_CustomItemPools_MainGame.Soldier.VladofEpic` |
 `GD_CustomItemPools_MainGame.Soldier.VladofUncommon` |
@@ -612,8 +612,8 @@ Pool Name | Used In
 `GD_CustomItemPools_tulip.Mechro.TedioreEpic` |
 `GD_CustomItemPools_tulip.Mechro.TedioreUncommon` |
 `GD_CustomItemPools_tulip.Mechro.TorgueCommon` |
-`GD_CustomItemPools_tulip.Mechro.TorgueEpic` |
-`GD_CustomItemPools_tulip.Mechro.TorgueUncommon` |
+`GD_CustomItemPools_tulip.Mechro.TorgueEpic` | Apocalyptech (unreleased)
+`GD_CustomItemPools_tulip.Mechro.TorgueUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_tulip.Mechro.VladofCommon` |
 `GD_CustomItemPools_tulip.Mechro.VladofEpic` |
 `GD_CustomItemPools_tulip.Mechro.VladofUncommon` |
