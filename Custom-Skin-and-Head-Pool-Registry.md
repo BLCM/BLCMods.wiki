@@ -20,8 +20,8 @@ Pool Name | Used In
 `GD_CustomItemPools_allium.Assassin.AlliumXmasSkins` | Apocalyptech (unreleased)
 `GD_CustomItemPools_allium.Mechro.AlliumTGHeads` | Apocalyptech (unreleased)
 `GD_CustomItemPools_allium.Mechro.AlliumTGSkins` | Apocalyptech (unreleased)
-`GD_CustomItemPools_allium.Mechro.AlliumXmasHeads` |
-`GD_CustomItemPools_allium.Mechro.AlliumXmasSkins` |
+`GD_CustomItemPools_allium.Mechro.AlliumXmasHeads` | Apocalyptech (unreleased)
+`GD_CustomItemPools_allium.Mechro.AlliumXmasSkins` | Apocalyptech (unreleased)
 `GD_CustomItemPools_allium.Mercenary.AlliumTGHeads` |
 `GD_CustomItemPools_allium.Mercenary.AlliumTGSkins` |
 `GD_CustomItemPools_allium.Mercenary.AlliumXmasHeads` |
