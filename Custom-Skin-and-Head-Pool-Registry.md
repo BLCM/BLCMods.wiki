@@ -18,8 +18,8 @@ Pool Name | Used In
 `GD_CustomItemPools_allium.Assassin.AlliumTGSkins` | Aaron0000's Slayer of Seraphs COM
 `GD_CustomItemPools_allium.Assassin.AlliumXmasHeads` | Apocalyptech (unreleased)
 `GD_CustomItemPools_allium.Assassin.AlliumXmasSkins` | Apocalyptech (unreleased)
-`GD_CustomItemPools_allium.Mechro.AlliumTGHeads` |
-`GD_CustomItemPools_allium.Mechro.AlliumTGSkins` |
+`GD_CustomItemPools_allium.Mechro.AlliumTGHeads` | Apocalyptech (unreleased)
+`GD_CustomItemPools_allium.Mechro.AlliumTGSkins` | Apocalyptech (unreleased)
 `GD_CustomItemPools_allium.Mechro.AlliumXmasHeads` |
 `GD_CustomItemPools_allium.Mechro.AlliumXmasSkins` |
 `GD_CustomItemPools_allium.Mercenary.AlliumTGHeads` |
@@ -142,8 +142,8 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.TorgueEpic` | Apocalyptech (unreleased)
 `GD_CustomItemPools_Lilac.Psycho.TorgueUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_Lilac.Psycho.VladofCommon` |
-`GD_CustomItemPools_Lilac.Psycho.VladofEpic` |
-`GD_CustomItemPools_Lilac.Psycho.VladofUncommon` |
+`GD_CustomItemPools_Lilac.Psycho.VladofEpic` | Apocalyptech (unreleased)
+`GD_CustomItemPools_Lilac.Psycho.VladofUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_Lilac.Psycho.White` |
 `GD_CustomItemPools_Lilac.Psycho.YellowBold` |
 `GD_CustomItemPools_Lilac.Psycho.YellowBoldAccent` |
@@ -237,8 +237,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.TorgueEpic` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Assassin.TorgueUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Assassin.VladofCommon` |
-`GD_CustomItemPools_MainGame.Assassin.VladofEpic` |
-`GD_CustomItemPools_MainGame.Assassin.VladofUncommon` |
+`GD_CustomItemPools_MainGame.Assassin.VladofEpic` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Assassin.VladofUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Assassin.White` |
 `GD_CustomItemPools_MainGame.Assassin.YellowBold` |
 `GD_CustomItemPools_MainGame.Assassin.YellowBoldAccent` |
@@ -320,8 +320,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.TorgueEpic` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Mercenary.TorgueUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Mercenary.VladofCommon` |
-`GD_CustomItemPools_MainGame.Mercenary.VladofEpic` |
-`GD_CustomItemPools_MainGame.Mercenary.VladofUncommon` |
+`GD_CustomItemPools_MainGame.Mercenary.VladofEpic` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Mercenary.VladofUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Mercenary.White` |
 `GD_CustomItemPools_MainGame.Mercenary.YellowBold` |
 `GD_CustomItemPools_MainGame.Mercenary.YellowBoldAccent` |
@@ -403,8 +403,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.TorgueEpic` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Siren.TorgueUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Siren.VladofCommon` |
-`GD_CustomItemPools_MainGame.Siren.VladofEpic` |
-`GD_CustomItemPools_MainGame.Siren.VladofUncommon` |
+`GD_CustomItemPools_MainGame.Siren.VladofEpic` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Siren.VladofUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Siren.White` |
 `GD_CustomItemPools_MainGame.Siren.YellowBold` |
 `GD_CustomItemPools_MainGame.Siren.YellowBoldAccent` |
@@ -486,8 +486,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.TorgueEpic` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Soldier.TorgueUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Soldier.VladofCommon` |
-`GD_CustomItemPools_MainGame.Soldier.VladofEpic` |
-`GD_CustomItemPools_MainGame.Soldier.VladofUncommon` |
+`GD_CustomItemPools_MainGame.Soldier.VladofEpic` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Soldier.VladofUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_MainGame.Soldier.White` |
 `GD_CustomItemPools_MainGame.Soldier.YellowBold` |
 `GD_CustomItemPools_MainGame.Soldier.YellowBoldAccent` | Hemaxhu's Better Quests
@@ -615,8 +615,8 @@ Pool Name | Used In
 `GD_CustomItemPools_tulip.Mechro.TorgueEpic` | Apocalyptech (unreleased)
 `GD_CustomItemPools_tulip.Mechro.TorgueUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_tulip.Mechro.VladofCommon` |
-`GD_CustomItemPools_tulip.Mechro.VladofEpic` |
-`GD_CustomItemPools_tulip.Mechro.VladofUncommon` |
+`GD_CustomItemPools_tulip.Mechro.VladofEpic` | Apocalyptech (unreleased)
+`GD_CustomItemPools_tulip.Mechro.VladofUncommon` | Apocalyptech (unreleased)
 `GD_CustomItemPools_tulip.Mechro.White` |
 `GD_CustomItemPools_tulip.Mechro.YellowBold` |
 `GD_CustomItemPools_tulip.Mechro.YellowBoldAccent` |
