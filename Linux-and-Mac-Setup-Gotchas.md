@@ -5,6 +5,7 @@ There are a few caveats which bear mentioning when using mods on Borderlands 2/T
 * [Linux: Case-Sensitivity Issues](#linux-case-sensitivity-issues)
 * [Linux: DLC Directory Ordering Issues](#linux-dlc-directory-ordering-issues)
 * [Linux: Problems with connecting to SHIFT](#linux-problems-with-connecting-to-shift)
+* [Linux and Mac: Bypassing the Sanity Check](#linux-and-mac-bypassing-the-sanity-check)
 
 # Linux/Mac: Game Patching
 
@@ -73,3 +74,10 @@ So... yeah. That is quite weird, and I suspect not a lot of folks are going to b
 On some distros (Arch Linux for example), SSL sertificates is stored in `/etc/ssl` rather than `/usr/lib/ssl`. This will cause problems while connecting to SHIFT. Simple solution is to create a symlink:
 `ln -s /etc/ssl /usr/lib/ssl`
 But it can cause troubles, so the best way to handle this is to launch game with `SSL_CERT_DIR=/etc/ssl/certs`. Source: https://wiki.archlinux.org/index.php/Steam/Game-specific_troubleshooting#Logging_into_SHiFT
+
+# Linux and Mac: Bypassing the Sanity Check
+This actually affects Windows as well.  When Borderlands loads a savegame, it runs all the weapons and items in the savegame through a "sanity check" to make sure that the items are valid. If an item/weapon is discovered which fails the check, it is silently removed from your inventory. If you don't notice at the time and the game saves over your game, you'll have lost that item. (Hitting `Alt-F4` to force-quit the game would prevent overwriting your save, if you notice in time.)
+
+Some Borderlands mods will create items which would otherwise run afoul of this sanity check. So long as you remember to execute the patch/mod before continuing the game from the main menu, the sanity check won't touch your modded weapons, but it's easy to occasionally forget to execute the mod before actually loading the game, which could lead to lost items. So, the solution is to disable these checks!
+
+For Windows users, c0dycode has created a [[Hex Multitool|https://github.com/c0dycode/Borderlands-Hex-Multitool]Hex Multitool]] utility to handle hex-editing this sanity check out (among other tweaks).  He's also got a [[Borderlands Mac and Linux Stuff|https://github.com/c0dycode/Borderlands-Mac-Linux-Stuff]] page with information on hex-editing on Mac and Linux, along with a little Python script to automate it for you.
