@@ -16,16 +16,16 @@ Pool Name | Used In
 --- | ---
 `GD_CustomItemPools_allium.Assassin.AlliumTGHeads` | Aaron0000's Slayer of Crawmerax COM
 `GD_CustomItemPools_allium.Assassin.AlliumTGSkins` | Aaron0000's Slayer of Seraphs COM
-`GD_CustomItemPools_allium.Assassin.AlliumXmasHeads` | Apocalyptech (unreleased)
-`GD_CustomItemPools_allium.Assassin.AlliumXmasSkins` | Apocalyptech (unreleased)
-`GD_CustomItemPools_allium.Mechro.AlliumTGHeads` | Apocalyptech (unreleased)
-`GD_CustomItemPools_allium.Mechro.AlliumTGSkins` | Apocalyptech (unreleased)
-`GD_CustomItemPools_allium.Mechro.AlliumXmasHeads` | Apocalyptech (unreleased)
-`GD_CustomItemPools_allium.Mechro.AlliumXmasSkins` | Apocalyptech (unreleased)
+`GD_CustomItemPools_allium.Assassin.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Assassin.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Mechro.AlliumTGHeads` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Mechro.AlliumTGSkins` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Mechro.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Mechro.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Mercenary.AlliumTGHeads` |
 `GD_CustomItemPools_allium.Mercenary.AlliumTGSkins` |
 `GD_CustomItemPools_allium.Mercenary.AlliumXmasHeads` |
-`GD_CustomItemPools_allium.Mercenary.AlliumXmasSkins` |
+`GD_CustomItemPools_allium.Mercenary.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Psycho.AlliumTGHeads` |
 `GD_CustomItemPools_allium.Psycho.AlliumTGSkins` |
 `GD_CustomItemPools_allium.Psycho.AlliumXmasHeads` |
@@ -139,11 +139,11 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.TedioreEpic` |
 `GD_CustomItemPools_Lilac.Psycho.TedioreUncommon` |
 `GD_CustomItemPools_Lilac.Psycho.TorgueCommon` | Hemaxhu's Better Quests
-`GD_CustomItemPools_Lilac.Psycho.TorgueEpic` | Apocalyptech (unreleased)
-`GD_CustomItemPools_Lilac.Psycho.TorgueUncommon` | Apocalyptech (unreleased)
+`GD_CustomItemPools_Lilac.Psycho.TorgueEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Lilac.Psycho.TorgueUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Lilac.Psycho.VladofCommon` |
-`GD_CustomItemPools_Lilac.Psycho.VladofEpic` | Apocalyptech (unreleased)
-`GD_CustomItemPools_Lilac.Psycho.VladofUncommon` | Apocalyptech (unreleased)
+`GD_CustomItemPools_Lilac.Psycho.VladofEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Lilac.Psycho.VladofUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Lilac.Psycho.White` |
 `GD_CustomItemPools_Lilac.Psycho.YellowBold` |
 `GD_CustomItemPools_Lilac.Psycho.YellowBoldAccent` |
@@ -234,11 +234,11 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.TedioreEpic` | UCP (Buff Pot O' Gold)
 `GD_CustomItemPools_MainGame.Assassin.TedioreUncommon` |
 `GD_CustomItemPools_MainGame.Assassin.TorgueCommon` | UCP (Add Pitchfork, etc, to Prospector Zeke #2)
-`GD_CustomItemPools_MainGame.Assassin.TorgueEpic` | Apocalyptech (unreleased)
-`GD_CustomItemPools_MainGame.Assassin.TorgueUncommon` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Assassin.TorgueEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Assassin.TorgueUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Assassin.VladofCommon` |
-`GD_CustomItemPools_MainGame.Assassin.VladofEpic` | Apocalyptech (unreleased)
-`GD_CustomItemPools_MainGame.Assassin.VladofUncommon` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Assassin.VladofEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Assassin.VladofUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Assassin.White` |
 `GD_CustomItemPools_MainGame.Assassin.YellowBold` |
 `GD_CustomItemPools_MainGame.Assassin.YellowBoldAccent` |
@@ -317,11 +317,11 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.TedioreEpic` |
 `GD_CustomItemPools_MainGame.Mercenary.TedioreUncommon` |
 `GD_CustomItemPools_MainGame.Mercenary.TorgueCommon` |
-`GD_CustomItemPools_MainGame.Mercenary.TorgueEpic` | Apocalyptech (unreleased)
-`GD_CustomItemPools_MainGame.Mercenary.TorgueUncommon` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Mercenary.TorgueEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Mercenary.TorgueUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Mercenary.VladofCommon` |
-`GD_CustomItemPools_MainGame.Mercenary.VladofEpic` | Apocalyptech (unreleased)
-`GD_CustomItemPools_MainGame.Mercenary.VladofUncommon` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Mercenary.VladofEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Mercenary.VladofUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Mercenary.White` |
 `GD_CustomItemPools_MainGame.Mercenary.YellowBold` |
 `GD_CustomItemPools_MainGame.Mercenary.YellowBoldAccent` |
@@ -400,11 +400,11 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.TedioreEpic` |
 `GD_CustomItemPools_MainGame.Siren.TedioreUncommon` |
 `GD_CustomItemPools_MainGame.Siren.TorgueCommon` |
-`GD_CustomItemPools_MainGame.Siren.TorgueEpic` | Apocalyptech (unreleased)
-`GD_CustomItemPools_MainGame.Siren.TorgueUncommon` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Siren.TorgueEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Siren.TorgueUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Siren.VladofCommon` |
-`GD_CustomItemPools_MainGame.Siren.VladofEpic` | Apocalyptech (unreleased)
-`GD_CustomItemPools_MainGame.Siren.VladofUncommon` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Siren.VladofEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Siren.VladofUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Siren.White` |
 `GD_CustomItemPools_MainGame.Siren.YellowBold` |
 `GD_CustomItemPools_MainGame.Siren.YellowBoldAccent` |
@@ -483,11 +483,11 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.TedioreEpic` |
 `GD_CustomItemPools_MainGame.Soldier.TedioreUncommon` |
 `GD_CustomItemPools_MainGame.Soldier.TorgueCommon` |
-`GD_CustomItemPools_MainGame.Soldier.TorgueEpic` | Apocalyptech (unreleased)
-`GD_CustomItemPools_MainGame.Soldier.TorgueUncommon` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Soldier.TorgueEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Soldier.TorgueUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Soldier.VladofCommon` |
-`GD_CustomItemPools_MainGame.Soldier.VladofEpic` | Apocalyptech (unreleased)
-`GD_CustomItemPools_MainGame.Soldier.VladofUncommon` | Apocalyptech (unreleased)
+`GD_CustomItemPools_MainGame.Soldier.VladofEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Soldier.VladofUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Soldier.White` |
 `GD_CustomItemPools_MainGame.Soldier.YellowBold` |
 `GD_CustomItemPools_MainGame.Soldier.YellowBoldAccent` | Hemaxhu's Better Quests
@@ -612,11 +612,11 @@ Pool Name | Used In
 `GD_CustomItemPools_tulip.Mechro.TedioreEpic` |
 `GD_CustomItemPools_tulip.Mechro.TedioreUncommon` |
 `GD_CustomItemPools_tulip.Mechro.TorgueCommon` |
-`GD_CustomItemPools_tulip.Mechro.TorgueEpic` | Apocalyptech (unreleased)
-`GD_CustomItemPools_tulip.Mechro.TorgueUncommon` | Apocalyptech (unreleased)
+`GD_CustomItemPools_tulip.Mechro.TorgueEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_tulip.Mechro.TorgueUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_tulip.Mechro.VladofCommon` |
-`GD_CustomItemPools_tulip.Mechro.VladofEpic` | Apocalyptech (unreleased)
-`GD_CustomItemPools_tulip.Mechro.VladofUncommon` | Apocalyptech (unreleased)
+`GD_CustomItemPools_tulip.Mechro.VladofEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_tulip.Mechro.VladofUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_tulip.Mechro.White` |
 `GD_CustomItemPools_tulip.Mechro.YellowBold` |
 `GD_CustomItemPools_tulip.Mechro.YellowBoldAccent` |
