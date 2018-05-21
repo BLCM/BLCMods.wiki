@@ -29,7 +29,7 @@ Pool Name | Used In
 `GD_CustomItemPools_allium.Psycho.AlliumTGHeads` |
 `GD_CustomItemPools_allium.Psycho.AlliumTGSkins` |
 `GD_CustomItemPools_allium.Psycho.AlliumXmasHeads` |
-`GD_CustomItemPools_allium.Psycho.AlliumXmasSkins` |
+`GD_CustomItemPools_allium.Psycho.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Siren.AlliumTGHeads` |
 `GD_CustomItemPools_allium.Siren.AlliumTGSkins` |
 `GD_CustomItemPools_allium.Siren.AlliumXmasHeads` |
