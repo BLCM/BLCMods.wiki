@@ -24,20 +24,20 @@ Pool Name | Used In
 `GD_CustomItemPools_allium.Mechro.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Mercenary.AlliumTGHeads` |
 `GD_CustomItemPools_allium.Mercenary.AlliumTGSkins` |
-`GD_CustomItemPools_allium.Mercenary.AlliumXmasHeads` |
+`GD_CustomItemPools_allium.Mercenary.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Mercenary.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Psycho.AlliumTGHeads` |
 `GD_CustomItemPools_allium.Psycho.AlliumTGSkins` |
-`GD_CustomItemPools_allium.Psycho.AlliumXmasHeads` |
+`GD_CustomItemPools_allium.Psycho.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Psycho.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Siren.AlliumTGHeads` |
 `GD_CustomItemPools_allium.Siren.AlliumTGSkins` |
-`GD_CustomItemPools_allium.Siren.AlliumXmasHeads` |
+`GD_CustomItemPools_allium.Siren.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Siren.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Soldier.AlliumTGHeads` |
 `GD_CustomItemPools_allium.Soldier.AlliumTGSkins` |
-`GD_CustomItemPools_allium.Soldier.AlliumXmasHeads` |
-`GD_CustomItemPools_allium.Soldier.AlliumXmasSkins` |
+`GD_CustomItemPools_allium.Soldier.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Soldier.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Aster.Assassin.AsterHead` |
 `GD_CustomItemPools_Aster.Assassin.AsterSkin` |
 `GD_CustomItemPools_Aster.Mechro.AsterHead` |
