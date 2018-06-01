@@ -36,7 +36,7 @@ Pool Name | Used In
 `GD_CustomItemPools_allium.Siren.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Soldier.AlliumTGHeads` |
 `GD_CustomItemPools_allium.Soldier.AlliumTGSkins` |
-`GD_CustomItemPools_allium.Soldier.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Soldier.AlliumXmasHeads` | 
 `GD_CustomItemPools_allium.Soldier.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Aster.Assassin.AsterHead` |
 `GD_CustomItemPools_Aster.Assassin.AsterSkin` |
