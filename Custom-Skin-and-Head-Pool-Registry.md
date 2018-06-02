@@ -19,15 +19,15 @@ Pool Name | Used In
 `GD_CustomItemPools_allium.Assassin.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Assassin.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Mechro.AlliumTGHeads` | 
-`GD_CustomItemPools_allium.Mechro.AlliumTGSkins` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Mechro.AlliumTGSkins` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
 `GD_CustomItemPools_allium.Mechro.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Mechro.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Mercenary.AlliumTGHeads` |
-`GD_CustomItemPools_allium.Mercenary.AlliumTGSkins` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Mercenary.AlliumTGSkins` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
 `GD_CustomItemPools_allium.Mercenary.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Mercenary.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Psycho.AlliumTGHeads` |
-`GD_CustomItemPools_allium.Psycho.AlliumTGSkins` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Psycho.AlliumTGSkins` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
 `GD_CustomItemPools_allium.Psycho.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Psycho.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Siren.AlliumTGHeads` |
@@ -36,7 +36,7 @@ Pool Name | Used In
 `GD_CustomItemPools_allium.Siren.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Soldier.AlliumTGHeads` |
 `GD_CustomItemPools_allium.Soldier.AlliumTGSkins` |
-`GD_CustomItemPools_allium.Soldier.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Soldier.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
 `GD_CustomItemPools_allium.Soldier.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Aster.Assassin.AsterHead` |
 `GD_CustomItemPools_Aster.Assassin.AsterSkin` |
