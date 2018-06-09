@@ -1,5 +1,7 @@
 See also: [[Custom SkinCOM/SkinGrenade/SkinRelic/SkinShield Registry|Custom SkinCOM Registry]]
 
+*(For Borderlands: The Pre-Sequel Skinpool Info: [[TPS Custom Skin and Head Pool Registry]])*
+
 One challenge with modding Borderlands 2/TPS is that we cannot add any new objects to the game -- only edit existing ones.  One problem with this is if you're trying to add custom drops to an enemy which didn't previously have a custom drop pool.
 
 Fortunately, the way Gearbox set up the item pools for Skins/Heads, many of those item pools are superfluous and can be re-used.  This is what the UCP section `Loot Pool & Drop Changes -> Skinpool Fixes (Don't uncheck this)` does.  It "flattens" out the drop pool structure for skins/heads to free up 610 individual pools, which can then be used by any mod without causing weird side-effects in the main game.
