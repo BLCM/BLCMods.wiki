@@ -30,8 +30,11 @@
 - [[Anatomy of a Patch/Mod File|Anatomy-of-a-Mod-File]]
 ***
 - [[Understanding Borderlands Weight and Probability Values]]
-- [[Custom Skin and Head Pool Registry]]
-- [[Custom SkinCOM/SkinGrenade/SkinRelic/SkinShield Registry|Custom SkinCOM Registry]]
+- BL2 Registry Pages:
+  - [[Custom Skin and Head Pool Registry]]
+  - [[Custom SkinCOM/SkinGrenade/SkinRelic/SkinShield Registry|Custom SkinCOM Registry]]
+- TPS Registry Pages:
+  - [[TPS Custom Skin and Head Pool Registry]]
 ***
 - Data Reference Pages
   - [[Level Name Reference]] *(for use in `SparkLevelPatchEntry` hotfixes)*
