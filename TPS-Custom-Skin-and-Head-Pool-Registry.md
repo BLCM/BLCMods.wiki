@@ -2,7 +2,7 @@
 
 One challenge with modding Borderlands 2/TPS is that we cannot add any new objects to the game -- only edit existing ones.  One problem with this is if you're trying to add custom drops to an enemy which didn't previously have a custom drop pool.
 
-Fortunately, the way Gearbox set up the item pools for Skins/Heads, many of those item pools are superfluous and can be re-used.  This is what Apocalyptech's [[TPS Skinpool Reassignment mod|https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Skinpool%20Reassignment]] does for TPS (and what a section of UCP does for BL2).  It "flattens" out the drop pool structure for skins/heads to free up 624 individual pools, which can then be used by any mod without causing weird side-effects in the main game.
+Fortunately, the way Gearbox set up the item pools for Skins/Heads, many of those item pools are superfluous and can be re-used.  This is what Apocalyptech's [[TPS Skinpool Reassignments mod|https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Skinpool%20Reassignments]] does for TPS (and what a section of UCP does for BL2).  It "flattens" out the drop pool structure for skins/heads to free up 624 individual pools, which can then be used by any mod without causing weird side-effects in the main game.
 
 This page is intended to serve as a registry for which mods are using which loot pool - if two mods try to use the same pool, they'll be in conflict, and only one of the mods would be running correctly.  So, the thought is that any mod using one of these freed pools would make a note of it here.
 
