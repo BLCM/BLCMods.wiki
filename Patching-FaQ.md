@@ -19,7 +19,7 @@ or chat ***NOT*** showing `*username* says: exec MODNAME.txt`, everything worked
 
 
 
-If you're on Mac / Linux, follow [this guide]https://github.com/BLCM/BLCMods/wiki/Linux-and-Mac-Setup-Gotchas
+If you're on Mac / Linux, follow [this guide](https://github.com/BLCM/BLCMods/wiki/Linux-and-Mac-Setup-Gotchas)
 
 
 ## 1.3 How do I install/uninstall the Filter Tool?
