@@ -8,3 +8,4 @@
 - [Behaviour Parser](https://github.com/adudney/BL2_Behavior)
 - [UCP Filter Tool](https://www.dropbox.com/sh/bva2028ban8u1hs/AAAwiSZmV3a7dn6yFdzuZkwoa?dl=0)
 - [c0dycode's Stuff](https://github.com/c0dycode/BL2ModStuff)
+- [FaQ](https://github.com/BLCM/BLCMods/wiki/Patching-FaQ)
