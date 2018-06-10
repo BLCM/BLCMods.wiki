@@ -75,3 +75,5 @@ In this example there is just a single map, since its a single map dlc. In other
 Editing the LevelList is a regular set command.
 
 Everything else you do with non-native (or native) data is done with Level hotfixes.
+
+or you can be lazy and [use this](https://cdn.discordapp.com/attachments/288382606288879629/352922364905783297/maps.txt)
