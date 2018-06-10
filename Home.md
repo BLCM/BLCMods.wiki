@@ -9,7 +9,7 @@
 - [[UCP Filter Tool]]
   - [Unofficial Community Patch Setup / Installation FAQ](https://docs.google.com/document/d/17bwfQXWavBDiQuthxueXbRzB7LIx37Ki1a4-P-0qBW8)
 - [[Linux and Mac Setup Gotchas]]
-
+- [[Randomizer FaQ]]
 ## Tools
 - [[UCP Filter Tool]] - Highly recommended mod management tool.  You want to be using this to manage your mods, both for authors and users.
 - [Borderlands Hex Multitool](https://github.com/c0dycode/Borderlands-Hex-Multitool) - Patches Borderlands to do things like raise the maximum character level, backpack size, money, etc.  
