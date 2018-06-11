@@ -271,7 +271,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Prototype.GreenBoldAccent` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Prototype.GreenNinja` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Prototype.GreenPale` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Prototype.GreenPattern` | 
+`GD_CustomItemPools_MainGame.Prototype.GreenPattern` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Prototype.Head003` | 
 `GD_CustomItemPools_MainGame.Prototype.Head004` | 
 `GD_CustomItemPools_MainGame.Prototype.Head005` | 
