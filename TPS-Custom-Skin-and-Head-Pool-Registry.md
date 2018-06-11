@@ -289,7 +289,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Prototype.JakobsUncommon` | 
 `GD_CustomItemPools_MainGame.Prototype.MaliwanCommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Prototype.MaliwanEpic` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Prototype.MaliwanUncommon` | 
+`GD_CustomItemPools_MainGame.Prototype.MaliwanUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Prototype.OrangeBold` | 
 `GD_CustomItemPools_MainGame.Prototype.OrangeBoldAccent` | 
 `GD_CustomItemPools_MainGame.Prototype.OrangeNinja` | 
