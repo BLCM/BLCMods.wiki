@@ -33,11 +33,11 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Enforcer.DigitalEdSkins` | 
 `GD_CustomItemPools_MainGame.Enforcer.Gearbox` | 
 `GD_CustomItemPools_MainGame.Enforcer.Gray` | 
-`GD_CustomItemPools_MainGame.Enforcer.GreenBold` | 
-`GD_CustomItemPools_MainGame.Enforcer.GreenBoldAccent` | 
-`GD_CustomItemPools_MainGame.Enforcer.GreenNinja` | 
-`GD_CustomItemPools_MainGame.Enforcer.GreenPale` | 
-`GD_CustomItemPools_MainGame.Enforcer.GreenPattern` | 
+`GD_CustomItemPools_MainGame.Enforcer.GreenBold` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Enforcer.GreenBoldAccent` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Enforcer.GreenNinja` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Enforcer.GreenPale` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Enforcer.GreenPattern` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Enforcer.Head003` | 
 `GD_CustomItemPools_MainGame.Enforcer.Head004` | 
 `GD_CustomItemPools_MainGame.Enforcer.Head005` | 
@@ -53,9 +53,9 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Enforcer.JakobsCommon` | 
 `GD_CustomItemPools_MainGame.Enforcer.JakobsEpic` | 
 `GD_CustomItemPools_MainGame.Enforcer.JakobsUncommon` | 
-`GD_CustomItemPools_MainGame.Enforcer.MaliwanCommon` | 
-`GD_CustomItemPools_MainGame.Enforcer.MaliwanEpic` | 
-`GD_CustomItemPools_MainGame.Enforcer.MaliwanUncommon` | 
+`GD_CustomItemPools_MainGame.Enforcer.MaliwanCommon` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Enforcer.MaliwanEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Enforcer.MaliwanUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Enforcer.OrangeBold` | 
 `GD_CustomItemPools_MainGame.Enforcer.OrangeBoldAccent` | 
 `GD_CustomItemPools_MainGame.Enforcer.OrangeNinja` | 
@@ -111,11 +111,11 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Gladiator.DigitalEdSkins` | 
 `GD_CustomItemPools_MainGame.Gladiator.Gearbox` | 
 `GD_CustomItemPools_MainGame.Gladiator.Gray` | 
-`GD_CustomItemPools_MainGame.Gladiator.GreenBold` | 
-`GD_CustomItemPools_MainGame.Gladiator.GreenBoldAccent` | 
-`GD_CustomItemPools_MainGame.Gladiator.GreenNinja` | 
-`GD_CustomItemPools_MainGame.Gladiator.GreenPale` | 
-`GD_CustomItemPools_MainGame.Gladiator.GreenPattern` | 
+`GD_CustomItemPools_MainGame.Gladiator.GreenBold` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Gladiator.GreenBoldAccent` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Gladiator.GreenNinja` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Gladiator.GreenPale` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Gladiator.GreenPattern` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Gladiator.Head003` | 
 `GD_CustomItemPools_MainGame.Gladiator.Head004` | 
 `GD_CustomItemPools_MainGame.Gladiator.Head005` | 
@@ -131,9 +131,9 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Gladiator.JakobsCommon` | 
 `GD_CustomItemPools_MainGame.Gladiator.JakobsEpic` | 
 `GD_CustomItemPools_MainGame.Gladiator.JakobsUncommon` | 
-`GD_CustomItemPools_MainGame.Gladiator.MaliwanCommon` | 
-`GD_CustomItemPools_MainGame.Gladiator.MaliwanEpic` | 
-`GD_CustomItemPools_MainGame.Gladiator.MaliwanUncommon` | 
+`GD_CustomItemPools_MainGame.Gladiator.MaliwanCommon` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Gladiator.MaliwanEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Gladiator.MaliwanUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Gladiator.OrangeBold` | 
 `GD_CustomItemPools_MainGame.Gladiator.OrangeBoldAccent` | 
 `GD_CustomItemPools_MainGame.Gladiator.OrangeNinja` | 
@@ -189,11 +189,11 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Lawbringer.DigitalEdSkins` | 
 `GD_CustomItemPools_MainGame.Lawbringer.Gearbox` | 
 `GD_CustomItemPools_MainGame.Lawbringer.Gray` | 
-`GD_CustomItemPools_MainGame.Lawbringer.GreenBold` | 
-`GD_CustomItemPools_MainGame.Lawbringer.GreenBoldAccent` | 
-`GD_CustomItemPools_MainGame.Lawbringer.GreenNinja` | 
-`GD_CustomItemPools_MainGame.Lawbringer.GreenPale` | 
-`GD_CustomItemPools_MainGame.Lawbringer.GreenPattern` | 
+`GD_CustomItemPools_MainGame.Lawbringer.GreenBold` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Lawbringer.GreenBoldAccent` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Lawbringer.GreenNinja` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Lawbringer.GreenPale` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Lawbringer.GreenPattern` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Lawbringer.Head003` | 
 `GD_CustomItemPools_MainGame.Lawbringer.Head004` | 
 `GD_CustomItemPools_MainGame.Lawbringer.Head005` | 
@@ -209,9 +209,9 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Lawbringer.JakobsCommon` | 
 `GD_CustomItemPools_MainGame.Lawbringer.JakobsEpic` | 
 `GD_CustomItemPools_MainGame.Lawbringer.JakobsUncommon` | 
-`GD_CustomItemPools_MainGame.Lawbringer.MaliwanCommon` | 
-`GD_CustomItemPools_MainGame.Lawbringer.MaliwanEpic` | 
-`GD_CustomItemPools_MainGame.Lawbringer.MaliwanUncommon` | 
+`GD_CustomItemPools_MainGame.Lawbringer.MaliwanCommon` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Lawbringer.MaliwanEpic` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Lawbringer.MaliwanUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Lawbringer.OrangeBold` | 
 `GD_CustomItemPools_MainGame.Lawbringer.OrangeBoldAccent` | 
 `GD_CustomItemPools_MainGame.Lawbringer.OrangeNinja` | 
@@ -267,11 +267,11 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Prototype.DigitalEdSkins` | 
 `GD_CustomItemPools_MainGame.Prototype.Gearbox` | 
 `GD_CustomItemPools_MainGame.Prototype.Gray` | 
-`GD_CustomItemPools_MainGame.Prototype.GreenBold` | 
-`GD_CustomItemPools_MainGame.Prototype.GreenBoldAccent` | 
-`GD_CustomItemPools_MainGame.Prototype.GreenNinja` | 
-`GD_CustomItemPools_MainGame.Prototype.GreenPale` | 
-`GD_CustomItemPools_MainGame.Prototype.GreenPattern` | 
+`GD_CustomItemPools_MainGame.Prototype.GreenBold` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Prototype.GreenBoldAccent` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Prototype.GreenNinja` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Prototype.GreenPale` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Prototype.GreenPattern` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Prototype.Head003` | 
 `GD_CustomItemPools_MainGame.Prototype.Head004` | 
 `GD_CustomItemPools_MainGame.Prototype.Head005` | 
@@ -287,8 +287,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Prototype.JakobsCommon` | 
 `GD_CustomItemPools_MainGame.Prototype.JakobsEpic` | 
 `GD_CustomItemPools_MainGame.Prototype.JakobsUncommon` | 
-`GD_CustomItemPools_MainGame.Prototype.MaliwanCommon` | 
-`GD_CustomItemPools_MainGame.Prototype.MaliwanEpic` | 
+`GD_CustomItemPools_MainGame.Prototype.MaliwanCommon` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Prototype.MaliwanEpic` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Prototype.MaliwanUncommon` | 
 `GD_CustomItemPools_MainGame.Prototype.OrangeBold` | 
 `GD_CustomItemPools_MainGame.Prototype.OrangeBoldAccent` | 
@@ -465,11 +465,11 @@ Pool Name | Used In
 `GD_CustomItemPools_Quince.Doppel.DigitalEdSkins` | 
 `GD_CustomItemPools_Quince.Doppel.Gearbox` | 
 `GD_CustomItemPools_Quince.Doppel.Gray` | 
-`GD_CustomItemPools_Quince.Doppel.GreenBold` | 
-`GD_CustomItemPools_Quince.Doppel.GreenBoldAccent` | 
-`GD_CustomItemPools_Quince.Doppel.GreenNinja` | 
-`GD_CustomItemPools_Quince.Doppel.GreenPale` | 
-`GD_CustomItemPools_Quince.Doppel.GreenPattern` | 
+`GD_CustomItemPools_Quince.Doppel.GreenBold` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Quince.Doppel.GreenBoldAccent` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Quince.Doppel.GreenNinja` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Quince.Doppel.GreenPale` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Quince.Doppel.GreenPattern` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Quince.Doppel.Head003` | 
 `GD_CustomItemPools_Quince.Doppel.Head004` | 
 `GD_CustomItemPools_Quince.Doppel.Head005` | 
@@ -485,8 +485,8 @@ Pool Name | Used In
 `GD_CustomItemPools_Quince.Doppel.JakobsCommon` | 
 `GD_CustomItemPools_Quince.Doppel.JakobsEpic` | 
 `GD_CustomItemPools_Quince.Doppel.JakobsUncommon` | 
-`GD_CustomItemPools_Quince.Doppel.MaliwanCommon` | 
-`GD_CustomItemPools_Quince.Doppel.MaliwanEpic` | 
+`GD_CustomItemPools_Quince.Doppel.MaliwanCommon` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Quince.Doppel.MaliwanEpic` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Quince.Doppel.MaliwanUncommon` | 
 `GD_CustomItemPools_Quince.Doppel.OrangeBold` | 
 `GD_CustomItemPools_Quince.Doppel.OrangeBoldAccent` | 
@@ -544,11 +544,11 @@ Pool Name | Used In
 `GD_CustomItemPools_crocus.Baroness.DigitalEdSkins` | 
 `GD_CustomItemPools_crocus.Baroness.Gearbox` | 
 `GD_CustomItemPools_crocus.Baroness.Gray` | 
-`GD_CustomItemPools_crocus.Baroness.GreenBold` | 
-`GD_CustomItemPools_crocus.Baroness.GreenBoldAccent` | 
-`GD_CustomItemPools_crocus.Baroness.GreenNinja` | 
-`GD_CustomItemPools_crocus.Baroness.GreenPale` | 
-`GD_CustomItemPools_crocus.Baroness.GreenPattern` | 
+`GD_CustomItemPools_crocus.Baroness.GreenBold` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_crocus.Baroness.GreenBoldAccent` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_crocus.Baroness.GreenNinja` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_crocus.Baroness.GreenPale` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_crocus.Baroness.GreenPattern` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_crocus.Baroness.Head003` | 
 `GD_CustomItemPools_crocus.Baroness.Head004` | 
 `GD_CustomItemPools_crocus.Baroness.Head005` | 
@@ -564,8 +564,8 @@ Pool Name | Used In
 `GD_CustomItemPools_crocus.Baroness.JakobsCommon` | 
 `GD_CustomItemPools_crocus.Baroness.JakobsEpic` | 
 `GD_CustomItemPools_crocus.Baroness.JakobsUncommon` | 
-`GD_CustomItemPools_crocus.Baroness.MaliwanCommon` | 
-`GD_CustomItemPools_crocus.Baroness.MaliwanEpic` | 
+`GD_CustomItemPools_crocus.Baroness.MaliwanCommon` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_crocus.Baroness.MaliwanEpic` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_crocus.Baroness.MaliwanUncommon` | 
 `GD_CustomItemPools_crocus.Baroness.ManufacturerUnity` | 
 `GD_CustomItemPools_crocus.Baroness.MercenaryDay` | 
