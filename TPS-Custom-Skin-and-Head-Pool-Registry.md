@@ -469,7 +469,7 @@ Pool Name | Used In
 `GD_CustomItemPools_Quince.Doppel.GreenBoldAccent` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Quince.Doppel.GreenNinja` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Quince.Doppel.GreenPale` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_Quince.Doppel.GreenPattern` | 
+`GD_CustomItemPools_Quince.Doppel.GreenPattern` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Quince.Doppel.Head003` | 
 `GD_CustomItemPools_Quince.Doppel.Head004` | 
 `GD_CustomItemPools_Quince.Doppel.Head005` | 
