@@ -548,7 +548,7 @@ Pool Name | Used In
 `GD_CustomItemPools_crocus.Baroness.GreenBoldAccent` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_crocus.Baroness.GreenNinja` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_crocus.Baroness.GreenPale` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_crocus.Baroness.GreenPattern` | 
+`GD_CustomItemPools_crocus.Baroness.GreenPattern` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_crocus.Baroness.Head003` | 
 `GD_CustomItemPools_crocus.Baroness.Head004` | 
 `GD_CustomItemPools_crocus.Baroness.Head005` | 
