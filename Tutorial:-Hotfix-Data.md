@@ -16,10 +16,10 @@ Hotfixes are structured as such:
     "<object>,<path>,<old_value>,<value>"
 
     On Demand:
-    "<package>,<object>,<path>,<value>"
+    "<package>,<object>,<path>,<old_value>,<value>"
 
     Level:
-    "<level>,<object>,<path>,<value>"
+    "<level>,<object>,<path>,<old_value>,<value>"
 
 Note that level, package, and old_value *can* be empty.
 
