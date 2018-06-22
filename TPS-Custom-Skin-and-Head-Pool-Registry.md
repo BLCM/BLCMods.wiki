@@ -6,6 +6,8 @@ Fortunately, the way Gearbox set up the item pools for Skins/Heads, many of thos
 
 This page is intended to serve as a registry for which mods are using which loot pool - if two mods try to use the same pool, they'll be in conflict, and only one of the mods would be running correctly.  So, the thought is that any mod using one of these freed pools would make a note of it here.
 
+**Note:** It's possible that under some circumstances, DLC skinpools *(Quince/Doppelganger and crocus/Baroness)* could result in instability when hotfixed in certain ways.  They should be fine to use for most purposes, but if you're involving hotfixes, it may be best to stick with `MainGame` pools.  One particular crash case has been documented [[here|https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/graveyard/TPS%20Skinpool%20Crash]].
+
 # The Loot Pools
 
 A pool without any note on the righthand side should be open for use!
