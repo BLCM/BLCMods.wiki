@@ -43,4 +43,6 @@
   - [[Borderlands 2 Container Reference]]
   - [[Pre-Sequel Container Reference]]
 ***
+
 - [[BPD Classroom]]
+- [apocalyptech BPD graph generator]( http://apocalyptech.com/games/bl-bpd/)
