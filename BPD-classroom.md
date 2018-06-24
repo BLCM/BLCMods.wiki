@@ -133,7 +133,8 @@ Starting with `-16777214`, which translates to `1111111100000000 000000000000001
 
 This would be the moment to tell that we're using so called 2's complement to convert from and to binary notation, which is what enables negative numbers.
 
-To convert them yourself, you can use [something like this](http://www.convertforfree.com/twos-complement-calculator/)
+To convert them yourself, you can use [something like this](http://www.convertforfree.com/twos-complement-calculator/).
+
 Whenever converting to binary, always use `32 bit` options, since that's what BL2 uses to generate these numbers in the first place.
 
 When converting back, leave in the leading zer0s, they are important for 2's complement.
