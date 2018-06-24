@@ -42,3 +42,5 @@
   - [[Level Name Reference]] *(for use in `SparkLevelPatchEntry` hotfixes)*
   - [[Borderlands 2 Container Reference]]
   - [[Pre-Sequel Container Reference]]
+***
+- [[BPD Classroom]]
