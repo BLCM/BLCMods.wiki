@@ -1,5 +1,12 @@
 It turns out there's some strange interactions which go on between the stock Borderlands 2 Challenge Rewards (where, for instance, you are awarded a skin for killing N enemies with an Assault Rifle, etc), and the UCP "Skinpool Fixes" section which reassigns skin and head pools for use by mods.  This page attempts to detail the situation for anyone who might be curious what happens.
 
+* [Reward Pools, and How UCP Tweaks Them](#reward-pools-and-how-ucp-tweaks-them)
+* [The problem with Challenge Rewards](#the-problem-with-challenge-rewards)
+  * [Example](#example)
+* [What To Do About It](#what-to-do-about-it)
+* [Affected Reward Pools](#affected-reward-pools)
+* [Skinpools To Avoid](#skinpools-to-avoid)
+
 # Reward Pools, and How UCP Tweaks Them
 
 Basically, Borderlands has a "Rewards" pool for each flavor of skin/head, which contains a `BalancedItems` section, one for each character.  For instance, here is a very abbreviated version of the `BalancedItems` array for `GD_CustomItemPools_MainGame.Rewards.RedBoldAccent`:
