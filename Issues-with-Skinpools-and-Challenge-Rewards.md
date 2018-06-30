@@ -56,15 +56,15 @@ So what UCP does in this "Skinpool Fixes" section, is to cut out the middleman a
     )
   BalancedItems(1)=( 
         ItmPoolDefinition=None,
-        InvBalanceDefinition=InventoryBalanceDefinition'GD_Assassin_Items_MainGame.BalanceDefs.Mercenary_Skin_RedB',
+        InvBalanceDefinition=InventoryBalanceDefinition'GD_Mercenary_Items_MainGame.BalanceDefs.Mercenary_Skin_RedB',
     )
   BalancedItems(2)=( 
         ItmPoolDefinition=None,
-        InvBalanceDefinition=InventoryBalanceDefinition'GD_Assassin_Items_MainGame.BalanceDefs.Siren_Skin_RedB',
+        InvBalanceDefinition=InventoryBalanceDefinition'GD_Siren_Items_MainGame.BalanceDefs.Siren_Skin_RedB',
     )
   BalancedItems(3)=( 
         ItmPoolDefinition=None,
-        InvBalanceDefinition=InventoryBalanceDefinition'GD_Assassin_Items_MainGame.BalanceDefs.Soldier_Skin_RedB',
+        InvBalanceDefinition=InventoryBalanceDefinition'GD_Soldier_Items_MainGame.BalanceDefs.Soldier_Skin_RedB',
     )
   BalancedItems(4)=( 
         ItmPoolDefinition=None,
