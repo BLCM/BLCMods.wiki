@@ -99,4 +99,29 @@ The problem happens because of that `InitializationDefinition` attribute.  This 
 
 When giving out rewards for challenges, these Transient values end up resolving to `1` if they match the class you're currently playing, or `0` otherwise.  The upshot being that when you complete a challenge to the required level, and the challenge rewards you from the Rewards pool, the only item which can drop is the one which matches your character.  Nifty!
 
-Well, not so nifty, because it turns out that actually *using* one of our freed skinpools ends up screwing up all these Transient attributes.  Sometimes, the wrong Transient IDs end up getting assigned to the wrong characters' skinpools.  So for instance if you're a Siren you might end up with a Gunzerker skin.  In other cases, there might end up being *no* skin which can drop for your given class.  Very frequently, this automatic Transient magic will even end up lopping off the very last entry in the Reward pool, which means that Mechromancers won't get any rewards at all! 
+Well, not so nifty, because it turns out that actually *using* one of our freed skinpools ends up screwing up all these Transient attributes.  Sometimes, the wrong Transient IDs end up getting assigned to the wrong characters' skinpools.  So for instance if you're a Siren you might end up with a Gunzerker skin.  In other cases, there might end up being *no* skin which can drop for your given class.  Very frequently, this automatic Transient magic will even end up lopping off the very last entry in the Reward pool, which means that Mechromancers won't get any rewards at all!
+
+## Example
+
+The UCP 4.0 section `Add Captain Blades Midnight Star and Manly Man Shield to H3RL-E` makes use of the skinpool `GD_CustomItemPools_MainGame.Assassin.OrangeBoldAccent`, which happens to have originally been part of the challenge reward for killing enemies with grenades.  As with all Rewards pools, the order of characters inside its `BalancedItems` pool originally looks like this:
+
+1. Assassin
+2. Mercenary
+3. Siren
+4. Soldier
+5. Psycho
+6. Mechromancer
+
+Once UCP adds some things to the `Assassin.OrangeBoldAccent` pool, however, the Reward pool ends up looking like this:
+
+1. Assassin (but will drop if you're a Mercenary)
+2. Mercenary (but will drop if you're a Siren)
+3. Siren (but will drop if you're a Soldier)
+4. Soldier (but will drop if you're a Psycho)
+5. Psycho (but will drop if you're a Mechromancer)
+
+Note the absence of a Mechromancer skin in there!  It got totally lopped off.  And all the other skins end up "offset" by one, so you don't actually get the skin which you should be getting.
+
+# What To Do About It
+
+Unfortunately, not much, apart from try not to use the skinpools involved in Challenge rewards.  Since Challenge rewards seem to be the only thing actually affected by this, it may not be a super huge deal, but it's probably worth avoiding if possible.
