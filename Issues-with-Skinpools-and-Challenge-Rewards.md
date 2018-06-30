@@ -125,3 +125,40 @@ Note the absence of a Mechromancer skin in there!  It got totally lopped off.  A
 # What To Do About It
 
 Unfortunately, not much, apart from try not to use the skinpools involved in Challenge rewards.  Since Challenge rewards seem to be the only thing actually affected by this, it may not be a super huge deal, but it's probably worth avoiding if possible.
+
+# Affected Pools
+
+Pool | Name | Level | Description
+--- | --- | --- | ---
+`GD_CustomItemPools_MainGame.Rewards.BanditEpic` | Knee-Deep in Brass | 5 | Fire a lot of rounds.
+`GD_CustomItemPools_MainGame.Rewards.BanditUncommon` | Marauder? I Hardly Know 'Er! | 3 | Kill marauders.
+`GD_CustomItemPools_MainGame.Rewards.BlueBold` | Open Pandora's Boxes | 3 | Open lootable crates, lockers, and other objects.
+`GD_CustomItemPools_MainGame.Rewards.BlueBoldAccent` | Longshot | 3 | Kill enemies with sniper rifles.
+`GD_CustomItemPools_MainGame.Rewards.BluePale` | Fisticuffs! | 3 | Kill enemies with melee attacks.
+`GD_CustomItemPools_MainGame.Rewards.BluePattern` | This Is No Time for Lazy! | 5 | Revive a co-op partner.
+`GD_CustomItemPools_MainGame.Rewards.CyanBold` | Aggravated Assault | 3 | Kill enemies with assault rifles.
+`GD_CustomItemPools_MainGame.Rewards.DahlEpic` | Crouching Tiger, Hidden Assault Rifle | 5 | Kill enemies with assault rifles while crouched.
+`GD_CustomItemPools_MainGame.Rewards.Gray` | Not Full of Monkeys | 3 | Kill enemies with stationary barrels.
+`GD_CustomItemPools_MainGame.Rewards.GreenBold` | It's Not Easy Looting Green | 3 | Loot or purchase green-rarity items.
+`GD_CustomItemPools_MainGame.Rewards.GreenBoldAccent` | Whaddaya Buyin'? | 3 | Purchase items with Eridium.
+`GD_CustomItemPools_MainGame.Rewards.GreenPale` | Super Novas | 3 | Kill enemies with a Nova shield burst.
+`GD_CustomItemPools_MainGame.Rewards.Head1` | ...To Pay the Bills | 5 | Kill enemies while using your Action Skill.
+`GD_CustomItemPools_MainGame.Rewards.HyperionEpic` | Eviscerated | 5 | Kill shielded enemies with one shot using sniper rifles.
+`GD_CustomItemPools_MainGame.Rewards.HyperionUncommon` | Load and Lock | 3 | Kill loaders.
+`GD_CustomItemPools_MainGame.Rewards.JakobsEpic` | Quickdraw | 5 | Kill enemies shortly after aiming down the sights with a pistol.
+`GD_CustomItemPools_MainGame.Rewards.MaliwanEpic` | I Just Want to Set the World on Fire | 5 | Deal damage with incendiary DoT (damage-over-time) effects.
+`GD_CustomItemPools_MainGame.Rewards.MaliwanUncommon` | Slag-Licked | 3 | Deal bonus damage to slagged enemies.
+`GD_CustomItemPools_MainGame.Rewards.OrangeBold` | The Killer | 3 | Kill enemies with pistols.
+`GD_CustomItemPools_MainGame.Rewards.OrangeBoldAccent` | Pull the Pin | 3 | Kill enemies with grenades.
+`GD_CustomItemPools_MainGame.Rewards.OrangePale` | For the Hoard! | 3 | Save a lot of money.
+`GD_CustomItemPools_MainGame.Rewards.PinkPandoracorn` | Nothing Rhymes with Orange | 5 | Loot or purchase legendary items.
+`GD_CustomItemPools_MainGame.Rewards.PurpleBold` | Badass Bingo | 5 | Get Second Winds by killing badass enemies.
+`GD_CustomItemPools_MainGame.Rewards.RedBold` | Rocket and Roll | 3 | Kill enemies with rocket launchers.
+`GD_CustomItemPools_MainGame.Rewards.RedBoldAccent` | Hail of Bullets | 3 | Kill enemies with SMGs.
+`GD_CustomItemPools_MainGame.Rewards.RedPale` | EXPLOOOOOSIONS! | 3 | Kill enemies with MIRV grenades.
+`GD_CustomItemPools_MainGame.Rewards.TedioreEpic` | Boomerbang | 5 | Kill enemies with Tediore reloads.
+`GD_CustomItemPools_MainGame.Rewards.TorgueEpic` | Catch-a-Rocket! | 5 | Kill enemies with direct hits from rocket launchers.
+`GD_CustomItemPools_MainGame.Rewards.TorgueUncommon` | Boom. | 3 | Kill enemies with explosive damage.
+`GD_CustomItemPools_MainGame.Rewards.VladofEpic` | Ammo Eater | 5 | Absorb enemy ammo with an Absorption shield.
+`GD_CustomItemPools_MainGame.Rewards.YellowBold` | Shotgun! | 3 | Kill enemies with shotguns.
+`GD_CustomItemPools_MainGame.Rewards.YellowPale` | Blue Sparks | 3 | Kill enemies by power-sliding over them in a vehicle.
