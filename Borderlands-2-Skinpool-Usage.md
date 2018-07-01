@@ -6,7 +6,7 @@ While investigating the [[Issues with Skinpools and Ingame Rewards]] page, I fig
   * [General World Drops](#general-world-drops)
   * [Generic Enemy Drop Pools](#generic-enemy-drop-pools)
   * [Specific Enemy Drop Pools](#specific-enemy-drop-pools)
-* [Vending/Slot Machines](#vending-slot-machines)
+* [Vending/Slot Machines](#vendingslot-machines)
   * [Ordinary Weapon Vending Machines](#ordinary-weapon-vending-machines)
   * [Torgue Token Vending Machines](#torgue-token-vending-machines)
   * [Slot Machines](#slot-machines)
@@ -103,7 +103,7 @@ Pool | Drop
 `GD_CustomItemPools_MainGame.Rewards.RedNinja` | chubbies/tubbies
 `GD_CustomItemPools_MainGame.Rewards.RedPattern` | spiderants
 `GD_CustomItemPools_MainGame.Rewards.White` | threshers
-`GD_CustomItemPools_MainGame.Rewards.YellowNinja` | ultimate badass varkids *(plus general world)
+`GD_CustomItemPools_MainGame.Rewards.YellowNinja` | ultimate badass varkids *(plus general world)*
 
 ## Specific Enemy Drop Pools
 
