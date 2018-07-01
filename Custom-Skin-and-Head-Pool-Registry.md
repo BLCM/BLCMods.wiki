@@ -12,33 +12,33 @@ The large modpacks/standalone mods FFYLands 2 and BL2Reborn aren't catalogued he
 
 # The Loot Pools
 
-A pool without any note on the righthand side should be open for use!  Note, however, that there are some [[Issues with Skinpools and Challenge Rewards]], as detailed in that article.  Namely, using any pool marked with a **(C)** may interfere with the proper dispersal of skins/heads as challenge rewards.  The pools should be otherwise fine to use, though you may want to avoid using them anyway, if possible.
+A pool without any note on the righthand side should be open for use!  Note, however, that there are some [[Issues with Skinpools and Challenge Rewards]], as detailed in that article.  Namely, using any pool marked with a **(C)** will interfere with the proper dispersal of skins/heads as challenge rewards, and pools marked with **(M)** will interfere with the proper dispersal of skins/heads as mission rewards.  The pools should be otherwise fine to use, though you may want to avoid using them anyway, if possible.
 
 Pool Name | Used In
 --- | ---
-`GD_CustomItemPools_allium.Assassin.AlliumTGHeads` | Aaron0000's Slayer of Crawmerax COM
+`GD_CustomItemPools_allium.Assassin.AlliumTGHeads` **(M)** | Aaron0000's Slayer of Crawmerax COM
 `GD_CustomItemPools_allium.Assassin.AlliumTGSkins` | Aaron0000's Slayer of Seraphs COM
-`GD_CustomItemPools_allium.Assassin.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Assassin.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Assassin.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_allium.Mechro.AlliumTGHeads` | 
+`GD_CustomItemPools_allium.Mechro.AlliumTGHeads` **(M)** | 
 `GD_CustomItemPools_allium.Mechro.AlliumTGSkins` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
-`GD_CustomItemPools_allium.Mechro.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Mechro.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Mechro.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_allium.Mercenary.AlliumTGHeads` |
+`GD_CustomItemPools_allium.Mercenary.AlliumTGHeads` **(M)** |
 `GD_CustomItemPools_allium.Mercenary.AlliumTGSkins` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
-`GD_CustomItemPools_allium.Mercenary.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Mercenary.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Mercenary.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_allium.Psycho.AlliumTGHeads` |
+`GD_CustomItemPools_allium.Psycho.AlliumTGHeads` **(M)** |
 `GD_CustomItemPools_allium.Psycho.AlliumTGSkins` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
-`GD_CustomItemPools_allium.Psycho.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Psycho.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Psycho.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_allium.Siren.AlliumTGHeads` |
+`GD_CustomItemPools_allium.Siren.AlliumTGHeads` **(M)** |
 `GD_CustomItemPools_allium.Siren.AlliumTGSkins` |
-`GD_CustomItemPools_allium.Siren.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Siren.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_allium.Siren.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_allium.Soldier.AlliumTGHeads` |
+`GD_CustomItemPools_allium.Soldier.AlliumTGHeads` **(M)** |
 `GD_CustomItemPools_allium.Soldier.AlliumTGSkins` |
-`GD_CustomItemPools_allium.Soldier.AlliumXmasHeads` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
+`GD_CustomItemPools_allium.Soldier.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
 `GD_CustomItemPools_allium.Soldier.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Aster.Assassin.AsterHead` |
 `GD_CustomItemPools_Aster.Assassin.AsterSkin` |
@@ -52,17 +52,17 @@ Pool Name | Used In
 `GD_CustomItemPools_Aster.Siren.AsterSkin` |
 `GD_CustomItemPools_Aster.Soldier.AsterHead` |
 `GD_CustomItemPools_Aster.Soldier.AsterSkin` |
-`GD_CustomItemPools_Flax.Assassin.FlaxPumpkinHeads` |
+`GD_CustomItemPools_Flax.Assassin.FlaxPumpkinHeads` **(M)** |
 `GD_CustomItemPools_Flax.Assassin.FlaxSkins` |
-`GD_CustomItemPools_Flax.Mechro.FlaxPumpkinHeads` |
+`GD_CustomItemPools_Flax.Mechro.FlaxPumpkinHeads` **(M)** |
 `GD_CustomItemPools_Flax.Mechro.FlaxSkins` |
-`GD_CustomItemPools_Flax.Mercenary.FlaxPumpkinHeads` |
+`GD_CustomItemPools_Flax.Mercenary.FlaxPumpkinHeads` **(M)** |
 `GD_CustomItemPools_Flax.Mercenary.FlaxSkins` |
-`GD_CustomItemPools_Flax.Psycho.FlaxPumpkinHeads` |
+`GD_CustomItemPools_Flax.Psycho.FlaxPumpkinHeads` **(M)** |
 `GD_CustomItemPools_Flax.Psycho.FlaxSkins` |
-`GD_CustomItemPools_Flax.Siren.FlaxPumpkinHeads` |
+`GD_CustomItemPools_Flax.Siren.FlaxPumpkinHeads` **(M)** |
 `GD_CustomItemPools_Flax.Siren.FlaxSkins` |
-`GD_CustomItemPools_Flax.Soldier.FlaxPumpkinHeads` |
+`GD_CustomItemPools_Flax.Soldier.FlaxPumpkinHeads` **(M)** |
 `GD_CustomItemPools_Flax.Soldier.FlaxSkins` |
 `GD_CustomItemPools_Iris.Assassin.IrisHeads` |
 `GD_CustomItemPools_Iris.Mechro.IrisHeads` |
@@ -81,7 +81,7 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.CyanBold` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.CyanBoldAccent` |
 `GD_CustomItemPools_Lilac.Psycho.CyanNinja` |
-`GD_CustomItemPools_Lilac.Psycho.CyanPale` |
+`GD_CustomItemPools_Lilac.Psycho.CyanPale` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.CyanPattern` |
 `GD_CustomItemPools_Lilac.Psycho.DahlCommon` | Hemaxhu's Better Quests
 `GD_CustomItemPools_Lilac.Psycho.DahlEpic` **(C)** |
@@ -92,7 +92,7 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.GreenBoldAccent` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.GreenNinja` |
 `GD_CustomItemPools_Lilac.Psycho.GreenPale` **(C)** |
-`GD_CustomItemPools_Lilac.Psycho.GreenPattern` |
+`GD_CustomItemPools_Lilac.Psycho.GreenPattern` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.Handsome` |
 `GD_CustomItemPools_Lilac.Psycho.Head1` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.Head10` |
@@ -100,17 +100,17 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.Head3` |
 `GD_CustomItemPools_Lilac.Psycho.Head4` |
 `GD_CustomItemPools_Lilac.Psycho.Head5` |
-`GD_CustomItemPools_Lilac.Psycho.Head6` |
-`GD_CustomItemPools_Lilac.Psycho.Head7` |
+`GD_CustomItemPools_Lilac.Psycho.Head6` **(M)** |
+`GD_CustomItemPools_Lilac.Psycho.Head7` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.Head8` |
-`GD_CustomItemPools_Lilac.Psycho.Head9` |
+`GD_CustomItemPools_Lilac.Psycho.Head9` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.HyperionCommon` |
 `GD_CustomItemPools_Lilac.Psycho.HyperionEpic` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.HyperionUncommon` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.IrisHeads` |
 `GD_CustomItemPools_Lilac.Psycho.JakobsCommon` |
 `GD_CustomItemPools_Lilac.Psycho.JakobsEpic` **(C)** |
-`GD_CustomItemPools_Lilac.Psycho.JakobsUncommon` |
+`GD_CustomItemPools_Lilac.Psycho.JakobsUncommon` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.MaliwanCommon` |
 `GD_CustomItemPools_Lilac.Psycho.MaliwanEpic` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.MaliwanUncommon` **(C)** |
@@ -121,22 +121,22 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.OrangeNinja` |
 `GD_CustomItemPools_Lilac.Psycho.OrangePale` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.OrangePattern` |
-`GD_CustomItemPools_Lilac.Psycho.OrchidHeads` |
+`GD_CustomItemPools_Lilac.Psycho.OrchidHeads` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.PinkBold` |
 `GD_CustomItemPools_Lilac.Psycho.PinkNinja` |
 `GD_CustomItemPools_Lilac.Psycho.PinkPale` |
 `GD_CustomItemPools_Lilac.Psycho.PinkPandoracorn` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.PurpleBold` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.PurpleDark` |
-`GD_CustomItemPools_Lilac.Psycho.PurpleNinja` |
-`GD_CustomItemPools_Lilac.Psycho.PurplePale` |
+`GD_CustomItemPools_Lilac.Psycho.PurpleNinja` **(M)** |
+`GD_CustomItemPools_Lilac.Psycho.PurplePale` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.RedBold` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.RedBoldAccent` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.RedNinja` |
 `GD_CustomItemPools_Lilac.Psycho.RedPale` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.RedPattern` |
-`GD_CustomItemPools_Lilac.Psycho.SageHead` |
-`GD_CustomItemPools_Lilac.Psycho.SageSkin` |
+`GD_CustomItemPools_Lilac.Psycho.SageHead` **(M)** |
+`GD_CustomItemPools_Lilac.Psycho.SageSkin` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.TedioreCommon` |
 `GD_CustomItemPools_Lilac.Psycho.TedioreEpic` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.TedioreUncommon` |
@@ -148,22 +148,22 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.VladofUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Lilac.Psycho.White` |
 `GD_CustomItemPools_Lilac.Psycho.YellowBold` **(C)** |
-`GD_CustomItemPools_Lilac.Psycho.YellowBoldAccent` |
+`GD_CustomItemPools_Lilac.Psycho.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.YellowNinja` |
 `GD_CustomItemPools_Lilac.Psycho.YellowPale` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.YellowPattern` |
-`GD_CustomItemPools_Lobelia.Assassin.LobeliaHead` |
-`GD_CustomItemPools_Lobelia.Assassin.LobeliaSkin` |
-`GD_CustomItemPools_Lobelia.Mechro.LobeliaHead` |
-`GD_CustomItemPools_Lobelia.Mechro.LobeliaSkin` |
-`GD_CustomItemPools_Lobelia.Mercenary.LobeliaHead` |
-`GD_CustomItemPools_Lobelia.Mercenary.LobeliaSkin` |
-`GD_CustomItemPools_Lobelia.Psycho.LobeliaHead` |
-`GD_CustomItemPools_Lobelia.Psycho.LobeliaSkin` |
-`GD_CustomItemPools_Lobelia.Siren.LobeliaHead` |
-`GD_CustomItemPools_Lobelia.Siren.LobeliaSkin` |
-`GD_CustomItemPools_Lobelia.Soldier.LobeliaHead` |
-`GD_CustomItemPools_Lobelia.Soldier.LobeliaSkin` |
+`GD_CustomItemPools_Lobelia.Assassin.LobeliaHead` **(M)** |
+`GD_CustomItemPools_Lobelia.Assassin.LobeliaSkin` **(M)** |
+`GD_CustomItemPools_Lobelia.Mechro.LobeliaHead` **(M)** |
+`GD_CustomItemPools_Lobelia.Mechro.LobeliaSkin` **(M)** |
+`GD_CustomItemPools_Lobelia.Mercenary.LobeliaHead` **(M)** |
+`GD_CustomItemPools_Lobelia.Mercenary.LobeliaSkin` **(M)** |
+`GD_CustomItemPools_Lobelia.Psycho.LobeliaHead` **(M)** |
+`GD_CustomItemPools_Lobelia.Psycho.LobeliaSkin` **(M)** |
+`GD_CustomItemPools_Lobelia.Siren.LobeliaHead` **(M)** |
+`GD_CustomItemPools_Lobelia.Siren.LobeliaSkin` **(M)** |
+`GD_CustomItemPools_Lobelia.Soldier.LobeliaHead` **(M)** |
+`GD_CustomItemPools_Lobelia.Soldier.LobeliaSkin` **(M)** |
 `GD_CustomItemPools_MainGame.Assassin.BanditCommon` | UCP (Add Heart Breaker to Blue)
 `GD_CustomItemPools_MainGame.Assassin.BanditEpic` **(C)** | UCP (Add Love Thumper, etc, to Henry #1)
 `GD_CustomItemPools_MainGame.Assassin.BanditUncommon` **(C)** | UCP (Add Torgue Legendaries, etc, to Piston)
@@ -178,7 +178,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.CyanBold` **(C)** | UCP (Add Kitten, etc, to Motor Momma)
 `GD_CustomItemPools_MainGame.Assassin.CyanBoldAccent` | UCP (Add Rapier to Grendel)
 `GD_CustomItemPools_MainGame.Assassin.CyanNinja` | UCP (Add Scorpio to Fiona)
-`GD_CustomItemPools_MainGame.Assassin.CyanPale` | UCP (Add Landscaper to Sigmand)
+`GD_CustomItemPools_MainGame.Assassin.CyanPale` **(M)** | UCP (Add Landscaper to Sigmand)
 `GD_CustomItemPools_MainGame.Assassin.CyanPattern` | UCP (Add Veritas to Ikaroa)
 `GD_CustomItemPools_MainGame.Assassin.DahlCommon` | UCP (Add Aequitas to Moby)
 `GD_CustomItemPools_MainGame.Assassin.DahlEpic` **(C)** | UCP (Add Chulainn to Fire Crak'n)
@@ -191,7 +191,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.GreenBoldAccent` **(C)** | UCP (Add Bonus Package, etc, to Strip)
 `GD_CustomItemPools_MainGame.Assassin.GreenNinja` | UCP (Add Bitch, etc, to Rose)
 `GD_CustomItemPools_MainGame.Assassin.GreenPale` **(C)** | UCP (Add Orc to Warlord Slog)
-`GD_CustomItemPools_MainGame.Assassin.GreenPattern` | UCP (Add Volcano to Geary)
+`GD_CustomItemPools_MainGame.Assassin.GreenPattern` **(M)** | UCP (Add Volcano to Geary)
 `GD_CustomItemPools_MainGame.Assassin.Handsome` |
 `GD_CustomItemPools_MainGame.Assassin.Head1` **(C)** | UCP (Add Buffalo to Dukino's Mom)
 `GD_CustomItemPools_MainGame.Assassin.Head10` | UCP (Add Buffalo to Digi Dukino's Mom)
@@ -199,16 +199,16 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.Head3` | UCP (Add Pitchfork, etc, to Prospector Zeke #1)
 `GD_CustomItemPools_MainGame.Assassin.Head4` | UCP (Add Roaster to Smash-Head)
 `GD_CustomItemPools_MainGame.Assassin.Head5` | UCP (Add Bunny to Mister Boney Pants Guy)
-`GD_CustomItemPools_MainGame.Assassin.Head6` | UCP (Add Jolly Roger to Deckhand)
-`GD_CustomItemPools_MainGame.Assassin.Head7` | UCP (Add Octo to Old Slappy)
+`GD_CustomItemPools_MainGame.Assassin.Head6` **(M)** | UCP (Add Jolly Roger to Deckhand)
+`GD_CustomItemPools_MainGame.Assassin.Head7` **(M)** | UCP (Add Octo to Old Slappy)
 `GD_CustomItemPools_MainGame.Assassin.Head8` | UCP (Add Orphan Maker to Tinkles)
-`GD_CustomItemPools_MainGame.Assassin.Head9` | UCP (Add RokSalt to Flinter)
+`GD_CustomItemPools_MainGame.Assassin.Head9` **(M)** | UCP (Add RokSalt to Flinter)
 `GD_CustomItemPools_MainGame.Assassin.HyperionCommon` | UCP (Add Tidal Wave, etc, to Saturn)
 `GD_CustomItemPools_MainGame.Assassin.HyperionEpic` **(C)** | UCP (Add Tidal Wave, etc, to Digi Saturn)
 `GD_CustomItemPools_MainGame.Assassin.HyperionUncommon` **(C)** | UCP (Add SWORDSPLOSION!!! to Unmotivated Golem)
 `GD_CustomItemPools_MainGame.Assassin.JakobsCommon` | UCP (Add Sledge's Shotgun to BLNG Loader)
 `GD_CustomItemPools_MainGame.Assassin.JakobsEpic` **(C)** | UCP (Add Thunderball Fists, etc, to Flay)
-`GD_CustomItemPools_MainGame.Assassin.JakobsUncommon` | UCP (Add Bad Touch to P3RV-E)
+`GD_CustomItemPools_MainGame.Assassin.JakobsUncommon` **(M)** | UCP (Add Bad Touch to P3RV-E)
 `GD_CustomItemPools_MainGame.Assassin.MaliwanCommon` | UCP (Add Bane to Mad Dog)
 `GD_CustomItemPools_MainGame.Assassin.MaliwanEpic` **(C)** | UCP (Add Crit to Arguk the Butcher)
 `GD_CustomItemPools_MainGame.Assassin.MaliwanUncommon` **(C)** | UCP (Add HellFire, etc, to Fuse)
@@ -225,8 +225,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.PinkPandoracorn` **(C)** | UCP (Add Sheriffs Badge, etc, to Annie)
 `GD_CustomItemPools_MainGame.Assassin.PurpleBold` **(C)** | UCP (Add Teapot to Madame Von Bartlesby)
 `GD_CustomItemPools_MainGame.Assassin.PurpleDark` | UCP (Add Twister to Dexiduous)
-`GD_CustomItemPools_MainGame.Assassin.PurpleNinja` | UCP (Make Dragons Drop 4 Gemstone Guns)
-`GD_CustomItemPools_MainGame.Assassin.PurplePale` | UCP (Add Deputy's Badge, etc, to Deputy Winger)
+`GD_CustomItemPools_MainGame.Assassin.PurpleNinja` **(M)** | UCP (Make Dragons Drop 4 Gemstone Guns)
+`GD_CustomItemPools_MainGame.Assassin.PurplePale` **(M)** | UCP (Add Deputy's Badge, etc, to Deputy Winger)
 `GD_CustomItemPools_MainGame.Assassin.RedBold` **(C)** | UCP (Add Emperor to the Skeleton Kings)
 `GD_CustomItemPools_MainGame.Assassin.RedBoldAccent` **(C)** | UCP (Add Fibber to Mimics)
 `GD_CustomItemPools_MainGame.Assassin.RedNinja` | UCP (Add Sand Hawk to Benny the Booster)
@@ -243,7 +243,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.VladofUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Assassin.White` |
 `GD_CustomItemPools_MainGame.Assassin.YellowBold` **(C)** |
-`GD_CustomItemPools_MainGame.Assassin.YellowBoldAccent` |
+`GD_CustomItemPools_MainGame.Assassin.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_MainGame.Assassin.YellowNinja` |
 `GD_CustomItemPools_MainGame.Assassin.YellowPale` **(C)** |
 `GD_CustomItemPools_MainGame.Assassin.YellowPattern` | UCP (Add Deliverance to Bad Maw)
@@ -261,7 +261,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.CyanBold` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.CyanBoldAccent` |
 `GD_CustomItemPools_MainGame.Mercenary.CyanNinja` |
-`GD_CustomItemPools_MainGame.Mercenary.CyanPale` |
+`GD_CustomItemPools_MainGame.Mercenary.CyanPale` **(M)** |
 `GD_CustomItemPools_MainGame.Mercenary.CyanPattern` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.DahlCommon` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.DahlEpic` **(C)** |
@@ -274,7 +274,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.GreenBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.GreenNinja` |
 `GD_CustomItemPools_MainGame.Mercenary.GreenPale` **(C)** |
-`GD_CustomItemPools_MainGame.Mercenary.GreenPattern` |
+`GD_CustomItemPools_MainGame.Mercenary.GreenPattern` **(M)** |
 `GD_CustomItemPools_MainGame.Mercenary.Handsome` |
 `GD_CustomItemPools_MainGame.Mercenary.Head1` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.Head10` |
@@ -282,16 +282,16 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.Head3` |
 `GD_CustomItemPools_MainGame.Mercenary.Head4` |
 `GD_CustomItemPools_MainGame.Mercenary.Head5` |
-`GD_CustomItemPools_MainGame.Mercenary.Head6` |
-`GD_CustomItemPools_MainGame.Mercenary.Head7` |
+`GD_CustomItemPools_MainGame.Mercenary.Head6` **(M)** |
+`GD_CustomItemPools_MainGame.Mercenary.Head7` **(M)** |
 `GD_CustomItemPools_MainGame.Mercenary.Head8` |
-`GD_CustomItemPools_MainGame.Mercenary.Head9` |
+`GD_CustomItemPools_MainGame.Mercenary.Head9` **(M)** |
 `GD_CustomItemPools_MainGame.Mercenary.HyperionCommon` |
 `GD_CustomItemPools_MainGame.Mercenary.HyperionEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.HyperionUncommon` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.JakobsCommon` |
 `GD_CustomItemPools_MainGame.Mercenary.JakobsEpic` **(C)** |
-`GD_CustomItemPools_MainGame.Mercenary.JakobsUncommon` |
+`GD_CustomItemPools_MainGame.Mercenary.JakobsUncommon` **(M)** |
 `GD_CustomItemPools_MainGame.Mercenary.MaliwanCommon` |
 `GD_CustomItemPools_MainGame.Mercenary.MaliwanEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.MaliwanUncommon` **(C)** | UCP (Add Bitch to Sinkhole)
@@ -308,8 +308,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.PinkPandoracorn` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.PurpleBold` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.PurpleDark` |
-`GD_CustomItemPools_MainGame.Mercenary.PurpleNinja` |
-`GD_CustomItemPools_MainGame.Mercenary.PurplePale` |
+`GD_CustomItemPools_MainGame.Mercenary.PurpleNinja` **(M)** |
+`GD_CustomItemPools_MainGame.Mercenary.PurplePale` **(M)** |
 `GD_CustomItemPools_MainGame.Mercenary.RedBold` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.RedBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.RedNinja` |
@@ -326,7 +326,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.VladofUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Mercenary.White` |
 `GD_CustomItemPools_MainGame.Mercenary.YellowBold` **(C)** |
-`GD_CustomItemPools_MainGame.Mercenary.YellowBoldAccent` |
+`GD_CustomItemPools_MainGame.Mercenary.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_MainGame.Mercenary.YellowNinja` |
 `GD_CustomItemPools_MainGame.Mercenary.YellowPale` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.YellowPattern` |
@@ -344,7 +344,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.CyanBold` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.CyanBoldAccent` |
 `GD_CustomItemPools_MainGame.Siren.CyanNinja` |
-`GD_CustomItemPools_MainGame.Siren.CyanPale` |
+`GD_CustomItemPools_MainGame.Siren.CyanPale` **(M)** |
 `GD_CustomItemPools_MainGame.Siren.CyanPattern` |
 `GD_CustomItemPools_MainGame.Siren.DahlCommon` |
 `GD_CustomItemPools_MainGame.Siren.DahlEpic` **(C)** |
@@ -357,7 +357,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.GreenBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.GreenNinja` |
 `GD_CustomItemPools_MainGame.Siren.GreenPale` **(C)** |
-`GD_CustomItemPools_MainGame.Siren.GreenPattern` |
+`GD_CustomItemPools_MainGame.Siren.GreenPattern` **(M)** |
 `GD_CustomItemPools_MainGame.Siren.Handsome` |
 `GD_CustomItemPools_MainGame.Siren.Head1` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.Head10` |
@@ -365,16 +365,16 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.Head3` |
 `GD_CustomItemPools_MainGame.Siren.Head4` |
 `GD_CustomItemPools_MainGame.Siren.Head5` |
-`GD_CustomItemPools_MainGame.Siren.Head6` |
-`GD_CustomItemPools_MainGame.Siren.Head7` |
+`GD_CustomItemPools_MainGame.Siren.Head6` **(M)** |
+`GD_CustomItemPools_MainGame.Siren.Head7` **(M)** |
 `GD_CustomItemPools_MainGame.Siren.Head8` |
-`GD_CustomItemPools_MainGame.Siren.Head9` |
+`GD_CustomItemPools_MainGame.Siren.Head9` **(M)** |
 `GD_CustomItemPools_MainGame.Siren.HyperionCommon` |
 `GD_CustomItemPools_MainGame.Siren.HyperionEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.HyperionUncommon` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.JakobsCommon` |
 `GD_CustomItemPools_MainGame.Siren.JakobsEpic` **(C)** |
-`GD_CustomItemPools_MainGame.Siren.JakobsUncommon` |
+`GD_CustomItemPools_MainGame.Siren.JakobsUncommon` **(M)** |
 `GD_CustomItemPools_MainGame.Siren.MaliwanCommon` |
 `GD_CustomItemPools_MainGame.Siren.MaliwanEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.MaliwanUncommon` **(C)** |
@@ -391,8 +391,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.PinkPandoracorn` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.PurpleBold` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.PurpleDark` |
-`GD_CustomItemPools_MainGame.Siren.PurpleNinja` |
-`GD_CustomItemPools_MainGame.Siren.PurplePale` |
+`GD_CustomItemPools_MainGame.Siren.PurpleNinja` **(M)** |
+`GD_CustomItemPools_MainGame.Siren.PurplePale` **(M)** |
 `GD_CustomItemPools_MainGame.Siren.RedBold` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.RedBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.RedNinja` |
@@ -409,7 +409,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.VladofUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Siren.White` |
 `GD_CustomItemPools_MainGame.Siren.YellowBold` **(C)** |
-`GD_CustomItemPools_MainGame.Siren.YellowBoldAccent` |
+`GD_CustomItemPools_MainGame.Siren.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_MainGame.Siren.YellowNinja` |
 `GD_CustomItemPools_MainGame.Siren.YellowPale` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.YellowPattern` |
@@ -427,7 +427,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.CyanBold` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.CyanBoldAccent` |
 `GD_CustomItemPools_MainGame.Soldier.CyanNinja` |
-`GD_CustomItemPools_MainGame.Soldier.CyanPale` |
+`GD_CustomItemPools_MainGame.Soldier.CyanPale` **(M)** |
 `GD_CustomItemPools_MainGame.Soldier.CyanPattern` |
 `GD_CustomItemPools_MainGame.Soldier.DahlCommon` |
 `GD_CustomItemPools_MainGame.Soldier.DahlEpic` **(C)** |
@@ -440,7 +440,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.GreenBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.GreenNinja` |
 `GD_CustomItemPools_MainGame.Soldier.GreenPale` **(C)** |
-`GD_CustomItemPools_MainGame.Soldier.GreenPattern` |
+`GD_CustomItemPools_MainGame.Soldier.GreenPattern` **(M)** |
 `GD_CustomItemPools_MainGame.Soldier.Handsome` |
 `GD_CustomItemPools_MainGame.Soldier.Head1` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.Head10` |
@@ -448,16 +448,16 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.Head3` |
 `GD_CustomItemPools_MainGame.Soldier.Head4` |
 `GD_CustomItemPools_MainGame.Soldier.Head5` |
-`GD_CustomItemPools_MainGame.Soldier.Head6` |
-`GD_CustomItemPools_MainGame.Soldier.Head7` |
+`GD_CustomItemPools_MainGame.Soldier.Head6` **(M)** |
+`GD_CustomItemPools_MainGame.Soldier.Head7` **(M)** |
 `GD_CustomItemPools_MainGame.Soldier.Head8` |
-`GD_CustomItemPools_MainGame.Soldier.Head9` |
+`GD_CustomItemPools_MainGame.Soldier.Head9` **(M)** |
 `GD_CustomItemPools_MainGame.Soldier.HyperionCommon` |
 `GD_CustomItemPools_MainGame.Soldier.HyperionEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.HyperionUncommon` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.JakobsCommon` |
 `GD_CustomItemPools_MainGame.Soldier.JakobsEpic` **(C)** |
-`GD_CustomItemPools_MainGame.Soldier.JakobsUncommon` |
+`GD_CustomItemPools_MainGame.Soldier.JakobsUncommon` **(M)** |
 `GD_CustomItemPools_MainGame.Soldier.MaliwanCommon` |
 `GD_CustomItemPools_MainGame.Soldier.MaliwanEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.MaliwanUncommon` **(C)** |
@@ -474,8 +474,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.PinkPandoracorn` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.PurpleBold` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.PurpleDark` |
-`GD_CustomItemPools_MainGame.Soldier.PurpleNinja` |
-`GD_CustomItemPools_MainGame.Soldier.PurplePale` |
+`GD_CustomItemPools_MainGame.Soldier.PurpleNinja` **(M)** |
+`GD_CustomItemPools_MainGame.Soldier.PurplePale` **(M)** |
 `GD_CustomItemPools_MainGame.Soldier.RedBold` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.RedBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.RedNinja` |
@@ -492,39 +492,39 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.VladofUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Soldier.White` |
 `GD_CustomItemPools_MainGame.Soldier.YellowBold` **(C)** |
-`GD_CustomItemPools_MainGame.Soldier.YellowBoldAccent` | Hemaxhu's Better Quests
+`GD_CustomItemPools_MainGame.Soldier.YellowBoldAccent` **(M)** | Hemaxhu's Better Quests
 `GD_CustomItemPools_MainGame.Soldier.YellowNinja` | Hemaxhu's Better Quests
 `GD_CustomItemPools_MainGame.Soldier.YellowPale` **(C)** | Hemaxhu's Better Quests
 `GD_CustomItemPools_MainGame.Soldier.YellowPattern` | Hemaxhu's Better Quests
-`GD_CustomItemPools_nasturtium.Assassin.NasturtiumEasterHeads` |
+`GD_CustomItemPools_nasturtium.Assassin.NasturtiumEasterHeads` **(M)** |
 `GD_CustomItemPools_nasturtium.Assassin.NasturtiumEasterSkins` |
-`GD_CustomItemPools_nasturtium.Assassin.NasturtiumVdayHeads` |
+`GD_CustomItemPools_nasturtium.Assassin.NasturtiumVdayHeads` **(M)** |
 `GD_CustomItemPools_nasturtium.Assassin.NasturtiumVdaySkins` |
-`GD_CustomItemPools_nasturtium.Mechro.NasturtiumEasterHeads` |
+`GD_CustomItemPools_nasturtium.Mechro.NasturtiumEasterHeads` **(M)** |
 `GD_CustomItemPools_nasturtium.Mechro.NasturtiumEasterSkins` |
-`GD_CustomItemPools_nasturtium.Mechro.NasturtiumVdayHeads` |
+`GD_CustomItemPools_nasturtium.Mechro.NasturtiumVdayHeads` **(M)** |
 `GD_CustomItemPools_nasturtium.Mechro.NasturtiumVdaySkins` |
-`GD_CustomItemPools_nasturtium.Mercenary.NasturtiumEasterHeads` |
+`GD_CustomItemPools_nasturtium.Mercenary.NasturtiumEasterHeads` **(M)** |
 `GD_CustomItemPools_nasturtium.Mercenary.NasturtiumEasterSkins` |
-`GD_CustomItemPools_nasturtium.Mercenary.NasturtiumVdayHeads` |
+`GD_CustomItemPools_nasturtium.Mercenary.NasturtiumVdayHeads` **(M)** |
 `GD_CustomItemPools_nasturtium.Mercenary.NasturtiumVdaySkins` |
-`GD_CustomItemPools_nasturtium.Psycho.NasturtiumEasterHeads` |
+`GD_CustomItemPools_nasturtium.Psycho.NasturtiumEasterHeads` **(M)** |
 `GD_CustomItemPools_nasturtium.Psycho.NasturtiumEasterSkins` |
-`GD_CustomItemPools_nasturtium.Psycho.NasturtiumVdayHeads` |
+`GD_CustomItemPools_nasturtium.Psycho.NasturtiumVdayHeads` **(M)** |
 `GD_CustomItemPools_nasturtium.Psycho.NasturtiumVdaySkins` |
-`GD_CustomItemPools_nasturtium.Siren.NasturtiumEasterHeads` |
+`GD_CustomItemPools_nasturtium.Siren.NasturtiumEasterHeads` **(M)** |
 `GD_CustomItemPools_nasturtium.Siren.NasturtiumEasterSkins` |
-`GD_CustomItemPools_nasturtium.Siren.NasturtiumVdayHeads` |
+`GD_CustomItemPools_nasturtium.Siren.NasturtiumVdayHeads` **(M)** |
 `GD_CustomItemPools_nasturtium.Siren.NasturtiumVdaySkins` |
-`GD_CustomItemPools_nasturtium.Soldier.NasturtiumEasterHeads` |
+`GD_CustomItemPools_nasturtium.Soldier.NasturtiumEasterHeads` **(M)** |
 `GD_CustomItemPools_nasturtium.Soldier.NasturtiumEasterSkins` |
-`GD_CustomItemPools_nasturtium.Soldier.NasturtiumVdayHeads` |
+`GD_CustomItemPools_nasturtium.Soldier.NasturtiumVdayHeads` **(M)** |
 `GD_CustomItemPools_nasturtium.Soldier.NasturtiumVdaySkins` |
-`GD_CustomItemPools_Orchid.Assassin.OrchidHeads` |
-`GD_CustomItemPools_Orchid.Mechro.OrchidHeads` |
-`GD_CustomItemPools_Orchid.Mercenary.OrchidHeads` |
-`GD_CustomItemPools_Orchid.Siren.OrchidHeads` |
-`GD_CustomItemPools_Orchid.Soldier.OrchidHeads` |
+`GD_CustomItemPools_Orchid.Assassin.OrchidHeads` **(M)** |
+`GD_CustomItemPools_Orchid.Mechro.OrchidHeads` **(M)** |
+`GD_CustomItemPools_Orchid.Mercenary.OrchidHeads` **(M)** |
+`GD_CustomItemPools_Orchid.Siren.OrchidHeads` **(M)** |
+`GD_CustomItemPools_Orchid.Soldier.OrchidHeads` **(M)** |
 `GD_CustomItemPools_Peony.Assassin.PeonyHeads` |
 `GD_CustomItemPools_Peony.Assassin.PeonySkins` |
 `GD_CustomItemPools_Peony.Mechro.PeonyHeads` |
@@ -537,16 +537,16 @@ Pool Name | Used In
 `GD_CustomItemPools_Peony.Siren.PeonySkins` |
 `GD_CustomItemPools_Peony.Soldier.PeonyHeads` |
 `GD_CustomItemPools_Peony.Soldier.PeonySkins` |
-`GD_CustomItemPools_Sage.Assassin.SageHead` |
-`GD_CustomItemPools_Sage.Assassin.SageSkin` |
-`GD_CustomItemPools_Sage.Mechro.SageHead` |
-`GD_CustomItemPools_Sage.Mechro.SageSkin` |
-`GD_CustomItemPools_Sage.Mercenary.SageHead` |
-`GD_CustomItemPools_Sage.Mercenary.SageSkin` |
-`GD_CustomItemPools_Sage.Siren.SageHead` |
-`GD_CustomItemPools_Sage.Siren.SageSkin` |
-`GD_CustomItemPools_Sage.Soldier.SageHead` |
-`GD_CustomItemPools_Sage.Soldier.SageSkin` |
+`GD_CustomItemPools_Sage.Assassin.SageHead` **(M)** |
+`GD_CustomItemPools_Sage.Assassin.SageSkin` **(M)** |
+`GD_CustomItemPools_Sage.Mechro.SageHead` **(M)** |
+`GD_CustomItemPools_Sage.Mechro.SageSkin` **(M)** |
+`GD_CustomItemPools_Sage.Mercenary.SageHead` **(M)** |
+`GD_CustomItemPools_Sage.Mercenary.SageSkin` **(M)** |
+`GD_CustomItemPools_Sage.Siren.SageHead` **(M)** |
+`GD_CustomItemPools_Sage.Siren.SageSkin` **(M)** |
+`GD_CustomItemPools_Sage.Soldier.SageHead` **(M)** |
+`GD_CustomItemPools_Sage.Soldier.SageSkin` **(M)** |
 `GD_CustomItemPools_tulip.Mechro.BanditCommon` |
 `GD_CustomItemPools_tulip.Mechro.BanditEpic` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.BanditUncommon` **(C)** |
@@ -559,7 +559,7 @@ Pool Name | Used In
 `GD_CustomItemPools_tulip.Mechro.CyanBold` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.CyanBoldAccent` |
 `GD_CustomItemPools_tulip.Mechro.CyanNinja` |
-`GD_CustomItemPools_tulip.Mechro.CyanPale` |
+`GD_CustomItemPools_tulip.Mechro.CyanPale` **(M)** |
 `GD_CustomItemPools_tulip.Mechro.CyanPattern` |
 `GD_CustomItemPools_tulip.Mechro.DahlCommon` |
 `GD_CustomItemPools_tulip.Mechro.DahlEpic` **(C)** | Hemaxhu's Better Quests
@@ -570,23 +570,23 @@ Pool Name | Used In
 `GD_CustomItemPools_tulip.Mechro.GreenBoldAccent` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.GreenNinja` |
 `GD_CustomItemPools_tulip.Mechro.GreenPale` **(C)** |
-`GD_CustomItemPools_tulip.Mechro.GreenPattern` |
+`GD_CustomItemPools_tulip.Mechro.GreenPattern` **(M)** |
 `GD_CustomItemPools_tulip.Mechro.Handsome` |
 `GD_CustomItemPools_tulip.Mechro.Head1` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.Head2` |
 `GD_CustomItemPools_tulip.Mechro.Head3` |
 `GD_CustomItemPools_tulip.Mechro.Head4` |
 `GD_CustomItemPools_tulip.Mechro.Head5` |
-`GD_CustomItemPools_tulip.Mechro.Head6` |
-`GD_CustomItemPools_tulip.Mechro.Head7` |
+`GD_CustomItemPools_tulip.Mechro.Head6` **(M)** |
+`GD_CustomItemPools_tulip.Mechro.Head7` **(M)** |
 `GD_CustomItemPools_tulip.Mechro.Head8` |
-`GD_CustomItemPools_tulip.Mechro.Head9` |
+`GD_CustomItemPools_tulip.Mechro.Head9` **(M)** |
 `GD_CustomItemPools_tulip.Mechro.HyperionCommon` |
 `GD_CustomItemPools_tulip.Mechro.HyperionEpic` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.HyperionUncommon` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.JakobsCommon` |
 `GD_CustomItemPools_tulip.Mechro.JakobsEpic` **(C)** |
-`GD_CustomItemPools_tulip.Mechro.JakobsUncommon` |
+`GD_CustomItemPools_tulip.Mechro.JakobsUncommon` **(M)** |
 `GD_CustomItemPools_tulip.Mechro.MaliwanCommon` |
 `GD_CustomItemPools_tulip.Mechro.MaliwanEpic` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.MaliwanUncommon` **(C)** |
@@ -603,8 +603,8 @@ Pool Name | Used In
 `GD_CustomItemPools_tulip.Mechro.PinkPandoracorn` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.PurpleBold` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.PurpleDark` |
-`GD_CustomItemPools_tulip.Mechro.PurpleNinja` |
-`GD_CustomItemPools_tulip.Mechro.PurplePale` |
+`GD_CustomItemPools_tulip.Mechro.PurpleNinja` **(M)** |
+`GD_CustomItemPools_tulip.Mechro.PurplePale` **(M)** |
 `GD_CustomItemPools_tulip.Mechro.RedBold` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.RedBoldAccent` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.RedNinja` |
@@ -621,7 +621,7 @@ Pool Name | Used In
 `GD_CustomItemPools_tulip.Mechro.VladofUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_tulip.Mechro.White` |
 `GD_CustomItemPools_tulip.Mechro.YellowBold` **(C)** |
-`GD_CustomItemPools_tulip.Mechro.YellowBoldAccent` |
+`GD_CustomItemPools_tulip.Mechro.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_tulip.Mechro.YellowNinja` |
 `GD_CustomItemPools_tulip.Mechro.YellowPale` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.YellowPattern` |
