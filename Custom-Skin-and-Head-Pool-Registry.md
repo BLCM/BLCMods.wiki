@@ -12,7 +12,7 @@ The large modpacks/standalone mods FFYLands 2 and BL2Reborn aren't catalogued he
 
 # The Loot Pools
 
-A pool without any note on the righthand side should be open for use!  Note, however, that there are some [[Issues with Skinpools and Challenge Rewards]], as detailed in that article.  Namely, using any pool marked with a **(C)** will interfere with the proper dispersal of skins/heads as challenge rewards, and pools marked with **(M)** will interfere with the proper dispersal of skins/heads as mission rewards.  The pools should be otherwise fine to use, though you may want to avoid using them anyway, if possible.
+A pool without any note on the righthand side should be open for use!  Note, however, that there are some [[Issues with Skinpools and Ingame Rewards]], as detailed in that article.  Namely, using any pool marked with a **(C)** will interfere with the proper dispersal of skins/heads as challenge rewards, and pools marked with **(M)** will interfere with the proper dispersal of skins/heads as mission rewards.  The pools should be otherwise fine to use, though you may want to avoid using them anyway, if possible.
 
 Pool Name | Used In
 --- | ---

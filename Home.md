@@ -34,7 +34,7 @@
 - [[Understanding Borderlands Weight and Probability Values]]
 - BL2 Registry Pages:
   - [[Custom Skin and Head Pool Registry]]
-    - [[Issues with Skinpools and Challenge Rewards]]
+    - [[Issues with Skinpools and Ingame Rewards]]
   - [[Custom SkinCOM/SkinGrenade/SkinRelic/SkinShield Registry|Custom SkinCOM Registry]]
 - TPS Registry Pages:
   - [[TPS Custom Skin and Head Pool Registry]]
