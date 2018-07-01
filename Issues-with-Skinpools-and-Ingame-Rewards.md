@@ -4,8 +4,7 @@ It turns out there's some strange interactions which go on between the stock Bor
 * [The problem with Challenge Rewards](#the-problem-with-challenge-rewards)
   * [Example](#example)
 * [What To Do About It](#what-to-do-about-it)
-* [Affected Challenge Reward Pools](#affected-challenge-reward-pools)
-* [Affected Mission Reward Pools](#affected-mission-reward-pools)
+* [Affected Reward Pools](#affected-reward-pools)
 * [Skinpools To Avoid](#skinpools-to-avoid)
 
 # Reward Pools, and How UCP Tweaks Them
@@ -134,74 +133,13 @@ Note the absence of a Mechromancer skin in there!  It got totally lopped off.  A
 
 Unfortunately, not much, apart from try not to use the skinpools involved in Challenge or Mission rewards.  Since these rewards seem to be the only thing actually affected by this, it may not be a super huge deal, but it's probably worth avoiding if possible.
 
-# Affected Challenge Reward Pools
+# Affected Reward Pools
 
-Here are the master Challenge Reward pools affected by this, and the challenges they're associated with:
-
-Pool | Name | Level | Description
---- | --- | --- | ---
-`GD_CustomItemPools_MainGame.Rewards.BanditEpic` | Knee-Deep in Brass | 5 | Fire a lot of rounds.
-`GD_CustomItemPools_MainGame.Rewards.BanditUncommon` | Marauder? I Hardly Know 'Er! | 3 | Kill marauders.
-`GD_CustomItemPools_MainGame.Rewards.BlueBold` | Open Pandora's Boxes | 3 | Open lootable crates, lockers, and other objects.
-`GD_CustomItemPools_MainGame.Rewards.BlueBoldAccent` | Longshot | 3 | Kill enemies with sniper rifles.
-`GD_CustomItemPools_MainGame.Rewards.BluePale` | Fisticuffs! | 3 | Kill enemies with melee attacks.
-`GD_CustomItemPools_MainGame.Rewards.BluePattern` | This Is No Time for Lazy! | 5 | Revive a co-op partner.
-`GD_CustomItemPools_MainGame.Rewards.CyanBold` | Aggravated Assault | 3 | Kill enemies with assault rifles.
-`GD_CustomItemPools_MainGame.Rewards.DahlEpic` | Crouching Tiger, Hidden Assault Rifle | 5 | Kill enemies with assault rifles while crouched.
-`GD_CustomItemPools_MainGame.Rewards.Gray` | Not Full of Monkeys | 3 | Kill enemies with stationary barrels.
-`GD_CustomItemPools_MainGame.Rewards.GreenBold` | It's Not Easy Looting Green | 3 | Loot or purchase green-rarity items.
-`GD_CustomItemPools_MainGame.Rewards.GreenBoldAccent` | Whaddaya Buyin'? | 3 | Purchase items with Eridium.
-`GD_CustomItemPools_MainGame.Rewards.GreenPale` | Super Novas | 3 | Kill enemies with a Nova shield burst.
-`GD_CustomItemPools_MainGame.Rewards.Head1` | ...To Pay the Bills | 5 | Kill enemies while using your Action Skill.
-`GD_CustomItemPools_MainGame.Rewards.HyperionEpic` | Eviscerated | 5 | Kill shielded enemies with one shot using sniper rifles.
-`GD_CustomItemPools_MainGame.Rewards.HyperionUncommon` | Load and Lock | 3 | Kill loaders.
-`GD_CustomItemPools_MainGame.Rewards.JakobsEpic` | Quickdraw | 5 | Kill enemies shortly after aiming down the sights with a pistol.
-`GD_CustomItemPools_MainGame.Rewards.MaliwanEpic` | I Just Want to Set the World on Fire | 5 | Deal damage with incendiary DoT (damage-over-time) effects.
-`GD_CustomItemPools_MainGame.Rewards.MaliwanUncommon` | Slag-Licked | 3 | Deal bonus damage to slagged enemies.
-`GD_CustomItemPools_MainGame.Rewards.OrangeBold` | The Killer | 3 | Kill enemies with pistols.
-`GD_CustomItemPools_MainGame.Rewards.OrangeBoldAccent` | Pull the Pin | 3 | Kill enemies with grenades.
-`GD_CustomItemPools_MainGame.Rewards.OrangePale` | For the Hoard! | 3 | Save a lot of money.
-`GD_CustomItemPools_MainGame.Rewards.PinkPandoracorn` | Nothing Rhymes with Orange | 5 | Loot or purchase legendary items.
-`GD_CustomItemPools_MainGame.Rewards.PurpleBold` | Badass Bingo | 5 | Get Second Winds by killing badass enemies.
-`GD_CustomItemPools_MainGame.Rewards.RedBold` | Rocket and Roll | 3 | Kill enemies with rocket launchers.
-`GD_CustomItemPools_MainGame.Rewards.RedBoldAccent` | Hail of Bullets | 3 | Kill enemies with SMGs.
-`GD_CustomItemPools_MainGame.Rewards.RedPale` | EXPLOOOOOSIONS! | 3 | Kill enemies with MIRV grenades.
-`GD_CustomItemPools_MainGame.Rewards.TedioreEpic` | Boomerbang | 5 | Kill enemies with Tediore reloads.
-`GD_CustomItemPools_MainGame.Rewards.TorgueEpic` | Catch-a-Rocket! | 5 | Kill enemies with direct hits from rocket launchers.
-`GD_CustomItemPools_MainGame.Rewards.TorgueUncommon` | Boom. | 3 | Kill enemies with explosive damage.
-`GD_CustomItemPools_MainGame.Rewards.VladofEpic` | Ammo Eater | 5 | Absorb enemy ammo with an Absorption shield.
-`GD_CustomItemPools_MainGame.Rewards.YellowBold` | Shotgun! | 3 | Kill enemies with shotguns.
-`GD_CustomItemPools_MainGame.Rewards.YellowPale` | Blue Sparks | 3 | Kill enemies by power-sliding over them in a vehicle.
-
-# Affected Mission Reward Pools
-
-Here are the master Mission Reward pools affected by this, and the missions they're associated with:
-
-Pool | Mission
---- | ---
-`GD_CustomItemPools_Flax.Rewards.FlaxPumpkinHeads` | The Bloody Harvest
-`GD_CustomItemPools_Lobelia.Rewards.LobeliaHead` | A History of Simulated Violence
-`GD_CustomItemPools_Lobelia.Rewards.LobeliaSkin` | Dr. T and the Vault Hunters
-`GD_CustomItemPools_MainGame.Rewards.CyanPale` | The Overlooked: Medicine Man
-`GD_CustomItemPools_MainGame.Rewards.GreenPattern` | The Cold Shoulder
-`GD_CustomItemPools_MainGame.Rewards.Head6` | Symbiosis
-`GD_CustomItemPools_MainGame.Rewards.Head7` | Statuesque
-`GD_CustomItemPools_MainGame.Rewards.Head9` | In Memoriam
-`GD_CustomItemPools_MainGame.Rewards.JakobsUncommon` | Capture the Flags
-`GD_CustomItemPools_MainGame.Rewards.PurpleNinja` | To Grandmother's House We Go
-`GD_CustomItemPools_MainGame.Rewards.PurplePale` | No Vacancy
-`GD_CustomItemPools_MainGame.Rewards.YellowBoldAccent` | Shielded Favors
-`GD_CustomItemPools_Orchid.Rewards.OrchidHeads` | X Marks The Spot
-`GD_CustomItemPools_Sage.Rewards.SageHead` | The Fall of Nakayama
-`GD_CustomItemPools_Sage.Rewards.SageSkin` | I Like My Monsters Rare
-`GD_CustomItemPools_allium.Rewards.AlliumTGHeads` | The Hunger Pangs
-`GD_CustomItemPools_allium.Rewards.AlliumXmasHeads` | Get Frosty
-`GD_CustomItemPools_nasturtium.Rewards.NasturtiumEasterHeads` | Fun, Sun, and Guns
-`GD_CustomItemPools_nasturtium.Rewards.NasturtiumVdayHeads` | A Match Made on Pandora
+A list of what skin/head pools are used in what circumstances can be found at the [[Borderlands 2 Skinpool Usage]] page.  The "Challenge Reward Pools" and "Mission Reward Pools" sections are the ones which are perhaps most important, since those attempt to give the user an appropriate skin for the character in-use, and that gets broken by the behavior described here.  The other pools are still technically affected, though, on account of the truncation.
 
 # Skinpools To Avoid
 
-Or at least, you should avoid these if you're concerned about the possibility of interfering with challenge reward drops.  As I said above, that seems to be the only side effect (that we're aware of, anyway) with using these skinpools.
+Or at least, you should avoid these if you're concerned about the possibility of interfering with challenge/mission reward drops.  As I said above, that seems to be the only side effect (that we're aware of, anyway) with using these skinpools.
 
 * `GD_CustomItemPools_Flax.Assassin.FlaxPumpkinHeads`
 * `GD_CustomItemPools_Flax.Mechro.FlaxPumpkinHeads`
