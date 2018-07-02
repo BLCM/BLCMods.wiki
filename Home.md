@@ -48,3 +48,7 @@
 
 - [[BPD Classroom]]
 - [apocalyptech BPD graph generator]( http://apocalyptech.com/games/bl-bpd/)
+
+***
+- Raw Resources
+   - [[Resource: FiringModeDefinition]]
