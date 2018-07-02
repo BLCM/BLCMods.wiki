@@ -53,3 +53,4 @@
 - Raw Resources
    - [[Resource: FiringModeDefinition]]
    - [[Resource: WeaponAttributeDefinitions]]
+   - [[Resource: WeaponPartDefinition]]
