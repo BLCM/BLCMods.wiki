@@ -242,7 +242,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.TorgueCommon` | UCP (Add Pitchfork, etc, to Prospector Zeke #2)
 `GD_CustomItemPools_MainGame.Assassin.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Assassin.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Assassin.VladofCommon` |
+`GD_CustomItemPools_MainGame.Assassin.VladofCommon` | UCP (Add Afterburner to Shirtless Man)
 `GD_CustomItemPools_MainGame.Assassin.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Assassin.VladofUncommon` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Assassin.White` |

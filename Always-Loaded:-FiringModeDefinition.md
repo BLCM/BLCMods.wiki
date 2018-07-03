@@ -1,5 +1,4 @@
-### base game 
-
+### vanilla
 ```
 GD_Weap_AssaultRifle.FiringModes.Bullet_Assault_Bandit_Madhouse
 GD_Weap_AssaultRifle.FiringModes.Bullet_Assault_Bandit_Madhouse_Child
@@ -17,7 +16,9 @@ GD_Weap_AssaultRifle.FiringModes.FM_Rocket_Jakobs
 GD_Weap_AssaultRifle.FiringModes.FM_Rocket_KerBlaster
 GD_Weap_AssaultRifle.FiringModes.FM_Rocket_Torgue
 GD_Weap_AssaultRifle.FiringModes.FM_Rocket_Vladof
+```
 
+```
 GD_Weap_Launchers.FiringModes.FM_Alien
 GD_Weap_Launchers.FiringModes.FM_Alien_Bandit
 GD_Weap_Launchers.FiringModes.FM_Alien_Maliwan_Norfleet
@@ -33,7 +34,9 @@ GD_Weap_Launchers.FiringModes.FM_Rocket_Torgue
 GD_Weap_Launchers.FiringModes.FM_Rocket_Torgue_Creamer
 GD_Weap_Launchers.FiringModes.FM_Rocket_Torgue_Nukem
 GD_Weap_Launchers.FiringModes.FM_Rocket_Vladof
+```
 
+```
 GD_Weap_Pistol.FiringModes.Bullet_Pistol_Dahl_Hornet
 GD_Weap_Pistol.FiringModes.Bullet_Pistol_Dahl_Teapot
 GD_Weap_Pistol.FiringModes.Bullet_Pistol_Default
@@ -51,7 +54,9 @@ GD_Weap_Pistol.FiringModes.Bullets_Pistol_Bandit_Tinderbox
 GD_Weap_Pistol.FiringModes.Bullets_Pistol_Torgue_Calla
 GD_Weap_Pistol.FiringModes.Bullets_Pistol_Torgue_CallaChild
 GD_Weap_Pistol.FiringModes.Bullets_Pistol_Torgue_GyroJet
+```
 
+```
 GD_Weap_SMG.FiringModes.Bullet_Plasma_Bandit
 GD_Weap_SMG.FiringModes.Bullet_Plasma_Default
 GD_Weap_SMG.FiringModes.Bullet_SMG_Chulainn
@@ -61,9 +66,9 @@ GD_Weap_SMG.FiringModes.Bullet_SMG_Emperor
 GD_Weap_SMG.FiringModes.Bullet_SMG_HellFire
 GD_Weap_SMG.FiringModes.Bullet_SMG_Lascaux
 GD_Weap_SMG.FiringModes.Bullet_SMG_TheBane
+```
 
-GD_Weap_Scorpio.Bullets.DefaultBullet --- saber turret
-
+```
 GD_Weap_Shotgun.FiringModes.Bullet_Shotgun_Blockhead
 GD_Weap_Shotgun.FiringModes.Bullet_Shotgun_ConferenceCall
 GD_Weap_Shotgun.FiringModes.Bullet_Shotgun_ConferenceCall_Child
@@ -83,7 +88,9 @@ GD_Weap_Shotgun.FiringModes.Bullets_Shotgun_Torgue_GyroJet
 GD_Weap_Shotgun.FiringModes.Bullets_Shotgun_Torgue_Landscaper
 GD_Weap_Shotgun.FiringModes.Bullets_Splatgun
 GD_Weap_Shotgun.FiringModes.Bullets_Splatgun_Hyperion
+```
 
+```
 GD_Weap_SniperRifles.FiringModes.Bullet_RailGun
 GD_Weap_SniperRifles.FiringModes.Bullet_Sniper_ChereAmie
 GD_Weap_SniperRifles.FiringModes.Bullet_Sniper_Default
@@ -97,116 +104,146 @@ GD_Weap_SniperRifles.FiringModes.Bullet_Sniper_Volcano
 ```
 
 ```
-GD_Runner_Streaming.Weapon.FiringModes.FiringMode_FrontMachineGun
-GD_Runner_Streaming.Weapon.FiringModes.FiringMode_MachineGun
-GD_Runner_Streaming.Weapon.FiringModes.FiringMode_RocketLauncher
-GD_BTech_Streaming.Weapon.FiringModes.FiringMode_CatapultTechnical
-GD_BTech_Streaming.Weapon.FiringModes.FiringMode_FrontMachineGun
-GD_BTech_Streaming.Weapon.FiringModes.FiringMode_SawBladeLauncher
-GD_BanditTechnical.Weapons.FiringModes.FiringMode_BadassMachineGun_AIOnly
-GD_BanditTechnical.Weapons.FiringModes.FiringMode_MachineGun_AIOnly
-GD_BanditTechnical.Weapons.FiringModes.FiringMode_RocketLauncher_AIOnly
-GD_BanditTechnical.Weapons.FiringModes.FiringMode_SawBladeLauncher_AIOnly
+GD_GrenadeMods.FiringModes.FiringModeDef_BouncingBettyBeam
+GD_GrenadeMods.FiringModes.FiringModeDef_TeslaGrenadeBeam
+```
+***
+### pirate DLC
+
+```
+GD_Orchid_BossWeapons.FiringModes.Bullet_Pistol_Maliwan_Evie
 ```
 
-***
-### captain scarlet dlc 
 ```
 GD_Orchid_BossWeapons.FiringModes.Bullet_SMG_SandHawk
 GD_Orchid_BossWeapons.FiringModes.Bullet_SMG_SandHawk_Child0
 GD_Orchid_BossWeapons.FiringModes.Bullet_SMG_SandHawk_Child1
 GD_Orchid_BossWeapons.FiringModes.Bullet_SMG_SandHawk_Child2
 GD_Orchid_BossWeapons.FiringModes.Bullet_SMG_SandHawk_Child3
+```
 
+```
 GD_Orchid_BossWeapons.FiringModes.Bullet_Shotgun_JollyRoger
 GD_Orchid_BossWeapons.FiringModes.Bullet_Shotgun_OrphanMaker
 GD_Orchid_RaidWeapons.Shotgun.Spitter.Orchid_Seraph_Spitter_FireMode
+```
 
+```
 GD_Orchid_BossWeapons.FiringModes.Bullet_Sniper_Maliwan_Pimpernel
 GD_Orchid_BossWeapons.FiringModes.Bullet_Sniper_Maliwan_Pimpernel_Child
 GD_Orchid_BossWeapons.FiringModes.Bullet_Sniper_Maliwan_Pimpernel_Child2
+```
 
+```
 GD_Orchid_BossWeapons.FiringModes.FM_Rocket_12Pounder
-GD_Orchid_BossWeapons.RPG.Ahab.Orchid_Boss_Ahab_FireMode ---gee
-GD_Orchid_RaidWeapons.RPG.Ahab.Orchid_Seraph_Ahab_FireMode   ---player
+GD_Orchid_BossWeapons.RPG.Ahab.Orchid_Boss_Ahab_FireMode
+GD_Orchid_RaidWeapons.RPG.Ahab.Orchid_Seraph_Ahab_FireMode
 ```
-
-```
-GD_Orchid_RocketHovercraft.Weapon.FiringModes.FiringMode_DualRockets
-GD_Orchid_SawHovercraft.Weapon.FiringModes.FiringMode_SawBladeLauncher
-GD_Orchid_HarpoonHovercraft.Weapon.FiringModes.FiringMode_Harpoon
-GD_Orchid_Hovercraft.Weapon.FiringModes.FiringMode_MachineGun
-```
-
 ***
-### Torgue dlc 
+### Torgue DLC
+
 ```
 GD_Iris_Weapons.FiringModes.Bullet_Assault_Kitten
-
 GD_Iris_Weapons.FiringModes.FM_Rocket_Grenade_BoomPuppy
+```
 
+```
 GD_Iris_Weapons.FiringModes.Bullets_Pistol_Torgue_PocketRocket
+```
 
+```
 GD_Iris_Weapons.FiringModes.Bullets_Splatgun_SlowHand
+```
 
+```
 GD_Iris_Weapons.FiringModes.Bullet_Sniper_Cobra
 ```
-
-```
-GD_Iris_MotorMamaTurret.FireRocket.FiringModes.FiringMode_Iris_MotorMamaFireRocket
-GD_Iris_MotorMamaTurret.SMGTurret.FiringModes.FiringMode_SMGTurret
-GD_Iris_MotorMamaTurret.ShockRocket.FiringModes.FiringMode_Iris_MotorMamaShockRocket
-GD_Iris_Raid_PyroPete.FireModes.FireMode_Iris_RaidPete_BeamForSweep
-GD_Iris_RocketTurret.Weapon.Drunken.FiringMode_Iris_DrunkenRocketTurret
-GD_Iris_RocketTurret.Weapon.Super.FiringMode_Iris_SuperRocketTurret
-```
-
 ***
-### hammerlock dlc
+### hammerlock DLC
+
+```
+GD_Sage_HarpoonGun.Projectile.Sage_HarpoonGun_FireMode
+```
 
 ```
 GD_Sage_RaidWeapons.FiringModes.Bullet_Assault_LeadStorm
 GD_Sage_RaidWeapons.FiringModes.Bullet_Assault_LeadStorm_Child
+```
 
+```
 GD_Sage_RaidWeapons.FiringModes.Bullet_Pistol_Maliwan_Infection
+```
 
+```
 GD_Sage_Weapons.FiringModes.Bullet_Plasma_YellowJacket
+```
 
+```
 GD_Sage_Weapons.FiringModes.Bullet_Shotgun_Hydra
 GD_Sage_Weapons.FiringModes.Bullet_Shotgun_Twister
 GD_Sage_RaidWeapons.FiringModes.Bullet_Shotgun_Interfacer
 GD_Sage_RaidWeapons.FiringModes.Bullet_Shotgun_Interfacer_Child
 GD_Sage_RaidWeapons.FiringModes.Bullet_Shotgun_Interfacer_Child_Left
-
-GD_Sage_ShockFanBoat.Weapons.FiringModes.FiringMode_StickyShock
-GD_Sage_ShockFanBoat.Weapons.FiringModes.FiringMode_StickyShockBeam
 ```
-
-```
-GD_Sage_Raid_BeastMaster.FiringModes.FireMode_Sage_Raid_ShieldBeam
-GD_Sage_CorrosiveFanBoat.Weapons.FiringModes.FiringMode_CorrosiveSpew
-GD_Sage_FanBoat.Weapons.FiringModes.FiringMode_CorrosiveSpew_AIOnly
-GD_Sage_FanBoat.Weapons.FiringModes.FiringMode_FrontMachineGun
-GD_Sage_FanBoat.Weapons.FiringModes.FiringMode_MachineGun
-GD_Sage_FanBoat.Weapons.FiringModes.FiringMode_StickyShockBeam_AIOnly
-GD_Sage_FanBoat.Weapons.FiringModes.FiringMode_StickyShock_AIOnly
-GD_Sage_HarpoonGun.Projectile.Sage_HarpoonGun_FireMode
-GD_Sage_IncendiaryFanBoat.Weapons.FiringModes.FiringMode_Flamethrower
-GD_Sage_IncendiaryFanBoat.Weapons.FiringModes.FiringMode_IncendiaryMachineGun
-```
-
 ***
-### tina dlc
+### tina DLC
 ```
 GD_Aster_Weapons.FiringModes.Bullet_Assault_Ogre
 GD_Aster_RaidWeapons.AssaultRifles.Bullet_Pistol_Seeker_Homing
+```
 
+```
+GD_Aster_RaidWeapons.SMGs.Bullet_SMG_Plasma_Florentine
+```
+
+```
 GD_Aster_Weapons.FiringModes.Bullet_Pistol_Maliwan_GrogNozzle
+```
 
+```
 GD_Aster_Weapons.FiringModes.Bullet_SMG_Orc
 GD_Aster_Weapons.FiringModes.Bullet_SMG_Orc_Child
-GD_Aster_RaidWeapons.SMGs.Bullet_SMG_Plasma_Florentine
+```
 
-GD_Aster_Weapons.FiringModes.Bullet_Shotgun_Swordsplosion
+```
 GD_Aster_RaidWeapons.Shotguns.Bullet_Shotgun_Omen
+GD_Aster_Weapons.FiringModes.Bullet_Shotgun_Swordsplosion
+```
+***
+### UVHM DLC
+```
+GD_Gladiolus_Weapons.FiringModes.Bullet_Assault_Sawbar
+GD_Gladiolus_Weapons.FiringModes.Bullet_Assault_Sawbar_Child
+GD_Gladiolus_Weapons.FiringModes.FM_Rocket_Dahl_Grenade_Bearcat
+```
+
+```
+GD_Gladiolus_Weapons.FiringModes.Bullet_Pistol_Stalker
+```
+
+```
+GD_Gladiolus_Weapons.FiringModes.Bullet_Sniper_Maliwan_Storm
+```
+
+```
+GD_Gladiolus_Weapons.FiringModes.FM_Rocket_Torgue_Tunguska
+```
+***
+### UVHM2 DLC
+```
+GD_Lobelia_Weapons.FiringModes.Bullet_Assault_Bekah
+GD_Lobelia_Weapons.FiringModes.Bullet_Assault_Bekah_Ch1
+```
+
+```
+GD_Lobelia_Weapons.FiringModes.Bullet_Pistol_Homing_Wanderlust
+```
+
+```
+GD_Lobelia_Weapons.FiringModes.Bullet_Sniper_Jakobs_Godfinger
+GD_Lobelia_Weapons.FiringModes.Bullet_Sniper_Jakobs_Godfinger_Ch1
+```
+
+```
+GD_Lobelia_Weapons.FiringModes.FM_Rocket_Torgue_Carnage
 ```
