@@ -50,7 +50,10 @@
 - [apocalyptech BPD graph generator]( http://apocalyptech.com/games/bl-bpd/)
 
 ***
+- Always loaded resources
+   - [[Always Loaded: ParticleSystem]]
+   - [[Always Loaded: FiringModeDefinition]]
+
 - Raw Resources
-   - [[Resource: FiringModeDefinition]]
    - [[Resource: WeaponAttributeDefinitions]]
    - [[Resource: WeaponPartDefinition]]
