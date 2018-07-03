@@ -248,7 +248,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.White` | UCP (Add Captain Blade's Midnight Star to Lieutenant White
 `GD_CustomItemPools_MainGame.Assassin.YellowBold` **(C)** |
 `GD_CustomItemPools_MainGame.Assassin.YellowBoldAccent` **(M)** |
-`GD_CustomItemPools_MainGame.Assassin.YellowNinja` |
+`GD_CustomItemPools_MainGame.Assassin.YellowNinja` | UCP (Add Dahlminator to Thermitage)
 `GD_CustomItemPools_MainGame.Assassin.YellowPale` **(C)** |
 `GD_CustomItemPools_MainGame.Assassin.YellowPattern` | UCP (Add Deliverance to Bad Maw)
 `GD_CustomItemPools_MainGame.Mercenary.BanditCommon` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
