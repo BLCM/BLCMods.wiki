@@ -1,4 +1,4 @@
-It turns out there's some strange interactions which go on between the stock Borderlands 2 Ingame Rewards (where, for instance, you are awarded a skin for killing N enemies with an Assault Rifle, or some mission rewards), and the UCP "Skinpool Fixes" section which reassigns skin and head pools for use by mods.  This page attempts to detail the situation for anyone who might be curious what happens.
+It turns out there's some strange interactions which go on between the stock Borderlands 2 Ingame Rewards (where, for instance, you are awarded a skin for killing N enemies with an Assault Rifle, or some mission rewards), and the UCP "Skinpool Fixes" section which reassigns skin and head pools for use by mods.  This actually extends to more generic skin/head drops by enemies in the game, as well.  This page attempts to detail the situation for anyone who might be curious what happens.
 
 * [Reward Pools, and How UCP Tweaks Them](#reward-pools-and-how-ucp-tweaks-them)
 * [The problem with Challenge Rewards](#the-problem-with-challenge-rewards)
@@ -108,6 +108,8 @@ When giving out rewards for challenges, these Transient values end up resolving 
 
 Well, not so nifty, because it turns out that actually *using* one of our freed skinpools ends up screwing up all these Transient attributes.  Sometimes, the wrong Transient IDs end up getting assigned to the wrong characters' skinpools.  So for instance if you're a Siren you might end up with a Gunzerker skin.  In other cases, there might end up being *no* skin which can drop for your given class.  Very frequently, this automatic Transient magic will even end up lopping off the very last entry in the Reward pool, which means that Mechromancers won't get any rewards at all!
 
+The problem is somewhat contingent on the number of items you put in the reused skinpool, actually.  If you have only a single item in the pool, the master Reward pool will remain fine, but if you have more than one item, the Reward pool gets screwed up.  It's also worth noting that if you make use of more than one intermediate pool, more than one entry in the Rewards pool will get chopped off.  If you use all six, the Rewards pool will end up completely empty (assuming that each intermediat pool has more than one item in it).
+
 ## Example
 
 The UCP 4.0 section `Add Captain Blades Midnight Star and Manly Man Shield to H3RL-E` makes use of the skinpool `GD_CustomItemPools_MainGame.Assassin.OrangeBoldAccent`, which happens to have originally been part of the challenge reward for killing enemies with grenades.  As with all Rewards pools, the order of characters inside its `BalancedItems` pool originally looks like this:
@@ -131,7 +133,9 @@ Note the absence of a Mechromancer skin in there!  It got totally lopped off.  A
 
 # What To Do About It
 
-Unfortunately, not much, apart from try not to use the skinpools involved in Challenge or Mission rewards.  Since these rewards seem to be the only thing actually affected by this, it may not be a super huge deal, but it's probably worth avoiding if possible.
+Unfortunately, not much, apart from just not actually using skinpools.  Many methods of getting around this have been tried, but so far none have actually worked.  So long as there's only a single item in the used skinpool, no corruption happens to the main Reward pool, but obviously many use cases will require multiple items in a loot pool.  So if you want to completely avoid mucking up Reward pools, stick to one-item pools, or figure out another way to provide the drops you want.
+
+In general, since most users at this point probably don't actually care about skin/head drops (they can easily just be hacked into your profile with editors, etc), it's probably not a problem worth spending much energy on, but it's worth keeping in mind if you want to keep side-effects to a minimum.
 
 # Affected Reward Pools
 

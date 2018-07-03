@@ -4,7 +4,11 @@ See also: [[Custom SkinCOM/SkinGrenade/SkinRelic/SkinShield Registry|Custom Skin
 
 One challenge with modding Borderlands 2/TPS is that we cannot add any new objects to the game -- only edit existing ones.  One problem with this is if you're trying to add custom drops to an enemy which didn't previously have a custom drop pool.
 
-Fortunately, the way Gearbox set up the item pools for Skins/Heads, many of those item pools are superfluous and can be re-used.  This is what the UCP section `Loot Pool & Drop Changes -> Skinpool Fixes (Don't uncheck this)` does.  It "flattens" out the drop pool structure for skins/heads to free up 610 individual pools, which can then be used by any mod without causing weird side-effects in the main game.
+Fortunately, the way Gearbox set up the item pools for Skins/Heads, many of those item pools are superfluous and can be re-used.  This is what the UCP section `Loot Pool & Drop Changes -> Skinpool Fixes (Don't uncheck this)` does.  It "flattens" out the drop pool structure for skins/heads to free up 610 individual pools, which can then be used by any mod.
+
+It turns out that this process is not entirely without side-effects, despite being theoretically consequence-free.  Borderlands changes some values in the main "rewards" loot pools dynamically, and making use of these freed skin/headpools will cause those "rewards" pools to be altered.  For reward pools used for mission rewards or challenge rewards, this can result in the user receiving the wrong-class skin, and for reward pools used in drops, it can mean that some characters' skins/heads won't drop at all.  So far we've found no way around this, but given that many people don't care too much about skin/head drops, it's considered an acceptable tradeoff.
+
+To know what skin/head rewards you'll be affecting, see the [[Borderlands 2 Skinpool Usage]] page, and for details on the dynamic changes by Borderlands which causes these problems, see [[Issues with Skinpools and Ingame Rewards]].
 
 This page is intended to serve as a registry for which mods are using which loot pool - if two mods try to use the same pool, they'll be in conflict, and only one of the mods would be running correctly.  So, the thought is that any mod using one of these freed pools would make a note of it here.
 
@@ -12,7 +16,7 @@ The large modpacks/standalone mods FFYLands 2 and BL2Reborn aren't catalogued he
 
 # The Loot Pools
 
-A pool without any note on the righthand side should be open for use!  Note, however, that there are some [[Issues with Skinpools and Ingame Rewards]], as detailed in that article.  Namely, using any pool marked with a **(C)** will interfere with the proper dispersal of skins/heads as challenge rewards, and pools marked with **(M)** will interfere with the proper dispersal of skins/heads as mission rewards.  The pools should be otherwise fine to use, though you may want to avoid using them anyway, if possible.
+A pool without any note on the righthand side should be open for use!  Note, however, that there are some [[Issues with Skinpools and Ingame Rewards]], as detailed in that article.  Namely, using any pool marked with a **(C)** will interfere with the proper dispersal of skins/heads as challenge rewards, and pools marked with **(M)** will interfere with the proper dispersal of skins/heads as mission rewards.  Using nearly any of the others will result in changes to enemy skin/head drops as well.  See the [[Borderlands 2 Skinpool Usage]] page for details on exactly what you'll be altering.
 
 Pool Name | Used In
 --- | ---
