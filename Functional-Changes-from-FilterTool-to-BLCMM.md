@@ -8,7 +8,7 @@ In general, BLCMM works just like FilterTool did, and the differences in functio
 
 * There is no longer a "default" patch file configured in BLCMM's settings.  Instead, the app will remember up to ten files which were opened in the past, and provide those via a "Recent" menu.
 
-* The native file format that BLCMM saves in has been updated considerably.  The file is still directly executable by Borderlands, but it will look rather different to anyone looking at the saved file in a text editor.  BLCMM will still open/import FilterTool-style patches with no problems, and can still export into the FilterTool-style format if desired.
+* The native file format that BLCMM uses has been updated considerably.  The file is still directly executable by Borderlands, but it will look rather different to anyone looking at the saved file in a text editor.  BLCMM will still open/import FilterTool-style patches with no problems, and can still export into the FilterTool-style format if desired.
 
 * Escaping quotes with `\` is no longer required.  BLCMM should do the right thing just having the quotes on their own.
 
