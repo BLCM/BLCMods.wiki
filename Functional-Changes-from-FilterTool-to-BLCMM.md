@@ -28,4 +28,4 @@ In general, BLCMM works just like FilterTool did, and the differences in functio
 
 * Moved functionality:
   * "Import single mod", "Import mods folder", and "Import zip folder" have been moved to the File menu
-  * The Content and Structural edit checkboxes have been moved from the "tools" menu to the "Settings" dialog.
+  * The Content and Structural edit checkboxes have been moved into the `Tools -> Settings` dialog.
