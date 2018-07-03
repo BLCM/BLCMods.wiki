@@ -238,14 +238,14 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.RedPattern` | UCP (Add Rubi to Colin Zaford)
 `GD_CustomItemPools_MainGame.Assassin.TedioreCommon` | UCP (Add Kiss of Death to Bridget Hodunk)
 `GD_CustomItemPools_MainGame.Assassin.TedioreEpic` **(C)** | UCP (Buff Pot O' Gold)
-`GD_CustomItemPools_MainGame.Assassin.TedioreUncommon` |
+`GD_CustomItemPools_MainGame.Assassin.TedioreUncommon` | UCP (Add Captain Blade's Otto Idol to Lieutenant Hoffman)
 `GD_CustomItemPools_MainGame.Assassin.TorgueCommon` | UCP (Add Pitchfork, etc, to Prospector Zeke #2)
 `GD_CustomItemPools_MainGame.Assassin.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Assassin.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Assassin.VladofCommon` | UCP (Add Afterburner to Shirtless Man)
 `GD_CustomItemPools_MainGame.Assassin.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Assassin.VladofUncommon` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Assassin.White` |
+`GD_CustomItemPools_MainGame.Assassin.White` | UCP (Add Captain Blade's Midnight Star to Lieutenant White
 `GD_CustomItemPools_MainGame.Assassin.YellowBold` **(C)** |
 `GD_CustomItemPools_MainGame.Assassin.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_MainGame.Assassin.YellowNinja` |
