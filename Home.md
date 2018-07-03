@@ -53,6 +53,7 @@
 - Always loaded resources
    - [[Always Loaded: ParticleSystem]]
    - [[Always Loaded: FiringModeDefinition]]
+   - [[Always Loaded: Textures]]
 
 - Raw Resources
    - [[Resource: WeaponAttributeDefinitions]]
