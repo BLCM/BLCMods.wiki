@@ -10,6 +10,8 @@ In general, BLCMM works just like FilterTool did, and the differences in functio
 
 * The native file format that BLCMM uses has been updated considerably.  The file is still directly executable by Borderlands, but it will look rather different to anyone looking at the saved file in a text editor.  BLCMM will still open/import FilterTool-style patches with no problems, and can still export into the FilterTool-style format if desired.
 
+* When saving a file, or exporting a category as a mod, if you don't specify an extension yourself, BLCMM will automatically use a `.blcm` extension.
+
 * Escaping quotes with `\` is no longer required.  BLCMM should do the right thing just having the quotes on their own.
 
 * Users who use the "Import mods folder" functionality should note that the imported folder names have changed slightly since FilterTool, and re-importing to the same mods folder as before may result in duplicate mods.  To prevent this, when transitioning to BLCMM for the first time, it's recommended to start with a fresh patch file, or delete your "mods" category inside the app once, before using "Import mods folder" for the first time in BLCMM.  (Subsequent uses of "Import mods folder" will work fine without having to do anything special.)
