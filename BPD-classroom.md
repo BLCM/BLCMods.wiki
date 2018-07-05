@@ -3,10 +3,17 @@ that said dont annoy him about this stuff since its complicated.
 
 # **_PLEASE DO NOT OPEN ISSUES REGARDING BPD'S, THEY WILL BE CLOSED AND IGNORED_**
 
+***
+
 - Table of contents
 
-  - [L1](#lesson-one-what-is-a-bpd-to-begin-with)
-  - [L2](#lesson-two-what-a-bpd-looks-like)
+  - [Lesson one: What is a BPD to begin with?](#lesson-one-what-is-a-bpd-to-begin-with)
+  - [Lesson two: what a BPD looks like](#lesson-two-what-a-bpd-looks-like)
+  - [Lesson three: How does a BPD work?](#lesson-3-how-does-a-bpd-work)
+  - [Lesson four: How do we edit a BPD?](#lesson-4-how-do-we-edit-a-bpd)
+  - [PlaceHolder](#lesson-3-how-does-a-bpd-work)
+  - [PlaceHolder](#lesson-3-how-does-a-bpd-work)
+
 ***
 
 Welcome to the BPD-classroom. Here we will be explaining how BPDs (Behavior Provider Definition) work, and how you can change them, without crashing your game, as well as the parts that are currently unknown.
@@ -186,4 +193,105 @@ Finally, these numbers in `ConsolidatedLinkedVariables` are actually another lay
 
 Concretely, this means that the first `(Name=,Type=BVAR_Attribute)` you see in there is the current shield value, the second one is the amp drain, and, as you would discover trough more digging, the third is the max shield value.
 
-This was a humongous wall of text, but that is how the dots of a BPD are connected. Once you understand what's going on, this image should help you to keep the things organized: ![](https://i.imgur.com/qo04Lv0.png)
+This was a humongous wall of text, but that is how the dots of a BPD are connected. Once you understand what's going on, this image should help you to keep the things organized: 
+
+![](https://i.imgur.com/qo04Lv0.png)
+
+***
+### Lesson 4: How do we edit a BPD?
+
+So, you've managed to get this far without being intimidated by a wall of text? Good on ya! grab a beer or something to celebrate.
+
+Once you understand it till here, it will only get easier.
+
+Next on the agenda is actually modifying a BPD. 
+
+Unlike most things in this game, behaviors and BPDs are **_NOT_** static. That is, changes you make to them can be overwritten, seemingly at random sometimes.
+
+Remember those `Behavior_Delay` things that you tried to change once with no luck?
+ 
+That is because Behavior_delay uses input variables, and each time the BPD is executed, the value inside the `Behavior_Delay` is overwritten with this new input.
+
+BPDs are also subject to change mid-game (in particular, the CachedProperty of the `ConsolidatedVariableLinkData`), all changes we make to a BPD must be done trough hotfix, where we navigate the various arrays and fields to the exact thing we want to change, for each change we make.
+
+So, having said that, what can we change?
+
+There are multiple ways we can change things. We'll start with variable swapping.
+
+So, for instance, to make amp shields drain 100% of shield on each amp shot, we could replace the variable that is now using the amp drain variable, by the one that uses the current shield value.
+The new shield value will then always evaulate to `current shield - current shield = 0`.
+
+From above, we know that the second operand of the `Behavior_SimpleMath` uses the variable at `index 4` of `ConsolidatedLinkedVariables`, and we know that the first operand is  `current shield`, which is `variable 1`.
+
+To realize completely draining amps we would wanna make something like
+ ```
+ set GD_Shields.Skills.Impact_Shield_Skill:BehaviorProviderDefinition_0 BehaviorSequences[0].ConsolidatedLinkedVariables[4] 1
+ ```
+ 
+Similarly, one can plug in different variables into other behaviors, like in the `Behavior_CompareFloat`.
+
+If `Behavior_CompareFloat` does not return `true` (it checks if `current shield == max shield`), the behavior sequence is halted.
+So, if you plug in *two of the same variables* into the `Behavior_CompareFloat`, it will always return true, and hence, the BPD will continue execution no matter the `current shield` value.
+Notice that, to make continously draining amp shields, more needs to be done outside of the BPD, which we won't go over here.
+
+
+Next we'll go over modifying Behavior delays. There are two ways we can go about this.
+
+ - The most commonly found way that the game makes a BPD wait is with a `Behavior_Delay`.
+
+A Behavior_Delay takes an `input` variable, which we can change to another variable in the BPD. 
+
+ - Another way is by modifying  `ConsolidatedOutputLinkData`. Each entry of this array has two fields: `LinkIdAndLinkedBehavior`, which points towards a `behavior`, and `ActivateDelay`, which is a number of seconds the BPD waits before executing the linked behavior.
+   - Since this number *must* be positive, all we can do is make behaviors execute later.
+
+One could use this to make amp shields drain 1 second after firing, allowing you to get off multiple amp shots, and probably getting multiple drains afterwards, which would look like this
+
+```
+set GD_Shields.Skills.Impact_Shield_Skill:BehaviorProviderDefinition_0 BehaviorSequences[0].ConsolidatedOutputLinkData[3].ActivateDelay 1
+```
+
+This method alone can't be used to remove delays completely, unless there is some variable in the BPD that seems to always be equal to 0.
+   - For instance, the Landscaper only has fixed variables at 0.2 seconds, so you can make the pellets explode quickly, but not instantly with this method.
+   
+***
+
+Next on the agenda is actually rewiring a BPD, removing and adding of behaviors.
+
+We'll start with removing a behavior. Say you have a `Behavior_CompareXXX` or `Behavior_Delay`, `Behavior_RandomBranch` or whatever else is getting in the way of executing your BPD all the way trough.
+
+You'll wanna remove that behavior.
+
+The way we remove the behavior, is not by actually removing the behavior from `BehaviorData2`, but by redirecting every behavior that links towards this blocking behavior towards the behavior the blocking behavior points to.
+
+For this example, we'll cut out the `Behavior_CompareFloat` from the sequence, which will effectively achieve the same result as we got by remapping the variables.
+
+First off, we need to know what points to the `Behavior_CompareFloat`.
+
+As we discovered above, `Behavior_CompareFloat` is one of the two behaviors following the `Behavior_SetShieldTriggeredState`, where `Behavior_PostAkEvent` is the other behavior following `Behavior_SetShieldTriggeredState`. The goal now becomes to make `Behavior_SetShieldTriggeredState` point directly to `Behavior_PostAkEvent`  and `Behavior_SimpleMath`, which is the single behavior following `Behavior_CompareFloat`.
+
+From above we know that the OutputLinks of the `Behavior_SetShieldTriggeredState` points towards the two `(LinkIdAndLinkedBehavior=-16777214,ActivateDelay=0.000000)` and `(LinkIdAndLinkedBehavior=-16777213,ActivateDelay=0.000000)` entries in `ConsolidatedOutputLinkData`, which in turn mean `linkID -256` with `LinkedBehaviors 2` and `3`.
+
+We want the `linkedBehaviors` to now be `1` and `3`, since `1` is `Behavior_SimpleMath`, and `2` is `Behavior_CompareFloat`.
+Converting a `linkID` of `-256` and a `LinkedBehavior` to a single number yields `-16777215`.
+
+The final code for this rewiring thus becomes
+
+```
+set GD_Shields.Skills.Impact_Shield_Skill:BehaviorProviderDefinition_0 BehaviorSequences[0].ConsolidatedOutputLinkData[0].LinkIdAndLinkedBehavior -16777215
+```
+
+
+The procedure for adding behaviors is similar, but, we have far less experience with that, and from what we know from `@FromDarkHell` and `@the_Nocturni`, it's much more .... volatile, from the attempts they had with it.
+
+To add a new behavior to the BPD, the first step is to add it to the `BehaviorData2` array. This is again done trough hotfix, but you'll need to copy-paste the entire old array, and append the new behaviors to it.
+
+When adding a new behavior, the cleanest way to do it is to leave `LinkedVariables` and `OutputLinks` both being equal to `(ArrayIndexAndLength=0)`, and give them the proper values in a later hotfix.
+
+For this it is important to realize that, just like regular set commands, the order of hotfixes do matter.
+   - hotfixes are executed in the order they are in the filtertool. (top -> down)
+   
+This means you can first create a big `array`, and in a later hotfix, modifify what you just created.
+
+After you have the behavior plugged in, you're gonna need one or more entries in `ConsolidatedOutputLinkData` that point towards your new behavior. It is usually good practice to give these new links a unique `LinkID`, and naturally, have the `LinkedBehavior` be the `index` of your newly added behavior. Furthermore, if you have a single behavior linking to multiple next behaviors, you'll wanna have all those links have the same `LinkID`. ~~Something we ignored up till now~~
+
+After that it's a matter of having an existing behavior in the BPD link towards the new `ConsolidatedOutputLinkData` entry, and it should<sup>tm</sup> be done.
