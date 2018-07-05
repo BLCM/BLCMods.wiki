@@ -41,14 +41,16 @@
 ***
 - Data Reference Pages
   - [[Level Name Reference]] *(for use in `SparkLevelPatchEntry` hotfixes)*
-  - [[Borderlands 2 Container Reference]]
-  - [[Pre-Sequel Container Reference]]
-  - [[Borderlands 2 Skinpool Usage]]
-  - [[Pre-Sequel Skinpool Usage]]
+  - Container Reference
+    - [[Borderlands 2 Container Reference]]
+    - [[Pre-Sequel Container Reference]]
+  - Skinpool/Headpool Usage
+    - [[Borderlands 2 Skinpool Usage]]
+    - [[Pre-Sequel Skinpool Usage]]
 ***
 
 - [[BPD Classroom]]
-- [apocalyptech BPD graph generator]( http://apocalyptech.com/games/bl-bpd/)
+- [apocalyptech's BPD graph generator]( http://apocalyptech.com/games/bl-bpd/)
 
 ***
 - Always loaded resources
