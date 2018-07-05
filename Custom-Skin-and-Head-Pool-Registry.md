@@ -249,7 +249,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.VladofCommon` | UCP (Add Afterburner to Shirtless Man)
 `GD_CustomItemPools_MainGame.Assassin.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Assassin.VladofUncommon` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Assassin.White` | UCP 4.X (Add Captain Blade's Midnight Star to Lieutenant White), UCP 4.1 (Add Tidal Wave, etc, to Digi Saturn)
+`GD_CustomItemPools_MainGame.Assassin.White` | UCP 4.1 (Add Tidal Wave, etc, to Digi Saturn)
 `GD_CustomItemPools_MainGame.Assassin.YellowBold` **(C)** |
 `GD_CustomItemPools_MainGame.Assassin.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_MainGame.Assassin.YellowNinja` | UCP (Add Dahlminator to Thermitage)
