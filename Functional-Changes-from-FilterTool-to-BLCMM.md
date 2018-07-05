@@ -23,7 +23,7 @@ In general, BLCMM works just like FilterTool did, and the differences in functio
 * Color highlighting has been added to the main tree.
   * Cyan: top-level folder, and "mods" folder.
   * Yellow: Comments
-  * Brighter Yellow: `say` commands
+  * Brighter Yellow: `say`/`exec` commands
   * Blue: hotfixes
   * Purple: "mutually exclusive" category, in which only a single option can be active at a time
   * Dark Green: A statement which is overwritten by another statement later in the file
