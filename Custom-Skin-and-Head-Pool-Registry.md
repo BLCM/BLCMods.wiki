@@ -6,7 +6,7 @@ One challenge with modding Borderlands 2/TPS is that we cannot add any new objec
 
 Fortunately, the way Gearbox set up the item pools for Skins/Heads, many of those item pools are superfluous and can be re-used.  This is what the UCP section `Loot Pool & Drop Changes -> Skinpool Fixes (Don't uncheck this)` does.  It "flattens" out the drop pool structure for skins/heads to free up 610 individual pools, which can then be used by any mod.
 
-It turns out that this process is not entirely without side-effects, despite being theoretically consequence-free.  Borderlands changes some values in the main "rewards" loot pools dynamically, and making use of these freed skin/headpools will cause those "rewards" pools to be altered.  For reward pools used for mission rewards or challenge rewards, this can result in the user receiving the wrong-class skin, and for reward pools used in drops, it can mean that some characters' skins/heads won't drop at all.  So far we've found no way around this, but given that many people don't care too much about skin/head drops, it's considered an acceptable tradeoff.
+It turns out that this process is not entirely without side-effects, despite being theoretically consequence-free.  Borderlands changes some values in the main "rewards" loot pools dynamically, and putting moer than one item into one of these freed skin/headpools will cause those "rewards" pools to be altered.  For reward pools used for mission rewards or challenge rewards, this can result in the user receiving the wrong-class skin, and for reward pools used in drops, it can mean that some characters' skins/heads won't drop at all.  So far we've found no way around this, but given that many people don't care too much about skin/head drops, it's considered an acceptable tradeoff.
 
 To know what skin/head rewards you'll be affecting, see the [[Borderlands 2 Skinpool Usage]] page, and for details on the dynamic changes by Borderlands which causes these problems, see [[Issues with Skinpools and Ingame Rewards]].
 
@@ -16,7 +16,11 @@ The large modpacks/standalone mods FFYLands 2 and BL2Reborn aren't catalogued he
 
 # The Loot Pools
 
-A pool without any note on the righthand side should be open for use!  Note, however, that there are some [[Issues with Skinpools and Ingame Rewards]], as detailed in that article.  Namely, using any pool marked with a **(C)** will interfere with the proper dispersal of skins/heads as challenge rewards, and pools marked with **(M)** will interfere with the proper dispersal of skins/heads as mission rewards.  Using nearly any of the others will result in changes to enemy skin/head drops as well.  See the [[Borderlands 2 Skinpool Usage]] page for details on exactly what you'll be altering.
+A pool without any note on the righthand side should be open for use!  Note, however, that there are some [[Issues with Skinpools and Ingame Rewards]], as detailed in that article, which becomes important if you put more than one item into the skinpool you're using.
+
+Namely, putting two or more items into a pool marked with a **(C)** will interfere with the proper dispersal of skins/heads as challenge rewards, and putting two or more items into pools marked with **(M)** will interfere with the proper dispersal of skins/heads as mission rewards.  Using nearly any of the others will result in changes to enemy skin/head drops as well.  See the [[Borderlands 2 Skinpool Usage]] page for details on exactly what you'll be altering.
+
+If you're only going to be putting a single item into the pool, you can basically use any of the skinpools you want without fear of screwing anything up.
 
 Pool Name | Used In
 --- | ---
