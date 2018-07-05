@@ -160,7 +160,7 @@ From the Campaign of Carnage DLC.
 
 # "Loyalty" Unlocks
 
-These are used to reward players for instances like having a Borderlands 1 installation, etc.  I'm not actually sure what would happen were these to get truncated.
+These are used to reward players for instances like having a Borderlands 1 installation, etc.  These only ever get unlocked when your main `profile.bin` file is first created, and are processed immediately upon opening the main menu.  They're never actually used ingame to provide skins.
 
 Pool | Where Referenced
 --- | ---
