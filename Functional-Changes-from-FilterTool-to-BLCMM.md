@@ -16,8 +16,14 @@ In general, BLCMM works just like FilterTool did, and the differences in functio
 
 * Original-style Hotfix files, of the sort that can be processed by [[adudney's hotfix converter|https://github.com/adudney/BL2_Converter]] can now be imported directly into BLCMM, rather than having to convert them.
 
-* Color highlighting has been added to the main tree.  *(Need to post examples of these)*
+* Moved functionality:
+  * "Import single mod", "Import mods folder", and "Import zip folder" have been moved to the File menu
+  * The Content and Structural edit checkboxes have been moved into the `Tools -> Settings` dialog.
+
+* Color highlighting has been added to the main tree.
   * Cyan: top-level folder, and "mods" folder.
+  * Yellow: Comments
+  * Brighter Yellow: `say` commands
   * Blue: hotfixes
   * Purple: "mutually exclusive" category, in which only a single option can be active at a time
   * Dark Green: A statement which is overwritten by another statement later in the file
@@ -26,6 +32,8 @@ In general, BLCMM works just like FilterTool did, and the differences in functio
   * Orange: Content errors which might not be processed correctly by Borderlands
   * Magenta: Style warnings which work in Borderlands but are not recommended
 
-* Moved functionality:
-  * "Import single mod", "Import mods folder", and "Import zip folder" have been moved to the File menu
-  * The Content and Structural edit checkboxes have been moved into the `Tools -> Settings` dialog.
+Example of highlighting in dark mode:
+![BLCMM Highlighting in Dark Mode](https://github.com/BLCM/BLCMods/blob/master/wikiresources/blcmm_syntax_dark.png)
+
+Example of highlighting in light mode:
+![BLCMM Highlighting in Light Mode](https://github.com/BLCM/BLCMods/blob/master/wikiresources/blcmm_syntax_light.png)
