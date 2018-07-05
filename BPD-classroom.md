@@ -11,8 +11,9 @@ that said dont annoy him about this stuff since its complicated.
   - [Lesson two: what a BPD looks like](#lesson-two-what-a-bpd-looks-like)
   - [Lesson three: How does a BPD work?](#lesson-3-how-does-a-bpd-work)
   - [Lesson four: How do we edit a BPD?](#lesson-4-how-do-we-edit-a-bpd)
-  - [PlaceHolder](#lesson-3-how-does-a-bpd-work)
-  - [PlaceHolder](#lesson-3-how-does-a-bpd-work)
+  - [Lesson five: Limitations of BPD editing](#lesson-5-limitations)
+  - [Lesson six: Another example](#lesson-6-another-example)
+  - [Conclusion](#concluding-notes)
 
 ***
 
