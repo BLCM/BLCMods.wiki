@@ -2,7 +2,7 @@ In general, BLCMM works just like FilterTool did, and the differences in functio
 
 * BLCMM does not get installed into BL2 or TPS's `binaries` folder.  It lives in whatever directory you want to put it, and the same BLCMM install can be used to manage both BL2 and TPS patch files/mods.
 
-* BLCMM now auto-updates (unless configured not to).  At the launch screen, it will check for new versions and download them automatically, so you'll always have the latest bugfixes and features.
+* BLCMM now auto-updates (though most auto-updates can be disabled).  At the launch screen, it will check for new versions and download them automatically, so you'll always have the latest bugfixes and features.
 
 * There is no longer a "default" patch file configured in BLCMM's settings.  Instead, the app will remember up to ten files which were opened in the past, and provide those via a "Recent" menu.
 
