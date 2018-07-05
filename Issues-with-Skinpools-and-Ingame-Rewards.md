@@ -7,7 +7,7 @@ Note that the examples in here are all from Borderlands 2, but The Pre-Sequel ha
   * [Example](#example)
 * [What To Do About It](#what-to-do-about-it)
 * [Affected Reward Pools](#affected-reward-pools)
-* [Skinpools To Avoid in BL2](#skinpools-to-avoid-in-bl2)
+* [Skinpools To Avoid](#skinpools-to-avoid)
 
 # Reward Pools, and How UCP Tweaks Them
 
