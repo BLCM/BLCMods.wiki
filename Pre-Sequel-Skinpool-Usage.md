@@ -1,5 +1,7 @@
 While investigating the [[Issues with Skinpools and Ingame Rewards]] page, I figured there was no need not to be thorough and document exactly where *all* of the skinpools and headpools are referenced in The Pre-Sequel.  Yet more mostly useless reference that nobody'll ever care about!  Regardless, here it is.
 
+See [[TPS Custom Skin and Head Pool Registry]] for the freed skinpools available for use by modders, and [[Borderlands 2 Skinpool Usage]] for the BL2 version of this page.
+
 * [Challenge Reward Pools](#challenge-reward-pools)
 * [Mission Reward Pools](#mission-reward-pools)
 * [Drops](#drops)
