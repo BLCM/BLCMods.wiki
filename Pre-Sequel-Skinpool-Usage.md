@@ -116,14 +116,14 @@ Pool | Drop
 
 Like drops, these do not match your character, but would be affected by pool truncation.
 
-`GD_CustomItemPools_MainGame.Rewards.BanditCommon`
-`GD_CustomItemPools_MainGame.Rewards.DahlCommon`
-`GD_CustomItemPools_MainGame.Rewards.HyperionCommon`
-`GD_CustomItemPools_MainGame.Rewards.JakobsCommon`
-`GD_CustomItemPools_MainGame.Rewards.MaliwanCommon`
-`GD_CustomItemPools_MainGame.Rewards.TedioreCommon`
-`GD_CustomItemPools_MainGame.Rewards.TorgueCommon`
-`GD_CustomItemPools_MainGame.Rewards.VladofCommon`
+* `GD_CustomItemPools_MainGame.Rewards.BanditCommon`
+* `GD_CustomItemPools_MainGame.Rewards.DahlCommon`
+* `GD_CustomItemPools_MainGame.Rewards.HyperionCommon`
+* `GD_CustomItemPools_MainGame.Rewards.JakobsCommon`
+* `GD_CustomItemPools_MainGame.Rewards.MaliwanCommon`
+* `GD_CustomItemPools_MainGame.Rewards.TedioreCommon`
+* `GD_CustomItemPools_MainGame.Rewards.TorgueCommon`
+* `GD_CustomItemPools_MainGame.Rewards.VladofCommon`
 
 # "Loyalty" Unlocks
 
@@ -139,21 +139,21 @@ Pool | Where Referenced
 
 These pools aren't actually referenced anywhere in the TPS data, or at least nowhere which actually results in the player receiving the skins/heads.  (At least that I've found.)
 
-`GD_CustomItemPools_crocus.Rewards.BloodyHarvest`
-`GD_CustomItemPools_crocus.Rewards.ManufacturerUnity`
-`GD_CustomItemPools_crocus.Rewards.MercenaryDay`
-`GD_CustomItemPools_crocus.Rewards.Pandoracorn`
-`GD_CustomItemPools_MainGame.Rewards.Gray`
-`GD_CustomItemPools_Marigold.Rewards.CypressHead01`
-`GD_CustomItemPools_Marigold.Rewards.CypressSkin01`
-`GD_CustomItemPools_Marigold.Rewards.MarigoldHead07`
-`GD_CustomItemPools_Marigold.Rewards.MarigoldHead08`
-`GD_CustomItemPools_Marigold.Rewards.MarigoldHeadBoss`
-`GD_CustomItemPools_Marigold.Rewards.MarigoldSkin06`
-`GD_CustomItemPools_Marigold.Rewards.MarigoldSkin07`
-`GD_CustomItemPools_Marigold.Rewards.MarigoldSkin11`
-`GD_CustomItemPools_Marigold.Rewards.MarigoldSkin12`
-`GD_CustomItemPools_Marigold.Rewards.MarigoldSkin13`
-`GD_CustomItemPools_Marigold.Rewards.MarigoldSkin14`
-`GD_CustomItemPools_Marigold.Rewards.MarigoldSkin15`
-`GD_CustomItemPools_Marigold.Rewards.MarigoldSkin16`
+* `GD_CustomItemPools_crocus.Rewards.BloodyHarvest`
+* `GD_CustomItemPools_crocus.Rewards.ManufacturerUnity`
+* `GD_CustomItemPools_crocus.Rewards.MercenaryDay`
+* `GD_CustomItemPools_crocus.Rewards.Pandoracorn`
+* `GD_CustomItemPools_MainGame.Rewards.Gray`
+* `GD_CustomItemPools_Marigold.Rewards.CypressHead01`
+* `GD_CustomItemPools_Marigold.Rewards.CypressSkin01`
+* `GD_CustomItemPools_Marigold.Rewards.MarigoldHead07`
+* `GD_CustomItemPools_Marigold.Rewards.MarigoldHead08`
+* `GD_CustomItemPools_Marigold.Rewards.MarigoldHeadBoss`
+* `GD_CustomItemPools_Marigold.Rewards.MarigoldSkin06`
+* `GD_CustomItemPools_Marigold.Rewards.MarigoldSkin07`
+* `GD_CustomItemPools_Marigold.Rewards.MarigoldSkin11`
+* `GD_CustomItemPools_Marigold.Rewards.MarigoldSkin12`
+* `GD_CustomItemPools_Marigold.Rewards.MarigoldSkin13`
+* `GD_CustomItemPools_Marigold.Rewards.MarigoldSkin14`
+* `GD_CustomItemPools_Marigold.Rewards.MarigoldSkin15`
+* `GD_CustomItemPools_Marigold.Rewards.MarigoldSkin16`
