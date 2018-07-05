@@ -78,7 +78,7 @@ So what UCP does in this "Skinpool Fixes" section, is to cut out the middleman a
     )
 ```
 
-So all six of those original pools, from `GD_CustomItemPools_MainGame.Assassin.RedBoldAccent` to `GD_CustomItemPools_tulip.Mechro.RedBoldAccent`, are now free for use.  There's even a registry page here at the wiki where mod authors can claim skinpools for use in their mods: [[Custom Skin and Head Pool Registry]]
+So all six of those original pools, from `GD_CustomItemPools_MainGame.Assassin.RedBoldAccent` to `GD_CustomItemPools_tulip.Mechro.RedBoldAccent`, are now free for use.  There's even some registry pages here at the wiki where mod authors can claim skinpools for use in their mods: [[Custom Skin and Head Pool Registry]] and [[TPS Custom Skin and Head Pool Registry]].
 
 # The problem with Challenge Rewards
 
