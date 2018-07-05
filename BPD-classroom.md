@@ -296,3 +296,84 @@ This means you can first create a big `array`, and in a later hotfix, modifify w
 After you have the behavior plugged in, you're gonna need one or more entries in `ConsolidatedOutputLinkData` that point towards your new behavior. It is usually good practice to give these new links a unique `LinkID`, and naturally, have the `LinkedBehavior` be the `index` of your newly added behavior. Furthermore, if you have a single behavior linking to multiple next behaviors, you'll wanna have all those links have the same `LinkID`. ~~Something we ignored up till now~~
 
 After that it's a matter of having an existing behavior in the BPD link towards the new `ConsolidatedOutputLinkData` entry, and it should<sup>tm</sup> be done.
+
+***
+
+### Lesson 5: Limitations
+
+So, we now have 3 ways to modify BPDs, we can rewire them, remap the variables, and mess with delays.
+
+We however can not modify `ConsolidatedVariableLinkData` and `VariableData`.
+
+ - The reason for this is twofold. First off, `ConsolidatedVariableLinkData` is modified by the game *each time the BPD is executed*, its `CachedProperty` is updated.
+ - The second reason is that **_we have no clue where the game is pulling the actual values from_**. By trial and error, and dumping in-game, one can usually piece together what a `(Name=,Type=BVAR_Attribute)` actually is, like `max shield`, for example.
+
+Since we don't even know how the game is getting all these values, we can't hope to modify them ~~with our current understanding~~
+
+It is probably related to the `BVAR_Object` and `BVARLINK_Context` parts in the BPD, or possible it's coming from somewhere outside of the BPD, like maybe `LockedSkillDetailStr=<Locked>` in `GD_Shields.Skills.Impact_Shield_Skill`, or who knows where.
+
+Consequently, when adding behaviors to a BPD, you are inherently limited to behaviors that do not require inputs/outputs, or at least only those inputs/outputs that are already present in the BPD you are changing.
+
+Having said that, there's probably also some cross-DLC mixing issues, like some of our gunsmiths have experienced (the reason why the OM, pimpernel and sandhawk are popular ones to replace).
+
+All in all, with these 3 methods of changing BPD's, we're more or less free to modify a BPD any way we want in it's original sandbox, and if we're lucky we can bring in a new toy, but nothing too spectacular.
+
+***
+
+### Lesson 6: Another example
+
+As a conclusion to this class, we'll consider a different example: custom delay spikers.
+
+You know those spiker pistols, which take `1.8` or so seconds to detonate, meaning that enemies don't die when you want them to?
+
+We can change that with BPD edits.
+
+First off, for those reading alone, the BPD in question is `GD_Weap_Pistol.Projectiles.Projectile_Spiker:BehaviorProviderDefinition_0`, and it looks like this: 
+
+![](https://i.imgur.com/AsSpGqc.png)
+
+So, the problem in this BPD would be our friend `Behavior_Delay`. Step one will be to get rid of that one. `Behavior_Delay` is the 6th element, so it has `index 5` in `BehaviorData2`.
+
+It's output link has `ArrayIndexAndLength=65537`, which translates to an `ArrayIndex` of `1` and a `length` of `1` in `ConsolidatedOutputLinkData`. Element `1` of `ConsolidatedOutputLinkData` is `(LinkIdAndLinkedBehavior=-16777214,ActivateDelay=0.000000)`, which is a `LinkID` of `-256` and a `LinkedBehavior` of `2`, which is the `ProjectileBehavior_Detonate`.
+
+Next we see which of the other behaviors point towards `Behavior_Delay`, by inspecting all of the elements of `ConsolidatedOutputLinkData`, and see which have a `LinkedBehavior` of `5`. The ones that have this are those on `index 0` and `index 2`, which are `-16777211` and `-16777211`, which both translate to `-256` and `5`.
+
+Then, the next question we wanna solve is, which behaviors link to a subarray that contains `index 0` or `2`? Both of these are only used by a single behavior, which each only link to the delay behavior, namely `ProjectileBehavior_Attach_6` and `ProjectileBehavior_Attach_7`.
+
+These behaviors are on index `4` and `7` of `BehaviorData2`.
+
+We're now ready to redirect these behaviors directly to `ProjectileBehavior_Detonate`, by using the `OutputLink` of `Behavior_Delay`, which is `65537`.
+
+This results in the following code:
+
+```
+set GD_Weap_Pistol.Projectiles.Projectile_Spiker:BehaviorProviderDefinition_0 BehaviorSequences[0].BehaviorData2[4].OutputLinks.ArrayIndexAndLength 65537
+set GD_Weap_Pistol.Projectiles.Projectile_Spiker:BehaviorProviderDefinition_0 BehaviorSequences[0].BehaviorData2[7].OutputLinks.ArrayIndexAndLength 65537
+```
+
+Next, we need to add in our own delay, to replace the one we just removed. We do this by modifying the element with `index 1` of `ConsolidatedOutputLinkData`, the one that points to `ProjectileBehavior_Detonate` and is used by both `ProjectileBehavior_Attach` now.
+
+```
+set GD_Weap_Pistol.Projectiles.Projectile_Spiker:BehaviorProviderDefinition_0 BehaviorSequences[0].ConsolidatedOutputLinkData[1].ActivateDelay 0.345
+```
+
+And with that, we have custom-delay spikers.
+
+***
+
+### concluding notes:
+Even with all this knowledge & stuff, it's very easy to make a mistake, do something the game doesn't like, or otherwise crash your game.
+
+BPD's are sensitive bastards, so if you're gonna attempt to edit them, don't get mad if your game decides to crash on you, multiple times. Especially, since a core part of it is inherently still just trail and error.
+
+Adudney has made a tool quite a while back that can do (some of) these binary conversions automatically, to reveal the actual structure of a BPD.
+ - [found here](https://github.com/adudney/BL2_Behavior)
+ 
+FromDarkHell also made a similar tool which provides more details, but that's currently only working by editing the source code of the filtertool.
+ - Found not here it's currently only for him the selfish bastard.
+
+At some point someone will release a properly working tool to make these edits a lot less tedious. Until then it's a crappy way to work, sadly
+
+And, that's basically it folks. Nothing too complicated, right? 
+
+If you made it this far, good job. If anything is unclear, try reading that part again, or ask a question in the discord.
