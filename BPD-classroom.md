@@ -3,6 +3,8 @@ that said dont annoy him about this stuff since its complicated.
 
 # **_PLEASE DO NOT OPEN ISSUES REGARDING BPD'S, THEY WILL BE CLOSED AND IGNORED_**
 
+[L1](https://github.com/BLCM/BLCMods/wiki/BPD-classroom#lesson-one-what-is-a-bpd-to-begin-with)
+
 ***
 
 Welcome to the BPD-classroom. Here we will be explaining how BPDs (Behavior Provider Definition) work, and how you can change them, without crashing your game, as well as the parts that are currently unknown.
