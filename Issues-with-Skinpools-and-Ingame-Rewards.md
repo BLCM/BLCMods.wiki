@@ -1,11 +1,13 @@
-It turns out there's some strange interactions which go on between the stock Borderlands 2 Ingame Rewards (where, for instance, you are awarded a skin for killing N enemies with an Assault Rifle, or some mission rewards), and the UCP "Skinpool Fixes" section which reassigns skin and head pools for use by mods.  This actually extends to more generic skin/head drops by enemies in the game, as well.  This page attempts to detail the situation for anyone who might be curious what happens.
+It turns out there's some strange interactions which go on between the stock Borderlands 2/TPS Ingame Rewards (where, for instance, you are awarded a skin for killing N enemies with an Assault Rifle, or some mission rewards), and the UCP "Skinpool Fixes" section which reassigns skin and head pools for use by mods.  This actually extends to more generic skin/head drops by enemies in the game, as well.  This page attempts to detail the situation for anyone who might be curious what happens.
+
+Note that the examples in here are all from Borderlands 2, but The Pre-Sequel has the exact same problem.
 
 * [Reward Pools, and How UCP Tweaks Them](#reward-pools-and-how-ucp-tweaks-them)
 * [The problem with Challenge Rewards](#the-problem-with-challenge-rewards)
   * [Example](#example)
 * [What To Do About It](#what-to-do-about-it)
 * [Affected Reward Pools](#affected-reward-pools)
-* [Skinpools To Avoid](#skinpools-to-avoid)
+* [Skinpools To Avoid in BL2](#skinpools-to-avoid-in-bl2)
 
 # Reward Pools, and How UCP Tweaks Them
 
@@ -139,9 +141,9 @@ In general, since most users at this point probably don't actually care about sk
 
 # Affected Reward Pools
 
-A list of what skin/head pools are used in what circumstances can be found at the [[Borderlands 2 Skinpool Usage]] page.  The "Challenge Reward Pools" and "Mission Reward Pools" sections are the ones which are perhaps most important, since those attempt to give the user an appropriate skin for the character in-use, and that gets broken by the behavior described here.  The other pools are still technically affected, though, on account of the truncation.
+A list of what skin/head pools are used in what circumstances can be found at the [[Borderlands 2 Skinpool Usage]] and [[Pre Sequel Skinpool Usage]] pages.  The "Challenge Reward Pools" and "Mission Reward Pools" sections are the ones which are perhaps most important, since those attempt to give the user an appropriate skin for the character in-use, and that gets broken by the behavior described here.  The other pools are still technically affected, though, on account of the truncation.
 
-# Skinpools To Avoid
+# Skinpools To Avoid in BL2
 
 Or at least, you should avoid these if you're concerned about the possibility of interfering with challenge/mission reward drops.  As I said above, that seems to be the only side effect (that we're aware of, anyway) with using these skinpools.
 

@@ -44,6 +44,7 @@
   - [[Borderlands 2 Container Reference]]
   - [[Pre-Sequel Container Reference]]
   - [[Borderlands 2 Skinpool Usage]]
+  - [[Pre-Sequel Skinpool Usage]]
 ***
 
 - [[BPD Classroom]]
