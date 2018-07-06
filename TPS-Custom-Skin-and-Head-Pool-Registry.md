@@ -42,14 +42,14 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Enforcer.DahlCommon` | 
 `GD_CustomItemPools_MainGame.Enforcer.DahlEpic` **(C)** | 
 `GD_CustomItemPools_MainGame.Enforcer.DahlUncommon` | 
-`GD_CustomItemPools_MainGame.Enforcer.DigitalEdSkins` *(+)* | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Enforcer.Gearbox` *(+)* | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Enforcer.Gray` *(+)* | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Enforcer.GreenBold` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Enforcer.GreenBoldAccent` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Enforcer.GreenNinja` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Enforcer.GreenPale` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Enforcer.GreenPattern` **(M)** | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Enforcer.DigitalEdSkins` *(+)* | 
+`GD_CustomItemPools_MainGame.Enforcer.Gearbox` *(+)* | 
+`GD_CustomItemPools_MainGame.Enforcer.Gray` *(+)* | 
+`GD_CustomItemPools_MainGame.Enforcer.GreenBold` **(C)** | 
+`GD_CustomItemPools_MainGame.Enforcer.GreenBoldAccent` **(C)** | 
+`GD_CustomItemPools_MainGame.Enforcer.GreenNinja` | 
+`GD_CustomItemPools_MainGame.Enforcer.GreenPale` **(C)** | 
+`GD_CustomItemPools_MainGame.Enforcer.GreenPattern` **(M)** | 
 `GD_CustomItemPools_MainGame.Enforcer.Head003` **(M)** | 
 `GD_CustomItemPools_MainGame.Enforcer.Head004` **(M)** | 
 `GD_CustomItemPools_MainGame.Enforcer.Head005` **(C)** | 
@@ -120,14 +120,14 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Gladiator.DahlCommon` | 
 `GD_CustomItemPools_MainGame.Gladiator.DahlEpic` **(C)** | 
 `GD_CustomItemPools_MainGame.Gladiator.DahlUncommon` | 
-`GD_CustomItemPools_MainGame.Gladiator.DigitalEdSkins` *(+)* | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Gladiator.Gearbox` *(+)* | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Gladiator.Gray` *(+)* | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Gladiator.GreenBold` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Gladiator.GreenBoldAccent` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Gladiator.GreenNinja` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Gladiator.GreenPale` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Gladiator.GreenPattern` **(M)** | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Gladiator.DigitalEdSkins` *(+)* | 
+`GD_CustomItemPools_MainGame.Gladiator.Gearbox` *(+)* | 
+`GD_CustomItemPools_MainGame.Gladiator.Gray` *(+)* | 
+`GD_CustomItemPools_MainGame.Gladiator.GreenBold` **(C)** | 
+`GD_CustomItemPools_MainGame.Gladiator.GreenBoldAccent` **(C)** | 
+`GD_CustomItemPools_MainGame.Gladiator.GreenNinja` | 
+`GD_CustomItemPools_MainGame.Gladiator.GreenPale` **(C)** | 
+`GD_CustomItemPools_MainGame.Gladiator.GreenPattern` **(M)** | 
 `GD_CustomItemPools_MainGame.Gladiator.Head003` **(M)** | 
 `GD_CustomItemPools_MainGame.Gladiator.Head004` **(M)** | 
 `GD_CustomItemPools_MainGame.Gladiator.Head005` **(C)** | 
@@ -199,13 +199,13 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Lawbringer.DahlEpic` **(C)** | 
 `GD_CustomItemPools_MainGame.Lawbringer.DahlUncommon` | 
 `GD_CustomItemPools_MainGame.Lawbringer.DigitalEdSkins` *(+)* | 
-`GD_CustomItemPools_MainGame.Lawbringer.Gearbox` *(+)* | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Lawbringer.Gray` *(+)* | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Lawbringer.GreenBold` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Lawbringer.GreenBoldAccent` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Lawbringer.GreenNinja` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Lawbringer.GreenPale` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Lawbringer.GreenPattern` **(M)** | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Lawbringer.Gearbox` *(+)* | 
+`GD_CustomItemPools_MainGame.Lawbringer.Gray` *(+)* | 
+`GD_CustomItemPools_MainGame.Lawbringer.GreenBold` **(C)** | 
+`GD_CustomItemPools_MainGame.Lawbringer.GreenBoldAccent` **(C)** | 
+`GD_CustomItemPools_MainGame.Lawbringer.GreenNinja` | 
+`GD_CustomItemPools_MainGame.Lawbringer.GreenPale` **(C)** | 
+`GD_CustomItemPools_MainGame.Lawbringer.GreenPattern` **(M)** | 
 `GD_CustomItemPools_MainGame.Lawbringer.Head003` **(M)** | 
 `GD_CustomItemPools_MainGame.Lawbringer.Head004` **(M)** | 
 `GD_CustomItemPools_MainGame.Lawbringer.Head005` **(C)** | 
@@ -277,13 +277,13 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Prototype.DahlEpic` **(C)** | 
 `GD_CustomItemPools_MainGame.Prototype.DahlUncommon` | 
 `GD_CustomItemPools_MainGame.Prototype.DigitalEdSkins` *(+)* | 
-`GD_CustomItemPools_MainGame.Prototype.Gearbox` *(+)* | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Prototype.Gray` *(+)* | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Prototype.GreenBold` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Prototype.GreenBoldAccent` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Prototype.GreenNinja` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Prototype.GreenPale` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Prototype.GreenPattern` **(M)** | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Prototype.Gearbox` *(+)* | 
+`GD_CustomItemPools_MainGame.Prototype.Gray` *(+)* | 
+`GD_CustomItemPools_MainGame.Prototype.GreenBold` **(C)** | 
+`GD_CustomItemPools_MainGame.Prototype.GreenBoldAccent` **(C)** | 
+`GD_CustomItemPools_MainGame.Prototype.GreenNinja` | 
+`GD_CustomItemPools_MainGame.Prototype.GreenPale` **(C)** | 
+`GD_CustomItemPools_MainGame.Prototype.GreenPattern` **(M)** | 
 `GD_CustomItemPools_MainGame.Prototype.Head003` **(M)** | 
 `GD_CustomItemPools_MainGame.Prototype.Head004` **(M)** | 
 `GD_CustomItemPools_MainGame.Prototype.Head005` **(C)** | 
@@ -346,13 +346,13 @@ Pool Name | Used In
 `GD_CustomItemPools_Marigold.Baroness.MarigoldSkin03` | 
 `GD_CustomItemPools_Marigold.Baroness.MarigoldSkin04` **(C)** | 
 `GD_CustomItemPools_Marigold.Baroness.MarigoldSkin05` **(C)** | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin06` *(+)* | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin07` *(+)* | 
+`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin06` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin07` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Marigold.Baroness.MarigoldSkin08` **(M)** | 
 `GD_CustomItemPools_Marigold.Baroness.MarigoldSkin09` | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin11` *(+)* | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin12` *(+)* | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin13` *(+)* | 
+`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin11` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin12` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin13` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Marigold.Baroness.MarigoldSkin14` *(+)* | 
 `GD_CustomItemPools_Marigold.Baroness.MarigoldSkin15` *(+)* | 
 `GD_CustomItemPools_Marigold.Baroness.MarigoldSkin16` *(+)* | 
@@ -366,13 +366,13 @@ Pool Name | Used In
 `GD_CustomItemPools_Marigold.Doppel.MarigoldSkin03` | 
 `GD_CustomItemPools_Marigold.Doppel.MarigoldSkin04` **(C)** | 
 `GD_CustomItemPools_Marigold.Doppel.MarigoldSkin05` **(C)** | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin06` *(+)* | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin07` *(+)* | 
+`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin06` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin07` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Marigold.Doppel.MarigoldSkin08` **(M)** | 
 `GD_CustomItemPools_Marigold.Doppel.MarigoldSkin09` | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin11` *(+)* | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin12` *(+)* | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin13` *(+)* | 
+`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin11` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin12` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin13` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Marigold.Doppel.MarigoldSkin14` *(+)* | 
 `GD_CustomItemPools_Marigold.Doppel.MarigoldSkin15` *(+)* | 
 `GD_CustomItemPools_Marigold.Doppel.MarigoldSkin16` *(+)* | 
@@ -386,13 +386,13 @@ Pool Name | Used In
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin03` | 
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin04` **(C)** | 
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin05` **(C)** | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin06` *(+)* | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin07` *(+)* | 
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin06` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin07` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin08` **(M)** | 
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin09` | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin11` *(+)* | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin12` *(+)* | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin13` *(+)* | 
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin11` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin12` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin13` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin14` *(+)* | 
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin15` *(+)* | 
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin16` *(+)* | 
@@ -406,13 +406,13 @@ Pool Name | Used In
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin03` | 
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin04` **(C)** | 
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin05` **(C)** | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin06` *(+)* | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin07` *(+)* | 
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin06` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin07` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin08` **(M)** | 
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin09` | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin11` *(+)* | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin12` *(+)* | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin13` *(+)* | 
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin11` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin12` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin13` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin14` *(+)* | 
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin15` *(+)* | 
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin16` *(+)* | 
@@ -426,13 +426,13 @@ Pool Name | Used In
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin03` | 
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin04` **(C)** | 
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin05` **(C)** | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin06` *(+)* | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin07` *(+)* | 
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin06` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin07` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin08` **(M)** | 
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin09` | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin11` *(+)* | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin12` *(+)* | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin13` *(+)* | 
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin11` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin12` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin13` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin14` *(+)* | 
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin15` *(+)* | 
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin16` *(+)* | 
@@ -446,13 +446,13 @@ Pool Name | Used In
 `GD_CustomItemPools_Marigold.Prototype.MarigoldSkin03` | 
 `GD_CustomItemPools_Marigold.Prototype.MarigoldSkin04` **(C)** | 
 `GD_CustomItemPools_Marigold.Prototype.MarigoldSkin05` **(C)** | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin06` *(+)* | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin07` *(+)* | 
+`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin06` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin07` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Marigold.Prototype.MarigoldSkin08` **(M)** | 
 `GD_CustomItemPools_Marigold.Prototype.MarigoldSkin09` | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin11` *(+)* | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin12` *(+)* | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin13` *(+)* | 
+`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin11` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin12` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin13` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Marigold.Prototype.MarigoldSkin14` *(+)* | 
 `GD_CustomItemPools_Marigold.Prototype.MarigoldSkin15` *(+)* | 
 `GD_CustomItemPools_Marigold.Prototype.MarigoldSkin16` *(+)* | 
