@@ -20,6 +20,8 @@ Namely, putting two or more items into a pool marked with a **(C)** will interfe
 
 If you're only going to be putting a single item into the pool, you can basically use any of the skinpools you want without fear of screwing anything up.
 
+Pools with a *(+)* after them are the ones that are completely "safe" to use when putting more than one item into the pool, because nothing in the game actually uses those pools which can be affected by your mods.  Feel free to use those, though please leave some room for larger modpacks like UCP to expand into in the future, if need be.
+
 Pool Name | Used In
 --- | ---
 `GD_CustomItemPools_MainGame.Enforcer.BanditCommon` | 
@@ -31,7 +33,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Enforcer.BlueNinja` **(C)** | 
 `GD_CustomItemPools_MainGame.Enforcer.BluePale` **(M)** | 
 `GD_CustomItemPools_MainGame.Enforcer.BluePattern` **(C)** | 
-`GD_CustomItemPools_MainGame.Enforcer.Borderlands1Skin` | 
+`GD_CustomItemPools_MainGame.Enforcer.Borderlands1Skin` *(+)* | 
 `GD_CustomItemPools_MainGame.Enforcer.CyanBold` | 
 `GD_CustomItemPools_MainGame.Enforcer.CyanBoldAccent` | 
 `GD_CustomItemPools_MainGame.Enforcer.CyanNinja` **(C)** | 
@@ -40,9 +42,9 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Enforcer.DahlCommon` | 
 `GD_CustomItemPools_MainGame.Enforcer.DahlEpic` **(C)** | 
 `GD_CustomItemPools_MainGame.Enforcer.DahlUncommon` | 
-`GD_CustomItemPools_MainGame.Enforcer.DigitalEdSkins` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Enforcer.Gearbox` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Enforcer.Gray` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Enforcer.DigitalEdSkins` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Enforcer.Gearbox` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Enforcer.Gray` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Enforcer.GreenBold` **(C)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Enforcer.GreenBoldAccent` **(C)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Enforcer.GreenNinja` | Apocalyptech's Cold Dead Hands
@@ -109,7 +111,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Gladiator.BlueNinja` **(C)** | 
 `GD_CustomItemPools_MainGame.Gladiator.BluePale` **(M)** | 
 `GD_CustomItemPools_MainGame.Gladiator.BluePattern` **(C)** | 
-`GD_CustomItemPools_MainGame.Gladiator.Borderlands1Skin` | 
+`GD_CustomItemPools_MainGame.Gladiator.Borderlands1Skin` *(+)* | 
 `GD_CustomItemPools_MainGame.Gladiator.CyanBold` | 
 `GD_CustomItemPools_MainGame.Gladiator.CyanBoldAccent` | 
 `GD_CustomItemPools_MainGame.Gladiator.CyanNinja` **(C)** | 
@@ -118,9 +120,9 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Gladiator.DahlCommon` | 
 `GD_CustomItemPools_MainGame.Gladiator.DahlEpic` **(C)** | 
 `GD_CustomItemPools_MainGame.Gladiator.DahlUncommon` | 
-`GD_CustomItemPools_MainGame.Gladiator.DigitalEdSkins` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Gladiator.Gearbox` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Gladiator.Gray` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Gladiator.DigitalEdSkins` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Gladiator.Gearbox` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Gladiator.Gray` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Gladiator.GreenBold` **(C)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Gladiator.GreenBoldAccent` **(C)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Gladiator.GreenNinja` | Apocalyptech's Cold Dead Hands
@@ -187,7 +189,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Lawbringer.BlueNinja` **(C)** | 
 `GD_CustomItemPools_MainGame.Lawbringer.BluePale` **(M)** | 
 `GD_CustomItemPools_MainGame.Lawbringer.BluePattern` **(C)** | 
-`GD_CustomItemPools_MainGame.Lawbringer.Borderlands1Skin` | 
+`GD_CustomItemPools_MainGame.Lawbringer.Borderlands1Skin` *(+)* | 
 `GD_CustomItemPools_MainGame.Lawbringer.CyanBold` | 
 `GD_CustomItemPools_MainGame.Lawbringer.CyanBoldAccent` | 
 `GD_CustomItemPools_MainGame.Lawbringer.CyanNinja` **(C)** | 
@@ -196,9 +198,9 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Lawbringer.DahlCommon` | 
 `GD_CustomItemPools_MainGame.Lawbringer.DahlEpic` **(C)** | 
 `GD_CustomItemPools_MainGame.Lawbringer.DahlUncommon` | 
-`GD_CustomItemPools_MainGame.Lawbringer.DigitalEdSkins` | 
-`GD_CustomItemPools_MainGame.Lawbringer.Gearbox` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Lawbringer.Gray` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Lawbringer.DigitalEdSkins` *(+)* | 
+`GD_CustomItemPools_MainGame.Lawbringer.Gearbox` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Lawbringer.Gray` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Lawbringer.GreenBold` **(C)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Lawbringer.GreenBoldAccent` **(C)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Lawbringer.GreenNinja` | Apocalyptech's Cold Dead Hands
@@ -265,7 +267,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Prototype.BlueNinja` **(C)** | 
 `GD_CustomItemPools_MainGame.Prototype.BluePale` **(M)** | 
 `GD_CustomItemPools_MainGame.Prototype.BluePattern` **(C)** | 
-`GD_CustomItemPools_MainGame.Prototype.Borderlands1Skin` | 
+`GD_CustomItemPools_MainGame.Prototype.Borderlands1Skin` *(+)* | 
 `GD_CustomItemPools_MainGame.Prototype.CyanBold` | 
 `GD_CustomItemPools_MainGame.Prototype.CyanBoldAccent` | 
 `GD_CustomItemPools_MainGame.Prototype.CyanNinja` **(C)** | 
@@ -274,9 +276,9 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Prototype.DahlCommon` | 
 `GD_CustomItemPools_MainGame.Prototype.DahlEpic` **(C)** | 
 `GD_CustomItemPools_MainGame.Prototype.DahlUncommon` | 
-`GD_CustomItemPools_MainGame.Prototype.DigitalEdSkins` | 
-`GD_CustomItemPools_MainGame.Prototype.Gearbox` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Prototype.Gray` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Prototype.DigitalEdSkins` *(+)* | 
+`GD_CustomItemPools_MainGame.Prototype.Gearbox` *(+)* | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Prototype.Gray` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Prototype.GreenBold` **(C)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Prototype.GreenBoldAccent` **(C)** | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_MainGame.Prototype.GreenNinja` | Apocalyptech's Cold Dead Hands
@@ -334,126 +336,126 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Prototype.YellowNinja` | 
 `GD_CustomItemPools_MainGame.Prototype.YellowPale` **(C)** | 
 `GD_CustomItemPools_MainGame.Prototype.YellowPattern` **(M)** | 
-`GD_CustomItemPools_Marigold.Baroness.CypressHead01` | 
-`GD_CustomItemPools_Marigold.Baroness.CypressSkin01` | 
+`GD_CustomItemPools_Marigold.Baroness.CypressHead01` *(+)* | 
+`GD_CustomItemPools_Marigold.Baroness.CypressSkin01` *(+)* | 
 `GD_CustomItemPools_Marigold.Baroness.MarigoldHead01` | 
 `GD_CustomItemPools_Marigold.Baroness.MarigoldHead02` **(M)** | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldHead07` | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldHead08` | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldHeadBoss` | 
+`GD_CustomItemPools_Marigold.Baroness.MarigoldHead07` *(+)* | 
+`GD_CustomItemPools_Marigold.Baroness.MarigoldHead08` *(+)* | 
+`GD_CustomItemPools_Marigold.Baroness.MarigoldHeadBoss` *(+)* | 
 `GD_CustomItemPools_Marigold.Baroness.MarigoldSkin03` | 
 `GD_CustomItemPools_Marigold.Baroness.MarigoldSkin04` **(C)** | 
 `GD_CustomItemPools_Marigold.Baroness.MarigoldSkin05` **(C)** | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin06` | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin07` | 
+`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin06` *(+)* | 
+`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin07` *(+)* | 
 `GD_CustomItemPools_Marigold.Baroness.MarigoldSkin08` **(M)** | 
 `GD_CustomItemPools_Marigold.Baroness.MarigoldSkin09` | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin11` | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin12` | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin13` | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin14` | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin15` | 
-`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin16` | 
-`GD_CustomItemPools_Marigold.Doppel.CypressHead01` | 
-`GD_CustomItemPools_Marigold.Doppel.CypressSkin01` | 
+`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin11` *(+)* | 
+`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin12` *(+)* | 
+`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin13` *(+)* | 
+`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin14` *(+)* | 
+`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin15` *(+)* | 
+`GD_CustomItemPools_Marigold.Baroness.MarigoldSkin16` *(+)* | 
+`GD_CustomItemPools_Marigold.Doppel.CypressHead01` *(+)* | 
+`GD_CustomItemPools_Marigold.Doppel.CypressSkin01` *(+)* | 
 `GD_CustomItemPools_Marigold.Doppel.MarigoldHead01` | 
 `GD_CustomItemPools_Marigold.Doppel.MarigoldHead02` **(M)** | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldHead07` | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldHead08` | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldHeadBoss` | 
+`GD_CustomItemPools_Marigold.Doppel.MarigoldHead07` *(+)* | 
+`GD_CustomItemPools_Marigold.Doppel.MarigoldHead08` *(+)* | 
+`GD_CustomItemPools_Marigold.Doppel.MarigoldHeadBoss` *(+)* | 
 `GD_CustomItemPools_Marigold.Doppel.MarigoldSkin03` | 
 `GD_CustomItemPools_Marigold.Doppel.MarigoldSkin04` **(C)** | 
 `GD_CustomItemPools_Marigold.Doppel.MarigoldSkin05` **(C)** | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin06` | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin07` | 
+`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin06` *(+)* | 
+`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin07` *(+)* | 
 `GD_CustomItemPools_Marigold.Doppel.MarigoldSkin08` **(M)** | 
 `GD_CustomItemPools_Marigold.Doppel.MarigoldSkin09` | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin11` | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin12` | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin13` | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin14` | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin15` | 
-`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin16` | 
-`GD_CustomItemPools_Marigold.Enforcer.CypressHead01` | 
-`GD_CustomItemPools_Marigold.Enforcer.CypressSkin01` | 
+`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin11` *(+)* | 
+`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin12` *(+)* | 
+`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin13` *(+)* | 
+`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin14` *(+)* | 
+`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin15` *(+)* | 
+`GD_CustomItemPools_Marigold.Doppel.MarigoldSkin16` *(+)* | 
+`GD_CustomItemPools_Marigold.Enforcer.CypressHead01` *(+)* | 
+`GD_CustomItemPools_Marigold.Enforcer.CypressSkin01` *(+)* | 
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldHead01` | 
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldHead02` **(M)** | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldHead07` | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldHead08` | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldHeadBoss` | 
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldHead07` *(+)* | 
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldHead08` *(+)* | 
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldHeadBoss` *(+)* | 
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin03` | 
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin04` **(C)** | 
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin05` **(C)** | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin06` | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin07` | 
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin06` *(+)* | 
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin07` *(+)* | 
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin08` **(M)** | 
 `GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin09` | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin11` | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin12` | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin13` | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin14` | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin15` | 
-`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin16` | 
-`GD_CustomItemPools_Marigold.Gladiator.CypressHead01` | 
-`GD_CustomItemPools_Marigold.Gladiator.CypressSkin01` | 
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin11` *(+)* | 
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin12` *(+)* | 
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin13` *(+)* | 
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin14` *(+)* | 
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin15` *(+)* | 
+`GD_CustomItemPools_Marigold.Enforcer.MarigoldSkin16` *(+)* | 
+`GD_CustomItemPools_Marigold.Gladiator.CypressHead01` *(+)* | 
+`GD_CustomItemPools_Marigold.Gladiator.CypressSkin01` *(+)* | 
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldHead01` | 
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldHead02` **(M)** | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldHead07` | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldHead08` | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldHeadBoss` | 
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldHead07` *(+)* | 
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldHead08` *(+)* | 
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldHeadBoss` *(+)* | 
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin03` | 
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin04` **(C)** | 
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin05` **(C)** | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin06` | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin07` | 
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin06` *(+)* | 
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin07` *(+)* | 
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin08` **(M)** | 
 `GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin09` | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin11` | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin12` | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin13` | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin14` | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin15` | 
-`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin16` | 
-`GD_CustomItemPools_Marigold.Lawbringer.CypressHead01` | 
-`GD_CustomItemPools_Marigold.Lawbringer.CypressSkin01` | 
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin11` *(+)* | 
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin12` *(+)* | 
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin13` *(+)* | 
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin14` *(+)* | 
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin15` *(+)* | 
+`GD_CustomItemPools_Marigold.Gladiator.MarigoldSkin16` *(+)* | 
+`GD_CustomItemPools_Marigold.Lawbringer.CypressHead01` *(+)* | 
+`GD_CustomItemPools_Marigold.Lawbringer.CypressSkin01` *(+)* | 
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldHead01` | 
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldHead02` **(M)** | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldHead07` | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldHead08` | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldHeadBoss` | 
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldHead07` *(+)* | 
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldHead08` *(+)* | 
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldHeadBoss` *(+)* | 
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin03` | 
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin04` **(C)** | 
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin05` **(C)** | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin06` | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin07` | 
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin06` *(+)* | 
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin07` *(+)* | 
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin08` **(M)** | 
 `GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin09` | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin11` | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin12` | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin13` | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin14` | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin15` | 
-`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin16` | 
-`GD_CustomItemPools_Marigold.Prototype.CypressHead01` | 
-`GD_CustomItemPools_Marigold.Prototype.CypressSkin01` | 
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin11` *(+)* | 
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin12` *(+)* | 
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin13` *(+)* | 
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin14` *(+)* | 
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin15` *(+)* | 
+`GD_CustomItemPools_Marigold.Lawbringer.MarigoldSkin16` *(+)* | 
+`GD_CustomItemPools_Marigold.Prototype.CypressHead01` *(+)* | 
+`GD_CustomItemPools_Marigold.Prototype.CypressSkin01` *(+)* | 
 `GD_CustomItemPools_Marigold.Prototype.MarigoldHead01` | 
 `GD_CustomItemPools_Marigold.Prototype.MarigoldHead02` **(M)** | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldHead07` | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldHead08` | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldHeadBoss` | 
+`GD_CustomItemPools_Marigold.Prototype.MarigoldHead07` *(+)* | 
+`GD_CustomItemPools_Marigold.Prototype.MarigoldHead08` *(+)* | 
+`GD_CustomItemPools_Marigold.Prototype.MarigoldHeadBoss` *(+)* | 
 `GD_CustomItemPools_Marigold.Prototype.MarigoldSkin03` | 
 `GD_CustomItemPools_Marigold.Prototype.MarigoldSkin04` **(C)** | 
 `GD_CustomItemPools_Marigold.Prototype.MarigoldSkin05` **(C)** | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin06` | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin07` | 
+`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin06` *(+)* | 
+`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin07` *(+)* | 
 `GD_CustomItemPools_Marigold.Prototype.MarigoldSkin08` **(M)** | 
 `GD_CustomItemPools_Marigold.Prototype.MarigoldSkin09` | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin11` | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin12` | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin13` | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin14` | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin15` | 
-`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin16` | 
+`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin11` *(+)* | 
+`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin12` *(+)* | 
+`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin13` *(+)* | 
+`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin14` *(+)* | 
+`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin15` *(+)* | 
+`GD_CustomItemPools_Marigold.Prototype.MarigoldSkin16` *(+)* | 
 `GD_CustomItemPools_Quince.Doppel.BanditCommon` | 
 `GD_CustomItemPools_Quince.Doppel.BanditEpic` **(C)** | 
 `GD_CustomItemPools_Quince.Doppel.BanditUncommon` **(C)** | 
@@ -463,7 +465,7 @@ Pool Name | Used In
 `GD_CustomItemPools_Quince.Doppel.BlueNinja` **(C)** | 
 `GD_CustomItemPools_Quince.Doppel.BluePale` **(M)** | 
 `GD_CustomItemPools_Quince.Doppel.BluePattern` **(C)** | 
-`GD_CustomItemPools_Quince.Doppel.Borderlands1Skin` | 
+`GD_CustomItemPools_Quince.Doppel.Borderlands1Skin` *(+)* | 
 `GD_CustomItemPools_Quince.Doppel.CyanBold` | 
 `GD_CustomItemPools_Quince.Doppel.CyanBoldAccent` | 
 `GD_CustomItemPools_Quince.Doppel.CyanNinja` **(C)** | 
@@ -472,9 +474,9 @@ Pool Name | Used In
 `GD_CustomItemPools_Quince.Doppel.DahlCommon` | 
 `GD_CustomItemPools_Quince.Doppel.DahlEpic` **(C)** | 
 `GD_CustomItemPools_Quince.Doppel.DahlUncommon` | 
-`GD_CustomItemPools_Quince.Doppel.DigitalEdSkins` | 
-`GD_CustomItemPools_Quince.Doppel.Gearbox` | 
-`GD_CustomItemPools_Quince.Doppel.Gray` | 
+`GD_CustomItemPools_Quince.Doppel.DigitalEdSkins` *(+)* | 
+`GD_CustomItemPools_Quince.Doppel.Gearbox` *(+)* | 
+`GD_CustomItemPools_Quince.Doppel.Gray` *(+)* | 
 `GD_CustomItemPools_Quince.Doppel.GreenBold` **(C)** | 
 `GD_CustomItemPools_Quince.Doppel.GreenBoldAccent` **(C)** | 
 `GD_CustomItemPools_Quince.Doppel.GreenNinja` | 
@@ -536,13 +538,13 @@ Pool Name | Used In
 `GD_CustomItemPools_crocus.Baroness.BanditEpic` **(C)** | 
 `GD_CustomItemPools_crocus.Baroness.BanditUncommon` **(C)** | 
 `GD_CustomItemPools_crocus.Baroness.Black` **(M)** | 
-`GD_CustomItemPools_crocus.Baroness.BloodyHarvest` | 
+`GD_CustomItemPools_crocus.Baroness.BloodyHarvest` *(+)* | 
 `GD_CustomItemPools_crocus.Baroness.BlueBold` **(C)** | 
 `GD_CustomItemPools_crocus.Baroness.BlueBoldAccent` **(M)** | 
 `GD_CustomItemPools_crocus.Baroness.BlueNinja` **(C)** | 
 `GD_CustomItemPools_crocus.Baroness.BluePale` **(M)** | 
 `GD_CustomItemPools_crocus.Baroness.BluePattern` **(C)** | 
-`GD_CustomItemPools_crocus.Baroness.Borderlands1Skin` | 
+`GD_CustomItemPools_crocus.Baroness.Borderlands1Skin` *(+)* | 
 `GD_CustomItemPools_crocus.Baroness.CyanBold` | 
 `GD_CustomItemPools_crocus.Baroness.CyanBoldAccent` | 
 `GD_CustomItemPools_crocus.Baroness.CyanNinja` **(C)** | 
@@ -551,9 +553,9 @@ Pool Name | Used In
 `GD_CustomItemPools_crocus.Baroness.DahlCommon` | 
 `GD_CustomItemPools_crocus.Baroness.DahlEpic` **(C)** | 
 `GD_CustomItemPools_crocus.Baroness.DahlUncommon` | 
-`GD_CustomItemPools_crocus.Baroness.DigitalEdSkins` | 
-`GD_CustomItemPools_crocus.Baroness.Gearbox` | 
-`GD_CustomItemPools_crocus.Baroness.Gray` | 
+`GD_CustomItemPools_crocus.Baroness.DigitalEdSkins` *(+)* | 
+`GD_CustomItemPools_crocus.Baroness.Gearbox` *(+)* | 
+`GD_CustomItemPools_crocus.Baroness.Gray` *(+)* | 
 `GD_CustomItemPools_crocus.Baroness.GreenBold` **(C)** | 
 `GD_CustomItemPools_crocus.Baroness.GreenBoldAccent` **(C)** | 
 `GD_CustomItemPools_crocus.Baroness.GreenNinja` | 
@@ -577,14 +579,14 @@ Pool Name | Used In
 `GD_CustomItemPools_crocus.Baroness.MaliwanCommon` | 
 `GD_CustomItemPools_crocus.Baroness.MaliwanEpic` **(C)** | 
 `GD_CustomItemPools_crocus.Baroness.MaliwanUncommon` **(C)** | 
-`GD_CustomItemPools_crocus.Baroness.ManufacturerUnity` | 
-`GD_CustomItemPools_crocus.Baroness.MercenaryDay` | 
+`GD_CustomItemPools_crocus.Baroness.ManufacturerUnity` *(+)* | 
+`GD_CustomItemPools_crocus.Baroness.MercenaryDay` *(+)* | 
 `GD_CustomItemPools_crocus.Baroness.OrangeBold` | 
 `GD_CustomItemPools_crocus.Baroness.OrangeBoldAccent` | 
 `GD_CustomItemPools_crocus.Baroness.OrangeNinja` | 
 `GD_CustomItemPools_crocus.Baroness.OrangePale` **(C)** | 
 `GD_CustomItemPools_crocus.Baroness.OrangePattern` **(C)** | 
-`GD_CustomItemPools_crocus.Baroness.Pandoracorn` | 
+`GD_CustomItemPools_crocus.Baroness.Pandoracorn` *(+)* | 
 `GD_CustomItemPools_crocus.Baroness.PetuniaHeads` **(M)** | 
 `GD_CustomItemPools_crocus.Baroness.PetuniaSkins` **(M)** | 
 `GD_CustomItemPools_crocus.Baroness.PinkBold` **(C)** | 
@@ -616,26 +618,26 @@ Pool Name | Used In
 `GD_CustomItemPools_crocus.Baroness.YellowNinja` | 
 `GD_CustomItemPools_crocus.Baroness.YellowPale` **(C)** | 
 `GD_CustomItemPools_crocus.Baroness.YellowPattern` **(M)** | 
-`GD_CustomItemPools_crocus.Doppel.BloodyHarvest` | 
-`GD_CustomItemPools_crocus.Doppel.ManufacturerUnity` | 
-`GD_CustomItemPools_crocus.Doppel.MercenaryDay` | 
-`GD_CustomItemPools_crocus.Doppel.Pandoracorn` | 
-`GD_CustomItemPools_crocus.Enforcer.BloodyHarvest` | 
-`GD_CustomItemPools_crocus.Enforcer.ManufacturerUnity` | 
-`GD_CustomItemPools_crocus.Enforcer.MercenaryDay` | 
-`GD_CustomItemPools_crocus.Enforcer.Pandoracorn` | 
-`GD_CustomItemPools_crocus.Gladiator.BloodyHarvest` | 
-`GD_CustomItemPools_crocus.Gladiator.ManufacturerUnity` | 
-`GD_CustomItemPools_crocus.Gladiator.MercenaryDay` | 
-`GD_CustomItemPools_crocus.Gladiator.Pandoracorn` | 
-`GD_CustomItemPools_crocus.Lawbringer.BloodyHarvest` | 
-`GD_CustomItemPools_crocus.Lawbringer.ManufacturerUnity` | 
-`GD_CustomItemPools_crocus.Lawbringer.MercenaryDay` | 
-`GD_CustomItemPools_crocus.Lawbringer.Pandoracorn` | 
-`GD_CustomItemPools_crocus.Prototype.BloodyHarvest` | 
-`GD_CustomItemPools_crocus.Prototype.ManufacturerUnity` | 
-`GD_CustomItemPools_crocus.Prototype.MercenaryDay` | 
-`GD_CustomItemPools_crocus.Prototype.Pandoracorn` | 
+`GD_CustomItemPools_crocus.Doppel.BloodyHarvest` *(+)* | 
+`GD_CustomItemPools_crocus.Doppel.ManufacturerUnity` *(+)* | 
+`GD_CustomItemPools_crocus.Doppel.MercenaryDay` *(+)* | 
+`GD_CustomItemPools_crocus.Doppel.Pandoracorn` *(+)* | 
+`GD_CustomItemPools_crocus.Enforcer.BloodyHarvest` *(+)* | 
+`GD_CustomItemPools_crocus.Enforcer.ManufacturerUnity` *(+)* | 
+`GD_CustomItemPools_crocus.Enforcer.MercenaryDay` *(+)* | 
+`GD_CustomItemPools_crocus.Enforcer.Pandoracorn` *(+)* | 
+`GD_CustomItemPools_crocus.Gladiator.BloodyHarvest` *(+)* | 
+`GD_CustomItemPools_crocus.Gladiator.ManufacturerUnity` *(+)* | 
+`GD_CustomItemPools_crocus.Gladiator.MercenaryDay` *(+)* | 
+`GD_CustomItemPools_crocus.Gladiator.Pandoracorn` *(+)* | 
+`GD_CustomItemPools_crocus.Lawbringer.BloodyHarvest` *(+)* | 
+`GD_CustomItemPools_crocus.Lawbringer.ManufacturerUnity` *(+)* | 
+`GD_CustomItemPools_crocus.Lawbringer.MercenaryDay` *(+)* | 
+`GD_CustomItemPools_crocus.Lawbringer.Pandoracorn` *(+)* | 
+`GD_CustomItemPools_crocus.Prototype.BloodyHarvest` *(+)* | 
+`GD_CustomItemPools_crocus.Prototype.ManufacturerUnity` *(+)* | 
+`GD_CustomItemPools_crocus.Prototype.MercenaryDay` *(+)* | 
+`GD_CustomItemPools_crocus.Prototype.Pandoracorn` *(+)* | 
 `GD_CustomItemPools_petunia.Doppel.PetuniaHeads` **(M)** | 
 `GD_CustomItemPools_petunia.Doppel.PetuniaSkins` **(M)** | 
 `GD_CustomItemPools_petunia.Enforcer.PetuniaHeads` **(M)** | 

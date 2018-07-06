@@ -22,6 +22,8 @@ Namely, putting two or more items into a pool marked with a **(C)** will interfe
 
 If you're only going to be putting a single item into the pool, you can basically use any of the skinpools you want without fear of screwing anything up.
 
+Pools with a *(+)* after them are the ones that are completely "safe" to use when putting more than one item into the pool, because nothing in the game actually uses those pools which can be affected by your mods.  Feel free to use those, though please leave some room for larger modpacks like UCP to expand into in the future, if need be.
+
 Pool Name | Used In
 --- | ---
 `GD_CustomItemPools_allium.Assassin.AlliumTGHeads` **(M)** | Aaron0000's Slayer of Crawmerax COM
@@ -48,30 +50,30 @@ Pool Name | Used In
 `GD_CustomItemPools_allium.Soldier.AlliumTGSkins` |
 `GD_CustomItemPools_allium.Soldier.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
 `GD_CustomItemPools_allium.Soldier.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_Aster.Assassin.AsterHead` |
-`GD_CustomItemPools_Aster.Assassin.AsterSkin` |
-`GD_CustomItemPools_Aster.Mechro.AsterHead` |
-`GD_CustomItemPools_Aster.Mechro.AsterSkin` |
-`GD_CustomItemPools_Aster.Mercenary.AsterHead` |
-`GD_CustomItemPools_Aster.Mercenary.AsterSkin` |
-`GD_CustomItemPools_Aster.Psycho.AsterHead` |
-`GD_CustomItemPools_Aster.Psycho.AsterSkin` |
-`GD_CustomItemPools_Aster.Siren.AsterHead` |
-`GD_CustomItemPools_Aster.Siren.AsterSkin` |
-`GD_CustomItemPools_Aster.Soldier.AsterHead` |
-`GD_CustomItemPools_Aster.Soldier.AsterSkin` |
+`GD_CustomItemPools_Aster.Assassin.AsterHead` *(+)* |
+`GD_CustomItemPools_Aster.Assassin.AsterSkin` *(+)* |
+`GD_CustomItemPools_Aster.Mechro.AsterHead` *(+)* |
+`GD_CustomItemPools_Aster.Mechro.AsterSkin` *(+)* |
+`GD_CustomItemPools_Aster.Mercenary.AsterHead` *(+)* |
+`GD_CustomItemPools_Aster.Mercenary.AsterSkin` *(+)* |
+`GD_CustomItemPools_Aster.Psycho.AsterHead` *(+)* |
+`GD_CustomItemPools_Aster.Psycho.AsterSkin` *(+)* |
+`GD_CustomItemPools_Aster.Siren.AsterHead` *(+)* |
+`GD_CustomItemPools_Aster.Siren.AsterSkin` *(+)* |
+`GD_CustomItemPools_Aster.Soldier.AsterHead` *(+)* |
+`GD_CustomItemPools_Aster.Soldier.AsterSkin` *(+)* |
 `GD_CustomItemPools_Flax.Assassin.FlaxPumpkinHeads` **(M)** |
-`GD_CustomItemPools_Flax.Assassin.FlaxSkins` |
+`GD_CustomItemPools_Flax.Assassin.FlaxSkins` *(+)* |
 `GD_CustomItemPools_Flax.Mechro.FlaxPumpkinHeads` **(M)** |
-`GD_CustomItemPools_Flax.Mechro.FlaxSkins` |
+`GD_CustomItemPools_Flax.Mechro.FlaxSkins` *(+)* |
 `GD_CustomItemPools_Flax.Mercenary.FlaxPumpkinHeads` **(M)** |
-`GD_CustomItemPools_Flax.Mercenary.FlaxSkins` |
+`GD_CustomItemPools_Flax.Mercenary.FlaxSkins` *(+)* |
 `GD_CustomItemPools_Flax.Psycho.FlaxPumpkinHeads` **(M)** |
-`GD_CustomItemPools_Flax.Psycho.FlaxSkins` |
+`GD_CustomItemPools_Flax.Psycho.FlaxSkins` *(+)* |
 `GD_CustomItemPools_Flax.Siren.FlaxPumpkinHeads` **(M)** |
-`GD_CustomItemPools_Flax.Siren.FlaxSkins` |
+`GD_CustomItemPools_Flax.Siren.FlaxSkins` *(+)* |
 `GD_CustomItemPools_Flax.Soldier.FlaxPumpkinHeads` **(M)** |
-`GD_CustomItemPools_Flax.Soldier.FlaxSkins` |
+`GD_CustomItemPools_Flax.Soldier.FlaxSkins` *(+)* |
 `GD_CustomItemPools_Iris.Assassin.IrisHeads` |
 `GD_CustomItemPools_Iris.Mechro.IrisHeads` |
 `GD_CustomItemPools_Iris.Mercenary.IrisHeads` |
@@ -94,7 +96,7 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.DahlCommon` | Hemaxhu's Better Quests
 `GD_CustomItemPools_Lilac.Psycho.DahlEpic` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.DahlUncommon` |
-`GD_CustomItemPools_Lilac.Psycho.Gearbox` | AngrierPat's Deputy Badge
+`GD_CustomItemPools_Lilac.Psycho.Gearbox` *(+)* | AngrierPat's Deputy Badge
 `GD_CustomItemPools_Lilac.Psycho.Gray` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.GreenBold` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.GreenBoldAccent` **(C)** |
@@ -181,8 +183,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.BlueNinja` | UCP 4.0 (Add Sloth to Drunk Threshers)
 `GD_CustomItemPools_MainGame.Assassin.BluePale` **(C)** | UCP 4.0 (Add Hive to Roscoe)
 `GD_CustomItemPools_MainGame.Assassin.BluePattern` **(C)** | UCP 4.1 (Add Bitch to Sinkhole)
-`GD_CustomItemPools_MainGame.Assassin.Borderlands1Head` | UCP 4.1 (Add Twister to Dexiduous)
-`GD_CustomItemPools_MainGame.Assassin.Borderlands1Skin` | UCP 4.1 (Make Dragons Drop 4 Gemstone Guns)
+`GD_CustomItemPools_MainGame.Assassin.Borderlands1Head` *(+)* | UCP 4.1 (Add Twister to Dexiduous)
+`GD_CustomItemPools_MainGame.Assassin.Borderlands1Skin` *(+)* | UCP 4.1 (Make Dragons Drop 4 Gemstone Guns)
 `GD_CustomItemPools_MainGame.Assassin.CyanBold` **(C)** | UCP (Add Kitten, etc, to Motor Momma)
 `GD_CustomItemPools_MainGame.Assassin.CyanBoldAccent` | UCP 4.0 (Add Rapier to Grendel)
 `GD_CustomItemPools_MainGame.Assassin.CyanNinja` | UCP 4.0 (Add Scorpio to Fiona)
@@ -191,9 +193,9 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.DahlCommon` | UCP 4.0 (Add Aequitas to Moby)
 `GD_CustomItemPools_MainGame.Assassin.DahlEpic` **(C)** | UCP 4.0 (Add Chulainn to Fire Crak'n)
 `GD_CustomItemPools_MainGame.Assassin.DahlUncommon` | UCP 4.0 (Add Triquetra to Rue)
-`GD_CustomItemPools_MainGame.Assassin.DigitalEdHeads` | UCP 4.0 (Add Stomper to Dribbles), UCP 4.1 (Add Thunderball Fists, etc, to Flay)
-`GD_CustomItemPools_MainGame.Assassin.DigitalEdSkins` | UCP 4.0 (Add Lucrative Opporunity to Max), UCP 4.1 (Add Tidal Wave, etc, to Digi Saturn)
-`GD_CustomItemPools_MainGame.Assassin.Gearbox` | UCP 4.0 (Add CHOPPER to Der Monstrositat)
+`GD_CustomItemPools_MainGame.Assassin.DigitalEdHeads` *(+)* | UCP 4.0 (Add Stomper to Dribbles), UCP 4.1 (Add Thunderball Fists, etc, to Flay)
+`GD_CustomItemPools_MainGame.Assassin.DigitalEdSkins` *(+)* | UCP 4.0 (Add Lucrative Opporunity to Max), UCP 4.1 (Add Tidal Wave, etc, to Digi Saturn)
+`GD_CustomItemPools_MainGame.Assassin.Gearbox` *(+)* | UCP 4.0 (Add CHOPPER to Der Monstrositat)
 `GD_CustomItemPools_MainGame.Assassin.Gray` **(C)** | UCP (Add Evil Smasher to Mortar)
 `GD_CustomItemPools_MainGame.Assassin.GreenBold` **(C)** | UCP 4.0 (Add Evil Smasher to Moretus)
 `GD_CustomItemPools_MainGame.Assassin.GreenBoldAccent` **(C)** | UCP 4.0 (Add Bonus Package, etc, to Strip)
@@ -264,8 +266,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.BlueNinja` |
 `GD_CustomItemPools_MainGame.Mercenary.BluePale` **(C)** | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.BluePattern` **(C)** | UCP 4.1 (Add Captain Blade's Otto Idol to Lieutenant Hoffman)
-`GD_CustomItemPools_MainGame.Mercenary.Borderlands1Head` | UCP 4.1 (Add Bonus Package, etc, to Strip)
-`GD_CustomItemPools_MainGame.Mercenary.Borderlands1Skin` | UCP 4.1 (Add Deputy's Badge, etc, to Deputy Winger)
+`GD_CustomItemPools_MainGame.Mercenary.Borderlands1Head` *(+)* | UCP 4.1 (Add Bonus Package, etc, to Strip)
+`GD_CustomItemPools_MainGame.Mercenary.Borderlands1Skin` *(+)* | UCP 4.1 (Add Deputy's Badge, etc, to Deputy Winger)
 `GD_CustomItemPools_MainGame.Mercenary.CyanBold` **(C)** | UCP 4.1 (Add Fibber to Mimics)
 `GD_CustomItemPools_MainGame.Mercenary.CyanBoldAccent` |
 `GD_CustomItemPools_MainGame.Mercenary.CyanNinja` |
@@ -274,9 +276,9 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.DahlCommon` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.DahlEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.DahlUncommon` |
-`GD_CustomItemPools_MainGame.Mercenary.DigitalEdHeads` | UCP 4.1 (Add HellFire, etc, to Fuse)
-`GD_CustomItemPools_MainGame.Mercenary.DigitalEdSkins` | UCP 4.1 (Add Deputy's Badge, etc, to Garret)
-`GD_CustomItemPools_MainGame.Mercenary.Gearbox` |
+`GD_CustomItemPools_MainGame.Mercenary.DigitalEdHeads` *(+)* | UCP 4.1 (Add HellFire, etc, to Fuse)
+`GD_CustomItemPools_MainGame.Mercenary.DigitalEdSkins` *(+)* | UCP 4.1 (Add Deputy's Badge, etc, to Garret)
+`GD_CustomItemPools_MainGame.Mercenary.Gearbox` *(+)* |
 `GD_CustomItemPools_MainGame.Mercenary.Gray` **(C)** | UCP 4.1 (Add Emperor to the Skeleton Kings)
 `GD_CustomItemPools_MainGame.Mercenary.GreenBold` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.GreenBoldAccent` **(C)** |
@@ -347,8 +349,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.BlueNinja` |
 `GD_CustomItemPools_MainGame.Siren.BluePale` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.BluePattern` **(C)** | UCP 4.1 (Add Dahlminator to Thermitage)
-`GD_CustomItemPools_MainGame.Siren.Borderlands1Head` | UCP 4.1 (Add Bitch, etc, to Rose)
-`GD_CustomItemPools_MainGame.Siren.Borderlands1Skin` | UCP 4.1 (Buff Pot O' Gold)
+`GD_CustomItemPools_MainGame.Siren.Borderlands1Head` *(+)* | UCP 4.1 (Add Bitch, etc, to Rose)
+`GD_CustomItemPools_MainGame.Siren.Borderlands1Skin` *(+)* | UCP 4.1 (Buff Pot O' Gold)
 `GD_CustomItemPools_MainGame.Siren.CyanBold` **(C)** | UCP 4.1 (Add Pimpernel to Toothless Terry)
 `GD_CustomItemPools_MainGame.Siren.CyanBoldAccent` |
 `GD_CustomItemPools_MainGame.Siren.CyanNinja` |
@@ -357,9 +359,9 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.DahlCommon` |
 `GD_CustomItemPools_MainGame.Siren.DahlEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.DahlUncommon` |
-`GD_CustomItemPools_MainGame.Siren.DigitalEdHeads` | UCP 4.1 (Add Nasty Surprise, etc, to Axel)
-`GD_CustomItemPools_MainGame.Siren.DigitalEdSkins` | UCP 4.1 (Add Flame of the Firehawk, etc, to Cynder)
-`GD_CustomItemPools_MainGame.Siren.Gearbox` | AngrierPat's Fire Bee
+`GD_CustomItemPools_MainGame.Siren.DigitalEdHeads` *(+)* | UCP 4.1 (Add Nasty Surprise, etc, to Axel)
+`GD_CustomItemPools_MainGame.Siren.DigitalEdSkins` *(+)* | UCP 4.1 (Add Flame of the Firehawk, etc, to Cynder)
+`GD_CustomItemPools_MainGame.Siren.Gearbox` *(+)* | AngrierPat's Fire Bee
 `GD_CustomItemPools_MainGame.Siren.Gray` **(C)** | UCP 4.1 (Add Pitchfork, etc to Prospector Zeke)
 `GD_CustomItemPools_MainGame.Siren.GreenBold` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.GreenBoldAccent` **(C)** |
@@ -430,8 +432,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.BlueNinja` |
 `GD_CustomItemPools_MainGame.Soldier.BluePale` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.BluePattern` **(C)** |
-`GD_CustomItemPools_MainGame.Soldier.Borderlands1Head` | UCP 4.1 (Add Tidal Wave, etc, to Saturn)
-`GD_CustomItemPools_MainGame.Soldier.Borderlands1Skin` | UCP 4.1 (Add Deliverance to Bad Maw)
+`GD_CustomItemPools_MainGame.Soldier.Borderlands1Head` *(+)* | UCP 4.1 (Add Tidal Wave, etc, to Saturn)
+`GD_CustomItemPools_MainGame.Soldier.Borderlands1Skin` *(+)* | UCP 4.1 (Add Deliverance to Bad Maw)
 `GD_CustomItemPools_MainGame.Soldier.CyanBold` **(C)** | UCP 4.1 (Add Kiss of Death to Bridget Hodunk)
 `GD_CustomItemPools_MainGame.Soldier.CyanBoldAccent` |
 `GD_CustomItemPools_MainGame.Soldier.CyanNinja` |
@@ -440,9 +442,9 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.DahlCommon` |
 `GD_CustomItemPools_MainGame.Soldier.DahlEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.DahlUncommon` |
-`GD_CustomItemPools_MainGame.Soldier.DigitalEdHeads` | UCP 4.1 (Add Captain Blades Midnight Star, etc, to H3RL-E)
-`GD_CustomItemPools_MainGame.Soldier.DigitalEdSkins` | UCP 4.1 (Add Sheriffs Badge, etc, to Annie)
-`GD_CustomItemPools_MainGame.Soldier.Gearbox` |
+`GD_CustomItemPools_MainGame.Soldier.DigitalEdHeads` *(+)* | UCP 4.1 (Add Captain Blades Midnight Star, etc, to H3RL-E)
+`GD_CustomItemPools_MainGame.Soldier.DigitalEdSkins` *(+)* | UCP 4.1 (Add Sheriffs Badge, etc, to Annie)
+`GD_CustomItemPools_MainGame.Soldier.Gearbox` *(+)* |
 `GD_CustomItemPools_MainGame.Soldier.Gray` **(C)** | UCP 4.1 (Add Afterburner to Shirtless Man)
 `GD_CustomItemPools_MainGame.Soldier.GreenBold` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.GreenBoldAccent` **(C)** |
@@ -533,18 +535,18 @@ Pool Name | Used In
 `GD_CustomItemPools_Orchid.Mercenary.OrchidHeads` **(M)** |
 `GD_CustomItemPools_Orchid.Siren.OrchidHeads` **(M)** |
 `GD_CustomItemPools_Orchid.Soldier.OrchidHeads` **(M)** |
-`GD_CustomItemPools_Peony.Assassin.PeonyHeads` |
-`GD_CustomItemPools_Peony.Assassin.PeonySkins` |
-`GD_CustomItemPools_Peony.Mechro.PeonyHeads` |
-`GD_CustomItemPools_Peony.Mechro.PeonySkins` |
-`GD_CustomItemPools_Peony.Mercenary.PeonyHeads` |
-`GD_CustomItemPools_Peony.Mercenary.PeonySkins` |
-`GD_CustomItemPools_Peony.Psycho.PeonyHeads` |
-`GD_CustomItemPools_Peony.Psycho.PeonySkins` |
-`GD_CustomItemPools_Peony.Siren.PeonyHeads` |
-`GD_CustomItemPools_Peony.Siren.PeonySkins` |
-`GD_CustomItemPools_Peony.Soldier.PeonyHeads` |
-`GD_CustomItemPools_Peony.Soldier.PeonySkins` |
+`GD_CustomItemPools_Peony.Assassin.PeonyHeads` *(+)* |
+`GD_CustomItemPools_Peony.Assassin.PeonySkins` *(+)* |
+`GD_CustomItemPools_Peony.Mechro.PeonyHeads` *(+)* |
+`GD_CustomItemPools_Peony.Mechro.PeonySkins` *(+)* |
+`GD_CustomItemPools_Peony.Mercenary.PeonyHeads` *(+)* |
+`GD_CustomItemPools_Peony.Mercenary.PeonySkins` *(+)* |
+`GD_CustomItemPools_Peony.Psycho.PeonyHeads` *(+)* |
+`GD_CustomItemPools_Peony.Psycho.PeonySkins` *(+)* |
+`GD_CustomItemPools_Peony.Siren.PeonyHeads` *(+)* |
+`GD_CustomItemPools_Peony.Siren.PeonySkins` *(+)* |
+`GD_CustomItemPools_Peony.Soldier.PeonyHeads` *(+)* |
+`GD_CustomItemPools_Peony.Soldier.PeonySkins` *(+)* |
 `GD_CustomItemPools_Sage.Assassin.SageHead` **(M)** |
 `GD_CustomItemPools_Sage.Assassin.SageSkin` **(M)** |
 `GD_CustomItemPools_Sage.Mechro.SageHead` **(M)** |
@@ -572,7 +574,7 @@ Pool Name | Used In
 `GD_CustomItemPools_tulip.Mechro.DahlCommon` |
 `GD_CustomItemPools_tulip.Mechro.DahlEpic` **(C)** | Hemaxhu's Better Quests
 `GD_CustomItemPools_tulip.Mechro.DahlUncommon` |
-`GD_CustomItemPools_tulip.Mechro.Gearbox` | AngrierPat's Pandemic Bullyrott
+`GD_CustomItemPools_tulip.Mechro.Gearbox` *(+)* | AngrierPat's Pandemic Bullyrott
 `GD_CustomItemPools_tulip.Mechro.Gray` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.GreenBold` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.GreenBoldAccent` **(C)** |
