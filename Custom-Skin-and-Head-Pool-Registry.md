@@ -14,15 +14,25 @@ This page is intended to serve as a registry for which mods are using which loot
 
 The large modpacks/standalone mods FFYLands 2 and BL2Reborn aren't catalogued here, since it doesn't really make sense to do so.
 
+# How To Choose What Pool To Use
+
+There are some [[Issues with Skinpools and Ingame Rewards]] which make it a bit less than straightforward which skinpools you might want to use for modding purposes.  Basically, using these pools can screw up the master "Reward" pools they usually belong to, which can interfere with skin/head drops in the main game.
+
+### If You're Only Putting A Single Item In The Pool
+
+Skinpools with a single item in them is the one case where they do *not* screw up the Reward pools, so in this case you can choose basically any of the pools below without fear of screwing up any skin/head drops.  In fact, in this case you might *want* to choose pools which would otherwise cause problems with challenge/mission rewards (marked with a **(C)** or **(M)**, respectively), because that way mods which need to put more than one item in a pool would have more choices which don't affect challenge/mission rewards.  Please *don't* use pools marked with a *(+)* if you're only putting a single item in the pool, because those are more important for mods which need more than one item.
+
+### If You're Putting More Than One Item In The Pool
+
+In this case, you're going to end up screwing up one of the Rewards pools, no matter what.  In this case, it's best to avoid pools which are related to challenge/mission rewards (marked with a **(C)** or **(M)**, respectively), since those problems are more noticeable to the player.  There are also a handful of pools which are marked with a *(+)*, which are the absolute most safe to use -- their Reward pools are never actually mentioned in-game, so it doesn't matter if they get screwed up.  Feel free to use those, especially if you're working on a sort of "foundation" mod like UCP, but please leave at least a few of those free for UCP to expand into in the future, should it want to.
+
 # The Loot Pools
 
-A pool without any note on the righthand side should be open for use!  Note, however, that there are some [[Issues with Skinpools and Ingame Rewards]], as detailed in that article, which becomes important if you put more than one item into the skinpool you're using.
+This is detailed in the "How To Choose What Pool To Use" section above, but in summary:
 
-Namely, putting two or more items into a pool marked with a **(C)** will interfere with the proper dispersal of skins/heads as challenge rewards, and putting two or more items into pools marked with **(M)** will interfere with the proper dispersal of skins/heads as mission rewards.  Using nearly any of the others will result in changes to enemy skin/head drops as well.  See the [[Borderlands 2 Skinpool Usage]] page for details on exactly what you'll be altering.
-
-If you're only going to be putting a single item into the pool, you can basically use any of the skinpools you want without fear of screwing anything up.
-
-Pools with a *(+)* after them are the ones that are completely "safe" to use when putting more than one item into the pool, because nothing in the game actually uses those pools which can be affected by your mods.  Feel free to use those, though please leave some room for larger modpacks like UCP to expand into in the future, if need be.
+* Putting two or more items into a pool marked with a **(C)** will interfere with the proper dispersal of skins/heads as challenge rewards
+* Putting two or more items into pools marked with **(M)** will interfere with the proper dispersal of skins/heads as mission rewards.
+* Pools marked with a *(+)* are completely safe to use without screwing up skin/head drops in the game.
 
 Pool Name | Used In
 --- | ---
