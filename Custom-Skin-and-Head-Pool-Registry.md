@@ -32,7 +32,8 @@ This is detailed in the "How To Choose What Pool To Use" section above, but in s
 
 * Putting two or more items into a pool marked with a **(C)** will interfere with the proper dispersal of skins/heads as challenge rewards
 * Putting two or more items into pools marked with **(M)** will interfere with the proper dispersal of skins/heads as mission rewards.
-* Pools marked with a *(+)* are completely safe to use without screwing up skin/head drops in the game.
+* Pools marked with a *(+)* are completely safe to have two or more items without screwing up skin/head drops in the game.
+* Putting two or more items into any of the other pools will interfere with various skin/head drops from enemies.  See [[Borderlands 2 Skinpool Usage]] for details.
 
 Pool Name | Used In
 --- | ---
