@@ -1,4 +1,4 @@
-This page documents the vanilla usage of all Pre-Sequel skin/head pools, primarily collated While investigating the [[Issues with Skinpools and Ingame Rewards]] page.  This page can be used to discover what drops/rewards might be impacted when putting more than one item into one of the custom skinpools.
+This page documents the vanilla usage of all Pre-Sequel skin/head pools, primarily collated while investigating the [[Issues with Skinpools and Ingame Rewards]] page.  This page can be used to discover what drops/rewards might be impacted when putting more than one item into one of the custom skinpools.
 
 See [[TPS Custom Skin and Head Pool Registry]] for the freed skinpools available for use by modders, and [[Borderlands 2 Skinpool Usage]] for the BL2 version of this page.
 
