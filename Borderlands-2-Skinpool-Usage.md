@@ -1,4 +1,4 @@
-While investigating the [[Issues with Skinpools and Ingame Rewards]] page, I figured there was no need not to be thorough and document exactly where *all* of the skinpools and headpools are referenced in Borderlands 2.  Yet more mostly useless reference that nobody'll ever care about!  Regardless, here it is.
+This page documents the vanilla usage of all Borderlands 2 skin/head pools, primarily collated While investigating the [[Issues with Skinpools and Ingame Rewards]] page.  This page can be used to discover what drops/rewards might be impacted when putting more than one item into one of the custom skinpools.
 
 See [[Custom Skin and Head Pool Registry]] for the freed skinpools available for use by modders, and [[Pre Sequel Skinpool Usage]] for the TPS version of this page.
 

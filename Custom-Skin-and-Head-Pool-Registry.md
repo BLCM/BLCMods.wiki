@@ -20,7 +20,7 @@ There are some [[Issues with Skinpools and Ingame Rewards]] which make it a bit 
 
 ### If You're Only Putting A Single Item In The Pool
 
-Skinpools with a single item in them is the one case where they do *not* screw up the Reward pools, so in this case you can choose basically any of the pools below without fear of screwing up any skin/head drops.  In fact, in this case you might *want* to choose pools which would otherwise cause problems with challenge/mission rewards (marked with a **(C)** or **(M)**, respectively), because that way mods which need to put more than one item in a pool would have more choices which don't affect challenge/mission rewards.  Please *don't* use pools marked with a *(+)* if you're only putting a single item in the pool, because those are more important for mods which need more than one item.
+Skinpools with a single item in them is the one case where they do *not* screw up the Reward pools, so in this case you can choose basically any of the pools below without fear of screwing up any skin/head drops.  In fact, in this case you might *want* to choose pools which would otherwise cause problems with challenge/mission rewards (marked with a **(C)** or **(M)**, respectively), because that way mods which need to put more than one item in a pool would have more choices which don't affect challenge/mission rewards.  (UCP 4.1 does this, for all of its single-item pools.)  Please *don't* use pools marked with a *(+)* if you're only putting a single item in the pool, because those are more important for mods which need more than one item.
 
 ### If You're Putting More Than One Item In The Pool
 
