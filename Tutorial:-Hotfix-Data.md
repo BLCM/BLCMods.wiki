@@ -17,7 +17,7 @@ Hotfixes behave exactly like set commands but delay taking effect until you ente
 
 In general, if you can `obj dump` something from the console at the main menu, you can use a regular `set` command, but if you can't, then you'll have to use a Hotfix instead.
 
-They are 1 of 3 types, Patch, On Demand, and Level.
+There are 3 types of hotfix: Patch, On Demand, and Level.
 
 1. Patch types execute right when hitting continue / new game.  They work just like normal set lines, and are unnecessary to use most of the time.  Generally the only time you'll see these is in official Gearbox hotfixes.
 2. On Demand types execute when a package is loaded (such as character skills).  This is best used for skills, since you can load the skill changes when the character loads.  For example, `GD_Siren_Streaming` is loaded whenever Maya is loaded.
