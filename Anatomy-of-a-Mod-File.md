@@ -5,7 +5,8 @@ Most of what's in this page isn't something that you actually need to know about
   * [Hotfixes](#hotfixes)
 * [What Borderlands Sees](#what-borderlands-sees)
   * [Wait, what about hotfixes?](#wait-what-about-hotfixes)
-* [Other FilterTool/BLCMM mod contents](#other-filtertoolblcmm-mod-contents)
+* [How BLCMM stores hotfix placement](#how-blcmm-stores-hotfix-placement)
+* [How FilterTool stored hotfix placement](#how-filtertool-stored-hotfix-placement)
 * [Online vs. Offline](#online-vs-offline)
 * [Using multiple mod files](#using-multiple-mod-files)
 
@@ -65,7 +66,19 @@ Level | `SparkLevelPatchEntry-*`
 
 # What Borderlands Sees
 
-When you use `exec <filename>` from the Borderlands console, the engine will open the specified filename and attempt to execute each line in the patch file.  One important thing to know here is that pretty much the **only** useful command that Borderlands can process at this point are `set` commands.  If you take a look at a patch file, you may see a bunch of other cruft around the actual statements.  For example, you may see a patch file which looks like:
+When you use `exec <filename>` from the Borderlands console, the engine will open the specified filename and attempt to execute each line in the patch file.  One important thing to know here is that pretty much the **only** useful command that Borderlands can process at this point are `set` commands.  If you take a look at a BLCMM patch file, you'll see a bunch of stuff that looks like XML.  For example, you may see a patch file which contains something like:
+
+    <category name="Game Tweaks">
+        <category name="Emulate Four-Player Difficulty">
+            <comment># Make the game think we're playing co-op</comment>
+            <code profiles="default">set WillowCoopGameInfo NumPlayers 4</code>
+        </category>
+    </category>
+
+    #Commands:
+    set WillowCoopGameInfo NumPlayers 4
+
+If you're looking at an old-style FilterTool-saved file, it would look like:
 
     #<Game Tweaks>
 
@@ -79,11 +92,11 @@ When you use `exec <filename>` from the Borderlands console, the engine will ope
 
     #</Game Tweaks>
 
-All the extra XML-like stuff around the `set` command are basically ignored by Borderlands (most likely it's technically attempting to run the XMLish lines as command but failing, since they're not valid commands).  Likewise, comments like the one shown above get ignored/failed as well.  (Using a `#` mark in front of comments is entirely optional, and many mod authors don't bother with it.)
+All the extra XML-like stuff around the `set` command are basically ignored by Borderlands (most likely it's technically attempting to run the XMLish lines as command but failing, since they're not valid commands).  Likewise, comments like the one shown above get ignored/failed as well.  (Using a `#` mark in front of comments is entirely optional, and many mod authors don't bother with it.)  For BLCMM files, all of the commands that actually get run are appended at the very bottom of the file, whereas FT-style files have them inline with all the category information.
 
 ## Wait, what about hotfixes?
 
-If Borderlands only really understands `set` commands, how do hotfixes get into the system?  This is where a tool like FilterTool/BLCMM is extraordinarily helpful.  To actually register a hotfix with Borderlands, there are two special `set` commands which happen, and you'll see these at the very end of the UCP patch file, for instance.  If we use our hotfix example from above and say that its name is `SparkLevelPatchEntry-FourPlayerScaling1`, the statements you see will look like:
+If Borderlands only really understands `set` commands, how do hotfixes get into the system?  This is where a tool like BLCMM is extraordinarily helpful.  To actually register a hotfix with Borderlands, there are two special `set` commands which happen, and you'll see these at the very end of the UCP patch file, for instance.  If we use our hotfix example from above and say that its name is `SparkLevelPatchEntry-FourPlayerScaling1`, the statements you see will look like:
 
     set Transient.SparkServiceConfiguration_6 Keys ("SparkLevelPatchEntry-FourPlayerScaling1")
 
@@ -97,11 +110,26 @@ So what happens when we have more than one hotfix?  Essentially you'd end up con
 
     set Transient.SparkServiceConfiguration_6 Values (",WillowCoopGameInfo,NumPlayers,,4", ",GD_Itempools.GeneralItemPools.Pool_GunsAndGear,BalancedItems[0].Probability.BaseValueScaleConstant,,2")
 
-As you can probably imagine, these arrays can become quite unwieldy.  FilterTool/BLCMM takes care of dealing with all those details for you, so you never have to set anything in `Transient.SparkServiceConfiguration_6` yourself.  If you take a look at the last few statements of UCP's `Patch.txt`, you'll see how useful it is.
+As you can probably imagine, these arrays can become quite unwieldy.  BLCMM takes care of dealing with all those details for you, so you never have to set anything in `Transient.SparkServiceConfiguration_6` yourself.  If you take a look at the last few statements of UCP's `Patch.txt`, you'll see how useful it is.
 
-## Other FilterTool/BLCMM mod contents
+## How BLCMM stores hotfix placement
 
-Despite the actual functional hotfix `set` statements being stored at the bottom of the file, FilterTool/BLCMM continues to keep track of where the hotfixes are defined up in the main XMLish area of the patch file.  A full patch file with a hotfix might look like this:
+BLCMM is actually extremely straightforward about things, since hotfixes are handled in much the same way that regular `set` commands are.  A hotfix in BLCMM would look something like:
+
+    <hotfix name="FourPlayerScaling" level="None">
+        <code profiles="default">set WillowCoopGameInfo NumPlayers 4</code>
+    </hotfix>
+
+... and then at the very bottom of the file:
+
+    set Transient.SparkServiceConfiguration_6 Keys ("SparkLevelPatchEntry-FourPlayerScaling1")
+    set Transient.SparkServiceConfiguration_6 Values (",WillowCoopGameInfo,NumPlayers,,4")
+
+As mentioned above, only the bottom `set` statements actually do anything.
+
+## How FilterTool stored hotfix placement
+
+FilterTool kept track of where the hotfixes are defined up in the main XMLish area of the patch file.  A full patch file with a hotfix might look like this:
 
     #<Game Tweaks>
 
@@ -117,7 +145,7 @@ Despite the actual functional hotfix `set` statements being stored at the bottom
 
     set Transient.SparkServiceConfiguration_6 Values (",WillowCoopGameInfo,NumPlayers,,4")
 
-As with any other non-`set` line, that XMLish hotfix definition at the top is completely ignored by Borderlands, and it's just there to help FT/BLCMM keep track of where the hotfix "lives".  If you were to toggle a hotfix off in the FT/BLCMM GUI, the `<on>` at the end of that line would switch to `<off>`, and the key/value entries in the `set` statements at the bottom would be altered to remove the disabled hotfix, which is what would *acutally* disable the hotfix.
+As with any other non-`set` line, that XMLish hotfix definition at the top is completely ignored by Borderlands, and it's just there to help FT keep track of where the hotfix "lives".  If you were to toggle a hotfix off in the FT GUI, the `<on>` at the end of that line would switch to `<off>`, and the key/value entries in the `set` statements at the bottom would be altered to remove the disabled hotfix, which is what would *acutally* disable the hotfix.
 
 ## Online vs. Offline
 
@@ -139,4 +167,4 @@ So, very nearly the same thing, but with a slightly different object name, and a
 
 Hotfixes are one of the main reasons why using multiple mods in different files isn't recommended.  If you have two mod files with hotfixes, you're going to have two mod files which have the same `set Transient.SparkServiceConfiguration_6` statements at the end.  Even though the hotfixes appear in the main body of the mods, the only actual statement that Borderlands cares about is those end `set` statements.  So in this case, the second mod file's hotfixes would *completely* overwrite the first mod file's hotfixes.
 
-Again, if you use FilterTool/BLCMM to manage multiple mods, all of this is taken care of for you.  If for whatever reason you don't want to use that tool, you'd have to manually merge in those `set` statements to include hotfixes from all your mods (while making sure that the hotfix keys remain unique).
+Again, if you use BLCMM to manage multiple mods, all of this is taken care of for you.  If for whatever reason you don't want to use that tool, you'd have to manually merge in those `set` statements to include hotfixes from all your mods (while making sure that the hotfix keys remain unique).
