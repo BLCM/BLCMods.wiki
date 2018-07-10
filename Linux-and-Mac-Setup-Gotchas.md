@@ -9,11 +9,9 @@ There are a few caveats which bear mentioning when using mods on Borderlands 2/T
 
 # Linux/Mac: Game Patching
 
-In order to enable the console, which is required to run the mods, Windows users can use FilterTool to handle automatic patching of the main .EXE file.  This isn't possible on Linux *(or at least nobody's yet taken the time to figure out an equivalent)*, so Linux (and Mac) users must instead edit their `engine.upk` files manually.
+With the release of [[BLCMM|Borderlands Community Mod Manager]], this is now just as easy for Mac/Linux users as it is for Windows!  BLCMM can hex-edit your main game executable in the same way it used to for Windows, so the preferred method is to just use that.  The old-style version of altering your `engine.upk` file does still work, of course, and the two methods can coexist peacefully together, but BLCMM will offer to revert your `engine.upk` edit, if that's been found.
 
-FilterTool's successor, BLCMM, will support automatically patching `engine.upk` on both Mac and Linux, so I'm not including instructions here for doing so.  Detailed instructions *can* be found here, though: http://apocalyptech.com/games/bl-modding/
-
-Once BLCMM is released (which should be pretty soon, as of April, 2018), most of that URL will become pretty obsolete, since BLCMM will take care of it for you.
+Detailed information on the old methods *can* be found here: http://apocalyptech.com/games/bl-modding/ - though there's not much relevant info on there which isn't already found on this wiki, now.
 
 # Linux/Mac: Run Mods From The "Title" Screen!
 
