@@ -27,7 +27,7 @@
 - [[UCP Filter Tool]] used to be the main mod management application for Borderlands 2/TPS, but has now been superceded by BLCMM.
 
 ## Modder's Resources: Information/HOWTOs/Tutorials
-- [[Tutorial: Enabling console|Tutorial:-Installation]]
+- [[Tutorial: Enabling Console]]
 - [[Tutorial: Getting started making your own mods|Tutorial:-Mod-Basics]]
 - [[Tutorial: Whats a Hotfix and why do we use it?|Tutorial:-Hotfix-Data]]
 - [[Tutorial: Map merging by LightChaosman|Tutorial:-Map-merging-by-LightChaosman]]

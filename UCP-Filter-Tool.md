@@ -31,7 +31,7 @@ If you don't have it already:
   (if you're unsure what OS architecture you have (`x64` or `x86`) then go with the `x86` version)
 1. Run the `exe` or `tar.gz` that you downloaded, and follow prompts given.
 
-If you do not want to install JRE, many features that this tool provides can be [done manually](https://github.com/BLCM/BLCMods/wiki/Tutorial:-Installation)
+If you do not want to install JRE, many features that this tool provides can be [[done manually|Tutorial: Enabling Console]]
 
 ### Installation
 

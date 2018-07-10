@@ -20,7 +20,7 @@ If you don't have it already:
   (I recommend 8u152 as of Nov 2017)
 1. Run the `dmg` or `tar.gz` that you downloaded, and follow prompts given.
 
-If you do not want to install JRE, many features that this tool provides can be [done manually](https://github.com/BLCM/BLCMods/wiki/Tutorial:-Installation).
+If you do not want to install JRE, many features that this tool provides can be [[done manually|Tutorial: Enabling Console]].
 
 ### Before you install FilterTool:
 1. Make sure you've read the [Reddit post](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/) on installing the Unofficial Community Patch.
