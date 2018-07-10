@@ -8,6 +8,7 @@ BLCMM can be used to:
 * Set up "profiles" to have different sets of mod configuration available via a simple dropdown.
 * Edit and create mods directly
 * Browse Borderlands 2 / TPS object data, via the "Object Explorer"
+* Will make your coffee for you in the morning<sup>*</sup>
 
 # Where to get BLCMM / Installation
 
@@ -28,3 +29,5 @@ BLCMM requires the latest verison of Java 8, available at https://java.com/
 # Other Documentation
 
 More official documentation is forthcoming.  For now, if you're familiar with FilterTool already, you may want to look at the page about [[Functional Changes from FilterTool to BLCMM]], which talks about some of the changes which might not be immediately apparent.
+
+<i>* Will not actually make coffee for you</i>
