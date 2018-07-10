@@ -6,11 +6,15 @@
 
 ## User Resources
 **Get started by [[Enabling the console|Tutorial:-Installation]]!**
-- [[UCP Filter Tool]]
-  - [Unofficial Community Patch Setup / Installation FAQ](https://docs.google.com/document/d/17bwfQXWavBDiQuthxueXbRzB7LIx37Ki1a4-P-0qBW8)
+- [[Functional Changes from FilterTool to BLCMM]]
 - [[Linux and Mac Setup Gotchas]]
 - [[Patching FaQ]]
 - [[Randomizer FaQ]]
+
+**Deprecated (keeping linked for now pending BLCMM-specific docs)**
+- [[UCP Filter Tool]]
+  - [Unofficial Community Patch Setup / Installation FAQ](https://docs.google.com/document/d/17bwfQXWavBDiQuthxueXbRzB7LIx37Ki1a4-P-0qBW8)
+
 
 ## Tools
 - [[UCP Filter Tool]] - Highly recommended mod management tool.  You want to be using this to manage your mods, both for authors and users.
