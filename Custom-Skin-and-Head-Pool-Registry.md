@@ -39,39 +39,39 @@ Pool Name | Used In
 --- | ---
 `GD_CustomItemPools_allium.Assassin.AlliumTGHeads` **(M)** | Aaron0000's Slayer of Crawmerax COM
 `GD_CustomItemPools_allium.Assassin.AlliumTGSkins` | Aaron0000's Slayer of Seraphs COM
-`GD_CustomItemPools_allium.Assassin.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_allium.Assassin.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Assassin.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_allium.Assassin.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_allium.Mechro.AlliumTGHeads` **(M)** | 
-`GD_CustomItemPools_allium.Mechro.AlliumTGSkins` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
-`GD_CustomItemPools_allium.Mechro.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_allium.Mechro.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Mechro.AlliumTGSkins` | Apocalyptech's Cold Dead Hands 1.0 / Stalkers Use Shields
+`GD_CustomItemPools_allium.Mechro.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_allium.Mechro.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_allium.Mercenary.AlliumTGHeads` **(M)** |
-`GD_CustomItemPools_allium.Mercenary.AlliumTGSkins` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
-`GD_CustomItemPools_allium.Mercenary.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_allium.Mercenary.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Mercenary.AlliumTGSkins` | Apocalyptech's Cold Dead Hands 1.0 / Stalkers Use Shields
+`GD_CustomItemPools_allium.Mercenary.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_allium.Mercenary.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_allium.Psycho.AlliumTGHeads` **(M)** |
-`GD_CustomItemPools_allium.Psycho.AlliumTGSkins` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
-`GD_CustomItemPools_allium.Psycho.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_allium.Psycho.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Psycho.AlliumTGSkins` | Apocalyptech's Cold Dead Hands 1.0 / Stalkers Use Shields
+`GD_CustomItemPools_allium.Psycho.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_allium.Psycho.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_allium.Siren.AlliumTGHeads` **(M)** |
 `GD_CustomItemPools_allium.Siren.AlliumTGSkins` |
-`GD_CustomItemPools_allium.Siren.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_allium.Siren.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_allium.Siren.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_allium.Siren.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_allium.Soldier.AlliumTGHeads` **(M)** |
 `GD_CustomItemPools_allium.Soldier.AlliumTGSkins` |
-`GD_CustomItemPools_allium.Soldier.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
-`GD_CustomItemPools_allium.Soldier.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_Aster.Assassin.AsterHead` *(+)* |
-`GD_CustomItemPools_Aster.Assassin.AsterSkin` *(+)* |
-`GD_CustomItemPools_Aster.Mechro.AsterHead` *(+)* |
-`GD_CustomItemPools_Aster.Mechro.AsterSkin` *(+)* |
-`GD_CustomItemPools_Aster.Mercenary.AsterHead` *(+)* |
-`GD_CustomItemPools_Aster.Mercenary.AsterSkin` *(+)* |
-`GD_CustomItemPools_Aster.Psycho.AsterHead` *(+)* |
+`GD_CustomItemPools_allium.Soldier.AlliumXmasHeads` **(M)** | Apocalyptech's Cold Dead Hands 1.0 / Stalkers Use Shields
+`GD_CustomItemPools_allium.Soldier.AlliumXmasSkins` | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_Aster.Assassin.AsterHead` *(+)* | Apocalyptech's Cold Dead Hands 1.1+
+`GD_CustomItemPools_Aster.Assassin.AsterSkin` *(+)* | Apocalyptech's Cold Dead Hands 1.1+
+`GD_CustomItemPools_Aster.Mechro.AsterHead` *(+)* | Apocalyptech's Cold Dead Hands 1.1+
+`GD_CustomItemPools_Aster.Mechro.AsterSkin` *(+)* | Apocalyptech's Cold Dead Hands 1.1+
+`GD_CustomItemPools_Aster.Mercenary.AsterHead` *(+)* | Apocalyptech's Cold Dead Hands 1.1+
+`GD_CustomItemPools_Aster.Mercenary.AsterSkin` *(+)* | Apocalyptech's Cold Dead Hands 1.1+
+`GD_CustomItemPools_Aster.Psycho.AsterHead` *(+)* | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_Aster.Psycho.AsterSkin` *(+)* |
-`GD_CustomItemPools_Aster.Siren.AsterHead` *(+)* |
+`GD_CustomItemPools_Aster.Siren.AsterHead` *(+)* | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_Aster.Siren.AsterSkin` *(+)* |
-`GD_CustomItemPools_Aster.Soldier.AsterHead` *(+)* |
+`GD_CustomItemPools_Aster.Soldier.AsterHead` *(+)* | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_Aster.Soldier.AsterSkin` *(+)* |
 `GD_CustomItemPools_Flax.Assassin.FlaxPumpkinHeads` **(M)** |
 `GD_CustomItemPools_Flax.Assassin.FlaxSkins` *(+)* |
@@ -136,7 +136,7 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.MaliwanEpic` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.MaliwanUncommon` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.MinecraftHeads` |
-`GD_CustomItemPools_Lilac.Psycho.MinecraftSkins` |
+`GD_CustomItemPools_Lilac.Psycho.MinecraftSkins` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_Lilac.Psycho.OrangeBold` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.OrangeBoldAccent` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.OrangeNinja` |
@@ -148,26 +148,26 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.PinkPale` |
 `GD_CustomItemPools_Lilac.Psycho.PinkPandoracorn` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.PurpleBold` **(C)** |
-`GD_CustomItemPools_Lilac.Psycho.PurpleDark` |
+`GD_CustomItemPools_Lilac.Psycho.PurpleDark` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_Lilac.Psycho.PurpleNinja` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.PurplePale` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.RedBold` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.RedBoldAccent` **(C)** |
-`GD_CustomItemPools_Lilac.Psycho.RedNinja` |
+`GD_CustomItemPools_Lilac.Psycho.RedNinja` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_Lilac.Psycho.RedPale` **(C)** |
-`GD_CustomItemPools_Lilac.Psycho.RedPattern` |
+`GD_CustomItemPools_Lilac.Psycho.RedPattern` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_Lilac.Psycho.SageHead` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.SageSkin` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.TedioreCommon` |
 `GD_CustomItemPools_Lilac.Psycho.TedioreEpic` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.TedioreUncommon` |
 `GD_CustomItemPools_Lilac.Psycho.TorgueCommon` | Hemaxhu's Better Quests
-`GD_CustomItemPools_Lilac.Psycho.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_Lilac.Psycho.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Lilac.Psycho.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_Lilac.Psycho.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_Lilac.Psycho.VladofCommon` |
-`GD_CustomItemPools_Lilac.Psycho.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_Lilac.Psycho.VladofUncommon` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_Lilac.Psycho.White` |
+`GD_CustomItemPools_Lilac.Psycho.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_Lilac.Psycho.VladofUncommon` | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_Lilac.Psycho.White` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_Lilac.Psycho.YellowBold` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.YellowNinja` |
@@ -234,7 +234,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.MaliwanEpic` **(C)** | UCP 4.0 (Add Crit to Arguk the Butcher)
 `GD_CustomItemPools_MainGame.Assassin.MaliwanUncommon` **(C)** | UCP 4.0 (Add HellFire, etc, to Fuse)
 `GD_CustomItemPools_MainGame.Assassin.MinecraftHeads` |
-`GD_CustomItemPools_MainGame.Assassin.MinecraftSkins` |
+`GD_CustomItemPools_MainGame.Assassin.MinecraftSkins` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Assassin.OrangeBold` **(C)** | UCP 4.0 (Add Nasty Surprise, etc, to Axel)
 `GD_CustomItemPools_MainGame.Assassin.OrangeBoldAccent` **(C)** | UCP 4.0 (Add Captain Blades Midnight Star, etc, to H3RL-E)
 `GD_CustomItemPools_MainGame.Assassin.OrangeNinja` | UCP 4.0 (Add Deputy's Badge, etc, to Garret)
@@ -245,24 +245,24 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.PinkPale` | UCP 4.0 (Add Moxxis Endowment to Gettle)
 `GD_CustomItemPools_MainGame.Assassin.PinkPandoracorn` **(C)** | UCP 4.0 (Add Sheriffs Badge, etc, to Annie)
 `GD_CustomItemPools_MainGame.Assassin.PurpleBold` **(C)** | UCP 4.0 (Add Teapot to Madame Von Bartlesby)
-`GD_CustomItemPools_MainGame.Assassin.PurpleDark` | UCP 4.0 (Add Twister to Dexiduous)
+`GD_CustomItemPools_MainGame.Assassin.PurpleDark` | UCP 4.0 (Add Twister to Dexiduous), Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Assassin.PurpleNinja` **(M)** | UCP 4.0 (Make Dragons Drop 4 Gemstone Guns), UCP 4.1 (Add Evil Smasher to Moretus)
 `GD_CustomItemPools_MainGame.Assassin.PurplePale` **(M)** | UCP 4.0 (Add Deputy's Badge, etc, to Deputy Winger), UCP 4.1 (Add Trespasser to Son of Mothrakk)
 `GD_CustomItemPools_MainGame.Assassin.RedBold` **(C)** | UCP 4.0 (Add Emperor to the Skeleton Kings)
 `GD_CustomItemPools_MainGame.Assassin.RedBoldAccent` **(C)** | UCP 4.0 (Add Fibber to Mimics)
-`GD_CustomItemPools_MainGame.Assassin.RedNinja` | UCP 4.0 (Add Sand Hawk to Benny the Booster)
+`GD_CustomItemPools_MainGame.Assassin.RedNinja` | UCP 4.0 (Add Sand Hawk to Benny the Booster), Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Assassin.RedPale` **(C)** | UCP 4.0 (Add Pimpernel to Toothless Terry)
-`GD_CustomItemPools_MainGame.Assassin.RedPattern` | UCP 4.0 (Add Rubi to Colin Zaford)
+`GD_CustomItemPools_MainGame.Assassin.RedPattern` | UCP 4.0 (Add Rubi to Colin Zaford), Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Assassin.TedioreCommon` | UCP 4.0 (Add Kiss of Death to Bridget Hodunk)
 `GD_CustomItemPools_MainGame.Assassin.TedioreEpic` **(C)** | UCP 4.0 (Buff Pot O' Gold)
 `GD_CustomItemPools_MainGame.Assassin.TedioreUncommon` | 
 `GD_CustomItemPools_MainGame.Assassin.TorgueCommon` | UCP 4.0 (Add Pitchfork, etc, to Prospector Zeke #2)
-`GD_CustomItemPools_MainGame.Assassin.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Assassin.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Assassin.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_MainGame.Assassin.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Assassin.VladofCommon` | 
-`GD_CustomItemPools_MainGame.Assassin.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Assassin.VladofUncommon` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Assassin.White` | 
+`GD_CustomItemPools_MainGame.Assassin.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_MainGame.Assassin.VladofUncommon` | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_MainGame.Assassin.White` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Assassin.YellowBold` **(C)** |
 `GD_CustomItemPools_MainGame.Assassin.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_MainGame.Assassin.YellowNinja` | 
@@ -317,7 +317,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.MaliwanEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.MaliwanUncommon` **(C)** | UCP 4.0 (Add Bitch to Sinkhole)
 `GD_CustomItemPools_MainGame.Mercenary.MinecraftHeads` |
-`GD_CustomItemPools_MainGame.Mercenary.MinecraftSkins` |
+`GD_CustomItemPools_MainGame.Mercenary.MinecraftSkins` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Mercenary.OrangeBold` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.OrangeBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.OrangeNinja` |
@@ -328,24 +328,24 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.PinkPale` |
 `GD_CustomItemPools_MainGame.Mercenary.PinkPandoracorn` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.PurpleBold` **(C)** |
-`GD_CustomItemPools_MainGame.Mercenary.PurpleDark` | 
+`GD_CustomItemPools_MainGame.Mercenary.PurpleDark` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Mercenary.PurpleNinja` **(M)** | UCP 4.1 (Add Orc to Warlord Slog)
 `GD_CustomItemPools_MainGame.Mercenary.PurplePale` **(M)** | UCP 4.1 (Add Pitchfork, etc to Prospector Zeke)
 `GD_CustomItemPools_MainGame.Mercenary.RedBold` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.RedBoldAccent` **(C)** |
-`GD_CustomItemPools_MainGame.Mercenary.RedNinja` | 
+`GD_CustomItemPools_MainGame.Mercenary.RedNinja` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Mercenary.RedPale` **(C)** |
-`GD_CustomItemPools_MainGame.Mercenary.RedPattern` | 
+`GD_CustomItemPools_MainGame.Mercenary.RedPattern` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Mercenary.TedioreCommon` |
 `GD_CustomItemPools_MainGame.Mercenary.TedioreEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.TedioreUncommon` |
 `GD_CustomItemPools_MainGame.Mercenary.TorgueCommon` |
-`GD_CustomItemPools_MainGame.Mercenary.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Mercenary.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Mercenary.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_MainGame.Mercenary.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Mercenary.VladofCommon` |
-`GD_CustomItemPools_MainGame.Mercenary.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Mercenary.VladofUncommon` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Mercenary.White` | 
+`GD_CustomItemPools_MainGame.Mercenary.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_MainGame.Mercenary.VladofUncommon` | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_MainGame.Mercenary.White` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Mercenary.YellowBold` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_MainGame.Mercenary.YellowNinja` |
@@ -400,7 +400,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.MaliwanEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.MaliwanUncommon` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.MinecraftHeads` |
-`GD_CustomItemPools_MainGame.Siren.MinecraftSkins` |
+`GD_CustomItemPools_MainGame.Siren.MinecraftSkins` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Siren.OrangeBold` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.OrangeBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.OrangeNinja` |
@@ -411,24 +411,24 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.PinkPale` |
 `GD_CustomItemPools_MainGame.Siren.PinkPandoracorn` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.PurpleBold` **(C)** |
-`GD_CustomItemPools_MainGame.Siren.PurpleDark` | 
+`GD_CustomItemPools_MainGame.Siren.PurpleDark` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Siren.PurpleNinja` **(M)** | UCP 4.1 (Add Buffalo to Dukino's Mom)
 `GD_CustomItemPools_MainGame.Siren.PurplePale` **(M)** | UCP 4.1 (Add Roaster to Smash-Head)
 `GD_CustomItemPools_MainGame.Siren.RedBold` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.RedBoldAccent` **(C)** |
-`GD_CustomItemPools_MainGame.Siren.RedNinja` | 
+`GD_CustomItemPools_MainGame.Siren.RedNinja` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Siren.RedPale` **(C)** |
-`GD_CustomItemPools_MainGame.Siren.RedPattern` | 
+`GD_CustomItemPools_MainGame.Siren.RedPattern` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Siren.TedioreCommon` |
 `GD_CustomItemPools_MainGame.Siren.TedioreEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.TedioreUncommon` |
 `GD_CustomItemPools_MainGame.Siren.TorgueCommon` |
-`GD_CustomItemPools_MainGame.Siren.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Siren.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Siren.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_MainGame.Siren.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Siren.VladofCommon` |
-`GD_CustomItemPools_MainGame.Siren.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Siren.VladofUncommon` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Siren.White` | 
+`GD_CustomItemPools_MainGame.Siren.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_MainGame.Siren.VladofUncommon` | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_MainGame.Siren.White` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Siren.YellowBold` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_MainGame.Siren.YellowNinja` |
@@ -483,7 +483,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.MaliwanEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.MaliwanUncommon` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.MinecraftHeads` |
-`GD_CustomItemPools_MainGame.Soldier.MinecraftSkins` |
+`GD_CustomItemPools_MainGame.Soldier.MinecraftSkins` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Soldier.OrangeBold` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.OrangeBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.OrangeNinja` |
@@ -494,24 +494,24 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.PinkPale` |
 `GD_CustomItemPools_MainGame.Soldier.PinkPandoracorn` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.PurpleBold` **(C)** |
-`GD_CustomItemPools_MainGame.Soldier.PurpleDark` | 
+`GD_CustomItemPools_MainGame.Soldier.PurpleDark` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Soldier.PurpleNinja` **(M)** | UCP 4.1 (Add Buffalo to Digi Dukino's Mom)
 `GD_CustomItemPools_MainGame.Soldier.PurplePale` **(M)** | UCP 4.1 (Add Bunny to Mister Boney Pants Guy)
 `GD_CustomItemPools_MainGame.Soldier.RedBold` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.RedBoldAccent` **(C)** |
-`GD_CustomItemPools_MainGame.Soldier.RedNinja` | 
+`GD_CustomItemPools_MainGame.Soldier.RedNinja` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Soldier.RedPale` **(C)** |
-`GD_CustomItemPools_MainGame.Soldier.RedPattern` | 
+`GD_CustomItemPools_MainGame.Soldier.RedPattern` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Soldier.TedioreCommon` |
 `GD_CustomItemPools_MainGame.Soldier.TedioreEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.TedioreUncommon` |
 `GD_CustomItemPools_MainGame.Soldier.TorgueCommon` |
-`GD_CustomItemPools_MainGame.Soldier.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Soldier.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Soldier.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_MainGame.Soldier.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Soldier.VladofCommon` |
-`GD_CustomItemPools_MainGame.Soldier.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Soldier.VladofUncommon` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_MainGame.Soldier.White` | 
+`GD_CustomItemPools_MainGame.Soldier.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_MainGame.Soldier.VladofUncommon` | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_MainGame.Soldier.White` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Soldier.YellowBold` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.YellowBoldAccent` **(M)** | Hemaxhu's Better Quests
 `GD_CustomItemPools_MainGame.Soldier.YellowNinja` | Hemaxhu's Better Quests
@@ -612,7 +612,7 @@ Pool Name | Used In
 `GD_CustomItemPools_tulip.Mechro.MaliwanEpic` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.MaliwanUncommon` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.MinecraftHeads` |
-`GD_CustomItemPools_tulip.Mechro.MinecraftSkins` |
+`GD_CustomItemPools_tulip.Mechro.MinecraftSkins` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_tulip.Mechro.OrangeBold` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.OrangeBoldAccent` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.OrangeNinja` |
@@ -623,24 +623,24 @@ Pool Name | Used In
 `GD_CustomItemPools_tulip.Mechro.PinkPale` |
 `GD_CustomItemPools_tulip.Mechro.PinkPandoracorn` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.PurpleBold` **(C)** |
-`GD_CustomItemPools_tulip.Mechro.PurpleDark` |
+`GD_CustomItemPools_tulip.Mechro.PurpleDark` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_tulip.Mechro.PurpleNinja` **(M)** |
 `GD_CustomItemPools_tulip.Mechro.PurplePale` **(M)** |
 `GD_CustomItemPools_tulip.Mechro.RedBold` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.RedBoldAccent` **(C)** |
-`GD_CustomItemPools_tulip.Mechro.RedNinja` |
+`GD_CustomItemPools_tulip.Mechro.RedNinja` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_tulip.Mechro.RedPale` **(C)** |
-`GD_CustomItemPools_tulip.Mechro.RedPattern` |
+`GD_CustomItemPools_tulip.Mechro.RedPattern` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_tulip.Mechro.TedioreCommon` |
 `GD_CustomItemPools_tulip.Mechro.TedioreEpic` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.TedioreUncommon` |
 `GD_CustomItemPools_tulip.Mechro.TorgueCommon` |
-`GD_CustomItemPools_tulip.Mechro.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_tulip.Mechro.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_tulip.Mechro.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_tulip.Mechro.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_tulip.Mechro.VladofCommon` |
-`GD_CustomItemPools_tulip.Mechro.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_tulip.Mechro.VladofUncommon` | Apocalyptech's Cold Dead Hands
-`GD_CustomItemPools_tulip.Mechro.White` |
+`GD_CustomItemPools_tulip.Mechro.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_tulip.Mechro.VladofUncommon` | Apocalyptech's Cold Dead Hands 1.0
+`GD_CustomItemPools_tulip.Mechro.White` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_tulip.Mechro.YellowBold` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_tulip.Mechro.YellowNinja` |
