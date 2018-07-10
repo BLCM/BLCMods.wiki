@@ -442,7 +442,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.BlueBoldAccent` **(C)** | UCP 4.1 (Add Teapot to Madame Von Bartlesby)
 `GD_CustomItemPools_MainGame.Soldier.BlueNinja` |
 `GD_CustomItemPools_MainGame.Soldier.BluePale` **(C)** |
-`GD_CustomItemPools_MainGame.Soldier.BluePattern` **(C)** |
+`GD_CustomItemPools_MainGame.Soldier.BluePattern` **(C)** | UCP 4.1 *(tbd)*
 `GD_CustomItemPools_MainGame.Soldier.Borderlands1Head` *(+)* | UCP 4.1 (Add Tidal Wave, etc, to Saturn)
 `GD_CustomItemPools_MainGame.Soldier.Borderlands1Skin` *(+)* | UCP 4.1 (Add Deliverance to Bad Maw)
 `GD_CustomItemPools_MainGame.Soldier.CyanBold` **(C)** | UCP 4.1 (Add Kiss of Death to Bridget Hodunk)
@@ -512,7 +512,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Soldier.VladofUncommon` | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Soldier.White` | Apocalyptech's Cold Dead Hands 1.1+
-`GD_CustomItemPools_MainGame.Soldier.YellowBold` **(C)** |
+`GD_CustomItemPools_MainGame.Soldier.YellowBold` **(C)** | UCP 4.1 *(tbd)*
 `GD_CustomItemPools_MainGame.Soldier.YellowBoldAccent` **(M)** | Hemaxhu's Better Quests
 `GD_CustomItemPools_MainGame.Soldier.YellowNinja` | Hemaxhu's Better Quests
 `GD_CustomItemPools_MainGame.Soldier.YellowPale` **(C)** | Hemaxhu's Better Quests
