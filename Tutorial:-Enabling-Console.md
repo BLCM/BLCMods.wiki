@@ -1,6 +1,36 @@
-Most of the steps described below are automated by the [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool)
+This page details the steps necessary to hex-edit your Borderlands 2/TPS game to allow mods, and enable the console so that you can actually execute them.
 
-Aside from unlocking the default console or organising files, most of the steps below are automated by [C0dyCode's Autohotkey Script](https://github.com/c0dycode/BL2ModStuff/tree/master/Autoexec)
+* [The Modern Method](#the-modern-method)
+* [Manual Methods/Details](#manual-methods-details)
+* [For those of you who prefer video tutorials](#for-those-of-you-who-prefer-video-tutorials)
+* [Part 1: Console Access](#part-1-console-access)
+  * [Enabling the Console](#enabling-the-console)
+  * [Uses and Limitations](#uses-and-limitations)
+* [Part 2: Patching Game](#part-2-patching-game)
+  * [Patching Methods](#patching-methods)
+    * [Cross-Platform: BLCMM](#cross-platform-blcmm)
+    * [For Windows](#for-windows)
+      * [Hex Editing](#hex-editing)
+      * [Hex Multitool](#hex-multitool)
+      * [The Patcher](#the-patcher)
+      * [Cheat Engine (Non-Permanent)](#cheat-engine-non-permanent)
+      * [Autohotkey (Non-Permanent)](#autohotkey-non-permanent)
+    * [For Mac & Linux](#for-mac-linux)
+* [Part 3: File Execution](#part-3-file-execution)
+  * [Exec Command](#exec-command)
+
+# The Modern Method
+
+[[BLCMM|Borderlands Community Mod Manager]] is the latest community tool to manage mods and enable these features.  For 99% of people, BLCMM will do just about everything detailed on this page, and it's all you need to install in order to start using BL2/TPS mods.  You'll want to be using BLCMM to manage your mods anyway, so we would *highly* recommend just using that.  If you don't want to use BLCMM, or install Java, though, this page should detail the steps needed to do this all by hand.
+
+When BLCMM starts for the first time, it will give you a window with the option to hex-edit your game executable (which will allow mods to be run), and set a hotkey with which to open the console (so that you can actually execute the patches).  Once BLCMM is running, that screen will be avialable again with even more options, at `Tools -> Setup game files for mods`.  Most of the extra options are performance tweaks which it makes to your INI files, but for Windows users, there will also be an experimental auto-patch-execute which can be installed, courtesy [c0dyc0de](https://github.com/c0dycode).
+
+You can also use that `Tools -> Setup game files for mods` menu to revert any of those changes, to bring Borderlands 2/TPS to their pre-modding states.
+
+# Manual Methods/Details
+
+Everything which follows shouldn't actually be necessary, but in case you're curious about the older versions, or want to try your hand at doing things manually, it'll remain on this page for now.
+
 # For those of you who prefer video tutorials
 *Shadow*'s Tutorial:    
 [![Shadow's Install Tutorial](https://img.youtube.com/vi/NcsMrAceKjQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=NcsMrAceKjQ)
@@ -60,6 +90,9 @@ To access `BORDERLANDSGAME`:
 ## Patching Methods
 All of these methods involve changing the non-writable memory of the game's executable so that the console is unrestricted. They all use different methods to change specific values, some can work while the game is running temporarily, others work by editing the executable itself.
 
+### Cross-Platform: BLCMM
+As mentioned at the top, [[BLCMM|Borderlands Community Mod Manager]] can do this easily on its own.  Click on the link for installation instructions!
+
 ### For Windows
 
 #### Hex Editing
@@ -76,13 +109,6 @@ Should work for all platforms, you may need a different hex editor if on non-win
 1. Replace `83 C4 0C 85 C0 75 1A 6A` with `83 C4 0C 85 FF 75 1A 6A`.
 1. Replace `73 00 61 00 79 00` with `00 00 00 00 00 00`.
 1. Save changes.
-
-#### UCP Filter Tool
-To patch the game using [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool):
-
-1. Download and place `FilterTool.jar` in `BORDERLANDSGAME/binaries`   
-1. Open `FilterTool.jar` with [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)  
-1. Follow automated prompts to patch the game
 
 #### Hex Multitool
 This method uses c0dycode's [Hex Multitool](https://github.com/c0dycode/Borderlands-Hex-Multitool) 
@@ -115,7 +141,7 @@ A download without installer is available for [Cheat Engine 6.6](http://www.chea
 
 #### Autohotkey (Non-Permanent)
 
-The autohotkey script will enable developer commands and bypass the sanity check in addition to regularly patching the game.    It will also automatically execute the patch file so you don't have to type it. Must be run every time you wish to use patched features or mods.      
+This script is deprecated in favor of the autoexec code available via BLCMM, FYI.  The autohotkey script will enable developer commands and bypass the sanity check in addition to regularly patching the game.    It will also automatically execute the patch file so you don't have to type it. Must be run every time you wish to use patched features or mods.      
 
 To use [C0dyCode's Autohotkey Script](https://github.com/c0dycode/BL2ModStuff/tree/master/Autoexec) to patch the game:
 1. Download an appropriate version of the Autohotkey script
@@ -123,9 +149,7 @@ To use [C0dyCode's Autohotkey Script](https://github.com/c0dycode/BL2ModStuff/tr
 
 ### For Mac & Linux
 
-Follow this [Method](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/)
-
-A more detailed step-by-step on Linux (which mostly applies to Mac as well) can be found here: http://apocalyptech.com/games/bl-modding/
+As with Windows, [[BLCMM|Borderlands Community Mod Manager]] is the preferred method for doing this, but you can still use the old methods if you like.  Details are available on [apocalyptech's page](http://apocalyptech.com/games/bl-modding/), or via [this reddit post](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/).
 
 # Part 3: File Execution
 
@@ -138,17 +162,3 @@ Where `*` is the filename of each file you installed to `BORDERLANDSGAME/binarie
   
 The extension must also be included (usually `.txt`, sometimes there is no extension)  
 You will need to do this every time you launch the game.
-
-#### UCP Filter Tool 
-
-To use [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool) for organising files:
-
-1. Download and place `FilterTool.jar` and `Patch.txt` in `BORDERLANDSGAME/binaries`   
-1. Open `FilterTool.jar` with [Java Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)  
-1. Check/uncheck features according to your preferences  
-1. Add mods through `Developer tools>Add single mod`, this will open a folder browser, select a mod.   
- *OR*   
- Add mods through `Developer tools>Import mods folder`, a `mods` folder will be created in `Binaries`, put mods in this 
- folder then use the button again.
-1. If you wish, use `File>Change default patch` to change the master file.
-1. Press `File>Save patch` and the master file will be updated.
