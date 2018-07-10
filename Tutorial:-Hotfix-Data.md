@@ -36,16 +36,18 @@ In addition to giving you access to objects which aren't loaded by default other
 One is that we can "drill into" a data structure.  For instance, if you wanted to change Gettle's drop from the Lyuda to the Pitchfork with a regular `set` statement, which you'd do in `GD_Itempools.Runnables.Pool_Gettle`, you'd have to set the *entire* `BalancedItems` structure, with a statement that looks something like:
 
     set GD_Itempools.Runnables.Pool_Gettle BalancedItems
-    ( 
-        ItmPoolDefinition=None, 
-        InvBalanceDefinition=WeaponBalanceDefinition'GD_Weap_SniperRifles.A_Weapons_Legendary.Sniper_Dahl_5_Pitchfork', 
-        Probability=( 
-            BaseValueConstant=0.000000, 
-            BaseValueAttribute=None, 
-            InitializationDefinition=AttributeInitializationDefinition'GD_Balance.Weighting.Weight_1_Common', 
-            BaseValueScaleConstant=1.000000 
-        ), 
-        bDropOnDeath=True 
+    (
+        ( 
+            ItmPoolDefinition=None, 
+            InvBalanceDefinition=WeaponBalanceDefinition'GD_Weap_SniperRifles.A_Weapons_Legendary.Sniper_Dahl_5_Pitchfork', 
+            Probability=( 
+                BaseValueConstant=0.000000, 
+                BaseValueAttribute=None, 
+                InitializationDefinition=AttributeInitializationDefinition'GD_Balance.Weighting.Weight_1_Common', 
+                BaseValueScaleConstant=1.000000 
+            ), 
+            bDropOnDeath=True 
+        )
     )
 
 Whereas if you used a hotfix, you'd be able to do a statement like this:
