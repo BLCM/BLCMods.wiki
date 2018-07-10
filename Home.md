@@ -5,26 +5,26 @@
 ***the wiki is ~~always~~ under heavy development, if you have any knowledge to share, please do so***
 
 ## User Resources
-**Get started by [[Enabling the console|Tutorial:-Installation]]!**
+**Get started by installing the [[Borderlands Community Mod Manager]] (BLCMM), which is the new replacement for FilterTool!**
 - [[Functional Changes from FilterTool to BLCMM]]
+- [Unofficial Community Patch Setup / Installation FAQ](https://docs.google.com/document/d/17bwfQXWavBDiQuthxueXbRzB7LIx37Ki1a4-P-0qBW8)
 - [[Linux and Mac Setup Gotchas]]
 - [[Patching FaQ]]
 - [[Randomizer FaQ]]
 
-**Deprecated (keeping linked for now pending BLCMM-specific docs)**
-- [[UCP Filter Tool]]
-  - [Unofficial Community Patch Setup / Installation FAQ](https://docs.google.com/document/d/17bwfQXWavBDiQuthxueXbRzB7LIx37Ki1a4-P-0qBW8)
-
-
 ## Tools
-- [[UCP Filter Tool]] - Highly recommended mod management tool.  You want to be using this to manage your mods, both for authors and users.
+- [[Borderlands Community Mod Manager]] (BLCMM) - Highly recommended mod management tool.  You want to be using this to manage your mods, both for authors and users.
 - [Borderlands Hex Multitool](https://github.com/c0dycode/Borderlands-Hex-Multitool) - Patches Borderlands to do things like raise the maximum character level, backpack size, money, etc.  
 ***
 - [Unreal Package Decompressor](http://www.gildor.org/downloads) - Required if you want to dig into Borderlands's UPK content directly
 - [UE Explorer](http://eliotvu.com/portfolio/view/21/ue-explorer) - Lets you browse around Borderlands UPK files directly; very useful if the data you're looking for isn't already bundled with FilterTool.  Requires that the UPKs be decompressed with the Unreal Package Decompressor first.
-- [FilterTool Explorer](https://github.com/apocalyptech/ft-explorer) - Provides a tree-like view into FilterTool's bundled object information, like UE Explorer does, but without needing to deal with UPKs.
+- [FilterTool Explorer](https://github.com/apocalyptech/ft-explorer) - Provides a tree-like view into BLCMM's bundled object information, like UE Explorer does, but without needing to deal with UPKs.
 ***
 - [Behavior Parser](https://github.com/adudney/BL2_Behavior) - Utility to help parse "`BehaviorProviderDefinition`" structures inside Borderlands data.
+
+**Deprecated Tools:**
+
+- [[UCP Filter Tool]] used to be the main mod management application for Borderlands 2/TPS, but has now been superceded by BLCMM.
 
 ## Modder's Resources: Information/HOWTOs/Tutorials
 - [[Tutorial: Enabling console|Tutorial:-Installation]]

@@ -1,3 +1,8 @@
+# Deprecated Page
+
+**NOTE:** FilterTool has been replaced by [[BLCMM|Borderlands Community Mod Manager]], and FT is no longer the recommended application for working with Borderlands 2/TPS mods.  Please head over to the BLCMM page and upgrade!
+
+## Old Content
 *This Page is dedicated to the **[UCP Filter Tool](https://www.dropbox.com/sh/bva2028ban8u1hs/AAAwiSZmV3a7dn6yFdzuZkwoa?dl=0)** by **LightChaosman**    
 for **Borderlands 2** and **Borderlands: The Pre-Sequel***
 
