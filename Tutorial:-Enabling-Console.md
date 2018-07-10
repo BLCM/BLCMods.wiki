@@ -1,7 +1,7 @@
 This page details the steps necessary to hex-edit your Borderlands 2/TPS game to allow mods, and enable the console so that you can actually execute them.
 
 * [The Modern Method](#the-modern-method)
-* [Manual Methods/Details](#manual-methods-details)
+* [Manual Methods/Details](#manual-methodsdetails)
 * [For those of you who prefer video tutorials](#for-those-of-you-who-prefer-video-tutorials)
 * [Part 1: Console Access](#part-1-console-access)
   * [Enabling the Console](#enabling-the-console)
@@ -15,7 +15,7 @@ This page details the steps necessary to hex-edit your Borderlands 2/TPS game to
       * [The Patcher](#the-patcher)
       * [Cheat Engine (Non-Permanent)](#cheat-engine-non-permanent)
       * [Autohotkey (Non-Permanent)](#autohotkey-non-permanent)
-    * [For Mac & Linux](#for-mac-linux)
+    * [For Mac & Linux](#for-mac--linux)
 * [Part 3: File Execution](#part-3-file-execution)
   * [Exec Command](#exec-command)
 
