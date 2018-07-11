@@ -263,7 +263,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Assassin.VladofUncommon` | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Assassin.White` | Apocalyptech's Cold Dead Hands 1.1+
-`GD_CustomItemPools_MainGame.Assassin.YellowBold` **(C)** |
+`GD_CustomItemPools_MainGame.Assassin.YellowBold` **(C)** | UCP 4.1 (Add Shredifier to Bone Head 3.0)
 `GD_CustomItemPools_MainGame.Assassin.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_MainGame.Assassin.YellowNinja` | 
 `GD_CustomItemPools_MainGame.Assassin.YellowPale` **(C)** |
@@ -378,7 +378,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.GreenBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.GreenNinja` |
 `GD_CustomItemPools_MainGame.Siren.GreenPale` **(C)** |
-`GD_CustomItemPools_MainGame.Siren.GreenPattern` **(M)** | UCP 4.1 (Add Shredifier to Bonehead)
+`GD_CustomItemPools_MainGame.Siren.GreenPattern` **(M)** | UCP 4.1 (Add Shredifier to Bone Head 2.0)
 `GD_CustomItemPools_MainGame.Siren.Handsome` |
 `GD_CustomItemPools_MainGame.Siren.Head1` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.Head10` |
@@ -435,14 +435,14 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.YellowPale` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.YellowPattern` |
 `GD_CustomItemPools_MainGame.Soldier.BanditCommon` |
-`GD_CustomItemPools_MainGame.Soldier.BanditEpic` **(C)** | UCP 4.1 (Add Sledge's Shotgun to BLNG Loader and Muscles)
+`GD_CustomItemPools_MainGame.Soldier.BanditEpic` **(C)** | UCP 4.1 (Add Sledge's Shotgun to BLNG Loader)
 `GD_CustomItemPools_MainGame.Soldier.BanditUncommon` **(C)** | UCP 4.1 (Add Love Thumper, etc to Henry)
 `GD_CustomItemPools_MainGame.Soldier.Black` |
 `GD_CustomItemPools_MainGame.Soldier.BlueBold` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.BlueBoldAccent` **(C)** | UCP 4.1 (Add Teapot to Madame Von Bartlesby)
 `GD_CustomItemPools_MainGame.Soldier.BlueNinja` |
 `GD_CustomItemPools_MainGame.Soldier.BluePale` **(C)** |
-`GD_CustomItemPools_MainGame.Soldier.BluePattern` **(C)** | UCP 4.1 *(tbd)*
+`GD_CustomItemPools_MainGame.Soldier.BluePattern` **(C)** | UCP 4.1 (Add Sledge's Shotgun to Muscles)
 `GD_CustomItemPools_MainGame.Soldier.Borderlands1Head` *(+)* | UCP 4.1 (Add Tidal Wave, etc, to Saturn)
 `GD_CustomItemPools_MainGame.Soldier.Borderlands1Skin` *(+)* | UCP 4.1 (Add Deliverance to Bad Maw)
 `GD_CustomItemPools_MainGame.Soldier.CyanBold` **(C)** | UCP 4.1 (Add Kiss of Death to Bridget Hodunk)
@@ -512,7 +512,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Soldier.VladofUncommon` | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Soldier.White` | Apocalyptech's Cold Dead Hands 1.1+
-`GD_CustomItemPools_MainGame.Soldier.YellowBold` **(C)** | UCP 4.1 *(tbd)*
+`GD_CustomItemPools_MainGame.Soldier.YellowBold` **(C)** | 
 `GD_CustomItemPools_MainGame.Soldier.YellowBoldAccent` **(M)** | Hemaxhu's Better Quests
 `GD_CustomItemPools_MainGame.Soldier.YellowNinja` | Hemaxhu's Better Quests
 `GD_CustomItemPools_MainGame.Soldier.YellowPale` **(C)** | Hemaxhu's Better Quests
