@@ -270,7 +270,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Assassin.YellowPattern` | UCP 4.0 (Add Deliverance to Bad Maw)
 `GD_CustomItemPools_MainGame.Mercenary.BanditCommon` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.BanditEpic` **(C)** | UCP 4.1 (Add Orphan Maker to Tinkles)
-`GD_CustomItemPools_MainGame.Mercenary.BanditUncommon` **(C)** | UCP 4.1 (Add Bane to Mad Dog)
+`GD_CustomItemPools_MainGame.Mercenary.BanditUncommon` **(C)** | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.Black` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.BlueBold` **(C)** | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.BlueBoldAccent` **(C)** | UCP 4.1 (Add Moxxis Endowment to Mobley)
@@ -346,7 +346,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Mercenary.VladofUncommon` | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Mercenary.White` | Apocalyptech's Cold Dead Hands 1.1+
-`GD_CustomItemPools_MainGame.Mercenary.YellowBold` **(C)** |
+`GD_CustomItemPools_MainGame.Mercenary.YellowBold` **(C)** | UCP 4.1 (Add Bane to Mad Dog)
 `GD_CustomItemPools_MainGame.Mercenary.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_MainGame.Mercenary.YellowNinja` |
 `GD_CustomItemPools_MainGame.Mercenary.YellowPale` **(C)** |
