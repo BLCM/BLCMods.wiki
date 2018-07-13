@@ -8,17 +8,17 @@ There is always a single main map (a persistent), and numerous secondary maps.
 
 This is all defined in a LevelList. Each DLC has it's own levelList object. These are the following:
 
-            "GD_Globals.General.LevelList",
-            "GD_AlliumPackageDef.AlliumTG_LevelList",
-            "GD_AlliumPackageDef.AlliumXmas_LevelList",
-            "GD_AsterPackageDef.Aster_LevelList",
-            "GD_FlaxPackageDef.Flax_LevelList",
-            "GD_IrisPackageDef.LevelList.Iris_LevelList",
-            "GD_LobeliaPackageDef.LevelList",
-            "GD_OrchidPackageDef.LevelList.Orchid_LevelList",
-            "GD_NasturtiumPackageDef.NasturtiumVday_LevelList",
-            "GD_NasturtiumPackageDef.NasturtiumEaster_LevelList",
-            "GD_SagePackageDef.LevelList.Sage_LevelList"
+            GD_Globals.General.LevelList,
+            GD_AlliumPackageDef.AlliumTG_LevelList,
+            GD_AlliumPackageDef.AlliumXmas_LevelList,
+            GD_AsterPackageDef.Aster_LevelList,
+            GD_FlaxPackageDef.Flax_LevelList,
+            GD_IrisPackageDef.LevelList.Iris_LevelList,
+            GD_LobeliaPackageDef.LevelList,
+            GD_OrchidPackageDef.LevelList.Orchid_LevelList,
+            GD_NasturtiumPackageDef.NasturtiumVday_LevelList,
+            GD_NasturtiumPackageDef.NasturtiumEaster_LevelList,
+            GD_SagePackageDef.LevelList.Sage_LevelList
 
 The part you're looking for is in the LevelList field of the LevelList (makes sense, right).
 
