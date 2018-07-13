@@ -20,7 +20,7 @@ There are some [[Issues with Skinpools and Ingame Rewards]] which make it a bit 
 
 ### If You're Only Putting A Single Item In The Pool
 
-Skinpools with a single item in them is the one case where they do *not* screw up the Reward pools, so in this case you can choose basically any of the pools below without fear of screwing up any skin/head drops.  In fact, in this case you might *want* to choose pools which would otherwise cause problems with challenge/mission rewards (marked with a **(C)** or **(M)**, respectively), because that way mods which need to put more than one item in a pool would have more choices which don't affect challenge/mission rewards.  (UCP 4.1 does this, for all of its single-item pools.)  Please *don't* use pools marked with a *(+)* if you're only putting a single item in the pool, because those are more important for mods which need more than one item.
+Skinpools with a single item in them is the one case where they do *not* screw up the Reward pools, so in this case you can choose basically any of the pools below without fear of screwing up any skin/head drops.  In fact, in this case you might *want* to choose pools which would otherwise cause problems with challenge/mission rewards (marked with a **(C)** or **(M)**, respectively), because that way mods which need to put more than one item in a pool would have more choices which don't affect challenge/mission rewards.  (UCP does this, for all of its single-item pools.)  Please *don't* use pools marked with a *(+)* if you're only putting a single item in the pool, because those are more important for mods which need more than one item.
 
 ### If You're Putting More Than One Item In The Pool
 
@@ -185,117 +185,117 @@ Pool Name | Used In
 `GD_CustomItemPools_Lobelia.Siren.LobeliaSkin` **(M)** |
 `GD_CustomItemPools_Lobelia.Soldier.LobeliaHead` **(M)** |
 `GD_CustomItemPools_Lobelia.Soldier.LobeliaSkin` **(M)** |
-`GD_CustomItemPools_MainGame.Assassin.BanditCommon` | UCP 4.0 (Add Heart Breaker to Blue)
+`GD_CustomItemPools_MainGame.Assassin.BanditCommon` | 
 `GD_CustomItemPools_MainGame.Assassin.BanditEpic` **(C)** | UCP (Add Love Thumper, etc, to Henry #1)
 `GD_CustomItemPools_MainGame.Assassin.BanditUncommon` **(C)** | UCP (Add Torgue Legendaries, etc, to Piston)
-`GD_CustomItemPools_MainGame.Assassin.Black` | UCP 4.0 (Add Shredifier to Bonehead)
-`GD_CustomItemPools_MainGame.Assassin.BlueBold` **(C)** | UCP 4.0 (Add Sham to DJ Tanner)
+`GD_CustomItemPools_MainGame.Assassin.Black` | 
+`GD_CustomItemPools_MainGame.Assassin.BlueBold` **(C)** | 
 `GD_CustomItemPools_MainGame.Assassin.BlueBoldAccent` **(C)** | UCP (Add Skyrocket to Boom Bewm)
-`GD_CustomItemPools_MainGame.Assassin.BlueNinja` | UCP 4.0 (Add Sloth to Drunk Threshers)
-`GD_CustomItemPools_MainGame.Assassin.BluePale` **(C)** | UCP 4.0 (Add Hive to Roscoe)
-`GD_CustomItemPools_MainGame.Assassin.BluePattern` **(C)** | UCP 4.1 (Add Bitch to Sinkhole)
-`GD_CustomItemPools_MainGame.Assassin.Borderlands1Head` *(+)* | UCP 4.1 (Add Twister to Dexiduous)
-`GD_CustomItemPools_MainGame.Assassin.Borderlands1Skin` *(+)* | UCP 4.1 (Make Dragons Drop 4 Gemstone Guns)
+`GD_CustomItemPools_MainGame.Assassin.BlueNinja` | 
+`GD_CustomItemPools_MainGame.Assassin.BluePale` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.BluePattern` **(C)** | UCP (Add Bitch to Sinkhole)
+`GD_CustomItemPools_MainGame.Assassin.Borderlands1Head` *(+)* | UCP (Add Twister to Dexiduous)
+`GD_CustomItemPools_MainGame.Assassin.Borderlands1Skin` *(+)* | UCP (Make Dragons Drop 4 Gemstone Guns)
 `GD_CustomItemPools_MainGame.Assassin.CyanBold` **(C)** | UCP (Add Kitten, etc, to Motor Momma)
-`GD_CustomItemPools_MainGame.Assassin.CyanBoldAccent` | UCP 4.0 (Add Rapier to Grendel)
-`GD_CustomItemPools_MainGame.Assassin.CyanNinja` | UCP 4.0 (Add Scorpio to Fiona)
+`GD_CustomItemPools_MainGame.Assassin.CyanBoldAccent` | 
+`GD_CustomItemPools_MainGame.Assassin.CyanNinja` | 
 `GD_CustomItemPools_MainGame.Assassin.CyanPale` **(M)** | UCP (Add Landscaper to Sigmand)
-`GD_CustomItemPools_MainGame.Assassin.CyanPattern` | UCP 4.0 (Add Veritas to Ikaroa)
-`GD_CustomItemPools_MainGame.Assassin.DahlCommon` | UCP 4.0 (Add Aequitas to Moby)
-`GD_CustomItemPools_MainGame.Assassin.DahlEpic` **(C)** | UCP 4.0 (Add Chulainn to Fire Crak'n)
-`GD_CustomItemPools_MainGame.Assassin.DahlUncommon` | UCP 4.0 (Add Triquetra to Rue)
-`GD_CustomItemPools_MainGame.Assassin.DigitalEdHeads` *(+)* | UCP 4.0 (Add Stomper to Dribbles), UCP 4.1 (Add Thunderball Fists, etc, to Flay)
-`GD_CustomItemPools_MainGame.Assassin.DigitalEdSkins` *(+)* | UCP 4.0 (Add Lucrative Opporunity to Max), UCP 4.1 (Add Tidal Wave, etc, to Digi Saturn)
-`GD_CustomItemPools_MainGame.Assassin.Gearbox` *(+)* | UCP 4.0 (Add CHOPPER to Der Monstrositat)
+`GD_CustomItemPools_MainGame.Assassin.CyanPattern` | 
+`GD_CustomItemPools_MainGame.Assassin.DahlCommon` | 
+`GD_CustomItemPools_MainGame.Assassin.DahlEpic` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.DahlUncommon` | 
+`GD_CustomItemPools_MainGame.Assassin.DigitalEdHeads` *(+)* | UCP (Add Thunderball Fists, etc, to Flay)
+`GD_CustomItemPools_MainGame.Assassin.DigitalEdSkins` *(+)* | UCP (Add Tidal Wave, etc, to Digi Saturn)
+`GD_CustomItemPools_MainGame.Assassin.Gearbox` *(+)* | 
 `GD_CustomItemPools_MainGame.Assassin.Gray` **(C)** | UCP (Add Evil Smasher to Mortar)
-`GD_CustomItemPools_MainGame.Assassin.GreenBold` **(C)** | UCP 4.0 (Add Evil Smasher to Moretus)
-`GD_CustomItemPools_MainGame.Assassin.GreenBoldAccent` **(C)** | UCP 4.0 (Add Bonus Package, etc, to Strip)
-`GD_CustomItemPools_MainGame.Assassin.GreenNinja` | UCP 4.0 (Add Bitch, etc, to Rose)
-`GD_CustomItemPools_MainGame.Assassin.GreenPale` **(C)** | UCP 4.0 (Add Orc to Warlord Slog)
+`GD_CustomItemPools_MainGame.Assassin.GreenBold` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.GreenBoldAccent` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.GreenNinja` | 
+`GD_CustomItemPools_MainGame.Assassin.GreenPale` **(C)** | 
 `GD_CustomItemPools_MainGame.Assassin.GreenPattern` **(M)** | UCP (Add Volcano to Geary)
 `GD_CustomItemPools_MainGame.Assassin.Handsome` |
-`GD_CustomItemPools_MainGame.Assassin.Head1` **(C)** | UCP 4.0 (Add Buffalo to Dukino's Mom)
-`GD_CustomItemPools_MainGame.Assassin.Head10` | UCP 4.0 (Add Buffalo to Digi Dukino's Mom)
-`GD_CustomItemPools_MainGame.Assassin.Head2` | UCP 4.0 (Add Trespasser to Son of Mothrakk)
-`GD_CustomItemPools_MainGame.Assassin.Head3` | UCP 4.0 (Add Pitchfork, etc, to Prospector Zeke #1)
-`GD_CustomItemPools_MainGame.Assassin.Head4` | UCP 4.0 (Add Roaster to Smash-Head)
-`GD_CustomItemPools_MainGame.Assassin.Head5` | UCP 4.0 (Add Bunny to Mister Boney Pants Guy)
+`GD_CustomItemPools_MainGame.Assassin.Head1` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.Head10` | 
+`GD_CustomItemPools_MainGame.Assassin.Head2` | 
+`GD_CustomItemPools_MainGame.Assassin.Head3` | 
+`GD_CustomItemPools_MainGame.Assassin.Head4` | 
+`GD_CustomItemPools_MainGame.Assassin.Head5` | 
 `GD_CustomItemPools_MainGame.Assassin.Head6` **(M)** | UCP (Add Jolly Roger to Deckhand)
 `GD_CustomItemPools_MainGame.Assassin.Head7` **(M)** | UCP (Add Octo to Old Slappy)
-`GD_CustomItemPools_MainGame.Assassin.Head8` | UCP 4.0 (Add Orphan Maker to Tinkles)
+`GD_CustomItemPools_MainGame.Assassin.Head8` | 
 `GD_CustomItemPools_MainGame.Assassin.Head9` **(M)** | UCP (Add RokSalt to Flinter)
-`GD_CustomItemPools_MainGame.Assassin.HyperionCommon` | UCP 4.0 (Add Tidal Wave, etc, to Saturn)
-`GD_CustomItemPools_MainGame.Assassin.HyperionEpic` **(C)** | UCP 4.0 (Add Tidal Wave, etc, to Digi Saturn)
-`GD_CustomItemPools_MainGame.Assassin.HyperionUncommon` **(C)** | UCP 4.0 (Add SWORDSPLOSION!!! to Unmotivated Golem)
-`GD_CustomItemPools_MainGame.Assassin.JakobsCommon` | UCP 4.0 (Add Sledge's Shotgun to BLNG Loader)
-`GD_CustomItemPools_MainGame.Assassin.JakobsEpic` **(C)** | UCP 4.0 (Add Thunderball Fists, etc, to Flay)
+`GD_CustomItemPools_MainGame.Assassin.HyperionCommon` | 
+`GD_CustomItemPools_MainGame.Assassin.HyperionEpic` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.HyperionUncommon` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.JakobsCommon` | 
+`GD_CustomItemPools_MainGame.Assassin.JakobsEpic` **(C)** | 
 `GD_CustomItemPools_MainGame.Assassin.JakobsUncommon` **(M)** | UCP (Add Bad Touch to P3RV-E)
-`GD_CustomItemPools_MainGame.Assassin.MaliwanCommon` | UCP 4.0 (Add Bane to Mad Dog)
-`GD_CustomItemPools_MainGame.Assassin.MaliwanEpic` **(C)** | UCP 4.0 (Add Crit to Arguk the Butcher)
-`GD_CustomItemPools_MainGame.Assassin.MaliwanUncommon` **(C)** | UCP 4.0 (Add HellFire, etc, to Fuse)
+`GD_CustomItemPools_MainGame.Assassin.MaliwanCommon` | 
+`GD_CustomItemPools_MainGame.Assassin.MaliwanEpic` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.MaliwanUncommon` **(C)** | 
 `GD_CustomItemPools_MainGame.Assassin.MinecraftHeads` |
 `GD_CustomItemPools_MainGame.Assassin.MinecraftSkins` | Apocalyptech's Cold Dead Hands 1.1+
-`GD_CustomItemPools_MainGame.Assassin.OrangeBold` **(C)** | UCP 4.0 (Add Nasty Surprise, etc, to Axel)
-`GD_CustomItemPools_MainGame.Assassin.OrangeBoldAccent` **(C)** | UCP 4.0 (Add Captain Blades Midnight Star, etc, to H3RL-E)
-`GD_CustomItemPools_MainGame.Assassin.OrangeNinja` | UCP 4.0 (Add Deputy's Badge, etc, to Garret)
-`GD_CustomItemPools_MainGame.Assassin.OrangePale` **(C)** | UCP 4.0 (Add Love Thumper, etc, to Henry #2)
-`GD_CustomItemPools_MainGame.Assassin.OrangePattern` | UCP 4.0 (Add Flame of the Firehawk, etc, to Cynder)
-`GD_CustomItemPools_MainGame.Assassin.PinkBold` | UCP 4.0 (Add Fire Bee to Sully the Blacksmith)
-`GD_CustomItemPools_MainGame.Assassin.PinkNinja` | UCP 4.0 (Add Moxxis Endowment to Mobley)
-`GD_CustomItemPools_MainGame.Assassin.PinkPale` | UCP 4.0 (Add Moxxis Endowment to Gettle)
-`GD_CustomItemPools_MainGame.Assassin.PinkPandoracorn` **(C)** | UCP 4.0 (Add Sheriffs Badge, etc, to Annie)
-`GD_CustomItemPools_MainGame.Assassin.PurpleBold` **(C)** | UCP 4.0 (Add Teapot to Madame Von Bartlesby)
-`GD_CustomItemPools_MainGame.Assassin.PurpleDark` | UCP 4.0 (Add Twister to Dexiduous), Apocalyptech's Cold Dead Hands 1.1+
-`GD_CustomItemPools_MainGame.Assassin.PurpleNinja` **(M)** | UCP 4.0 (Make Dragons Drop 4 Gemstone Guns), UCP 4.1 (Add Evil Smasher to Moretus)
-`GD_CustomItemPools_MainGame.Assassin.PurplePale` **(M)** | UCP 4.0 (Add Deputy's Badge, etc, to Deputy Winger), UCP 4.1 (Add Trespasser to Son of Mothrakk)
-`GD_CustomItemPools_MainGame.Assassin.RedBold` **(C)** | UCP 4.0 (Add Emperor to the Skeleton Kings)
-`GD_CustomItemPools_MainGame.Assassin.RedBoldAccent` **(C)** | UCP 4.0 (Add Fibber to Mimics)
-`GD_CustomItemPools_MainGame.Assassin.RedNinja` | UCP 4.0 (Add Sand Hawk to Benny the Booster), Apocalyptech's Cold Dead Hands 1.1+
-`GD_CustomItemPools_MainGame.Assassin.RedPale` **(C)** | UCP 4.0 (Add Pimpernel to Toothless Terry)
-`GD_CustomItemPools_MainGame.Assassin.RedPattern` | UCP 4.0 (Add Rubi to Colin Zaford), Apocalyptech's Cold Dead Hands 1.1+
-`GD_CustomItemPools_MainGame.Assassin.TedioreCommon` | UCP 4.0 (Add Kiss of Death to Bridget Hodunk)
-`GD_CustomItemPools_MainGame.Assassin.TedioreEpic` **(C)** | UCP 4.0 (Buff Pot O' Gold)
+`GD_CustomItemPools_MainGame.Assassin.OrangeBold` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.OrangeBoldAccent` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.OrangeNinja` | 
+`GD_CustomItemPools_MainGame.Assassin.OrangePale` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.OrangePattern` | 
+`GD_CustomItemPools_MainGame.Assassin.PinkBold` | 
+`GD_CustomItemPools_MainGame.Assassin.PinkNinja` | 
+`GD_CustomItemPools_MainGame.Assassin.PinkPale` | 
+`GD_CustomItemPools_MainGame.Assassin.PinkPandoracorn` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.PurpleBold` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.PurpleDark` | Apocalyptech's Cold Dead Hands 1.1+
+`GD_CustomItemPools_MainGame.Assassin.PurpleNinja` **(M)** | UCP (Add Evil Smasher to Moretus)
+`GD_CustomItemPools_MainGame.Assassin.PurplePale` **(M)** | UCP (Add Trespasser to Son of Mothrakk)
+`GD_CustomItemPools_MainGame.Assassin.RedBold` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.RedBoldAccent` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.RedNinja` | Apocalyptech's Cold Dead Hands 1.1+
+`GD_CustomItemPools_MainGame.Assassin.RedPale` **(C)** | 
+`GD_CustomItemPools_MainGame.Assassin.RedPattern` | Apocalyptech's Cold Dead Hands 1.1+
+`GD_CustomItemPools_MainGame.Assassin.TedioreCommon` | 
+`GD_CustomItemPools_MainGame.Assassin.TedioreEpic` **(C)** | 
 `GD_CustomItemPools_MainGame.Assassin.TedioreUncommon` | 
-`GD_CustomItemPools_MainGame.Assassin.TorgueCommon` | UCP 4.0 (Add Pitchfork, etc, to Prospector Zeke #2)
+`GD_CustomItemPools_MainGame.Assassin.TorgueCommon` | 
 `GD_CustomItemPools_MainGame.Assassin.TorgueEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Assassin.TorgueUncommon` **(C)** | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Assassin.VladofCommon` | 
 `GD_CustomItemPools_MainGame.Assassin.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Assassin.VladofUncommon` | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Assassin.White` | Apocalyptech's Cold Dead Hands 1.1+
-`GD_CustomItemPools_MainGame.Assassin.YellowBold` **(C)** | UCP 4.1 (Add Shredifier to Bone Head 3.0)
+`GD_CustomItemPools_MainGame.Assassin.YellowBold` **(C)** | UCP (Add Shredifier to Bone Head 3.0)
 `GD_CustomItemPools_MainGame.Assassin.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_MainGame.Assassin.YellowNinja` | 
 `GD_CustomItemPools_MainGame.Assassin.YellowPale` **(C)** |
-`GD_CustomItemPools_MainGame.Assassin.YellowPattern` | UCP 4.0 (Add Deliverance to Bad Maw)
+`GD_CustomItemPools_MainGame.Assassin.YellowPattern` | 
 `GD_CustomItemPools_MainGame.Mercenary.BanditCommon` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
-`GD_CustomItemPools_MainGame.Mercenary.BanditEpic` **(C)** | UCP 4.1 (Add Orphan Maker to Tinkles)
+`GD_CustomItemPools_MainGame.Mercenary.BanditEpic` **(C)** | UCP (Add Orphan Maker to Tinkles)
 `GD_CustomItemPools_MainGame.Mercenary.BanditUncommon` **(C)** | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.Black` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.BlueBold` **(C)** | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
-`GD_CustomItemPools_MainGame.Mercenary.BlueBoldAccent` **(C)** | UCP 4.1 (Add Moxxis Endowment to Mobley)
+`GD_CustomItemPools_MainGame.Mercenary.BlueBoldAccent` **(C)** | UCP (Add Moxxis Endowment to Mobley)
 `GD_CustomItemPools_MainGame.Mercenary.BlueNinja` |
 `GD_CustomItemPools_MainGame.Mercenary.BluePale` **(C)** | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
-`GD_CustomItemPools_MainGame.Mercenary.BluePattern` **(C)** | UCP 4.1 (Add Captain Blade's Otto Idol to Lieutenant Hoffman)
-`GD_CustomItemPools_MainGame.Mercenary.Borderlands1Head` *(+)* | UCP 4.1 (Add Bonus Package, etc, to Strip)
-`GD_CustomItemPools_MainGame.Mercenary.Borderlands1Skin` *(+)* | UCP 4.1 (Add Deputy's Badge, etc, to Deputy Winger)
-`GD_CustomItemPools_MainGame.Mercenary.CyanBold` **(C)** | UCP 4.1 (Add Fibber to Mimics)
+`GD_CustomItemPools_MainGame.Mercenary.BluePattern` **(C)** | UCP (Add Captain Blade's Otto Idol to Lieutenant Hoffman)
+`GD_CustomItemPools_MainGame.Mercenary.Borderlands1Head` *(+)* | UCP (Add Bonus Package, etc, to Strip)
+`GD_CustomItemPools_MainGame.Mercenary.Borderlands1Skin` *(+)* | UCP (Add Deputy's Badge, etc, to Deputy Winger)
+`GD_CustomItemPools_MainGame.Mercenary.CyanBold` **(C)** | UCP (Add Fibber to Mimics)
 `GD_CustomItemPools_MainGame.Mercenary.CyanBoldAccent` |
 `GD_CustomItemPools_MainGame.Mercenary.CyanNinja` |
-`GD_CustomItemPools_MainGame.Mercenary.CyanPale` **(M)** | UCP 4.1 (Add Rubi to Colin Zaford)
+`GD_CustomItemPools_MainGame.Mercenary.CyanPale` **(M)** | UCP (Add Rubi to Colin Zaford)
 `GD_CustomItemPools_MainGame.Mercenary.CyanPattern` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.DahlCommon` | Hemaxhu's More Chests on Pandora / Better Roland's Chest 2.0
 `GD_CustomItemPools_MainGame.Mercenary.DahlEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.DahlUncommon` |
-`GD_CustomItemPools_MainGame.Mercenary.DigitalEdHeads` *(+)* | UCP 4.1 (Add HellFire, etc, to Fuse)
-`GD_CustomItemPools_MainGame.Mercenary.DigitalEdSkins` *(+)* | UCP 4.1 (Add Deputy's Badge, etc, to Garret)
+`GD_CustomItemPools_MainGame.Mercenary.DigitalEdHeads` *(+)* | UCP (Add HellFire, etc, to Fuse)
+`GD_CustomItemPools_MainGame.Mercenary.DigitalEdSkins` *(+)* | UCP (Add Deputy's Badge, etc, to Garret)
 `GD_CustomItemPools_MainGame.Mercenary.Gearbox` *(+)* |
-`GD_CustomItemPools_MainGame.Mercenary.Gray` **(C)** | UCP 4.1 (Add Emperor to the Skeleton Kings)
+`GD_CustomItemPools_MainGame.Mercenary.Gray` **(C)** | UCP (Add Emperor to the Skeleton Kings)
 `GD_CustomItemPools_MainGame.Mercenary.GreenBold` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.GreenBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.GreenNinja` |
 `GD_CustomItemPools_MainGame.Mercenary.GreenPale` **(C)** |
-`GD_CustomItemPools_MainGame.Mercenary.GreenPattern` **(M)** | UCP 4.1 (Add Heart Breaker to Blue)
+`GD_CustomItemPools_MainGame.Mercenary.GreenPattern` **(M)** | UCP (Add Heart Breaker to Blue)
 `GD_CustomItemPools_MainGame.Mercenary.Handsome` |
 `GD_CustomItemPools_MainGame.Mercenary.Head1` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.Head10` |
@@ -303,19 +303,19 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.Head3` |
 `GD_CustomItemPools_MainGame.Mercenary.Head4` |
 `GD_CustomItemPools_MainGame.Mercenary.Head5` |
-`GD_CustomItemPools_MainGame.Mercenary.Head6` **(M)** | UCP 4.1 (Add Fire Bee to Sully the Blacksmith)
-`GD_CustomItemPools_MainGame.Mercenary.Head7` **(M)** | UCP 4.1 (Add Rapier to Grendel)
+`GD_CustomItemPools_MainGame.Mercenary.Head6` **(M)** | UCP (Add Fire Bee to Sully the Blacksmith)
+`GD_CustomItemPools_MainGame.Mercenary.Head7` **(M)** | UCP (Add Rapier to Grendel)
 `GD_CustomItemPools_MainGame.Mercenary.Head8` |
-`GD_CustomItemPools_MainGame.Mercenary.Head9` **(M)** | UCP 4.1 (Add Aequitas to Moby)
+`GD_CustomItemPools_MainGame.Mercenary.Head9` **(M)** | UCP (Add Aequitas to Moby)
 `GD_CustomItemPools_MainGame.Mercenary.HyperionCommon` |
 `GD_CustomItemPools_MainGame.Mercenary.HyperionEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.HyperionUncommon` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.JakobsCommon` |
 `GD_CustomItemPools_MainGame.Mercenary.JakobsEpic` **(C)** |
-`GD_CustomItemPools_MainGame.Mercenary.JakobsUncommon` **(M)** | UCP 4.1 (Add Stomper to Dribbles)
+`GD_CustomItemPools_MainGame.Mercenary.JakobsUncommon` **(M)** | UCP (Add Stomper to Dribbles)
 `GD_CustomItemPools_MainGame.Mercenary.MaliwanCommon` |
 `GD_CustomItemPools_MainGame.Mercenary.MaliwanEpic` **(C)** |
-`GD_CustomItemPools_MainGame.Mercenary.MaliwanUncommon` **(C)** | UCP 4.0 (Add Bitch to Sinkhole)
+`GD_CustomItemPools_MainGame.Mercenary.MaliwanUncommon` **(C)** | 
 `GD_CustomItemPools_MainGame.Mercenary.MinecraftHeads` |
 `GD_CustomItemPools_MainGame.Mercenary.MinecraftSkins` | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_MainGame.Mercenary.OrangeBold` **(C)** |
@@ -329,8 +329,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.PinkPandoracorn` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.PurpleBold` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.PurpleDark` | Apocalyptech's Cold Dead Hands 1.1+
-`GD_CustomItemPools_MainGame.Mercenary.PurpleNinja` **(M)** | UCP 4.1 (Add Orc to Warlord Slog)
-`GD_CustomItemPools_MainGame.Mercenary.PurplePale` **(M)** | UCP 4.1 (Add Pitchfork, etc to Prospector Zeke)
+`GD_CustomItemPools_MainGame.Mercenary.PurpleNinja` **(M)** | UCP (Add Orc to Warlord Slog)
+`GD_CustomItemPools_MainGame.Mercenary.PurplePale` **(M)** | UCP (Add Pitchfork, etc to Prospector Zeke)
 `GD_CustomItemPools_MainGame.Mercenary.RedBold` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.RedBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.RedNinja` | Apocalyptech's Cold Dead Hands 1.1+
@@ -346,39 +346,39 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.VladofEpic` **(C)** | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Mercenary.VladofUncommon` | Apocalyptech's Cold Dead Hands 1.0
 `GD_CustomItemPools_MainGame.Mercenary.White` | Apocalyptech's Cold Dead Hands 1.1+
-`GD_CustomItemPools_MainGame.Mercenary.YellowBold` **(C)** | UCP 4.1 (Add Bane to Mad Dog)
+`GD_CustomItemPools_MainGame.Mercenary.YellowBold` **(C)** | UCP (Add Bane to Mad Dog)
 `GD_CustomItemPools_MainGame.Mercenary.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_MainGame.Mercenary.YellowNinja` |
 `GD_CustomItemPools_MainGame.Mercenary.YellowPale` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.YellowPattern` |
 `GD_CustomItemPools_MainGame.Siren.BanditCommon` |
-`GD_CustomItemPools_MainGame.Siren.BanditEpic` **(C)** | UCP 4.1 (Add SWORDSPLOSION!!! to Unmotivated Golem)
-`GD_CustomItemPools_MainGame.Siren.BanditUncommon` **(C)** | UCP 4.1 (Add Crit to Arguk the Butcher)
+`GD_CustomItemPools_MainGame.Siren.BanditEpic` **(C)** | UCP (Add SWORDSPLOSION!!! to Unmotivated Golem)
+`GD_CustomItemPools_MainGame.Siren.BanditUncommon` **(C)** | UCP (Add Crit to Arguk the Butcher)
 `GD_CustomItemPools_MainGame.Siren.Black` |
 `GD_CustomItemPools_MainGame.Siren.BlueBold` **(C)** |
-`GD_CustomItemPools_MainGame.Siren.BlueBoldAccent` **(C)** | UCP 4.1 (Add Moxxis Endowment to Gettle)
+`GD_CustomItemPools_MainGame.Siren.BlueBoldAccent` **(C)** | UCP (Add Moxxis Endowment to Gettle)
 `GD_CustomItemPools_MainGame.Siren.BlueNinja` |
 `GD_CustomItemPools_MainGame.Siren.BluePale` **(C)** |
-`GD_CustomItemPools_MainGame.Siren.BluePattern` **(C)** | UCP 4.1 (Add Dahlminator to Thermitage)
-`GD_CustomItemPools_MainGame.Siren.Borderlands1Head` *(+)* | UCP 4.1 (Add Bitch, etc, to Rose)
-`GD_CustomItemPools_MainGame.Siren.Borderlands1Skin` *(+)* | UCP 4.1 (Buff Pot O' Gold)
-`GD_CustomItemPools_MainGame.Siren.CyanBold` **(C)** | UCP 4.1 (Add Pimpernel to Toothless Terry)
+`GD_CustomItemPools_MainGame.Siren.BluePattern` **(C)** | UCP (Add Dahlminator to Thermitage)
+`GD_CustomItemPools_MainGame.Siren.Borderlands1Head` *(+)* | UCP (Add Bitch, etc, to Rose)
+`GD_CustomItemPools_MainGame.Siren.Borderlands1Skin` *(+)* | UCP (Buff Pot O' Gold)
+`GD_CustomItemPools_MainGame.Siren.CyanBold` **(C)** | UCP (Add Pimpernel to Toothless Terry)
 `GD_CustomItemPools_MainGame.Siren.CyanBoldAccent` |
 `GD_CustomItemPools_MainGame.Siren.CyanNinja` |
-`GD_CustomItemPools_MainGame.Siren.CyanPale` **(M)** | UCP 4.1 (Add Captain Blade's Midnight Star to Lieutenant White)
+`GD_CustomItemPools_MainGame.Siren.CyanPale` **(M)** | UCP (Add Captain Blade's Midnight Star to Lieutenant White)
 `GD_CustomItemPools_MainGame.Siren.CyanPattern` |
 `GD_CustomItemPools_MainGame.Siren.DahlCommon` |
 `GD_CustomItemPools_MainGame.Siren.DahlEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.DahlUncommon` |
-`GD_CustomItemPools_MainGame.Siren.DigitalEdHeads` *(+)* | UCP 4.1 (Add Nasty Surprise, etc, to Axel)
-`GD_CustomItemPools_MainGame.Siren.DigitalEdSkins` *(+)* | UCP 4.1 (Add Flame of the Firehawk, etc, to Cynder)
+`GD_CustomItemPools_MainGame.Siren.DigitalEdHeads` *(+)* | UCP (Add Nasty Surprise, etc, to Axel)
+`GD_CustomItemPools_MainGame.Siren.DigitalEdSkins` *(+)* | UCP (Add Flame of the Firehawk, etc, to Cynder)
 `GD_CustomItemPools_MainGame.Siren.Gearbox` *(+)* | AngrierPat's Fire Bee
-`GD_CustomItemPools_MainGame.Siren.Gray` **(C)** | UCP 4.1 (Add Pitchfork, etc to Prospector Zeke)
+`GD_CustomItemPools_MainGame.Siren.Gray` **(C)** | UCP (Add Pitchfork, etc to Prospector Zeke)
 `GD_CustomItemPools_MainGame.Siren.GreenBold` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.GreenBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.GreenNinja` |
 `GD_CustomItemPools_MainGame.Siren.GreenPale` **(C)** |
-`GD_CustomItemPools_MainGame.Siren.GreenPattern` **(M)** | UCP 4.1 (Add Shredifier to Bone Head 2.0)
+`GD_CustomItemPools_MainGame.Siren.GreenPattern` **(M)** | UCP (Add Shredifier to Bone Head 2.0)
 `GD_CustomItemPools_MainGame.Siren.Handsome` |
 `GD_CustomItemPools_MainGame.Siren.Head1` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.Head10` |
@@ -386,16 +386,16 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.Head3` |
 `GD_CustomItemPools_MainGame.Siren.Head4` |
 `GD_CustomItemPools_MainGame.Siren.Head5` |
-`GD_CustomItemPools_MainGame.Siren.Head6` **(M)** | UCP 4.1 (Add Hive to Roscoe)
-`GD_CustomItemPools_MainGame.Siren.Head7` **(M)** | UCP 4.1 (Add Scorpio to Fiona)
+`GD_CustomItemPools_MainGame.Siren.Head6` **(M)** | UCP (Add Hive to Roscoe)
+`GD_CustomItemPools_MainGame.Siren.Head7` **(M)** | UCP (Add Scorpio to Fiona)
 `GD_CustomItemPools_MainGame.Siren.Head8` |
-`GD_CustomItemPools_MainGame.Siren.Head9` **(M)** | UCP 4.1 (Add Chulainn to Fire Crak'n)
+`GD_CustomItemPools_MainGame.Siren.Head9` **(M)** | UCP (Add Chulainn to Fire Crak'n)
 `GD_CustomItemPools_MainGame.Siren.HyperionCommon` |
 `GD_CustomItemPools_MainGame.Siren.HyperionEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.HyperionUncommon` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.JakobsCommon` |
 `GD_CustomItemPools_MainGame.Siren.JakobsEpic` **(C)** |
-`GD_CustomItemPools_MainGame.Siren.JakobsUncommon` **(M)** | UCP 4.1 (Add Lucrative Opporunity to Max)
+`GD_CustomItemPools_MainGame.Siren.JakobsUncommon` **(M)** | UCP (Add Lucrative Opporunity to Max)
 `GD_CustomItemPools_MainGame.Siren.MaliwanCommon` |
 `GD_CustomItemPools_MainGame.Siren.MaliwanEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.MaliwanUncommon` **(C)** |
@@ -412,8 +412,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.PinkPandoracorn` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.PurpleBold` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.PurpleDark` | Apocalyptech's Cold Dead Hands 1.1+
-`GD_CustomItemPools_MainGame.Siren.PurpleNinja` **(M)** | UCP 4.1 (Add Buffalo to Dukino's Mom)
-`GD_CustomItemPools_MainGame.Siren.PurplePale` **(M)** | UCP 4.1 (Add Roaster to Smash-Head)
+`GD_CustomItemPools_MainGame.Siren.PurpleNinja` **(M)** | UCP (Add Buffalo to Dukino's Mom)
+`GD_CustomItemPools_MainGame.Siren.PurplePale` **(M)** | UCP (Add Roaster to Smash-Head)
 `GD_CustomItemPools_MainGame.Siren.RedBold` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.RedBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.RedNinja` | Apocalyptech's Cold Dead Hands 1.1+
@@ -435,33 +435,33 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.YellowPale` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.YellowPattern` |
 `GD_CustomItemPools_MainGame.Soldier.BanditCommon` |
-`GD_CustomItemPools_MainGame.Soldier.BanditEpic` **(C)** | UCP 4.1 (Add Sledge's Shotgun to BLNG Loader)
-`GD_CustomItemPools_MainGame.Soldier.BanditUncommon` **(C)** | UCP 4.1 (Add Love Thumper, etc to Henry)
+`GD_CustomItemPools_MainGame.Soldier.BanditEpic` **(C)** | UCP (Add Sledge's Shotgun to BLNG Loader)
+`GD_CustomItemPools_MainGame.Soldier.BanditUncommon` **(C)** | UCP (Add Love Thumper, etc to Henry)
 `GD_CustomItemPools_MainGame.Soldier.Black` |
 `GD_CustomItemPools_MainGame.Soldier.BlueBold` **(C)** |
-`GD_CustomItemPools_MainGame.Soldier.BlueBoldAccent` **(C)** | UCP 4.1 (Add Teapot to Madame Von Bartlesby)
+`GD_CustomItemPools_MainGame.Soldier.BlueBoldAccent` **(C)** | UCP (Add Teapot to Madame Von Bartlesby)
 `GD_CustomItemPools_MainGame.Soldier.BlueNinja` |
 `GD_CustomItemPools_MainGame.Soldier.BluePale` **(C)** |
-`GD_CustomItemPools_MainGame.Soldier.BluePattern` **(C)** | UCP 4.1 (Add Sledge's Shotgun to Muscles)
-`GD_CustomItemPools_MainGame.Soldier.Borderlands1Head` *(+)* | UCP 4.1 (Add Tidal Wave, etc, to Saturn)
-`GD_CustomItemPools_MainGame.Soldier.Borderlands1Skin` *(+)* | UCP 4.1 (Add Deliverance to Bad Maw)
-`GD_CustomItemPools_MainGame.Soldier.CyanBold` **(C)** | UCP 4.1 (Add Kiss of Death to Bridget Hodunk)
+`GD_CustomItemPools_MainGame.Soldier.BluePattern` **(C)** | UCP (Add Sledge's Shotgun to Muscles)
+`GD_CustomItemPools_MainGame.Soldier.Borderlands1Head` *(+)* | UCP (Add Tidal Wave, etc, to Saturn)
+`GD_CustomItemPools_MainGame.Soldier.Borderlands1Skin` *(+)* | UCP (Add Deliverance to Bad Maw)
+`GD_CustomItemPools_MainGame.Soldier.CyanBold` **(C)** | UCP (Add Kiss of Death to Bridget Hodunk)
 `GD_CustomItemPools_MainGame.Soldier.CyanBoldAccent` |
 `GD_CustomItemPools_MainGame.Soldier.CyanNinja` |
-`GD_CustomItemPools_MainGame.Soldier.CyanPale` **(M)** | UCP 4.1 (Add Sand Hawk to Benny the Booster)
+`GD_CustomItemPools_MainGame.Soldier.CyanPale` **(M)** | UCP (Add Sand Hawk to Benny the Booster)
 `GD_CustomItemPools_MainGame.Soldier.CyanPattern` |
 `GD_CustomItemPools_MainGame.Soldier.DahlCommon` |
 `GD_CustomItemPools_MainGame.Soldier.DahlEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.DahlUncommon` |
-`GD_CustomItemPools_MainGame.Soldier.DigitalEdHeads` *(+)* | UCP 4.1 (Add Captain Blades Midnight Star, etc, to H3RL-E)
-`GD_CustomItemPools_MainGame.Soldier.DigitalEdSkins` *(+)* | UCP 4.1 (Add Sheriffs Badge, etc, to Annie)
+`GD_CustomItemPools_MainGame.Soldier.DigitalEdHeads` *(+)* | UCP (Add Captain Blades Midnight Star, etc, to H3RL-E)
+`GD_CustomItemPools_MainGame.Soldier.DigitalEdSkins` *(+)* | UCP (Add Sheriffs Badge, etc, to Annie)
 `GD_CustomItemPools_MainGame.Soldier.Gearbox` *(+)* |
-`GD_CustomItemPools_MainGame.Soldier.Gray` **(C)** | UCP 4.1 (Add Afterburner to Shirtless Man)
+`GD_CustomItemPools_MainGame.Soldier.Gray` **(C)** | UCP (Add Afterburner to Shirtless Man)
 `GD_CustomItemPools_MainGame.Soldier.GreenBold` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.GreenBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.GreenNinja` |
 `GD_CustomItemPools_MainGame.Soldier.GreenPale` **(C)** |
-`GD_CustomItemPools_MainGame.Soldier.GreenPattern` **(M)** | UCP 4.1 (Add Sham to DJ Tanner)
+`GD_CustomItemPools_MainGame.Soldier.GreenPattern` **(M)** | UCP (Add Sham to DJ Tanner)
 `GD_CustomItemPools_MainGame.Soldier.Handsome` |
 `GD_CustomItemPools_MainGame.Soldier.Head1` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.Head10` |
@@ -469,16 +469,16 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.Head3` |
 `GD_CustomItemPools_MainGame.Soldier.Head4` |
 `GD_CustomItemPools_MainGame.Soldier.Head5` |
-`GD_CustomItemPools_MainGame.Soldier.Head6` **(M)** | UCP 4.1 (Add Sloth to Drunk Threshers)
-`GD_CustomItemPools_MainGame.Soldier.Head7` **(M)** | UCP 4.1 (Add Veritas to Ikaroa)
+`GD_CustomItemPools_MainGame.Soldier.Head6` **(M)** | UCP (Add Sloth to Drunk Threshers)
+`GD_CustomItemPools_MainGame.Soldier.Head7` **(M)** | UCP (Add Veritas to Ikaroa)
 `GD_CustomItemPools_MainGame.Soldier.Head8` |
-`GD_CustomItemPools_MainGame.Soldier.Head9` **(M)** | UCP 4.1 (Add Triquetra to Rue)
+`GD_CustomItemPools_MainGame.Soldier.Head9` **(M)** | UCP (Add Triquetra to Rue)
 `GD_CustomItemPools_MainGame.Soldier.HyperionCommon` |
 `GD_CustomItemPools_MainGame.Soldier.HyperionEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.HyperionUncommon` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.JakobsCommon` |
 `GD_CustomItemPools_MainGame.Soldier.JakobsEpic` **(C)** |
-`GD_CustomItemPools_MainGame.Soldier.JakobsUncommon` **(M)** | UCP 4.1 (Add CHOPPER to Der Monstrositat)
+`GD_CustomItemPools_MainGame.Soldier.JakobsUncommon` **(M)** | UCP (Add CHOPPER to Der Monstrositat)
 `GD_CustomItemPools_MainGame.Soldier.MaliwanCommon` |
 `GD_CustomItemPools_MainGame.Soldier.MaliwanEpic` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.MaliwanUncommon` **(C)** |
@@ -495,8 +495,8 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.PinkPandoracorn` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.PurpleBold` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.PurpleDark` | Apocalyptech's Cold Dead Hands 1.1+
-`GD_CustomItemPools_MainGame.Soldier.PurpleNinja` **(M)** | UCP 4.1 (Add Buffalo to Digi Dukino's Mom)
-`GD_CustomItemPools_MainGame.Soldier.PurplePale` **(M)** | UCP 4.1 (Add Bunny to Mister Boney Pants Guy)
+`GD_CustomItemPools_MainGame.Soldier.PurpleNinja` **(M)** | UCP (Add Buffalo to Digi Dukino's Mom)
+`GD_CustomItemPools_MainGame.Soldier.PurplePale` **(M)** | UCP (Add Bunny to Mister Boney Pants Guy)
 `GD_CustomItemPools_MainGame.Soldier.RedBold` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.RedBoldAccent` **(C)** |
 `GD_CustomItemPools_MainGame.Soldier.RedNinja` | Apocalyptech's Cold Dead Hands 1.1+
