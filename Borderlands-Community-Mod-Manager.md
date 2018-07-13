@@ -18,6 +18,10 @@ Windows users should download the EXE found in the Windows folder.  Linux and Ma
 
 For Mac/Linux users, if double-clicking on the Jar file doesn't work, try running `java -jar BLCMM_Launcher.jar` from the commandline/terminal.
 
+# Changelog
+
+A changelog can be found at the [[BLCMM Changelog]] page.
+
 # Requirements
 
 BLCMM requires the latest verison of Java 8, available at https://java.com/
