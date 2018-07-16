@@ -12,7 +12,7 @@ GameStage | Unlocks
 `03` | White and Green Standard Shields, some skin rewards *(shields might not actually unlock until `04`)*
 `04` | Main Standard shields pool
 `05` | White and Green Shotguns + ARs, Spell Grenades, the other Dice Chest rewards, Gwen's Head
-`06` | Grenades ammo
+`06` | Grenade ammo
 `07` | All weapon (minus launchers), standard shield, and grenade rarities, Eridium, Seraph Crystals
 `08` | Turtle and Spike shields (all rarities)
 `09` | *(nothing)*
