@@ -70,7 +70,7 @@ Pool Name | Used In
 `GD_CustomItemPools_Aster.Psycho.AsterHead` *(+)* | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_Aster.Psycho.AsterSkin` *(+)* | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_Aster.Siren.AsterHead` *(+)* | Apocalyptech's Cold Dead Hands 1.1+
-`GD_CustomItemPools_Aster.Siren.AsterSkin` *(+)* |
+`GD_CustomItemPools_Aster.Siren.AsterSkin` *(+)* | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_Aster.Soldier.AsterHead` *(+)* | Apocalyptech's Cold Dead Hands 1.1+
 `GD_CustomItemPools_Aster.Soldier.AsterSkin` *(+)* |
 `GD_CustomItemPools_Flax.Assassin.FlaxPumpkinHeads` **(M)** |
