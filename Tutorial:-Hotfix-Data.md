@@ -2,7 +2,7 @@
 It is best to understand how to use normal set commands first before diving into hotfixes. [See Here](https://github.com/BLCM/BLCMods/wiki/Tutorial:-Mod-Basics)
 
 * [What IS a hotfix?](#what-is-a-hotfix)
-* [How do I create a hotrix?](#how-do-i-create-a-hotfix)
+* [How do I create a hotfix?](#how-do-i-create-a-hotfix)
 * [Extra Hotfix Functionality](#extra-hotfix-functionality)
   * [Targetted Edits](#targetted-edits)
   * [Comparison Edits](#comparison-edits)
