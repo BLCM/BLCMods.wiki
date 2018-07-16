@@ -45,6 +45,7 @@
 ***
 - Data Reference Pages
   - [[Level Name Reference]] *(for use in `SparkLevelPatchEntry` hotfixes)*
+  - [[GameStage Scheduling Reference]]
   - Container Reference
     - [[Borderlands 2 Container Reference]]
     - [[Pre-Sequel Container Reference]]
