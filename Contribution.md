@@ -1,11 +1,19 @@
-- create a **personal** `Fork` of the BLCM/BLCMods repository (top right).
+# Create a personal fork of the main repository
+
+- Create a **personal** `Fork` of the BLCM/BLCMods repository (top right).
 ![img](https://i.imgur.com/L0bZv88.png)
+
+# Upload your files to your own fork
+
 - **On your personal fork**, `Commit`(upload) files to the respective folders. (either `Borderlands 2 mods` *or* `Pre Sequel Mods`)  under a personal folder that shares your github username.
   
   E.g. (`Borderlands 2 mods/your name/mod.txt`or`Borderlands 2 mods/your name/mod name/mod.txt`)
   
   Most people will appreciate your directory more if you use the second formating.
 ![img](https://i.imgur.com/GxczWDi.png)
+
+# Submit a "Pull Request" to pull your changes into the main repository
+
 - **While still on your personal fork**, send a `Pull Request` to `Compare` merge your fork to the `master` branch.
 ![img](https://i.imgur.com/hP4TlDt.png)
 - Make sure that the `branch` of **your** `fork` that you wish to submit (#1) on the **right side** is correct, and `BLCM/BLCMods` `master` branch is on the **left**, then submit the request (#2).
