@@ -1,7 +1,7 @@
 # 1. Create a personal fork of the main repository
 
 This only needs to be done once, when you first start modding.  Create a **personal** `Fork` of the BLCM/BLCMods repository (top right).
-![img](https://i.imgur.com/L0bZv88.png)
+![Creating a Fork](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/githubinstructions/create_fork.png)
 
 # 2. Creating your user directory (and your first file)
 
@@ -26,9 +26,9 @@ Many people will appreciate your directory more if it's organized into subfolder
 # 4. Submit a "Pull Request" to pull your changes into the main repository
 
 - **While still on your personal fork**, send a `Pull Request` to `Compare` merge your fork to the `master` branch.
-![img](https://i.imgur.com/hP4TlDt.png)
+![Creating a Pull Request](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/githubinstructions/pull_request_1.png)
 - Make sure that the `branch` of **your** `fork` that you wish to submit (#1) on the **right side** is correct, and `BLCM/BLCMods` `master` branch is on the **left**, then submit the request (#2).
-![img](https://i.imgur.com/ssujDS4.png)
+![Confirming the Pull Request](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/githubinstructions/pull_request_2.png)
 - Then wait for someone on [BLCM](https://github.com/BLCM) to accept, merge and commit your request for you, if it takes more than a week feel free to ping someone on the discord to let them know that you've been waiting an extended period of time for a pull request.
 
 ***
