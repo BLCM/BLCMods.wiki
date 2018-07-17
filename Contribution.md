@@ -3,7 +3,7 @@
 This only needs to be done once, when you first start modding.  Create a **personal** `Fork` of the BLCM/BLCMods repository (top right).
 ![Creating a Fork](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/githubinstructions/create_fork.png)
 
-# 2. Creating your user directory (and your first file)
+# 2. Create your user directory (and your first file)
 
 This only needs to be done once, when you first start modding.  You need to create a new directory with your github username, to store your mods underneath `Borderlands 2 mods` or `Pre Sequel Mods`.  The only real way to do this is with the "Create new file" button, so you *can't* use the "Upload files" button here.  Make sure you're on **your own personal fork** while you do this:
 
