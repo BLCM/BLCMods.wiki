@@ -1,18 +1,29 @@
-# Create a personal fork of the main repository
+# 1. Create a personal fork of the main repository
 
-- Create a **personal** `Fork` of the BLCM/BLCMods repository (top right).
+This only needs to be done once, when you first start modding.  Create a **personal** `Fork` of the BLCM/BLCMods repository (top right).
 ![img](https://i.imgur.com/L0bZv88.png)
 
-# Upload your files to your own fork
+# 2. Creating your user directory (and your first file)
 
-- **On your personal fork**, `Commit`(upload) files to the respective folders. (either `Borderlands 2 mods` *or* `Pre Sequel Mods`)  under a personal folder that shares your github username.
-  
-  E.g. (`Borderlands 2 mods/your name/mod.txt`or`Borderlands 2 mods/your name/mod name/mod.txt`)
-  
-  Most people will appreciate your directory more if you use the second formating.
-![img](https://i.imgur.com/GxczWDi.png)
+This only needs to be done once, when you first start modding.  You need to create a new directory with your github username, to store your mods underneath `Borderlands 2 mods` or `Pre Sequel Mods`.  The only real way to do this is with the "Create new file" button, so you *can't* use the "Upload files" button here.  Make sure you're on **your own personal fork** while you do this:
 
-# Submit a "Pull Request" to pull your changes into the main repository
+![Create New File button](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/githubinstructions/create_file_1.png)
+
+At the next screen, you need to type in your username followed by a `/`, and the page will automatically know that you're talking about a new directory, like so:
+
+![Creating a New Directory](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/githubinstructions/new_file.gif)
+
+You can either paste your new mod directly into the box, or just put in a temporary file.
+
+# 3. Upload any other files to your own fork
+
+Once you have your directory in place, **on your personal fork**, you can use the `Upload files` button to upload files directly into your user folder:
+
+![Upload Files](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/githubinstructions/upload_files.png)
+
+Many people will appreciate your directory more if it's organized into subfolders.  To create new folders, you'll have to use `Create new file` like you did originally, and use `/` when typing in the filename to create a new directory.  That way you can use `Borderlands 2 mods/Your Name/Mod Name/mod.txt` instead of `Borderlands 2 mods/Your Name/mod.txt`.
+
+# 4. Submit a "Pull Request" to pull your changes into the main repository
 
 - **While still on your personal fork**, send a `Pull Request` to `Compare` merge your fork to the `master` branch.
 ![img](https://i.imgur.com/hP4TlDt.png)
