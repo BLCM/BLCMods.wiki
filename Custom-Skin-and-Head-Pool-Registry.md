@@ -42,15 +42,15 @@ Pool Name | Used In
 `GD_CustomItemPools_allium.Assassin.AlliumXmasHeads` **(M)** | 
 `GD_CustomItemPools_allium.Assassin.AlliumXmasSkins` | 
 `GD_CustomItemPools_allium.Mechro.AlliumTGHeads` **(M)** | 
-`GD_CustomItemPools_allium.Mechro.AlliumTGSkins` | Apocalyptech's Stalkers Use Shields
+`GD_CustomItemPools_allium.Mechro.AlliumTGSkins` | 
 `GD_CustomItemPools_allium.Mechro.AlliumXmasHeads` **(M)** | 
 `GD_CustomItemPools_allium.Mechro.AlliumXmasSkins` | 
 `GD_CustomItemPools_allium.Mercenary.AlliumTGHeads` **(M)** |
-`GD_CustomItemPools_allium.Mercenary.AlliumTGSkins` | Apocalyptech's Stalkers Use Shields
+`GD_CustomItemPools_allium.Mercenary.AlliumTGSkins` | 
 `GD_CustomItemPools_allium.Mercenary.AlliumXmasHeads` **(M)** | 
 `GD_CustomItemPools_allium.Mercenary.AlliumXmasSkins` | 
 `GD_CustomItemPools_allium.Psycho.AlliumTGHeads` **(M)** |
-`GD_CustomItemPools_allium.Psycho.AlliumTGSkins` | Apocalyptech's Stalkers Use Shields
+`GD_CustomItemPools_allium.Psycho.AlliumTGSkins` | 
 `GD_CustomItemPools_allium.Psycho.AlliumXmasHeads` **(M)** | 
 `GD_CustomItemPools_allium.Psycho.AlliumXmasSkins` | 
 `GD_CustomItemPools_allium.Siren.AlliumTGHeads` **(M)** |
@@ -59,7 +59,7 @@ Pool Name | Used In
 `GD_CustomItemPools_allium.Siren.AlliumXmasSkins` | 
 `GD_CustomItemPools_allium.Soldier.AlliumTGHeads` **(M)** |
 `GD_CustomItemPools_allium.Soldier.AlliumTGSkins` |
-`GD_CustomItemPools_allium.Soldier.AlliumXmasHeads` **(M)** | Apocalyptech's Stalkers Use Shields
+`GD_CustomItemPools_allium.Soldier.AlliumXmasHeads` **(M)** | 
 `GD_CustomItemPools_allium.Soldier.AlliumXmasSkins` | 
 `GD_CustomItemPools_Aster.Assassin.AsterHead` *(+)* | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Aster.Assassin.AsterSkin` *(+)* | Apocalyptech's Cold Dead Hands
@@ -153,7 +153,7 @@ Pool Name | Used In
 `GD_CustomItemPools_Lilac.Psycho.PurplePale` **(M)** |
 `GD_CustomItemPools_Lilac.Psycho.RedBold` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.RedBoldAccent` **(C)** |
-`GD_CustomItemPools_Lilac.Psycho.RedNinja` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_Lilac.Psycho.RedNinja` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
 `GD_CustomItemPools_Lilac.Psycho.RedPale` **(C)** |
 `GD_CustomItemPools_Lilac.Psycho.RedPattern` | Apocalyptech's Cold Dead Hands
 `GD_CustomItemPools_Lilac.Psycho.SageHead` **(M)** |
@@ -428,7 +428,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Siren.VladofCommon` |
 `GD_CustomItemPools_MainGame.Siren.VladofEpic` **(C)** | 
 `GD_CustomItemPools_MainGame.Siren.VladofUncommon` | 
-`GD_CustomItemPools_MainGame.Siren.White` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Siren.White` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
 `GD_CustomItemPools_MainGame.Siren.YellowBold` **(C)** |
 `GD_CustomItemPools_MainGame.Siren.YellowBoldAccent` **(M)** |
 `GD_CustomItemPools_MainGame.Siren.YellowNinja` |
@@ -511,7 +511,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Soldier.VladofCommon` |
 `GD_CustomItemPools_MainGame.Soldier.VladofEpic` **(C)** | 
 `GD_CustomItemPools_MainGame.Soldier.VladofUncommon` | 
-`GD_CustomItemPools_MainGame.Soldier.White` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_MainGame.Soldier.White` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
 `GD_CustomItemPools_MainGame.Soldier.YellowBold` **(C)** | 
 `GD_CustomItemPools_MainGame.Soldier.YellowBoldAccent` **(M)** | Hemaxhu's Better Quests
 `GD_CustomItemPools_MainGame.Soldier.YellowNinja` | Hemaxhu's Better Quests
@@ -623,7 +623,7 @@ Pool Name | Used In
 `GD_CustomItemPools_tulip.Mechro.PinkPale` |
 `GD_CustomItemPools_tulip.Mechro.PinkPandoracorn` **(C)** |
 `GD_CustomItemPools_tulip.Mechro.PurpleBold` **(C)** |
-`GD_CustomItemPools_tulip.Mechro.PurpleDark` | Apocalyptech's Cold Dead Hands
+`GD_CustomItemPools_tulip.Mechro.PurpleDark` | Apocalyptech's Cold Dead Hands / Stalkers Use Shields
 `GD_CustomItemPools_tulip.Mechro.PurpleNinja` **(M)** |
 `GD_CustomItemPools_tulip.Mechro.PurplePale` **(M)** |
 `GD_CustomItemPools_tulip.Mechro.RedBold` **(C)** |
