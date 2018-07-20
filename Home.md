@@ -16,7 +16,6 @@
 - [[Borderlands Community Mod Manager]] (BLCMM) - Highly recommended mod management tool.  You want to be using this to manage your mods, both for authors and users.
 - [Borderlands Hex Multitool](https://github.com/c0dycode/Borderlands-Hex-Multitool) - Patches Borderlands to do things like raise the maximum character level, backpack size, money, etc.  
 - [BL2 Gibbed save editor](https://github.com/gibbed/Gibbed.Borderlands2/releases) - savegame editor for BL2 saves
-
 - [TPS Gibbed save editor](https://github.com/gibbed/Gibbed.BorderlandsOz) - savegame editor for TPS saves
 
 ***
@@ -29,7 +28,9 @@
 **Deprecated Tools:**
 
 - [[UCP Filter Tool]] used to be the main mod management application for Borderlands 2/TPS, but has now been superceded by BLCMM.
-
+- [Hotfix Converter](https://github.com/adudney/BL2_Converter)
+- [Hotfix Unconverter](https://github.com/adudney/BL2_Unconverter) 
+- [Borderlands 2 exe Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher) 
 ## Modder's Resources: Information/HOWTOs/Tutorials
 - [[Tutorial: Enabling Console]]
 - [[Tutorial: Getting started making your own mods|Tutorial:-Mod-Basics]]
