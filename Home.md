@@ -15,6 +15,10 @@
 ## Tools
 - [[Borderlands Community Mod Manager]] (BLCMM) - Highly recommended mod management tool.  You want to be using this to manage your mods, both for authors and users.
 - [Borderlands Hex Multitool](https://github.com/c0dycode/Borderlands-Hex-Multitool) - Patches Borderlands to do things like raise the maximum character level, backpack size, money, etc.  
+- [BL2 Gibbed save editor](https://github.com/gibbed/Gibbed.Borderlands2/releases) - savegame editor for BL2 saves
+
+- [TPS Gibbed save editor](https://github.com/gibbed/Gibbed.BorderlandsOz) - savegame editor for TPS saves
+
 ***
 - [Unreal Package Decompressor](http://www.gildor.org/downloads) - Required if you want to dig into Borderlands's UPK content directly
 - [UE Explorer](http://eliotvu.com/portfolio/view/21/ue-explorer) - Lets you browse around Borderlands UPK files directly; very useful if the data you're looking for isn't already bundled with FilterTool.  Requires that the UPKs be decompressed with the Unreal Package Decompressor first.
