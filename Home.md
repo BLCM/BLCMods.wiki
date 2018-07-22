@@ -23,7 +23,7 @@
 - [UE Explorer](http://eliotvu.com/portfolio/view/21/ue-explorer) - Lets you browse around Borderlands UPK files directly; very useful if the data you're looking for isn't already bundled with FilterTool.  Requires that the UPKs be decompressed with the Unreal Package Decompressor first.
 - [FilterTool Explorer](https://github.com/apocalyptech/ft-explorer) - Provides a tree-like view into BLCMM's bundled object information, like UE Explorer does, but without needing to deal with UPKs.
 ***
-- [Behavior Parser](https://github.com/adudney/BL2_Behavior) - Utility to help parse "`BehaviorProviderDefinition`" structures inside Borderlands data.
+- [Behavior Parser](https://github.com/adudney/BL2_Behavior) - Utility to help parse `BehaviorProviderDefinition` structures inside Borderlands data.
 
 **Deprecated Tools:**
 
