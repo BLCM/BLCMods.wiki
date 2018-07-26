@@ -50,7 +50,7 @@ Each of those sub-pools that it calls out to have a `BalancedItems` array itself
     )
 ```
 
-![Fig. 1: Vanilla Borderlands Reward Pools](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_01_vanilla.png)
+[![Fig. 1: Vanilla Borderlands Reward Pools](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_01_vanilla.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_01_vanilla.png)
 
 So what UCP does in this "Skinpool Fixes" section, is to cut out the middleman and move the `InvBalanceDefinition`s up into the main `Rewards` pool.  Nothing ever calls those middle pools directly, so they become freed up for any mod to make use of.  The main Rewards pool above, for instance, ends up looking like this after all the hotfixes:
 
@@ -81,19 +81,19 @@ So what UCP does in this "Skinpool Fixes" section, is to cut out the middleman a
     )
 ```
 
-![Fig. 2: After Skinpool Reassignments](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_02_reassignment.png)
+[![Fig. 2: After Skinpool Reassignments](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_02_reassignment.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_02_reassignment.png)
 
 So all six of those original pools, from `GD_CustomItemPools_MainGame.Assassin.RedBoldAccent` to `GD_CustomItemPools_tulip.Mechro.RedBoldAccent`, are now free for use.  There's even some registry pages here at the wiki where mod authors can claim skinpools for use in their mods: [[Custom Skin and Head Pool Registry]] and [[TPS Custom Skin and Head Pool Registry]].
 
 So long as only a single item is put into these freed skinpools, everything continues to work exactly as it always has, and the missions, challenges, and enemy drops will continue to provide all the skins/heads they should:
 
-![Fig. 3: Single Item in Each Freed Pool](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_03_singleitem.png)
+[![Fig. 3: Single Item in Each Freed Pool](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_03_singleitem.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_03_singleitem.png)
 
 # The Problem with Multiple Items in a Skinpool
 
 The problem occurs when you end up adding more than one item into one of the freed skinpools.  The exact behavior doesn't seem to necessarily be the same for each pool here, but in general what happens is that the game ends up removing the related skin from the Rewards pool.  For instance, if you added two items to the Siren skinpool, you might end up with a situation like this:
 
-![Fig. 4: Two Items in a Freed Pool](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_04_twoitems.png)
+[![Fig. 4: Two Items in a Freed Pool](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_04_twoitems.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_04_twoitems.png)
 
 The Reward pool now only has five items in it, and the Siren skin has become unavailable!
 
@@ -101,21 +101,21 @@ The Reward pool now only has five items in it, and the Siren skin has become una
 
 Mission and Challenge rewards ends up exacerbating this problem and makes it even more noticeable.  Basically, Borderlands does some magic to the Reward pools, for mission and challenge rewards (though not for enemy skin/head drops), so that when you get the reward, you only get the skin/head for the exact character you're playing.  In the vanilla setup, it looks like this:
 
-![Fig. 5: Vanilla Borderlands Challenge/Mission Reward Pools](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_05_vanilla_specific.png)
+[![Fig. 5: Vanilla Borderlands Challenge/Mission Reward Pools](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_05_vanilla_specific.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_05_vanilla_specific.png)
 
 This continues to work fine with the skinpool reassignments, too, so long as only one item ever gets put into the skinpools.  However, once a second item is added in, this ends up happening:
 
-![Fig. 6: Two Items in a Freed Pool w/ Challenge/Mission Rewards](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_06_twoitems_specific.png)
+[![Fig. 6: Two Items in a Freed Pool w/ Challenge/Mission Rewards](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_06_twoitems_specific.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_06_twoitems_specific.png)
 
 Not only is the Siren skin no longer available, as before, but a Siren player will receive a Soldier skin, a Soldier player will receive a Psycho skin, a Psycho character will receive a Mechromancer, and a Mechromancer won't receive anything at all!  In this scenario, Assassins and Mercenaries do receive the proper skin, at least.  (It's worth noting again that this is not always the exact thing which happens, but something *like* this will always end up happening.)
 
 The situation gets worse if you have more than one skinpool with 2+ items:
 
-![Fig. 7: More Mismatched skins with 2+ Items](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_07_twoitems_specific_more.png)
+[![Fig. 7: More Mismatched skins with 2+ Items](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_07_twoitems_specific_more.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_07_twoitems_specific_more.png)
 
 Now nobody's getting the correct skin, and both Psychos and Mechromancers are out of luck.  In the most extreme case, if all six skinpools have more than one item in them, the reward will end up dropping literally nothing for *any* character:
 
-![Fig. 8: No skin rewards at all, with all 2+ Items](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_08_no_items.png)
+[![Fig. 8: No skin rewards at all, with all 2+ Items](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_08_no_items.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/skinpoolissues/reward_08_no_items.png)
 
 # What To Do About It
 
