@@ -20,7 +20,7 @@ For Mac/Linux users, if double-clicking on the Jar file doesn't work, try runnin
 
 # Changelog
 
-A changelog can be found at the [[BLCMM Changelog]] page.
+A changelog can be found in the `Help` menu inside BLCMM itself, but a mirror is also kept at the [[BLCMM Changelog]] page.
 
 # Requirements
 
