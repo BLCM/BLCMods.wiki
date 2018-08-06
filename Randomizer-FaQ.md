@@ -1,7 +1,7 @@
 Alright since a lot of people are coming over from Joltz's Super Randomizer playthrough, I created a pre-set Super Randomizer file for you to use.
 
 NOTES:
-1. You need all story DLCs AND Ultimate Vault Hunter Pack 2 (this one isn't included in the GOTY). _**You also need a legit, non-cracked version of Borderlands 2.**_
+1. **Everyone who joins your game needs all story DLCs AND Ultimate Vault Hunter Pack 2**  (this one isn't included in the GOTY). _**You also need a legit, non-cracked version of Borderlands 2.**_
 2. The Headhunter Pack merges aren't enabled by default. You can enable them with the BLCMM here (Uncheck "No Headhunters" and check "Everything"): 
 
 ![like so](https://i.imgur.com/s6mfh7B.png)
