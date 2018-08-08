@@ -1,7 +1,5 @@
 Almost everything in here is courtesy of **LightChaosMan** so go say thanks,
-that said dont annoy him about this stuff since its complicated.
-
-# **_PLEASE DO NOT OPEN ISSUES REGARDING BPD'S, THEY WILL BE CLOSED AND IGNORED_**
+that said don't annoy him about this stuff since its complicated.
 
 ***
 
