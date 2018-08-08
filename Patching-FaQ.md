@@ -1,13 +1,15 @@
-Note that the official version of this document is at https://docs.google.com/document/d/17bwfQXWavBDiQuthxueXbRzB7LIx37Ki1a4-P-0qBW8
+Note that the official version of this document is [here](https://docs.google.com/document/d/17bwfQXWavBDiQuthxueXbRzB7LIx37Ki1a4-P-0qBW8)
 
 We will make an effort to ensure that changes in the Google Doc are propagated here, but especially with the release of [[BLCMM|Borderlands Community Mod Manager]] recently, there are likely to be a lot of changes and some things will doubtless be missed.
+
+---
 
 Welcome to the Unofficial Community Patch (UCP) Setup / Installation and Modding FAQ! Below, the most asked questions are answered. If you read through everything and still have problems, please let us know in `#patch-mod-troubleshooting` on the [Discord](https://discord.gg/shadowevil) or create an issue on the github 
 
 # UCP Related FAQ
 
 ## 1.1 What do I need to use the UCP / mods?
-- A ****_legit,NON pirated_**** version of Borderlands 2 / TPS on Steam
+- A ****_legit, NON pirated_**** version of Borderlands 2 / TPS on Steam
 - Java 8 to use [[BLCMM|Borderlands Community Mod Manager]]
 - The patch file / mod itself
 
