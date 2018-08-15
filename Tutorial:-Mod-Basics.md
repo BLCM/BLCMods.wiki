@@ -1,7 +1,7 @@
 # Getting Started 
 To begin your project, first thing you must do is have a specific goal set out for your self. For this example we will simply be adding projectiles and mag size to the Norfleet, because it wasn't OP enough already ;D. 
 
-Now to start off with you will have to have access to the Gibbed save editor, available [here](http://blog.gib.me/2015/10/31/borderlands-2-save-editor-revision-256/) through here you can access gear and the names the internal system uses to address them. 
+Now to start off with you will have to have access to the Gibbed save editor, available [here](https://github.com/FromDarkHell/Gibbed.Borderlands2/releases/tag/1.0.6)  through here you can access gear and the names the internal system uses to address them. 
 
 The rest of the tutorial will assume you are familiar with the Basics of Gibbed.
 
