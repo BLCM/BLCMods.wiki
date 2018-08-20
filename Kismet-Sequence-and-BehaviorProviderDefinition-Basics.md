@@ -28,7 +28,7 @@ When graphing a Kismet Sequence through the grapher, you can either start with a
 
 # BehaviorProviderDefinitions (BPDs)
 
-BPDs, in contrast to Kismet Sequences, are attached to specfic objects within the game, such as containers, enemies, NPCs, gun barrels, projectiles, and are used to define more nebulous behaviors such as your characters' action skills.  A [[BPD Classroom]] page exists to go into some detail on decoding and editing BPDs, though some basics will be covered here as well.
+BPDs, in contrast to Kismet Sequences, are attached to specfic objects within the game, such as containers, enemies, NPCs, gun barrels, projectiles, and are used to define more nebulous behaviors such as your characters' action skills.  A [[BPD Classroom]] page exists to go into detail on decoding and editing BPDs.
 
 Editing BPDs is more complex than editing Kismet Sequences, because all of the code-like flow happens inside a *single* object, instead of spread out over dozens (or even hundreds) of separate sequence objects.  The data inside a BPD is packed up inside a bunch of different nested arrays, with some fairly nonobvious methods for linking everything together.  To make matters worse, there are some elements of BPD objects which are automatically overwritten by the engine, if you try to edit them, so some parts of BPD structures can't even be edited.  (Or at least, nobody has figured out a way to prevent the overwriting yet.)  The BPD Classroom link does a good job of going through all of those details.
 
