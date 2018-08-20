@@ -4,6 +4,7 @@ Kismet Sequences and BehaviorProviderDefinition (BPD) objects serve some pretty 
 * [Kismet Sequences](#kismet-sequences)
 * [BehaviorProviderDefinitions (BPDs)](#behaviorproviderdefinitions-bpds)
 * [How Kismets and BPDs Talk To Each Other](#how-kismets-and-bpds-talk-to-each-other)
+* [Difference Between RemoteEvent and CustomEvent](#difference-between-remoteevent-and-customevent)
 
 # Tools
 
@@ -66,3 +67,17 @@ One place to see this would be graphing `GD_Aster_CriticalFailData.IO.CriticalFa
 The `Behavior_RemoteEvent_5` behavior in the top-left is calling the event name `RE_CF_StartSpinOne`.  Because Immortal Woods was selected as the level, the grapher knows that that event name exists inside the `Critical_Fail` kismet sequence, and it reports on the kismet name.  The intermediate steps we can just gloss over, but in the bottom right hand corner, the Kismet Sequence itself calls out to the event name `CF_GunToss`.  Because we started out graphing the BPD, the grapher knows that that event name is in the BPD itself, so the execution flow hops back into the BPD.
 
 If the grapher does *not* know where the event lives, it'll report as such, which you can also see in that graph.  The grapher doesn't know what provides the `CE_CF_UnHide2ndWeapon` event (though it's *probably* another BPD which is loaded in the area, since it is pretty sure it knows what all the Kismet event names are, in the level).  As of August 20, 2018, at least, the grapher does *not* have a list of BPD-based events which might be loaded in a particular level, so in this case there's no other information to go on.
+
+# Difference Between RemoteEvent and CustomEvent
+
+It's not immediately obvious just from looking at the objects what the difference is between `CustomEvent` calls and `RemoteEvent` calls, since they both just seem to specify an event name.  One [user answer at the unrealengine.com forums](https://answers.unrealengine.com/questions/8304/custom-event-fired-by-remote-event-function.html) does explain what the difference probably is, though it's using UE4 developer terminology (Borderlands 2/TPS is UE3) which doesn't really apply to the objects that we can see as modders, but it's potentially informative anyway:
+
+    Custom Events are basically functions, so on yourself you can fire a Custom Event
+    just like you call any other function. We are currently working on an improvement
+    that will let you call Custom Events on other Blueprints as well (this is currently
+    disallowed). As you say Remote Event is sort of special in that it finds an event
+    by name, and will search all other levels.
+
+So it sounds like `RemoteEvent` calls might be able to affect changes in *other levels*, once they're loaded in?  Perhaps?
+
+In the end, it's probably not especially important for modders, really, but it's interesting at the very least.
