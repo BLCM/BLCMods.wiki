@@ -3,6 +3,7 @@ Kismet Sequences and BehaviorProviderDefinition (BPD) objects serve some pretty 
 * [Tools](#tools)
 * [Kismet Sequences](#kismet-sequences)
 * [BehaviorProviderDefinitions (BPDs)](#behaviorproviderdefinitions-bpds)
+* [How Kismets and BPDs Talk To Each Other](#how-kismets-and-bpds-talk-to-each-other)
 
 # Tools
 
@@ -32,3 +33,28 @@ BPDs, in contrast to Kismet Sequences, are attached to specfic objects within th
 Editing BPDs is more complex than editing Kismet Sequences, because all of the code-like flow happens inside a *single* object, instead of spread out over dozens (or even hundreds) of separate sequence objects.  The data inside a BPD is packed up inside a bunch of different nested arrays, with some fairly nonobvious methods for linking everything together.  To make matters worse, there are some elements of BPD objects which are automatically overwritten by the engine, if you try to edit them, so some parts of BPD structures can't even be edited.  (Or at least, nobody has figured out a way to prevent the overwriting yet.)  The BPD Classroom link does a good job of going through all of those details.
 
 In the end, though, BPD graphs ends up looking a lot like a Kismet Sequence would.  The BPD/Kismet Grapher linked above is the best way to get a feel for how a particular BPD is working.  The grapher includes a *lot* more seemingly-cryptic information in each of the nodes, because modders looking to edit BPDs will need to know a lot of internal indexes and the like in order to successfully make edits.
+
+# How Kismets and BPDs Talk To Each Other
+
+BPDs have the ability to "call out" to Kismets (and to other BPDs), and Kismet Sequences have the ability to "call out" to BPDs (and to other Kismets).  The terminology for this may be different for Borderlands developers working inside the official tools, but in the objects themselves, they're called `Events`.  As you look through objects, you'll see three different kinds of calls out to events: `RemoteEvent`, `CustomEvent`, and `RemoteCustomEvent`.
+
+`RemoteCustomEvent` objects appear to be the most straightforward, or at least the most obvious in terms of what they do.  For instance, a `RemoteCustomEvent` object might look like this:
+
+    === Behavior_RemoteCustomEvent properties ===
+      SequenceProvider=None
+      ProviderDefinitionPathName=( 
+            PathComponentNames[0]=, 
+            PathComponentNames[1]=, 
+            PathComponentNames[2]="GD_CaraVan", 
+            PathComponentNames[3]="Vehicle", 
+            PathComponentNames[4]="Class_CaraVan", 
+            PathComponentNames[5]="BehaviorProviderDefinition_0", 
+            IsSubobjectMask=16 
+        )
+      CustomEventName=Go
+
+So in that case, the event being called is the "Go" event described by `GD_CaraVan.Vehicle.Class_CaraVan:BehaviorProviderDefinition_0`.  (So, this is presumably the singal sent to the Caravan in The Dust to start its rounds.)
+
+`RemoteEvent`s and `CustomEvent`s, in contrast, only define an event name, rather than specifying anything specific.  In general, it *appears* that what happens in both cases is that *any* BPD or Kismet event which matches the event name, and which is loaded, will end up getting triggered.  So, in order to know *what's* actually being called by a `RemoteEvent` or `CustomEvent` call, you need to know what event names are actually available, and what objects handle them.
+
+The BPD/Kismet Grapher makes an attempt to do at least a bit of this.  It knows what Kismet event names are available on a per-level basis, so when graphing, if you specify a level, the grapher will be able to match up any `RemoteEvent` or `CustomEvent` call with Kismet Sequences from that level.  In addition, if you started the graph from a BPD object itself, it'll know which event names are available from that BPD, and link those in appropriately. 
