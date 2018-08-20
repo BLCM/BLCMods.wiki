@@ -81,5 +81,6 @@
 
 *(If you don't know what this is already, it's not for you.  They're quite complex.  Get used to modding other stuff first, and then come back here once you've levelled up a few times.)*
 
+- [[Kismet and BehaviorProviderDefinition Basics]]
 - [[BPD Classroom]]
 - [apocalyptech's BPD graph generator](http://apocalyptech.com/games/bl-bpd/) ([sourcecode](https://github.com/apocalyptech/borderlands-bpd))
