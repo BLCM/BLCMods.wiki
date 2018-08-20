@@ -10,7 +10,7 @@ The best tool at the moment for visualizing what both Kismets and BPDs look like
 
 # Kismet Sequences
 
-Kismet sequences are generally attached to level definitions themselves, and serve as a backbone for behavior throughout the level as a whole, and will often be involved in mission flow as well.  They control things like cutscene playback, elements like the floor masher puzzle in Lair of Infinite Agony, and a variety of other things.
+Kismet sequences are attached to level definitions themselves, and serve as a backbone for behavior throughout the level as a whole, and will often be involved in mission flow as well.  They control things like cutscene playback, elements like the floor masher puzzle in Lair of Infinite Agony, and a variety of other things.
 
 The term "Kismet" won't actually show up much (if at all) when browsing through Borderlands objects - the name comes from the terms that are used inside the Unreal UDK, which Borderlands developers use to create the game in the first place.  The [documentation for Unreal's Kismet Editor](https://api.unrealengine.com/udk/Three/KismetUserGuide.html) is a good read, just so you know the general kinds of things which Kismet Sequences will be used for, and to get a feel for how this all looks to actual developers.
 
@@ -21,4 +21,12 @@ Glacial_Dynamic.TheWorld:PersistentLevel.Main_Sequence`, which defines the seque
 
 As you can see, there's at least a few subsequences in there as well: `ClaptrapIntro`, `Defend1_LeavingScared`, etc.  The majority of the objects which you can find underneath the main sequence objects will have some common identifiers in the object name, like `SeqAct` (Sequence Action), `SeqEvent` (Sequence Event), and `SeqVar` (Sequence Variable).
 
+Going into actual Kismet Sequence editing is a topic for another wiki page at a future date, but fortunately editing Kismets isn't too bad so long as you have an idea of the flow of the sequence.  The [BPD/Kismet Grapher](http://apocalyptech.com/games/bl-bpd/) mentioned above is the best resource for that at the moment.  Each sequence object inside the sequence (generally `SeqAct` or `SeqEvent`) contains an `OutputLinks` array which defines which sequence objects are called after this one.  Sometimes the object in question may choose to do one or the other based on some conditions (or something), but the graphs should hopefully give a pretty good feel for what's going on there.
+
 # BehaviorProviderDefinitions (BPDs)
+
+BPDs, in contrast to Kismet Sequences, are attached to specfic objects within the game, such as containers, enemies, NPCs, gun barrels, projectiles, and are used to define more nebulous behaviors such as your characters' action skills.  A [[BPD Classroom]] page exists to go into some detail on decoding and editing BPDs, though some basics will be covered here as well.
+
+Editing BPDs is more complex than editing Kismet Sequences, because all of the code-like flow happens inside a *single* object, instead of spread out over dozens (or even hundreds) of separate sequence objects.  The data inside a BPD is packed up inside a bunch of different nested arrays, with some fairly nonobvious methods for linking everything together.  The BPD Classroom link does a good job of going through those, but in the end, the BPD flow ends up looking a lot like a Kismet Sequence would.
+
+Once again, the BPD/Kismet Grapher linked above is the best way to get a feel for how a particular BPD is working.  The grapher includes a *lot* more seemingly-cryptic information in each of the nodes, because modders looking to edit BPDs will need to know a lot of internal indexes and the like in order to successfully make edits.
