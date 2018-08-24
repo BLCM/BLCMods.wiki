@@ -3,6 +3,39 @@ BLCMM Changelog
 
 This is a changelog for [[Borderlands Community Mod Manager]].  Note that the application updates itself automatically when you launch it, so updates should be downloaded automatically.  The changelog is also accessible from the Help menu inside BLCMM.  Note that this page may fall behind the actually-released versions, so the in-app Changelog is probably your best bet.
 
+**v1.1.7** August 24, 2018
+- Allow viewing code in read-only mode when categories are locked
+- Import dialog titles now say "Import" instead of "Open"
+- Allow drag-and-drop of selected items into a mutually-exclusive category;
+  will be deselected if the category is deselected, in that case
+- Prompt the user for confirmation if a file with no actual mod statements
+  is attempted to import
+- Accidental whitespace in OnDemand and Level hotfix conditions will be
+  automatically trimmed
+- Populate hotfix level names from autocomplete dropdown a bit more nicely
+- Renamed "Import Single Mod" to "Import Mod File(s)" to note that you can
+  import multiple mod files into BLCMM using CTRL + Click
+- Added "Find Previous" and "Find Next" into the OE/Code Edit text search, and
+  set the search to not prevent usage of the main windows.
+- When editing code, Ctrl+Enter can be used to save changes and close the dialog
+- Added "Fully Collapse Category" action
+- Added a notice that BL2/TPS has to be run at least once before game
+  autodetection will work, when the game can't be found
+- Improved UI when importing multiple mods (progress bar dialog, errors will
+  only pop up a single dialog instead of a dialog per error)
+- The notice that one forgot to hexedit their game on initial boot makes the hexedit window re-open
+- When exporting a category as mod, the initial filename will be that of the category
+- No longer scrolls horizontally in the main tree when hopping between nodes
+  This applies for both searching and using overwriting statements to hop
+- Prevent illegal codes from corrupting some files
+- Changed the behavior errors to warnings for now, since they produce false positives
+- Made command truncation in the tree the default setting
+- Fixed a bug where overwriting a mod in a specific folder wouldn't import to
+  the correct location.
+- Can now close Object Explorer using Ctrl/CMD-Q
+- Fixed level merge warning for Tina DLC
+- Undumpable baseclasses now give a warning
+
 **v1.1.6** July 26, 2018
 - Increased scroll speed in the settings menu
 - User will be prompted when being too eager on downloading data packages.
