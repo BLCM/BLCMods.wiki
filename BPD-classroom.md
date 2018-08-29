@@ -6,6 +6,9 @@ that said don't annoy him about this stuff since its complicated.
   - [Lesson One: What is a BPD?](#lesson-one-what-is-a-bpd)
   - [Lesson Two: What a BPD Looks Like](#lesson-two-what-a-bpd-looks-like)
   - [Lesson Three: How Does a BPD Work?](#lesson-three-how-does-a-bpd-work)
+    - [Following ConsolidatedOutputLinkData](#following-consolidatedoutputlinkdata)
+    - [BPD Variables](#bpd-variables)
+    - [Oddities with LinkIdAndLinkedBehavior](#oddities-with-linkidandlinkedbehavior)
   - [Lesson Four: How Do We Edit a BPD?](#lesson-four-how-do-we-edit-a-bpd)
     - [Removing and Adding Behaviors](#removing-and-adding-behaviors)
   - [Lesson Five: Limitations of BPD Editing](#lesson-five-limitations-of-bpd-editing)
@@ -21,6 +24,7 @@ There are a couple of tools which may come in useful as you start diving into BP
 - [[BLCMM|Borderlands Community Mod Manager]] is the main tool which you should already be quite familiar with.  Its Object Explorer will be invaluable in taking a look at BPDs and navigating around to find out how things work.  (And, of course, you'll be using it to make whatever changes you want to make.)
 - [FT/BLCMM Explorer](https://github.com/apocalyptech/ft-explorer) is a tree-based view into the same data available in BLCMM's Object Explorer, and is sometimes useful as a higher-level overview.  BLCMM's OE should still be your first stop for data, but it may be useful to have this as well (it's useful for getting a nice visual list of all the Behaviors inside a BPD, for instance)
 - [BPD/Kismet Grapher](http://apocalyptech.com/games/bl-bpd/) ([sourcecode](https://github.com/apocalyptech/borderlands-bpd)) is an online tool to generate nice visual graphs of BPDs (and Kismet sequences, though we won't be talking about those here).  These graphs are just about invaluable to get a feel for how a BPD actually flows, without having to do a ton of legwork yourself.
+- [Two's Compliment Calculator](http://www.convertforfree.com/twos-complement-calculator/) can be used to interpret some of the strange numbers found in BPDs, and talked about during Lesson Three.
 
 Additionally, some older tools are still available:
 
@@ -56,11 +60,13 @@ If you want an example of a full blown web of behaviors, have a look at the BPD 
 
 Alright, so we know it does cool stuff, but what does it actually look like?
 
-we'll be using one main BPD during this tutorial, which is the one chaos used to teach myself how they work, the BPD for amp shields. `GD_Shields.Skills.Impact_Shield_Skill:BehaviorProviderDefinition_0`
+We'll be using one main BPD during this tutorial -- the BPD for amp shields: `GD_Shields.Skills.Impact_Shield_Skill:BehaviorProviderDefinition_0`
 
-Using a certain awesome tool, you can make it look somewhat organized, as shown here ![BPD Dump inside BLCMM's Object Explorer](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/bpd_dump.png)
+Dumping that object name inside BLCMM's Object Explorer will yield:
 
-Like in the example above, all BPDs contain an array `BehaviorSequence`. This array will usually only contain a single entry, which is the actual `BehaviorSequence` we're interested in.
+![BPD Dump inside BLCMM's Object Explorer](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/bpd_dump.png)
+
+All BPDs contain an array `BehaviorSequence`.  For simpler BPDs, this array will usually only contain a single entry, which is the actual `BehaviorSequence` we're interested in.  More complicated BPDs may have many more.
 
 When referring to a BPD in the rest of class, we will be referring to whatever is inside this `BehaviorSequence`.
 
@@ -70,8 +76,7 @@ As the name implies, a `BehaviorSequence`, is actually a sequence of behaviors. 
 
 The actual behaviors that are being linked are the ones listed in `BehaviorData2`.
 
-How they are linked, is not clear at all, at least not at first glance.
-You'll notice throughout the entire BPD, there's all these wierd looking numbers, that seem completely random.
+How they are linked, is not clear at all, at least not at first glance.  You'll notice throughout the entire BPD, there's all these wierd looking numbers, that seem completely random.
 
 Well, they're not random. These numbers are actually the things that connect everything together, in a 'connect the dots' kind of fashion.
 
@@ -104,6 +109,8 @@ Combining this with the name `ArrayIndexAndLength`, it makes sense that it means
 
 Now that we know how to read the weird numbers, lets see how a BPD uses them to 'connect the dots'.
 
+### Following ConsolidatedOutputLinkData
+
 Every sequence needs a start, so let's start there, how do we find the first behavior in the sequence?
 
 Naturally, the behavior in question is somewhere in `BehaviorData2`. The first weird number that we need is the `OutputLinks` of the event that triggers this sequence, which happens to be the number that we analyzed above.
@@ -111,8 +118,7 @@ We know that this number, `196609`, actually means `3` and `1`.
 
 You might think: "alright, so the first behavior is the one at `index 3` of `BehaviorData2`", but, you'd be wrong.
 
-All pointers towards behaviors are actually rerouted trough `ConsolidatedOutputLinkData`.
-This means, the thing we just found is whatever the things are at `index 3 through 3` (`length 1`) of `ConsolidatedOutputLinkData`, which is the single element `LinkIdAndLinkedBehavior=0,ActivateDelay=0.000000`.
+All pointers towards behaviors are actually rerouted trough `ConsolidatedOutputLinkData`.  This means that the thing we just found is whatever the things are at `index 3 through 3` (`length 1`) of `ConsolidatedOutputLinkData`, which is the single element `LinkIdAndLinkedBehavior=0,ActivateDelay=0.000000`.
 
 Now, this being a great example, `LinkIdAndLinkedBehavior=0` is actually one of those compound numbers, except this time it represents a `LinkId` of `0` and a `linkedBehavior` of `0`, which combines to a total number of `0`.
 
@@ -136,6 +142,7 @@ We now know the starting point of our sequence. All that's left is to figure out
 Luckily, if you were able to follow along this far, that part is relatively easy. Each entry in the `BehaviorData2` array, contains a field `OutputLinks`.
 
 This field tells us which behaviors follow this one. Again, this is one of these compound numbers, and since it is used to eventually point us to other behaviors, it will first point us to `ConsolidatedOutputLinkData`, just like with the initial link.
+
 In this case, our compound number is `2`, which translates to an `ArrayIndex` of `0` and a `Length` of `2`, after doing the binary conversion.
 
 This means we look at the two entries (`length 2`) starting at `index 0`, so concretely, we look at the elements at `index 0` and `index 1`.
@@ -158,9 +165,11 @@ So, the two behaviors following the initial behavior are those stored at `index 
 
 These are the `Behavior_CompareFloat` and `Behavior_PostAkEvent` behaviors. Following the same procedure, we find that the `Behavior_PostAkEvent` isn't followed by anything, and `Behavior_CompareFloat` is followed by the `Behavior_SimpleMath`, trough the _third element_ of `ConsolidatedOutputLinkData`.
 
+### BPD Variables
+
 So, we now know how the behaviors are linked together, but how do the behaviors know what to do?
 
-Some  behaviors work fine as a standalone behavior, like `Behavior_Explode`. Others, like `Behavior_SimpleMath` require some sort of input/output to work their magic.
+Some behaviors work fine as a standalone behavior, like `Behavior_Explode`. Others, like `Behavior_SimpleMath` require some sort of input/output to work their magic.
 
 For the amp shield example we're using, shield stats are of particular interest. Such data is conveyed trough `variables`, or `properties `if you will.
 
@@ -189,7 +198,7 @@ From these 3 indices (`2`,`4` and `5`) (and yes, they are actually just indices,
 
 Indices `2`, `4` and `5` point towards the numbers `1`, `2` and `1` respectively. This makes sense, as that behavior is the thing that actually causes amp drain, so `1` corresponds to current shield value, and `2` corresponds to the amp drain of the shield.
 
-It the performs `1`-`2`, and writes it to its `BVARLINK_Output` variable `Result`, which happens to be the same variable as `A`, or the current shield value.
+It then performs the calculation `1`-`2`, and writes it to its `BVARLINK_Output` variable `Result`, which happens to be the same variable as `A`, or the current shield value.
 
 Finally, these numbers in `ConsolidatedLinkedVariables` are actually another layer of indices. This time, they point towards `VariableData` of the BPD.
 
@@ -198,6 +207,16 @@ Concretely, this means that the first `(Name=,Type=BVAR_Attribute)` you see in t
 This was a humongous wall of text, but that is how the dots of a BPD are connected. Once you understand what's going on, this image should help you to keep the things organized: 
 
 ![Relationship between BPD variables](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/var_relationships.png)
+
+### Oddities with LinkIdAndLinkedBehavior
+
+The Two's Compliment numbers that was discussed above makes total sense when looking at `OutputLinks.ArrayIndexAndLength` or `OutputVariables.ArrayIndexAndLength` variables.  The top sixteen bits is the array index to start from, and the bottom sixteen is how many to process.  These variables come out looking very nice in the Two's Compliment Calculator which we've linked to.
+
+The `LinkIdAndLinkedBehavior` variables inside `ConsolidatedOutputLinkData`, though, seem much more weird.  To go back to the example above, we had a value of `-16777214`, which already looks strange since it's a negative number.  Using the Two's Compliment Calculator, we get `-256` and `2`.  The `2` makes sense, but why would an ID be negative?  Computer data doesn't tend to use negative numbers as IDs, after all...
+
+The binary value of `-16777214` is: `11111111 00000000 00000000 00000010`.  That second group of eight bits (the second byte of the value) is all zeroes.  Well, it turns out that across all of the BPDs in both Borderlands 2 and TPS, that's true for every single value inside all `ConsolidatedOutputLinkData` arrays.  And in fact, if we decide to interpret the first eight bits as a single "unsigned" value all to itself, the "Link ID" referenced in `LinkIdAndLinkedBehavior` often makes a lot more sense.  Instead of `-256`, the `11111111` would get interpreted as `255`, and many of the other cases throughout the Borderlands data make much more sense as well: there will often be values which range from `0` to about `15` or so.
+
+A full breakdown of the distribution of Link IDs across BL2 and TPS, if we consider the Link ID to be the "top" byte of that value (as opposed to the top two bytes, as the Two's Compliment Calculator does) [can be found here](https://gist.github.com/apocalyptech/312e02d3e2f95b091a7626fbfbc432fe).
 
 # Lesson Four: How Do We Edit a BPD?
 
