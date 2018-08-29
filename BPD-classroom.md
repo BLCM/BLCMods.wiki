@@ -10,6 +10,11 @@ that said don't annoy him about this stuff since its complicated.
     - [BPD Variables](#bpd-variables)
     - [Oddities with LinkIdAndLinkedBehavior](#oddities-with-linkidandlinkedbehavior)
   - [Lesson Four: How Do We Edit a BPD?](#lesson-four-how-do-we-edit-a-bpd)
+    - [Things We Definitely Cannot Change](#things-we-definitely-cannot-change)
+    - [What We Can Change](#what-we-can-change)
+    - [Unlinking Variables](#unlinking-variables)
+    - [Variable Swapping](#variable-swapping)
+    - [Modifying delay values in ConsolidatedOutputLinkData](#modifying-delay-values-in-consolidatedoutputlinkdata)
     - [Removing and Adding Behaviors](#removing-and-adding-behaviors)
   - [Lesson Five: Limitations of BPD Editing](#lesson-five-limitations-of-bpd-editing)
   - [Lesson Six: Another Example](#lesson-six-another-example)
@@ -220,7 +225,7 @@ A full breakdown of the distribution of Link IDs across BL2 and TPS, if we consi
 
 # Lesson Four: How Do We Edit a BPD?
 
-So, you've managed to get this far without being intimidated by a wall of text? Good on ya! grab a beer or something to celebrate.
+So, you've managed to get this far without being intimidated by a wall of text? Good on ya! Grab a beer or something to celebrate.
 
 Once you understand it till here, it will only get easier.
 
@@ -232,14 +237,42 @@ Remember those `Behavior_Delay` things that you tried to change once with no luc
  
 That is because `Behavior_Delay` uses input variables, and each time the BPD is executed, the value inside the `Behavior_Delay` is overwritten with this new input.
 
-BPDs are also subject to change mid-game (in particular, the CachedProperty of the `ConsolidatedVariableLinkData`), all changes we make to a BPD must be done trough hotfix, where we navigate the various arrays and fields to the exact thing we want to change, for each change we make.
+### Things We Definitely Cannot Change
 
-So, having said that, what can we change?
+The main thing to keep in mind is that we **cannot**, with our current understanding of BPDs, modify anything about `ConsolidatedVariableLinkData` and `VariableData`.
 
-There are multiple ways we can change things. We'll start with variable swapping.
+ - `ConsolidatedVariableLinkData` is modified by the game *each time the BPD is executed*, its `CachedProperty` is updated.
+ - **_We have no clue where the game is pulling the actual values from._**  By trial and error, and dumping in-game, one can usually piece together what a `(Name=,Type=BVAR_Attribute)` actually is, like `max shield`, for example.
 
-So, for instance, to make amp shields drain 100% of shield on each amp shot, we could replace the variable that is now using the amp drain variable, by the one that uses the current shield value.
-The new shield value will then always evaulate to `current shield - current shield = 0`.
+Since we don't even know how the game is getting all these values, we can't hope to modify them ~~with our current understanding~~.
+
+It is probably related to the `BVAR_Object` and `BVARLINK_Context` parts in the BPD, or possible it's coming from somewhere outside of the BPD, like maybe `LockedSkillDetailStr=<Locked>` in `GD_Shields.Skills.Impact_Shield_Skill`, or who knows where.
+
+### What We Can Change
+
+Fortunately, most of the rest of a BPD structure *is* fair game for editing, though juggling all the various variables, indexes, and two's-compliment numbers can make it a sometimes bewildering practice.  Note that all BPD edits *must* be done via Hotfix.  That's actually a boon, in the end, because it allows you to specify the exact value you want to edit rather than having to specify the whole `BehaviorSequence` at once.
+
+As with regular Borderlands modding (at least in BL2), one limitation is that we can't *add* elements to an existing array without redefining the whole array.  If you wanted to do something like add some new elements to `ConsolidatedOutputLinkData`, to link Behaviors differently than they already are, you may want to first set up a hotfix which just copies the "stock" array but adds a bunch of empty elements at the end (with their values set to `0`), and then use targetted hotfixes to set the values when appropriate.  Ideally you could do that alongside comments and folders inside your mod, so that it's clear what various parts of your edits are meant to do.  Merely setting the whole array all at once would be a little less clear to anyone else looking at the code (or even to yourself, a day or two after you're done dealing with it).
+
+### Unlinking Variables
+
+There are multiple ways we can change things. We'll start with unlinking variables.
+
+A few paragraphs above, `Behavior_Delay` was used as an example of a Behavior whose value you can't directly alter.  The Behavior tends to use input variables, so each time the Behavior is executed, any changes you tried to make earlier will get overwritten.  This is controlled by the `LinkedVariables.ArrayIndexAndLength` property inside the `BehaviorData2` array.
+
+Well, we can't change `ConsolidatedVariableLinkData` or `VariableData`, but we *can* alter the `LinkedVariables.ArrayIndexAndLength` property inside the `BehaviorData2` array.  So if you wanted to set a static custom delay right on a `Behavior_Delay` object, just find its entry inside `BehaviorData2` and use a hotfix like the following:
+
+```
+set GD_Whatever.Foo:BehaviorProviderDefinition_0 BehaviorSequences[X].BehaviorData2[Y].LinkedVariables.ArrayIndexAndLength 0
+```
+
+Substituting the proper object name, and `X` and `Y` for the proper indexes.  Then the behavior won't have a linked variable anymore, and you can hardcode whatever you like.
+
+Note that some behaviors may not work properly with their variables de-linked, but it can be useful in a variety of contexts.
+
+### Variable Swapping
+
+To make amp shields drain 100% of shield on each amp shot, we could replace the variable that is now using the amp drain variable, by the one that uses the current shield value.  The new shield value will then always evaulate to `current shield - current shield = 0`.
 
 From above, we know that the second operand of the `Behavior_SimpleMath` uses the variable at `index 4` of `ConsolidatedLinkedVariables`, and we know that the first operand is  `current shield`, which is `variable 1`.
 
@@ -254,15 +287,11 @@ If `Behavior_CompareFloat` does not return `true` (it checks if `current shield 
 So, if you plug in *two of the same variables* into the `Behavior_CompareFloat`, it will always return true, and hence, the BPD will continue execution no matter the `current shield` value.
 Notice that, to make continously draining amp shields, more needs to be done outside of the BPD, which we won't go over here.
 
+### Modifying delay values in ConsolidatedOutputLinkData
 
-Next we'll go over modifying Behavior delays. There are two ways we can go about this.
+We can alter `Behavior_Delay` objects by unlinking their variable bindings (or by changing the binding to some other variable in the BPD), but we can also specify our own delays on any behavior link in the BPD, by modifying `ConsolidatedOutputLinkData` elements.
 
- - The most commonly found way that the game makes a BPD wait is with a `Behavior_Delay`.
-
-A `Behavior_Delay` takes an `input` variable, which we can change to another variable in the BPD. 
-
- - Another way is by modifying  `ConsolidatedOutputLinkData`. Each entry of this array has two fields: `LinkIdAndLinkedBehavior`, which points towards a `behavior`, and `ActivateDelay`, which is a number of seconds the BPD waits before executing the linked behavior.
-   - Since this number *must* be positive, all we can do is make behaviors execute later.
+Each entry of this array has two fields: `LinkIdAndLinkedBehavior`, which points towards a Behavior object, and `ActivateDelay`, which is a number of seconds the BPD waits before executing the linked behavior.  Since this number *must* be positive, all we can do is make behaviors execute later.
 
 One could use this to make amp shields drain 1 second after firing, allowing you to get off multiple amp shots, and probably getting multiple drains afterwards, which would look like this
 
@@ -270,8 +299,7 @@ One could use this to make amp shields drain 1 second after firing, allowing you
 set GD_Shields.Skills.Impact_Shield_Skill:BehaviorProviderDefinition_0 BehaviorSequences[0].ConsolidatedOutputLinkData[3].ActivateDelay 1
 ```
 
-This method alone can't be used to remove delays completely, unless there is some variable in the BPD that seems to always be equal to 0.
-   - For instance, the Landscaper only has fixed variables at 0.2 seconds, so you can make the pellets explode quickly, but not instantly with this method.
+This method alone can't be used to remove delays completely, unless there is some variable in the BPD that seems to always be equal to 0.  For instance, the Landscaper only has fixed variables at 0.2 seconds, so you can make the pellets explode quickly, but not instantly with this method.
    
 ### Removing and Adding Behaviors
 
@@ -289,26 +317,23 @@ First off, we need to know what points to the `Behavior_CompareFloat`.
 
 As we discovered above, `Behavior_CompareFloat` is one of the two behaviors following the `Behavior_SetShieldTriggeredState`, where `Behavior_PostAkEvent` is the other behavior following `Behavior_SetShieldTriggeredState`. The goal now becomes to make `Behavior_SetShieldTriggeredState` point directly to `Behavior_PostAkEvent`  and `Behavior_SimpleMath`, which is the single behavior following `Behavior_CompareFloat`.
 
-From above we know that the OutputLinks of the `Behavior_SetShieldTriggeredState` points towards the two `(LinkIdAndLinkedBehavior=-16777214,ActivateDelay=0.000000)` and `(LinkIdAndLinkedBehavior=-16777213,ActivateDelay=0.000000)` entries in `ConsolidatedOutputLinkData`, which in turn mean `linkID -256` with `LinkedBehaviors 2` and `3`.
+From above we know that the OutputLinks of the `Behavior_SetShieldTriggeredState` points towards the two `(LinkIdAndLinkedBehavior=-16777214,ActivateDelay=0.000000)` and `(LinkIdAndLinkedBehavior=-16777213,ActivateDelay=0.000000)` entries in `ConsolidatedOutputLinkData`, which in turn mean `linkID -256` (or `255`, depending on how you want to interpet Link IDs) with `LinkedBehaviors 2` and `3`.
 
-We want the `linkedBehaviors` to now be `1` and `3`, since `1` is `Behavior_SimpleMath`, and `2` is `Behavior_CompareFloat`.
-Converting a `linkID` of `-256` and a `LinkedBehavior` to a single number yields `-16777215`.
+We want the `linkedBehaviors` to now be `1` and `3`, since `1` is `Behavior_SimpleMath`, and `2` is `Behavior_CompareFloat`.  Converting a `linkID` of `-256` and a `LinkedBehavior` to a single number (via the Two's Compliment Calculator) yields `-16777215`.
 
-The final code for this rewiring thus becomes
+The final code for this rewiring thus becomes:
 
 ```
 set GD_Shields.Skills.Impact_Shield_Skill:BehaviorProviderDefinition_0 BehaviorSequences[0].ConsolidatedOutputLinkData[0].LinkIdAndLinkedBehavior -16777215
 ```
 
-
 The procedure for adding behaviors is similar, but, we have far less experience with that, and from what we know from `@FromDarkHell` and `@the_Nocturni`, it's much more .... volatile, from the attempts they had with it.
 
 To add a new behavior to the BPD, the first step is to add it to the `BehaviorData2` array. This is again done trough hotfix, but you'll need to copy-paste the entire old array, and append the new behaviors to it.
 
-When adding a new behavior, the cleanest way to do it is to leave `LinkedVariables` and `OutputLinks` both being equal to `(ArrayIndexAndLength=0)`, and give them the proper values in a later hotfix.
+As mentioned above, when adding a new behavior, the cleanest way to do it is to leave `LinkedVariables` and `OutputLinks` both being equal to `(ArrayIndexAndLength=0)`, and give them the proper values in a later hotfix.  That way your edits can be as small as possible, and organized neatly in your mod, with comments and categories to make it clear what you're changing and where.
 
-For this it is important to realize that, just like regular set commands, the order of hotfixes do matter.
-   - hotfixes are executed in the order they are in the filtertool. (top -> down)
+For this it is important to realize that, just like regular set commands, the order of hotfixes do matter.  Hotfixes are executed in the order they are shown in BLCMM. (top -> down)
    
 This means you can first create a big `array`, and in a later hotfix, modifify what you just created.
 
@@ -318,16 +343,7 @@ After that it's a matter of having an existing behavior in the BPD link towards 
 
 # Lesson Five: Limitations of BPD Editing
 
-So, we now have 3 ways to modify BPDs, we can rewire them, remap the variables, and mess with delays.
-
-We however can not modify `ConsolidatedVariableLinkData` and `VariableData`.
-
- - The reason for this is twofold. First off, `ConsolidatedVariableLinkData` is modified by the game *each time the BPD is executed*, its `CachedProperty` is updated.
- - The second reason is that **_we have no clue where the game is pulling the actual values from_**. By trial and error, and dumping in-game, one can usually piece together what a `(Name=,Type=BVAR_Attribute)` actually is, like `max shield`, for example.
-
-Since we don't even know how the game is getting all these values, we can't hope to modify them ~~with our current understanding~~
-
-It is probably related to the `BVAR_Object` and `BVARLINK_Context` parts in the BPD, or possible it's coming from somewhere outside of the BPD, like maybe `LockedSkillDetailStr=<Locked>` in `GD_Shields.Skills.Impact_Shield_Skill`, or who knows where.
+As mentioned above near the beginning of Lesson Four, we can't modify anything about `ConsolidatedVariableLinkData` and `VariableData`, at least with our current understanding of how BPDs work.
 
 Consequently, when adding behaviors to a BPD, you are inherently limited to behaviors that do not require inputs/outputs, or at least only those inputs/outputs that are already present in the BPD you are changing.
 
@@ -337,7 +353,7 @@ All in all, with these 3 methods of changing BPD's, we're more or less free to m
 
 # Lesson Six: Another Example
 
-As a conclusion to this class, we'll consider a different example: custom delay spikers.
+As a conclusion to this class, we'll consider a different example: custom delay spikers.  We could use the "Unlinking Variables" method to disable the Delay behavior, but in this example we'll instead bypass the Delay behavior entirely, to give an example about how that would work.  (This is the technique you'd be using to make more advanced BPD edits.)
 
 You know those spiker pistols, which take `1.8` or so seconds to detonate, meaning that enemies don't die when you want them to?
 
@@ -346,6 +362,10 @@ We can change that with BPD edits.
 First off, for those reading alone, the BPD in question is `GD_Weap_Pistol.Projectiles.Projectile_Spiker:BehaviorProviderDefinition_0`, and it looks like this: 
 
 ![BPD Dump for Spiker pistols](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/spiker_dump.png)
+
+The relevant bit on a graph for the BPD looks like this:
+
+![BPD Graph for Spiker pistols](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/spiker_graph.png)
 
 So, the problem in this BPD would be our friend `Behavior_Delay`. Step one will be to get rid of that one. `Behavior_Delay` is the 6th element, so it has `index 5` in `BehaviorData2`.
 
