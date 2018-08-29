@@ -77,7 +77,7 @@
       - [[Resource: WeaponAttributeDefinitions]]
       - [[Resource: WeaponPartDefinition]]
 
-### BehaviorProviderDefinition Documentation
+### BehaviorProviderDefinition/Kismet Documentation
 
 *(If you don't know what this is already, it's not for you.  They're quite complex.  Get used to modding other stuff first, and then come back here once you've levelled up a few times.)*
 
