@@ -83,4 +83,4 @@
 
 - [[Kismet Sequence and BehaviorProviderDefinition Basics]]
 - [[BPD Classroom]]
-- [apocalyptech's BPD graph generator](http://apocalyptech.com/games/bl-bpd/) ([sourcecode](https://github.com/apocalyptech/borderlands-bpd))
+- [apocalyptech's BPD/Kismet graph generator](http://apocalyptech.com/games/bl-bpd/) ([sourcecode](https://github.com/apocalyptech/borderlands-bpd))
