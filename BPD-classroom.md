@@ -2,7 +2,7 @@ Almost everything in here is courtesy of **LightChaosMan** so go say thanks,
 that said don't annoy him about this stuff since its complicated.
 
 - Table of contents
-  - [Lesson zero: Useful Tools](#lesson-zero-useful-tools)
+  - [Lesson Zero: Useful Tools](#lesson-zero-useful-tools)
   - [Lesson One: What is a BPD?](#lesson-one-what-is-a-bpd)
   - [Lesson Two: What a BPD Looks Like](#lesson-two-what-a-bpd-looks-like)
   - [Lesson Three: How Does a BPD Work?](#lesson-three-how-does-a-bpd-work)
@@ -28,28 +28,27 @@ Additionally, some older tools are still available:
 
 # Lesson One: What is a BPD?
 
-BPDs govern most interesting stuff in the game.
+BPDs, along with Kismets, govern some of the most interesting stuff in the game.
 
-NPC's transfering during quests, the Butcher ammo gimmick, intersting skills like blood soaked shields, all action skills, amp shields, enemies spawning attached to each other and 100s of more things probably.
+NPC's transfering during quests, the Butcher ammo gimmick, intersting skills like blood soaked shields, all action skills, amp shields, enemies spawning attached to each other, and 100s of other things in the game.
 
-What does a BPD do? 
+Borderlands has a bunch of `Behavior_*` objects which do very simple activities.  A `Behavior_SimpleAnimPlay` behavior will start an animation, a `Behavior_SpawnItems` behavior will spawn some items int he world, and a `Behavior_TriggerDialogEvent` behavior will trigger some dialog, for instance.
 
-* Well, it's all in the name, it provides behavior to whatever it is it is attached to.
-Some things that have just a single behavior, like splash damage, can use the `Behavior_xxxxx` directly.
+BPDs are attached to specific objects in the game (like an enemy, a projectile, a container, etc) and collect a group of these individual `Behavior_*` objects together using a bunch of logic, so that more complex things can happen.  **_If you need more than one Behavior to accomplish your goal, a BPD comes into play._**
 
-**_If you need more than one Behavior to accomplish your goal, a BPD comes into play._**
+For example, for an amp shields, the BPD more or less translates to:
 
-A BPD will combine multiple Behaviors into a single neat package, that works on it's own. 
-It can be thought of as a different level of code inside the Borderlands code.
+1. When a shot is fired:
+  1. If the current shield value is at maximum, then damage the shield
+  1. Play a sound effect.
 
-This is because you can make the separate Behaviors in a BPD affect one another.
+The graph for this, via the [BPD/Kismet Grapher](http://apocalyptech.com/games/bl-bpd/), looks like this:
 
-For example, with amp shields, the BPD more or less translates to 
-`If current shield == max shield` then `damage shield` and `play sound effect`
+![Amp Shield BPD Graph](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/amp_shield_graph.png)
 
-All 3 code blocks above are separate Behaviors, and the latter two will only be executed if they get the okay sign from the first.
+There are a total of four `Behavior` objects referenced in there, and the logic of the BPD is what ties them together and ensures that things happen in the proper order.
 
-Like this, you can create complicated if-then-else things, with random chance, delay and whatnot in between, hence my comparison to a different level of code.
+Using BPDs, you can create complicated if-then-else constructs, with random chance, delay and whatnot in between.  In the end, it's about as close as you can get to actual programming inside Borderlands modding.
 
 If you want an example of a full blown web of behaviors, have a look at the BPD of an action skill.
 
