@@ -1,24 +1,19 @@
 Almost everything in here is courtesy of **LightChaosMan** so go say thanks,
 that said don't annoy him about this stuff since its complicated.
 
-***
-
 - Table of contents
-
   - [Lesson one: What is a BPD to begin with?](#lesson-one-what-is-a-bpd-to-begin-with)
   - [Lesson two: what a BPD looks like](#lesson-two-what-a-bpd-looks-like)
   - [Lesson three: How does a BPD work?](#lesson-3-how-does-a-bpd-work)
   - [Lesson four: How do we edit a BPD?](#lesson-4-how-do-we-edit-a-bpd)
+    - [Removing and Adding Behaviors](#removing-and-adding-behaviors)
   - [Lesson five: Limitations of BPD editing](#lesson-5-limitations)
   - [Lesson six: Another example](#lesson-6-another-example)
   - [Conclusion](#concluding-notes)
 
-***
-
 Welcome to the BPD-classroom. Here we will be explaining how BPDs (Behavior Provider Definition) work, and how you can change them, without crashing your game, as well as the parts that are currently unknown.
 
-***
-### Lesson one: What is a BPD to begin with?
+# Lesson one: What is a BPD to begin with?
 
 BPDs govern most interesting stuff in the game.
 
@@ -27,7 +22,7 @@ NPC's transfering during quests, the Butcher ammo gimmick, intersting skills lik
 What does a BPD do? 
 
 * Well, it's all in the name, it provides behavior to whatever it is it is attached to.
-Some things that have just a single behavior, like splash damage, can use the Behavior_xxxxx directly.
+Some things that have just a single behavior, like splash damage, can use the `Behavior_xxxxx` directly.
 
 **_If you need more than one Behavior to accomplish your goal, a BPD comes into play._**
 
@@ -45,16 +40,13 @@ Like this, you can create complicated if-then-else things, with random chance, d
 
 If you want an example of a full blown web of behaviors, have a look at the BPD of an action skill.
 
-
-***
-
-### Lesson two: what a BPD looks like 
+# Lesson two: what a BPD looks like 
 
 Alright, so we know it does cool stuff, but what does it actually look like?
 
 we'll be using one main BPD during this tutorial, which is the one chaos used to teach myself how they work, the BPD for amp shields. `GD_Shields.Skills.Impact_Shield_Skill:BehaviorProviderDefinition_0`
 
-Using a certain awesome tool, you can make it look somewhat organized, as shown here ![](http://i.imgur.com/nCepyus.png)
+Using a certain awesome tool, you can make it look somewhat organized, as shown here ![BPD Dump inside BLCMM's Object Explorer](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/bpd_dump.png)
 
 Like in the example above, all BPDs contain an array `BehaviorSequence`. This array will usually only contain a single entry, which is the actual `BehaviorSequence` we're interested in.
 
@@ -71,8 +63,7 @@ You'll notice throughout the entire BPD, there's all these wierd looking numbers
 
 Well, they're not random. These numbers are actually the things that connect everything together, in a 'connect the dots' kind of fashion.
 
-***
-### Lesson 3: How does a BPD work?
+# Lesson 3: How does a BPD work?
 
 Alright, let's start with the cornerstone of BPDs, the magic that's used to connect everything: what do all those weird looking numbers mean?
 
@@ -194,10 +185,9 @@ Concretely, this means that the first `(Name=,Type=BVAR_Attribute)` you see in t
 
 This was a humongous wall of text, but that is how the dots of a BPD are connected. Once you understand what's going on, this image should help you to keep the things organized: 
 
-![](https://i.imgur.com/qo04Lv0.png)
+![Relationship between BPD variables](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/var_relationships.png)
 
-***
-### Lesson 4: How do we edit a BPD?
+# Lesson 4: How do we edit a BPD?
 
 So, you've managed to get this far without being intimidated by a wall of text? Good on ya! grab a beer or something to celebrate.
 
@@ -209,7 +199,7 @@ Unlike most things in this game, behaviors and BPDs are **_NOT_** static. That i
 
 Remember those `Behavior_Delay` things that you tried to change once with no luck?
  
-That is because Behavior_delay uses input variables, and each time the BPD is executed, the value inside the `Behavior_Delay` is overwritten with this new input.
+That is because `Behavior_Delay` uses input variables, and each time the BPD is executed, the value inside the `Behavior_Delay` is overwritten with this new input.
 
 BPDs are also subject to change mid-game (in particular, the CachedProperty of the `ConsolidatedVariableLinkData`), all changes we make to a BPD must be done trough hotfix, where we navigate the various arrays and fields to the exact thing we want to change, for each change we make.
 
@@ -238,7 +228,7 @@ Next we'll go over modifying Behavior delays. There are two ways we can go about
 
  - The most commonly found way that the game makes a BPD wait is with a `Behavior_Delay`.
 
-A Behavior_Delay takes an `input` variable, which we can change to another variable in the BPD. 
+A `Behavior_Delay` takes an `input` variable, which we can change to another variable in the BPD. 
 
  - Another way is by modifying  `ConsolidatedOutputLinkData`. Each entry of this array has two fields: `LinkIdAndLinkedBehavior`, which points towards a `behavior`, and `ActivateDelay`, which is a number of seconds the BPD waits before executing the linked behavior.
    - Since this number *must* be positive, all we can do is make behaviors execute later.
@@ -252,7 +242,7 @@ set GD_Shields.Skills.Impact_Shield_Skill:BehaviorProviderDefinition_0 BehaviorS
 This method alone can't be used to remove delays completely, unless there is some variable in the BPD that seems to always be equal to 0.
    - For instance, the Landscaper only has fixed variables at 0.2 seconds, so you can make the pellets explode quickly, but not instantly with this method.
    
-***
+### Removing and Adding Behaviors
 
 Next on the agenda is actually rewiring a BPD, removing and adding of behaviors.
 
@@ -295,9 +285,7 @@ After you have the behavior plugged in, you're gonna need one or more entries in
 
 After that it's a matter of having an existing behavior in the BPD link towards the new `ConsolidatedOutputLinkData` entry, and it should<sup>tm</sup> be done.
 
-***
-
-### Lesson 5: Limitations
+# Lesson 5: Limitations
 
 So, we now have 3 ways to modify BPDs, we can rewire them, remap the variables, and mess with delays.
 
@@ -316,9 +304,7 @@ Having said that, there's probably also some cross-DLC mixing issues, like some 
 
 All in all, with these 3 methods of changing BPD's, we're more or less free to modify a BPD any way we want in it's original sandbox, and if we're lucky we can bring in a new toy, but nothing too spectacular.
 
-***
-
-### Lesson 6: Another example
+# Lesson 6: Another example
 
 As a conclusion to this class, we'll consider a different example: custom delay spikers.
 
@@ -328,7 +314,7 @@ We can change that with BPD edits.
 
 First off, for those reading alone, the BPD in question is `GD_Weap_Pistol.Projectiles.Projectile_Spiker:BehaviorProviderDefinition_0`, and it looks like this: 
 
-![](https://i.imgur.com/AsSpGqc.png)
+![BPD Dump for Spiker pistols](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/spiker_dump.png)
 
 So, the problem in this BPD would be our friend `Behavior_Delay`. Step one will be to get rid of that one. `Behavior_Delay` is the 6th element, so it has `index 5` in `BehaviorData2`.
 
@@ -357,9 +343,8 @@ set GD_Weap_Pistol.Projectiles.Projectile_Spiker:BehaviorProviderDefinition_0 Be
 
 And with that, we have custom-delay spikers.
 
-***
+# Concluding Notes
 
-### concluding notes:
 Even with all this knowledge & stuff, it's very easy to make a mistake, do something the game doesn't like, or otherwise crash your game.
 
 BPD's are sensitive bastards, so if you're gonna attempt to edit them, don't get mad if your game decides to crash on you, multiple times. Especially, since a core part of it is inherently still just trail and error.
