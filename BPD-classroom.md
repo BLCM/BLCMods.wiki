@@ -2,18 +2,31 @@ Almost everything in here is courtesy of **LightChaosMan** so go say thanks,
 that said don't annoy him about this stuff since its complicated.
 
 - Table of contents
-  - [Lesson one: What is a BPD to begin with?](#lesson-one-what-is-a-bpd-to-begin-with)
-  - [Lesson two: what a BPD looks like](#lesson-two-what-a-bpd-looks-like)
-  - [Lesson three: How does a BPD work?](#lesson-3-how-does-a-bpd-work)
-  - [Lesson four: How do we edit a BPD?](#lesson-4-how-do-we-edit-a-bpd)
+  - [Lesson zero: Useful Tools](#lesson-zero-useful-tools)
+  - [Lesson One: What is a BPD?](#lesson-one-what-is-a-bpd)
+  - [Lesson Two: What a BPD Looks Like](#lesson-two-what-a-bpd-looks-like)
+  - [Lesson Three: How Does a BPD Work?](#lesson-three-how-does-a-bpd-work)
+  - [Lesson Four: How Do We Edit a BPD?](#lesson-four-how-do-we-edit-a-bpd)
     - [Removing and Adding Behaviors](#removing-and-adding-behaviors)
-  - [Lesson five: Limitations of BPD editing](#lesson-5-limitations)
-  - [Lesson six: Another example](#lesson-6-another-example)
-  - [Conclusion](#concluding-notes)
+  - [Lesson Five: Limitations of BPD Editing](#lesson-five-limitations-of-bpd-editing)
+  - [Lesson Six: Another Example](#lesson-six-another-example)
+  - [Concluding Notes](#concluding-notes)
 
 Welcome to the BPD-classroom. Here we will be explaining how BPDs (Behavior Provider Definition) work, and how you can change them, without crashing your game, as well as the parts that are currently unknown.
 
-# Lesson one: What is a BPD to begin with?
+# Lesson Zero: Useful Tools
+
+There are a couple of tools which may come in useful as you start diving into BPDs.
+
+- [[BLCMM|Borderlands Community Mod Manager]] is the main tool which you should already be quite familiar with.  Its Object Explorer will be invaluable in taking a look at BPDs and navigating around to find out how things work.  (And, of course, you'll be using it to make whatever changes you want to make.)
+- [FT/BLCMM Explorer](https://github.com/apocalyptech/ft-explorer) is a tree-based view into the same data available in BLCMM's Object Explorer, and is sometimes useful as a higher-level overview.  BLCMM's OE should still be your first stop for data, but it may be useful to have this as well (it's useful for getting a nice visual list of all the Behaviors inside a BPD, for instance)
+- [BPD/Kismet Grapher](http://apocalyptech.com/games/bl-bpd/) ([sourcecode](https://github.com/apocalyptech/borderlands-bpd)) is an online tool to generate nice visual graphs of BPDs (and Kismet sequences, though we won't be talking about those here).  These graphs are just about invaluable to get a feel for how a BPD actually flows, without having to do a ton of legwork yourself.
+
+Additionally, some older tools are still available:
+
+- [Adudney's Behavior Tool](https://github.com/adudney/BL2_Behavior) can also be used to get a feel for the structure of BPDs, though it's been largely superceded by the BPD/Kismet Grapher.
+
+# Lesson One: What is a BPD?
 
 BPDs govern most interesting stuff in the game.
 
@@ -40,7 +53,7 @@ Like this, you can create complicated if-then-else things, with random chance, d
 
 If you want an example of a full blown web of behaviors, have a look at the BPD of an action skill.
 
-# Lesson two: what a BPD looks like 
+# Lesson Two: What a BPD Looks Like
 
 Alright, so we know it does cool stuff, but what does it actually look like?
 
@@ -63,7 +76,7 @@ You'll notice throughout the entire BPD, there's all these wierd looking numbers
 
 Well, they're not random. These numbers are actually the things that connect everything together, in a 'connect the dots' kind of fashion.
 
-# Lesson 3: How does a BPD work?
+# Lesson Three: How Does a BPD Work?
 
 Alright, let's start with the cornerstone of BPDs, the magic that's used to connect everything: what do all those weird looking numbers mean?
 
@@ -187,7 +200,7 @@ This was a humongous wall of text, but that is how the dots of a BPD are connect
 
 ![Relationship between BPD variables](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/var_relationships.png)
 
-# Lesson 4: How do we edit a BPD?
+# Lesson Four: How Do We Edit a BPD?
 
 So, you've managed to get this far without being intimidated by a wall of text? Good on ya! grab a beer or something to celebrate.
 
@@ -285,7 +298,7 @@ After you have the behavior plugged in, you're gonna need one or more entries in
 
 After that it's a matter of having an existing behavior in the BPD link towards the new `ConsolidatedOutputLinkData` entry, and it should<sup>tm</sup> be done.
 
-# Lesson 5: Limitations
+# Lesson Five: Limitations of BPD Editing
 
 So, we now have 3 ways to modify BPDs, we can rewire them, remap the variables, and mess with delays.
 
@@ -304,7 +317,7 @@ Having said that, there's probably also some cross-DLC mixing issues, like some 
 
 All in all, with these 3 methods of changing BPD's, we're more or less free to modify a BPD any way we want in it's original sandbox, and if we're lucky we can bring in a new toy, but nothing too spectacular.
 
-# Lesson 6: Another example
+# Lesson Six: Another Example
 
 As a conclusion to this class, we'll consider a different example: custom delay spikers.
 
@@ -348,14 +361,6 @@ And with that, we have custom-delay spikers.
 Even with all this knowledge & stuff, it's very easy to make a mistake, do something the game doesn't like, or otherwise crash your game.
 
 BPD's are sensitive bastards, so if you're gonna attempt to edit them, don't get mad if your game decides to crash on you, multiple times. Especially, since a core part of it is inherently still just trail and error.
-
-Adudney has made a tool quite a while back that can do (some of) these binary conversions automatically, to reveal the actual structure of a BPD.
- - [found here](https://github.com/adudney/BL2_Behavior)
- 
-FromDarkHell also made a similar tool which provides more details, but that's currently only working by editing the source code of the filtertool.
- - Found not here it's currently only for him the selfish bastard.
-
-At some point someone will release a properly working tool to make these edits a lot less tedious. Until then it's a crappy way to work, sadly
 
 And, that's basically it folks. Nothing too complicated, right? 
 
