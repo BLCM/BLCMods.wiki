@@ -36,11 +36,11 @@ Borderlands has a bunch of `Behavior_*` objects which do very simple activities.
 
 BPDs are attached to specific objects in the game (like an enemy, a projectile, a container, etc) and collect a group of these individual `Behavior_*` objects together using a bunch of logic, so that more complex things can happen.  **_If you need more than one Behavior to accomplish your goal, a BPD comes into play._**
 
-For example, for an amp shields, the BPD more or less translates to:
+For example, for amp shields, the BPD more or less translates to:
 
-1. When a shot is fired:
-  1. If the current shield value is at maximum, then damage the shield
-  1. Play a sound effect.
+1. When a shot is fired
+    1. If the current shield value is at maximum, then damage the shield
+    2. Play a sound effect.
 
 The graph for this, via the [BPD/Kismet Grapher](http://apocalyptech.com/games/bl-bpd/), looks like this:
 
