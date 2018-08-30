@@ -6,9 +6,11 @@ that said don't annoy him about this stuff since its complicated.
   - [Lesson One: What is a BPD?](#lesson-one-what-is-a-bpd)
   - [Lesson Two: What a BPD Looks Like](#lesson-two-what-a-bpd-looks-like)
   - [Lesson Three: How Does a BPD Work?](#lesson-three-how-does-a-bpd-work)
+    - [Understanding ArrayIndexAndLength](#understanding-arrayindexandlength)
+    - [Understanding LinkIdAndLinkedBehavior](#understanding-linkidandlinkedbehavior)
     - [Following ConsolidatedOutputLinkData](#following-consolidatedoutputlinkdata)
     - [BPD Variables](#bpd-variables)
-    - [Oddities with LinkIdAndLinkedBehavior](#oddities-with-linkidandlinkedbehavior)
+    - [A Note About Link IDs](#a-note-about-link-ids)
   - [Lesson Four: How Do We Edit a BPD?](#lesson-four-how-do-we-edit-a-bpd)
     - [Things We Definitely Cannot Change](#things-we-definitely-cannot-change)
     - [What We Can Change](#what-we-can-change)
@@ -29,11 +31,12 @@ There are a couple of tools which may come in useful as you start diving into BP
 - [[BLCMM|Borderlands Community Mod Manager]] is the main tool which you should already be quite familiar with.  Its Object Explorer will be invaluable in taking a look at BPDs and navigating around to find out how things work.  (And, of course, you'll be using it to make whatever changes you want to make.)
 - [FT/BLCMM Explorer](https://github.com/apocalyptech/ft-explorer) is a tree-based view into the same data available in BLCMM's Object Explorer, and is sometimes useful as a higher-level overview.  BLCMM's OE should still be your first stop for data, but it may be useful to have this as well (it's useful for getting a nice visual list of all the Behaviors inside a BPD, for instance)
 - [BPD/Kismet Grapher](http://apocalyptech.com/games/bl-bpd/) ([sourcecode](https://github.com/apocalyptech/borderlands-bpd)) is an online tool to generate nice visual graphs of BPDs (and Kismet sequences, though we won't be talking about those here).  These graphs are just about invaluable to get a feel for how a BPD actually flows, without having to do a ton of legwork yourself.
-- [Two's Compliment Calculator](http://www.convertforfree.com/twos-complement-calculator/) can be used to interpret some of the strange numbers found in BPDs, and talked about during Lesson Three.
+- [BPD Number Calculator](http://apocalyptech.com/games/bl-bpdnumbers/) is a little page to automatically convert the strange numbers you'll encounter inside BPDs, which are talked about in Lesson Three.
 
 Additionally, some older tools are still available:
 
 - [Adudney's Behavior Tool](https://github.com/adudney/BL2_Behavior) can also be used to get a feel for the structure of BPDs, though it's been largely superceded by the BPD/Kismet Grapher.
+- [Two's Compliment Calculator](http://www.convertforfree.com/twos-complement-calculator/) can be used to interpret some of the strange numbers found in BPDs, though the BPD Number Calculator is custom-made for the calculations in BL2 and TPS.
 
 # Lesson One: What is a BPD?
 
@@ -89,32 +92,38 @@ Well, they're not random. These numbers are actually the things that connect eve
 
 Alright, let's start with the cornerstone of BPDs, the magic that's used to connect everything: what do all those weird looking numbers mean?
 
-These numbers, are actually two numbers merged together, for efficiency and stuff.
+These numbers, are actually two numbers merged together, for efficiency and stuff.  This is implied by the names of the fields that precede these weird numbers, like `LinkIdAndLinkedBehavior` or `ArrayIndexAndLength`.
 
-This is implied by the names of the fields that precede these weird numbers, like `LinkIdAndLinkedBehavior` or `ArrayIndexAndLength`.
+### Understanding ArrayIndexAndLength
 
-Okay, so how are there two numbers in there?
+Okay, so how are there two numbers in there?  The answer is binary numbers.  Borderlands uses 32 bit integers for most things in the game, and these weird numbers are integers.
 
-The answer is binary numbers.
-
-Borderlands uses 32 bit integers for most things in the game, and these weird numbers are integers.
-
-So how do you put 2 numbers into a single 32 bit number? 
-
-Well, you give each number 16 bits, and then just push them together.
+So how do you put 2 numbers into a single 32 bit number?  There's a few ways, but one way is to give each number 16 bits, and then just push them together.
 
 So, lets look at a specific example, the first weird number in the BPD, in the `eventdata` of our example: `OutputLinks=(ArrayIndexAndLength=196609)`.
-If we convert `196609` to binary we find `110000000000000001`.
+If we convert `196609` to binary we find `00000000 00000011 00000000 00000001`.
 
-Since this is just two 16 bit numbers pushed together, we can split them by taking the rightmost 16 bits and whatever is leftover (since leading zer0's aren't shown).
+Since this is just two 16 bit numbers pushed together, we can split them by taking the rightmost 16 bits and whatever is leftover.
 
-This would turn `11 0000000000000001` into `11` and `1`, which are both binary numbers, representing `3` and `1` in base 10.
+This would turn `0000000000000011 0000000000000001` into `11` and `1`, which are both binary numbers, representing `3` and `1` in base 10.
 
 Combining this with the name `ArrayIndexAndLength`, it makes sense that it means that the number represents an `array index of 3`, and a `length of 1`, for whatever that may be used.
 
-Now that we know how to read the weird numbers, lets see how a BPD uses them to 'connect the dots'.
+There's a [custom-built calculator](http://apocalyptech.com/games/bl-bpdnumbers/) for doing these calculations both ways, which should greatly simplify the process.  If you want to take a look at the actual binary values involved, a more generic [calculator](http://www.convertforfree.com/twos-complement-calculator/) is available online as well.
+
+### Understanding LinkIdAndLinkedBehavior
+
+There's another class of compound number which we haven't run into yet but will soon, called `LinkIdAndLinkedBehavior`.  This is a compound number just like `ArrayIndexAndLength`, but rather than being split right down the middle, it's chopped up a little more finely.
+
+A number that we'll see shortly is `-16777214`, which translates in two's-compliment binary to `11111111 00000000 00000000 00000010`.  If we chopped that directly in half like we did for `ArrayIndexAndLength`, we'd end up with a very weird `-256` on the left-hand side.  Instead, numbers in `LinkIdAndLinkedBehavior` seem to have the "Link ID" be *just* the first 8 bits, and then the "Linked Behavior" is the last 16.  That second byte in there just gets ignored (that's been confirmed for all data in BL2 and TPS).
+
+So, for `LinkIdAndLinkedBehavior`, you take the first byte for Link ID, as a signed two's compliment byte, which means the Link ID in this case is `-1`, and then the behavior is binary `10` in this case, which is `2`.  So `-1` and `2`.  As with `ArrayIndexAndLength`, you can use the [BPD Number Calculator](http://apocalyptech.com/games/bl-bpdnumbers/) online to do all these calculations for you.
+
+*("Two's Compliment" is the style of binary encoding which allows negative numbers.  The [two's compliment calculator](http://www.convertforfree.com/twos-complement-calculator/) mentioned above can show you the binary values involved, though the custom-build BPD Number Calculator means that you shouldn't have to actually care.  Be sure to use the `32 bit` options at the generic calculator, if you do use it.)*
 
 ### Following ConsolidatedOutputLinkData
+
+Now that we know how to read the weird numbers, lets see how a BPD uses them to 'connect the dots'.
 
 Every sequence needs a start, so let's start there, how do we find the first behavior in the sequence?
 
@@ -125,7 +134,7 @@ You might think: "alright, so the first behavior is the one at `index 3` of `Beh
 
 All pointers towards behaviors are actually rerouted trough `ConsolidatedOutputLinkData`.  This means that the thing we just found is whatever the things are at `index 3 through 3` (`length 1`) of `ConsolidatedOutputLinkData`, which is the single element `LinkIdAndLinkedBehavior=0,ActivateDelay=0.000000`.
 
-Now, this being a great example, `LinkIdAndLinkedBehavior=0` is actually one of those compound numbers, except this time it represents a `LinkId` of `0` and a `linkedBehavior` of `0`, which combines to a total number of `0`.
+Now, `LinkIdAndLinkedBehavior=0` is one of those compound numbers, except this time it represents a `LinkId` of `0` and a `linkedBehavior` of `0`, which combines to a total number of `0`.
 
 For now, ignore `LinkId`, the thing we we are interested in the second number, the `LinkedBehavior`, which happens to also be `0`.
 
@@ -154,17 +163,9 @@ This means we look at the two entries (`length 2`) starting at `index 0`, so con
 
 These are the following two elements: `LinkIdAndLinkedBehavior=-16777214,ActivateDelay=0.000000` and `LinkIdAndLinkedBehavior=-16777213,ActivateDelay=0.000000`.
 
-Starting with `-16777214`, which translates to `1111111100000000 0000000000000010`, which translates to `-256` and `2`. Similarly, `-16777213` translates to `-256` and `3`.
+As stated above, `-16777214` translates to `11111111 00000000 00000000 00000010` in binary, and since `LinkIdAndLinkedBehavior` variables aren't just chopped in half, it translates to `-1` and `2`.  Similarly, `-16777213` translates to `-1` and `3`.
 
-This would be the moment to tell that we're using so called 2's complement to convert from and to binary notation, which is what enables negative numbers.
-
-To convert them yourself, you can use [something like this](http://www.convertforfree.com/twos-complement-calculator/).
-
-Whenever converting to binary, always use `32 bit` options, since that's what BL2 uses to generate these numbers in the first place.
-
-When converting back, leave in the leading zer0s, they are important for 2's complement.
-
-As before, we disregard the (negative) `linkIDs`, and look at just the `LinkedBehaviors`, for which we have found the indices `2` and `3`.
+As before, we'll disregard the Link IDs for now, and look at just the `LinkedBehaviors`, for which we have found the indices `2` and `3`.
 
 So, the two behaviors following the initial behavior are those stored at `index 2` and `3` of `BehaviorData2`, or _the third and fourth element, since in computer science, we count starting from 0_.
 
@@ -213,15 +214,11 @@ This was a humongous wall of text, but that is how the dots of a BPD are connect
 
 ![Relationship between BPD variables](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/var_relationships.png)
 
-### Oddities with LinkIdAndLinkedBehavior
+### A Note About Link IDs
 
-The Two's Compliment numbers that was discussed above makes total sense when looking at `OutputLinks.ArrayIndexAndLength` or `OutputVariables.ArrayIndexAndLength` variables.  The top sixteen bits is the array index to start from, and the bottom sixteen is how many to process.  These variables come out looking very nice in the Two's Compliment Calculator which we've linked to.
+We've been ignoring the "Link ID" part of `LinkIdAndLinkedBehavior` variables for now, and the exact specifics of how to use them are still a little bit vague (though as more people get into modding BPDs, our understanding is growing).  In some cases they seem to be used to control what Behaviors actually get called.  For instance, `Behavior_CompareInt`/`Behavior_CompareFloat`/etc behaviors seem to use the Link ID to know which links to follow, depending on the results of the comparison.  Likewise, that seems to be the case in `Behavior_RandomBranch` behaviors, which are seen frequently throughout the data.
 
-The `LinkIdAndLinkedBehavior` variables inside `ConsolidatedOutputLinkData`, though, seem much more weird.  To go back to the example above, we had a value of `-16777214`, which already looks strange since it's a negative number.  Using the Two's Compliment Calculator, we get `-256` and `2`.  The `2` makes sense, but why would an ID be negative?  Computer data doesn't tend to use negative numbers as IDs, after all...
-
-The binary value of `-16777214` is: `11111111 00000000 00000000 00000010`.  That second group of eight bits (the second byte of the value) is all zeroes.  Well, it turns out that across all of the BPDs in both Borderlands 2 and TPS, that's true for every single value inside all `ConsolidatedOutputLinkData` arrays.  And in fact, if we decide to interpret the first eight bits as a single "unsigned" value all to itself, the "Link ID" referenced in `LinkIdAndLinkedBehavior` often makes a lot more sense.  Instead of `-256`, the `11111111` would get interpreted as `255`, and many of the other cases throughout the Borderlands data make much more sense as well: there will often be values which range from `0` to about `15` or so.
-
-A full breakdown of the distribution of Link IDs across BL2 and TPS, if we consider the Link ID to be the "top" byte of that value (as opposed to the top two bytes, as the Two's Compliment Calculator does) [can be found here](https://gist.github.com/apocalyptech/312e02d3e2f95b091a7626fbfbc432fe).
+The case of having a Link ID of `-1` is still a little bit strange; it's possible that maybe that means that the link should be followed regardless of the results of any comparisons or the like being done in the Behavior.  In terms of frequency, `-1` is seen just slightly less than a Link ID of `0`.  A full breakdown of the distribution of Link IDs across BL2 and TPS, [can be found here](https://gist.github.com/apocalyptech/312e02d3e2f95b091a7626fbfbc432fe).  (Note that that page is showing `255` instead of `-1`.  The binary value `11111111` can be interpreted as either `255` or `-1`, depending on what makes sense, and the assumption while creating that page is different than what I think now.)
 
 # Lesson Four: How Do We Edit a BPD?
 
