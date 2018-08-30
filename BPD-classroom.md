@@ -56,7 +56,7 @@ For example, for amp shields, the BPD more or less translates to:
 
 The graph for this, via the [BPD/Kismet Grapher](http://apocalyptech.com/games/bl-bpd/), looks like this:
 
-![Amp Shield BPD Graph](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/amp_shield_graph.png)
+[![Amp Shield BPD Graph](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/amp_shield_graph.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/amp_shield_graph.png)
 
 There are a total of four `Behavior` objects referenced in there, and the logic of the BPD is what ties them together and ensures that things happen in the proper order.
 
@@ -72,7 +72,7 @@ We'll be using one main BPD during this tutorial -- the BPD for amp shields: `GD
 
 Dumping that object name inside BLCMM's Object Explorer will yield:
 
-![BPD Dump inside BLCMM's Object Explorer](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/bpd_dump.png)
+[![BPD Dump inside BLCMM's Object Explorer](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/bpd_dump.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/bpd_dump.png)
 
 All BPDs contain an array `BehaviorSequence`.  For simpler BPDs, this array will usually only contain a single entry, which is the actual `BehaviorSequence` we're interested in.  More complicated BPDs may have many more.
 
@@ -212,7 +212,7 @@ Concretely, this means that the first `(Name=,Type=BVAR_Attribute)` you see in t
 
 This was a humongous wall of text, but that is how the dots of a BPD are connected. Once you understand what's going on, this image should help you to keep the things organized: 
 
-![Relationship between BPD variables](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/var_relationships.png)
+[![Relationship between BPD variables](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/var_relationships.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/var_relationships.png)
 
 ### A Note About Link IDs
 
@@ -358,11 +358,11 @@ We can change that with BPD edits.
 
 First off, for those reading alone, the BPD in question is `GD_Weap_Pistol.Projectiles.Projectile_Spiker:BehaviorProviderDefinition_0`, and it looks like this: 
 
-![BPD Dump for Spiker pistols](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/spiker_dump.png)
+[![BPD Dump for Spiker pistols](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/spiker_dump.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/spiker_dump.png)
 
 The relevant bit on a graph for the BPD looks like this:
 
-![BPD Graph for Spiker pistols](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/spiker_graph.png)
+[![BPD Graph for Spiker pistols](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/spiker_graph.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/spiker_graph.png)
 
 So, the problem in this BPD would be our friend `Behavior_Delay`. Step one will be to get rid of that one. `Behavior_Delay` is the 6th element, so it has `index 5` in `BehaviorData2`.
 
