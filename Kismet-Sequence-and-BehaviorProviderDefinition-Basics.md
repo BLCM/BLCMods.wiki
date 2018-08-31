@@ -14,7 +14,7 @@ The best tool at the moment for visualizing what both Kismets and BPDs look like
 
 Kismet sequences are attached to level definitions themselves, and serve as a backbone for behavior throughout the level as a whole, and will often be involved in mission flow as well.  They control things like cutscene playback, elements like the floor masher puzzle in Lair of Infinite Agony, and a variety of other things.
 
-The term "Kismet" won't actually show up much (if at all) when browsing through Borderlands objects - the name comes from the terms that are used inside the Unreal UDK, which Borderlands developers use to create the game in the first place.  The [documentation for Unreal's Kismet Editor](https://api.unrealengine.com/udk/Three/KismetUserGuide.html) is a good read, just so you know the general kinds of things which Kismet Sequences will be used for, and to get a feel for how this all looks to actual developers.
+The term "Kismet" won't actually show up much (if at all) when browsing through Borderlands objects - the name comes from the terms that are used inside the Unreal UDK, which Borderlands developers use to create the game in the first place.  The [[Unreal Engine 3 Kismet User Guide]] is a good read, just so you know the general kinds of things which Kismet Sequences will be used for, and to get a feel for how this all looks to actual developers.
 
 The main `Sequence` objects which define a whole Kismet Sequence will be found at objects such as `
 Glacial_Dynamic.TheWorld:PersistentLevel.Main_Sequence`, which defines the sequences for Windshear Waste.  In FT/BLCMM Explorer, the tree starts out looking like this:
