@@ -78,6 +78,7 @@
       - [[Resource: WeaponPartDefinition]]
 - Archived Unreal Engine 3 Documentation
    - [[Unreal Engine 3 Console Commands]]
+   - [[Unreal Engine 3 Kismet User Guide]]
 
 ### BehaviorProviderDefinition/Kismet Documentation
 
