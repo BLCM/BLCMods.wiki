@@ -4,6 +4,25 @@ That page has since been taken down by Epic, and so it makes sense to have it ar
 
 It's worth noting that the *vast* majority of these commands are not actually useful to modders, but there may be a few things of interest regardless.
 
+- [General Commands](#general-commands)
+- [Debugging Commands](#debugging-commands)
+- [Statistics Commands](#statistics-commands)
+- [Memory and Performance Commands](#memory-and-performance-commands)
+- [Display Commands](#display-commands)
+- [Rendering Commands](#rendering-commands)
+  - [Texture Mip-Map Fading Commands](#texture-mip-map-fading-commands)
+- [Physics Commands](#physics-commands)
+- [Audio Commands](#audio-commands)
+- [Networking Commands](#networking-commands)
+- [Still Captures and Demo Recording Commands](#still-captures-and-demo-recording-commands)
+- [Movie Capture](#movie-capture)
+- [Gameplay Commands](#gameplay-commands)
+- [Navigation and Pathfinding Commands](#navigation-and-pathfinding-commands)
+- [User Interface Commands](#user-interface-commands)
+- [Miscellaneous Commands](#miscellaneous-commands)
+- [System Settings Commands](#system-settings-commands)
+- [Mobile Commands](#mobile-commands)
+
 # General Commands
 
 - **CANCEL** - tells the engine to cancel an in progress connection attempt
