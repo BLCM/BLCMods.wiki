@@ -50,6 +50,7 @@
 - [Tutorial: How to commit a mod to github](https://github.com/BLCM/BLCMods/wiki/Contribution)
 - [[Anatomy of a Patch/Mod File|Anatomy-of-a-Mod-File]]
 - [[Understanding Borderlands Weight and Probability Values]]
+- [[Understanding Item and Weapon Parts Definitions]]
 
 ### Registry Pages / Data Lookups
 
