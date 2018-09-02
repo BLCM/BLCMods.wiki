@@ -1,5 +1,6 @@
 Understanding the structures which define item/weapon parts isn't terribly difficult, though there's one or two wrinkles which make it not entirely straightfoward.  Before you continue, it's probably best to be at least somewhat familiar with the BaseValueConstant/BaseValueAttribute/InitializationDefinition/BaseValueScaleConstant tuple described in [[Understanding Borderlands Weight and Probability Values]].
 
+- [The Short Version](#the-short-version)
 - [Where to Find Part Definitions](#where-to-find-part-definitions)
   - [Weapons](#weapons)
   - [Shields](#shields)
@@ -11,6 +12,15 @@ Understanding the structures which define item/weapon parts isn't terribly diffi
 - [Advanced: Manufacturer Interactions](#advanced-manufacturer-interactions)
   - [Manufacturers Summary](#manufacturers-summary)
 - [Conclusion](#conclusion)
+
+# The Short Version
+
+This page goes into perhaps agonizing detail about item/weapon parts.  If you just want the short version, here goes:
+
+1. Whenever you see a parts list variable named like `*Index`, the number it's *actually* looking for is in the `ConsolidatedAttributeInitData` at the bottom of the object dump, not the actual number you see right there.
+2. See the [Manufacturers Summary](#manufacturers-summary) table for how the `Manufacturers` field impacts what weight is used when spawning parts.
+
+See, could've saved myself some typing, probably.  On to the wordy bits!
 
 # Where to Find Part Definitions
 
