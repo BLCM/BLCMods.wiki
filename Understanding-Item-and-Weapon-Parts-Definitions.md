@@ -21,7 +21,7 @@ Weapons and items both define their parts using very similar parts lists objects
     WeaponPartListCollection=WeaponPartListCollectionDefinition'GD_Weap_SMG.A_Weapons.SMG_Hyperion_4_VeryRare:PartList'
     RuntimePartListCollection=WeaponPartListCollectionDefinition'GD_Weap_SMG.A_Weapons.SMG_Hyperion_4_VeryRare:WeaponPartListCollectionDefinition_160'
 
-In general, for weapons, you're only going to be interested in the `RuntimePartListCollection` object.  So in this case, you'd want to look at `WeaponPartListCollectionDefinition_160` and not worry about `PartList`.
+In general, for weapons, you're only going to be interested in the `RuntimePartListCollection` object.  So in this case, you'd want to look at `WeaponPartListCollectionDefinition_160` and not worry about `PartList`.  (Though sometimes the two will point to the same place.)
 
 ### Shields
 
@@ -211,7 +211,7 @@ So keep the CAID array in mind when looking at these objects, and you should be 
 
 The only other real thing of note which still needs mentioning is exactly how the game deals with the `Manufacturers` field.  Remember the white-rarity Hyperion SMGs above, whose parts all had a CAID reference which ended up being `0`?  Well, it turns out that if a part's `Manufacturers` field is completely empty, the `DefaultWeightIndex` is ignored, and the part is assigned a weight of 100.  So, rather than having weights of `0`, which wouldn't make a lot of sense, the parts all have a weight of `100`.
 
-Things get a little trickier when there *is* a Manufacturer.  The second case is when there *is* something in `Manufacturers` but the manufacturer is set to `None`.  This is actually the case in the purpler-rarity Hyperion SMG element list which we'd omitted above.  The full definition for fire element on that gun is:
+Things get a little trickier when there *is* a Manufacturer.  The second case is when there *is* something in `Manufacturers` but the manufacturer is set to `None`.  This is actually the case in the purple-rarity Hyperion SMG element list which we'd omitted above.  The full definition for fire element on that gun is:
 
 	( 
 		Part=WeaponPartDefinition'GD_Weap_SMG.elemental.SMG_Elemental_Fire', 
