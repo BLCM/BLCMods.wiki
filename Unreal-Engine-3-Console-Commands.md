@@ -1,6 +1,6 @@
-This page is a mirror for some Unreal Engine 3 documentation which was formerly available at the URL https://api.unrealengine.com/udk/Three/ConsoleCommands.html
+This page is a mirror of the Unreal Engine 3 documentation page found here: https://api.unrealengine.com/udk/Three/ConsoleCommands.html
 
-That page has since been taken down by Epic, and so it makes sense to have it archived over here.  There is also a mirror on the Wayback Machine, though changes to `robots.txt` at unrealengine.com in the future could cause that archive to get deleted as well: https://web.archive.org/web/20180523154315/https://api.unrealengine.com/udk/Three/ConsoleCommands.html
+Epic's Unreal 3 docs disappeared from their site for awhile in August 2018, which is what prompted this mirroring.  They're back online now, but this mirror will remain just in case they ever go offline again.
 
 It's worth noting that the *vast* majority of these commands are not actually useful to modders, but there may be a few things of interest regardless.
 

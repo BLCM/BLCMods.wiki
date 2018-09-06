@@ -1,12 +1,12 @@
-This page is a partial mirror of the Unreal Editor 3 Kismet User Guide, formerly available at the URL: https://api.unrealengine.com/udk/Three/KismetUserGuide.html
+This page is a partial mirror of the Unreal Editor 3 Kismet User Guide, available: https://api.unrealengine.com/udk/Three/KismetUserGuide.html
 
-Epic has since taken down basically all of its UE3 documentation, so it makes sense to mirror what might be useful over here on our wiki.  As of this first writing, there's still a cache available from Google, but that probably won't last long: https://webcache.googleusercontent.com/search?q=cache:HLbw0Kw8uKYJ:https://api.unrealengine.com/udk/Three/KismetUserGuide.html+&cd=1&hl=en&ct=clnk&gl=us (unfortunately, the Wayback Machine at archive.org seems to have never archived this page)
+Epic's Unreal 3 docs disappeared from their site for awhile in August 2018, which is what prompted this mirroring.  They're back online now, but this mirror will remain just in case they ever go offline again.
 
 This document isn't actually directly useful to Borderlands modders, since we don't have access to the actual Kismet editor which the Borderlands developers have, but if you're interested in modding Kismet sequences in BL2 or TPS, it may help to at least take a look at what Borderlands devs see when they edit this stuff.  A basic overview of Kismet sequences can be found on our page for [[Kismet Sequence and BehaviorProviderDefinition Basics]].  This mirror omits many of the sections which are completely useless to modders, such as the specifics of dealing with UE's Kismet Editor UI.  There's no need to know what hotkeys they have available, etc.
 
-Note that the images in here, arguably the most useful part of the Kismet Editor documentation, are pretty crappy low-res versions which I'd had to take from Google's image cache.  If anyone can find or recreate these in better resolution, that'd be nifty.
-
 - [Overview](#overview)
+- [Kismet Interface](#kismet-interface)
+  - [Graph Pane](#graph-pane)
 - [Working with Sequences](#working-with-sequences)
   - [Types of Sequence Object](#types-of-sequence-object)
   - [Basic Example](#basic-example)
@@ -25,6 +25,14 @@ Note that the images in here, arguably the most useful part of the Kismet Editor
 
 UnrealEngine3's UnrealKismet tool is a very flexible and powerful tool that allows non-programmers to script complex gameplay flow in level. It works by allowing you to connect simple functional Sequence Objects to form complex sequences. This document will give an overview of the UnrealKismet interface and how to create sequences. See the KismetReference for a description of the different types of Sequence Objects that are available, or KismetTutorial for a walk through of creating a simple sequence. 
 
+# Kismet Interface
+
+### Graph Pane
+
+[![Graph Pane](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/kismeteditor/graphpane.jpg)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/kismeteditor/graphpane.jpg)
+
+This pane is the workspace for creating Kismet sequences. It displays all of the actions, conditions, events, variables, and subsequences that belong to the current sequence. New sequence objects are added and connections are made between them here. 
+
 # Working with Sequences
 
 ### Types of Sequence Object
@@ -34,9 +42,9 @@ There are 4 categories of Object you will place to make up your Sequence
 Type | Image | Description
 --- | --- | ---
 Event | [![Kismet Event](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/kismeteditor/event.jpg)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/kismeteditor/event.jpg) | These are objects which create an "input" to your sequence, possibly from an Actor in the game. They are denoted by a red diamond.
-Action | **Missing Image: action.jpg** | These are objects which perform some action on the Actors in your level. Denoted by a box with inputs on the left, outputs on the right and variable connections on the bottom.
-Condition | **Missing Image: condition.jpg** | These do not actually affect the level, but the control flow of your sequence.
-Variable | **Missing Image: variable.jpg** | These objects simply store information of a particular type for use by an Event, Action or Condition. They are denoted as a colored circle.
+Action | [![Kismet Action](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/kismeteditor/action.jpg)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/kismeteditor/action.jpg) | These are objects which perform some action on the Actors in your level. Denoted by a box with inputs on the left, outputs on the right and variable connections on the bottom.
+Condition | [![Kismet Condition](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/kismeteditor/condition.jpg)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/kismeteditor/condition.jpg) | These do not actually affect the level, but the control flow of your sequence.
+Variable | [![Kismet Variable](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/kismeteditor/variable.jpg)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/kismeteditor/variable.jpg) | These objects simply store information of a particular type for use by an Event, Action or Condition. They are denoted as a colored circle.
 
 The color of a variable indicates its type. The different colors are:
 
@@ -107,11 +115,11 @@ One problem you can run into with a complicated sequence is that you need to ref
 
 To use a Named Variable, first you have to give a name to an existing variable. Enter the name in the VarName field in its properties. When you do this, you will see its name in red underneath: 
 
-**Missing Image: varwithname.jpg**
+[![Variable With Name](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/kismeteditor/varwithname.jpg)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/kismeteditor/varwithname.jpg)
 
 It is now possible to access this variable from anywhere in your sequence by using a Named Variable. To do this, add a new Named Variable using the New Object menu. Initially it will look like this: 
 
-**Missing Image: namedvar_initial.jpg**
+[![Initial Named Variable](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/kismeteditor/namedvar_initial.jpg)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/kismeteditor/namedvar_initial.jpg)
 
 The black border means that it has no type - this is established when you first connect it to something in the same way as External Variables. The "< ??? >" in the middle means you have not yet given it a variable name to look for. To give it a name, you just enter it as the FindVarName property of the Named Variable. If we then connect it to and Int variable connector, and assuming an Int with that name is present anywhere in the levels sequence hierarchy, it should look like: 
 
