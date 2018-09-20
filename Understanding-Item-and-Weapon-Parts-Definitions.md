@@ -11,6 +11,7 @@ Understanding the structures which define item/weapon parts isn't terribly diffi
   - [A Slightly More Complex Example](#a-slightly-more-complex-example)
 - [Advanced: Manufacturer Interactions](#advanced-manufacturer-interactions)
   - [Manufacturers Summary](#manufacturers-summary)
+- [Sanity Check Considerations](#sanity-check-considerations)
 - [Conclusion](#conclusion)
 
 # The Short Version
@@ -266,6 +267,16 @@ So there's actually two options for lobbed delivery in a MIRV grenade: Torgue an
 No `Manufacturers` data at all | Weight is `100`
 Has `Manufacturers` but `Manufacturer` is `None` | Use `CAID[DefaultWeightIndex]` of the main part itself
 Has actual `Manufacturer` data | Use `CAID[Manufacturer.DefaultWeightIndex]` from the `Manufacturers` section
+
+# Sanity Check Considerations
+
+When Borderlands loads a savegame, it checks all of that save's items/weapons against the defined parts lists using a "sanity check."  If an item is found which has a part not defined in the parts list, the item will get silently deleted from the user's inventory.  If you notice this and hit Alt-F4 (or otherwise force-quit the game) before it next autosaves, the item will remain in the savegame, but otherwise it'll end up getting lost.
+
+So, when editing parts lists for weapons, it's good to make sure you don't inadvertently cause the sanity check to delete things you don't want it to.  Like if you want to lock a gun to a specific element, don't just remove all the other element parts from the parts list -- doing so would make any existing guns in the other elements disappear. Instead, either play with the `(Min|Max)GameStageIndex` fields so that the weapon will never actually spawn, or if possible just adjust the weights of the other parts so that they'll never spawn that way.
+
+Likewise, if you want to *add* parts to a gun (like if you wanted to add shock to the Volcano or something), keep in mind that if someone with a shock Volcano launches their game without having executed your mod first, that shock Volcano will end up getting sanity checked and deleted.  You may want to make sure that's clear in your README or whatever.
+
+Note that c0dycode's Hex Multitool can hex-edit BL2/TPS so that the sanity check is disabled, which will prevent users from running up against these kinds of issues.
 
 # Conclusion
 
