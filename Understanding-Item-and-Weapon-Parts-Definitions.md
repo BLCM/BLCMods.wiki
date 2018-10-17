@@ -218,7 +218,7 @@ So keep the CAID array in mind when looking at these objects, and you should be 
 
 # Advanced: Manufacturer Interactions
 
-*(Many thanks to LightChaosMan for figuring out the specifics of this!  The rest of us had just been sort of waving our hands at it for ages.)*
+*(Many thanks to LightChaosman for figuring out the specifics of this!  The rest of us had just been sort of waving our hands at it for ages.)*
 
 The only other real thing of note which still needs mentioning is exactly how the game deals with the `Manufacturers` field.  Remember the white-rarity Hyperion SMGs above, whose parts all had a CAID reference which ended up being `0`?  Well, it turns out that if a part's `Manufacturers` field is completely empty, the `DefaultWeightIndex` is ignored, and the part is assigned a weight of 100.  So, rather than having weights of `0`, which wouldn't make a lot of sense, the parts all have a weight of `100`.
 
