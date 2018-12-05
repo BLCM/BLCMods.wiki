@@ -179,9 +179,11 @@ Many of the pools here which are meant to provide shields in the "epic" chests a
 
 ![GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Epic](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/piratechestepic.png)
 
-**Main Loot Definition Class:** `GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Epic`
+**Main Loot Definition Classes:** `GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Epic`
+`GD_Nasturtium_Lootables.InteractiveObjects.ObjectGrade_NastChest_Epic`
 
-**Actual Loot Pool:** `GD_Orchid_ItemPools.ListDefs.PirateChestEpicLoot` *(must be hotfixed)*
+**Actual Loot Pools:** `GD_Orchid_ItemPools.ListDefs.PirateChestEpicLoot` *(must be hotfixed)*
+`GD_Nasturtium_Lootables.ListDefs.NastChestEpicLoot` *(must be hotfixed)*
 
 <table>
 <tr><td><b>36%</b></td><td><tt>2x GD_Itempools.Treasure_ChestPools.Pool_EpicChest_Weapons_LongGuns</tt></td></tr>
@@ -654,7 +656,8 @@ I hadn't bothered to actually grab the drop pools from these, since I'm personal
 
 ![GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Ammo](https://github.com/BLCM/BLCMods/blob/master/wikiresources/containers/piratechestammo.png)
 
-**Main Loot Definition Class:** `GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Ammo`
+**Main Loot Definition Classes:** `GD_Orchid_TreasureChests.InteractiveObjects.ObjectGrade_PirateChest_Ammo`
+`GD_Nasturtium_Lootables.InteractiveObjects.ObjectGrade_NastChest_Ammo`
 
 **Actual Loot Pool:** *(defined directly, must use hotfix on main loot definition class)*
 
