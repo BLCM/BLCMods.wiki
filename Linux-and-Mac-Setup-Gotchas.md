@@ -3,7 +3,7 @@ There are a few caveats which bear mentioning when using mods on Borderlands 2/T
 * [Linux/Mac: Game Patching](#linuxmac-game-patching)
 * [Linux/Mac: Run Mods From The "Title" Screen!](#linuxmac-run-mods-from-the-title-screen)
 * [Linux: Case-Sensitivity Issues](#linux-case-sensitivity-issues)
-* [Linux: DLC Directory Ordering Issues](#linux-dlc-directory-ordering-issues)
+* [Linux/Mac: DLC Directory Ordering Issues](#linuxmac-dlc-directory-ordering-issues)
 * [Linux: Problems with connecting to SHIFT](#linux-problems-with-connecting-to-shift)
 * [Linux and Mac: Bypassing the Sanity Check](#linux-and-mac-bypassing-the-sanity-check)
 
@@ -35,7 +35,9 @@ Since FilterTool/BLCMM both expect the default filename to be `Patch.txt` (with 
 
 That way, FT/BLCMM can continue to use `Patch.txt` for the filename, and you'll be able to just type `exec patch` from the console to load your patches.
 
-# Linux: DLC Directory Ordering Issues
+# Linux/Mac: DLC Directory Ordering Issues
+
+*NOTE:* OSX's historical filesystem, [HFS+](https://en.wikipedia.org/wiki/HFS_Plus), does not have this problem but starting with [10.13/High Sierra](https://en.wikipedia.org/wiki/MacOS#macOS_10.13_High_Sierra), [APFS](https://en.wikipedia.org/wiki/Apple_File_System) is starting to be used, and that *does* appear to have the same problem that Linux users have.  If anybody has experience setting up alternate mountpoints in macOS, let us know (or edit this page) to let us know how to address it on those platforms.
 
 This is a rather bizarre issue, due to some cross-platform differences between Windows and Linux, and because of some behaviors of the Borderlands engine.  It's worth noting that this issue doesn't actually affect much - you'll miss out on some statements which modify gun parts, mostly - so don't sweat it if you don't want to deal with this.
 
@@ -78,4 +80,4 @@ This actually affects Windows as well.  When Borderlands loads a savegame, it ru
 
 Some Borderlands mods will create items which would otherwise run afoul of this sanity check. So long as you remember to execute the patch/mod before continuing the game from the main menu, the sanity check won't touch your modded weapons, but it's easy to occasionally forget to execute the mod before actually loading the game, which could lead to lost items. So, the solution is to disable these checks!
 
-For Windows users, c0dycode has created a [[Hex Multitool|https://github.com/c0dycode/Borderlands-Hex-Multitool]Hex Multitool]] utility to handle hex-editing this sanity check out (among other tweaks).  He's also got a [[Borderlands Mac and Linux Stuff|https://github.com/c0dycode/Borderlands-Mac-Linux-Stuff]] page with information on hex-editing on Mac and Linux, along with a little Python script to automate it for you.
+For Windows users, c0dycode has created a [Hex Multitool](https://github.com/c0dycode/Borderlands-Hex-Multitool) utility to handle hex-editing this sanity check out (among other tweaks).  He's also got a [Borderlands Mac and Linux Stuff](https://github.com/c0dycode/Borderlands-Mac-Linux-Stuff) page with information on hex-editing on Mac and Linux, along with a little Python script to automate it for you.
