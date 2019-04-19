@@ -101,10 +101,10 @@ Should work for all platforms, you may need a different hex editor if on non-win
 
 1. Go to `BORDERLANDSGAME/Binaries/Win32`.  
 1. **BACK UP** `Borderlands2.exe` or `BorderlandsPreSequel.exe`.
-1. Install a [Hex Editor](http://www.hexworkshop.com/).
+1. Install a [Hex Editor](https://mh-nexus.de/en/hxd/).
 1. Open `Borderlands2.exe` or `BorderlandsPreSequel.exe` in the Hex Editor.
-1. Click the dropdown menu `Edit` and go to `Find and Replace`   
-(Or use `Ctrl`+`H` or `Cmd`+`H`)
+1. Click the dropdown menu `Search` and go to `Replace`   
+(Or use `Ctrl`+`R`)
 1. Set it to `Hex Values`.
 1. Replace `83 C4 0C 85 C0 75 1A 6A` with `83 C4 0C 85 FF 75 1A 6A`.
 1. Replace `73 00 61 00 79 00` with `00 00 00 00 00 00`.
