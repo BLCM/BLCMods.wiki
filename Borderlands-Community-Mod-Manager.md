@@ -12,7 +12,7 @@ BLCMM can be used to:
 
 # Where to get BLCMM / Installation
 
-BLCMM is distributed via dropbox: https://www.dropbox.com/sh/rsljh5c55s8e9ah/AABMuarIfYCxJb8GiSY1IF6La?dl=0
+BLCMM is distributed via dropbox: https://www.dropbox.com/sh/rsljh5c55s8e9ah/AABMuarIfYCxJb8GiSY1IF6La?dl=1
 
 Windows users should download the EXE found in the Windows folder.  Linux and Mac users should download the Jar file found in the Mac/Linux folder.  Store the file anywhere you like (it does *not* have to be in a Borderlands `binaries` directory like FilterTool required) and double-click to launch the launcher.  The launcher will retreive the latest version of BLCMM and auto-update when launched, if needed.
 
