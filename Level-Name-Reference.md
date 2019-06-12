@@ -6,6 +6,7 @@ When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the packag
   * [Mr. Torgue's Campaign of Carnage](#mr-torgues-campaign-of-carnage)
   * [Sir Hammerlock’s Big Game Hunt](#sir-hammerlocks-big-game-hunt)
   * [Tiny Tina's Assault on Dragon Keep](#tiny-tinas-assault-on-dragon-keep)
+  * [Commander Lilith and the Fight for Sanctuary](#commander-lilith-and-the-fight-for-sanctuary)
   * [Headhunter / UVHM2 Packs](#headhunter--uvhm2-packs)
 * [Borderlands: The Pre-Sequel](#borderlands-the-pre-sequel)
   * [Main Game](#main-game-1)
@@ -105,6 +106,16 @@ Mines of Avarice | `Mines_P`
 Murderlin's Temple | `TempleSlaughter_P`
 Unassuming Docks | `Docks_P`
 Winged Storm | `DungeonRaid_P`
+
+## Commander Lilith and the Fight for Sanctuary
+
+Level Name | Package Name
+--- | ---
+Backburner | `Backburner_P`
+Burrows | `Sandworm_P`
+Dahl Abandon | `OldDust_P`
+Fallen Helios | `Helios_P`
+Final Boss Sanctuary | `GaiusSanctuary_P`
 
 ## Headhunter / UVHM2 Packs
 
