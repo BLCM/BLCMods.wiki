@@ -116,6 +116,7 @@ Burrows | `Sandworm_P`
 Dahl Abandon | `OldDust_P`
 Fallen Helios | `Helios_P`
 Final Boss Sanctuary | `GaiusSanctuary_P`
+Writhing Deep | `SandwormLair_P`
 
 ## Headhunter / UVHM2 Packs
 
