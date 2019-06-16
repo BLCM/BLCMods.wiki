@@ -1,6 +1,6 @@
-# BlCMods Wiki
+# BLCMods Wiki
 
-*sniff sniff* Smells like... off-worlder. How you liking our wiki, anyways?
+> *sniff sniff...* Smells like... an off-worlder. How are you liking our wiki, anyways?
 
 ***the wiki is ~~always~~ under heavy development, if you have any knowledge to share, please do so***
 
@@ -23,7 +23,7 @@
 
 ### Modder's Tools
 
-- [Unreal Package Decompressor](http://www.gildor.org/downloads) - Required if you want to dig into Borderlands's UPK content directly
+- [Unreal Package Decompressor](https://www.gildor.org/down/44/umodel/decompress.zip) - Required if you want to dig into Borderlands's UPK content directly
 - [UE Explorer](http://eliotvu.com/portfolio/view/21/ue-explorer) - Lets you browse around Borderlands UPK files directly; very useful if the data you're looking for isn't already bundled with FilterTool.  Requires that the UPKs be decompressed with the Unreal Package Decompressor first.
 - [FilterTool Explorer](https://github.com/apocalyptech/ft-explorer) - Provides a tree-like view into BLCMM's bundled object information, like UE Explorer does, but without needing to deal with UPKs.
 - [Balanced Items Generator](https://github.com/apocalyptech/balanced) - Little utility to help visualize BalancedItems probabilities, and assist in figuring out the values you might want to change, for a mod.
