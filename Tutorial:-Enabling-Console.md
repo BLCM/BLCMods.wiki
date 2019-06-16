@@ -38,7 +38,7 @@ Everything which follows shouldn't actually be necessary, but in case you're cur
 
 # Part 1: Console Access
 
-This part is automated by the [UCP Filter Tool](https://github.com/BLCM/BLCMods/wiki/UCP-Filter-Tool), included in [Part 2](#ucp-filter-tool)
+This part is automated by the [BLCMM](https://github.com/BLCM/BLCMods/wiki/Borderlands-Community-Mod-Manager)
 
 ## Enabling the Console
 
@@ -75,8 +75,8 @@ If you try to use a command that doesn't exist, or a command you don't have acce
 
 # Part 2: Patching Game
 
-From this moment on, `BORDERLANDSGAME` will be used to mean the directory your game files   
-(either **`borderlands 2`** or **`borderlandspresequel`**)   
+From this moment on, `BORDERLANDSGAME` will be used to represent the directory of your game files   
+(either **`Borderlands 2`** or **`borderlandspresequel`**)   
 
 To access `BORDERLANDSGAME`: 
 1. Go to your Steam Library   
@@ -139,7 +139,7 @@ A download without installer is available for [Cheat Engine 6.6](http://www.chea
 
 #### Autohotkey (Non-Permanent)
 
-This script is deprecated in favor of the autoexec code available via BLCMM, FYI.  The autohotkey script will enable developer commands and bypass the sanity check in addition to regularly patching the game.    It will also automatically execute the patch file so you don't have to type it. Must be run every time you wish to use patched features or mods.      
+This script is deprecated in favor of the autoexec code available via BLCMM. The autohotkey script will enable developer commands and bypass the sanity check in addition to regularly patching the game.    It will also automatically execute the patch file so you don't have to type it. Must be run every time you wish to use patched features or mods.      
 
 To use [C0dyCode's Autohotkey Script](https://github.com/c0dycode/BL2ModStuff/tree/master/Autoexec) to patch the game:
 1. Download an appropriate version of the Autohotkey script
