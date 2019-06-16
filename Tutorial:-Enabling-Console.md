@@ -73,8 +73,6 @@ At this point, the console can be used in a very limited way. Here are some of t
 
 If you try to use a command that doesn't exist, or a command you don't have access to, it will simply type into the game chat instead of running them. 
 
-However, to patch the game we need access to `Set` command and some other extra permissions. 
-
 # Part 2: Patching Game
 
 From this moment on, `BORDERLANDSGAME` will be used to mean the directory your game files   
@@ -149,16 +147,19 @@ To use [C0dyCode's Autohotkey Script](https://github.com/c0dycode/BL2ModStuff/tr
 
 ### For Mac & Linux
 
-As with Windows, [[BLCMM|Borderlands Community Mod Manager]] is the preferred method for doing this, but you can still use the old methods if you like.  Details are available on [apocalyptech's page](http://apocalyptech.com/games/bl-modding/), or via [this reddit post](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/).
+The BL2 UHD update has temporarily broken BLCMMs hex-editing. The old method of editing/replacing `engine.upk` doesn't work anymore, but Mac can still be patched (not sure about Linux)
+
+On Mac, while on Finder, do the keyboard shortcut "CTRL/Command + Shift + G" and paste in `~/Library/Application Support/Steam/steamapps/common/Borderlands 2/Borderlands2.app/Contents/MacOS/`. You should see a Unix executable named `BL2`. Open this file in your preferred hex-editing tool (ex: Hex Fiend). Search for `73 00 00 00 61 00 00 00 79 00 00 00` using the "Find" function, and replace the 73, 61, and 79 with 00, then save. BL2 should now be ready to execute mods.
+
+~~As with Windows, [[BLCMM|Borderlands Community Mod Manager]] is the preferred method for doing this, but you can still use the old methods if you like.  Details are available on [apocalyptech's page](http://apocalyptech.com/games/bl-modding/), or via [this reddit post](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/).~~
 
 # Part 3: File Execution
 
 ## Exec Command
 
-Place any mods you want to use inside the BORDERLANDSGAME/binaries.
+Place any mods you want to use inside "BORDERLANDSGAME/Binaries" (more specifically for Mac, `Borderlands 2/Contents/GameData/Binaries`)
 
-Launch the game and once you are at the main menu (past any loading screens) run `Exec *`.  
-Where `*` is the filename of each file you installed to `BORDERLANDSGAME/binaries`.
+Launch the game and once you are at the main menu (past any loading screens) run `exec FileName`. (including the extension at the end, such as `.txt` or `.blcm`  
   
-The extension must also be included (usually `.txt`, sometimes there is no extension)  
+The extension must also be included (usually `.txt` or `.blcm`, sometimes there is no extension)  
 You will need to do this every time you launch the game.
