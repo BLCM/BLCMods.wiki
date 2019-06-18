@@ -17,8 +17,8 @@
 ### General-Purpose Tools
 - [[Borderlands Community Mod Manager]] (BLCMM) - Highly recommended mod management tool.  You want to be using this to manage your mods, both for authors and users.
 - [Borderlands Hex Multitool](https://github.com/c0dycode/Borderlands-Hex-Multitool) - Patches Borderlands to do things like raise the maximum character level, backpack size, money, etc.  
-- [BL2 Gibbed save editor, fixed by FDH](https://github.com/FromDarkHell/Gibbed.Borderlands2/releases/tag/1.0.6) - savegame editor for BL2 saves
-- [TPS Gibbed save editor](https://github.com/gibbed/Gibbed.BorderlandsOz) - savegame editor for TPS saves
+- [BL2 Gibbed save editor](https://github.com/gibbed/Gibbed.Borderlands2/releases) - savegame editor for BL2 saves
+- [TPS Gibbed save editor](https://github.com/gibbed/Gibbed.BorderlandsOz/releases) - savegame editor for TPS saves
 
 
 ### Modder's Tools
@@ -35,7 +35,6 @@
 - [Hotfix Converter](https://github.com/adudney/BL2_Converter)
 - [Hotfix Unconverter](https://github.com/adudney/BL2_Unconverter) 
 - [Borderlands 2 exe Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher) 
-- [BL2 Gibbed save editor](https://github.com/gibbed/Gibbed.Borderlands2/releases) use the one in [general-purpose-tools](https://github.com/BLCM/BLCMods/wiki#general-purpose-tools) as it has fixed issues that the latest version linked here has
 
 
 ## Resources
