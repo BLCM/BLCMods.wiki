@@ -4,10 +4,10 @@
 ### &bull; [**Discord Server**](https://discord.gg/shadowevil)
 ### &bull; [**YouTube Channel**](https://www.youtube.com/user/craig)
 ----
+### &bull; [**c0dycode's Stuff**](https://github.com/c0dycode/BL2ModStuff)
 ### &bull; [**Executable Patcher**](https://github.com/bugworm/BorderlandsPatcher)
 ### &bull; [**Cheat Engine Tables**](https://github.com/MagicGonads/Borderlands-Cheat-Tables)
 ----
 ### &bull; [**Hotfix Converter**](https://github.com/adudney/BL2_Converter)
 ### &bull; [**Hotfix Unconverter**](https://github.com/adudney/BL2_Unconverter) 
 ### &bull; [**Behaviour Parser**](https://github.com/adudney/BL2_Behavior)
-### &bull; [**c0dycode's Stuff**](https://github.com/c0dycode/BL2ModStuff)
