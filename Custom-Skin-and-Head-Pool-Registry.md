@@ -289,7 +289,7 @@ Pool Name | Used In
 `GD_CustomItemPools_MainGame.Mercenary.DahlUncommon` |
 `GD_CustomItemPools_MainGame.Mercenary.DigitalEdHeads` *(+)* | UCP (Add HellFire, etc, to Fuse)
 `GD_CustomItemPools_MainGame.Mercenary.DigitalEdSkins` *(+)* | UCP (Add Deputy's Badge, etc, to Garret)
-`GD_CustomItemPools_MainGame.Mercenary.Gearbox` *(+)* |
+`GD_CustomItemPools_MainGame.Mercenary.Gearbox` *(+)* | BLassic (Used as a Legendary item pool to work around Cold Dead Hands)
 `GD_CustomItemPools_MainGame.Mercenary.Gray` **(C)** | UCP (Add Emperor to the Skeleton Kings)
 `GD_CustomItemPools_MainGame.Mercenary.GreenBold` **(C)** |
 `GD_CustomItemPools_MainGame.Mercenary.GreenBoldAccent` **(C)** |
