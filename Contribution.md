@@ -23,7 +23,16 @@ Once you have your directory in place, **on your personal fork**, you can use th
 
 Many people will appreciate your directory more if it's organized into subfolders.  To create new folders, you'll have to use `Create new file` like you did originally, and use `/` when typing in the filename to create a new directory.  That way you can use `Borderlands 2 mods/Your Name/Mod Name/mod.txt` instead of `Borderlands 2 mods/Your Name/mod.txt`.
 
-# 4. Submit a "Pull Request" to pull your changes into the main repository
+# 4. Add a cabinet.info file so your mod shows up in the ModCabinet
+
+There is a wiki called "ModCabinet" which helps categorize all the mods on the github for easier browsing.
+[You can see it here](https://github.com/BLCM/ModCabinet/wiki).
+
+Your mod will be automatically added to ModCabinet so long as you have a file called `cabinet.info` alongside
+your mod.  See the [Contributing to ModCabinet](https://github.com/BLCM/ModCabinet/wiki/Contributing-to-ModCabinet)
+page for information on what to put in this file.
+
+# 5. Submit a "Pull Request" to pull your changes into the main repository
 
 - **While still on your personal fork**, send a `Pull Request` to `Compare` merge your fork to the `master` branch.
 ![Creating a Pull Request](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/githubinstructions/pull_request_1.png)
