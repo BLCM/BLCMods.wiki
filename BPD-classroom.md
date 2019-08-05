@@ -18,6 +18,7 @@ that said don't annoy him about this stuff since its complicated.
     - [Variable Swapping](#variable-swapping)
     - [Modifying delay values in ConsolidatedOutputLinkData](#modifying-delay-values-in-consolidatedoutputlinkdata)
     - [Removing and Adding Behaviors](#removing-and-adding-behaviors)
+    - [Using Behaviors from Other BPDs](#using-behaviors-from-other-bpds)
   - [Lesson Five: Limitations of BPD Editing](#lesson-five-limitations-of-bpd-editing)
   - [Lesson Six: Another Example](#lesson-six-another-example)
   - [Concluding Notes](#concluding-notes)
@@ -337,6 +338,14 @@ This means you can first create a big `array`, and in a later hotfix, modifify w
 After you have the behavior plugged in, you're gonna need one or more entries in `ConsolidatedOutputLinkData` that point towards your new behavior. It is usually good practice to give these new links a unique `LinkID`, and naturally, have the `LinkedBehavior` be the `index` of your newly added behavior. Furthermore, if you have a single behavior linking to multiple next behaviors, you'll wanna have all those links have the same `LinkID`. ~~Something we ignored up till now~~
 
 After that it's a matter of having an existing behavior in the BPD link towards the new `ConsolidatedOutputLinkData` entry, and it should<sup>tm</sup> be done.
+
+### Using Behaviors from Other BPDs
+
+All the BPDs in the vanilla BL2/TPS data keep all their Behaviors as sub-objects which live directly underneath the BPD itself.  For instance, `GD_Shields.Skills.Impact_Shield_Skill:BehaviorProviderDefinition_0.Behavior_SimpleMath_4` lives "inside" `GD_Shields.Skills.Impact_Shield_Skill:BehaviorProviderDefinition_0`.  There's no actual *requirement* that the behaviors live underneath the BPD like that, though, so you can (with restrictions) make use of Behaviors from other BPDs if you want.
+
+The main restriction here is that the Behavior generally needs to live in the same top-level package as the BPD itself.  So, for instance, if you're altering a rocket launcher BPD and need a spare `Behavior_Explode` Behavior, you could use `GD_Weap_Launchers.Projectiles.Projectile_Rocket_Creamer:BehaviorProviderDefinition_0.Behavior_Explode_7` even if you're not editing the Creamer.  You would *not* be able to use `GD_Weap_SniperRifles.FiringModes.Bullet_Sniper_Volcano:Behavior_Explode_5`, though, because that Behavior lives in the sniper rifle package.  55tumbl's Elemental Banshee Maya makes use of this pretty frequently.
+
+Remember that if you *alter* a Behavior that's used by some other BPD, you'll also be changing it for that other BPD, so be careful when doing that.  In some cases you may be able to do some rewriting on the other BPD to mitigate that -- for instance with the `Behavior_Explode` on the Creamer, above, that particular BPD is pretty easy to rewrite so that the Creamer only needs one `Behavior_Explode` instead of two, so you can free up the one for your own use.  (Doing so would require that either the Creamer's main projectile gets nerfed or the two child projectiles get buffed, but the difference there is pretty minor.)
 
 # Lesson Five: Limitations of BPD Editing
 
