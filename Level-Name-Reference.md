@@ -73,14 +73,14 @@ Wurmwater | `Orchid_SaltFlats_P`
 
 Level Name | Package Name
 --- | ---
-Arena *(final boss)* | `Iris_DL1_TAS_P`
-Arena *(normal)* | `Iris_DL1_P`
 Badass Crater Bar | `Iris_Moxxi_P`
 Badass Crater of Badassitude | `Iris_Hub_P`
 Beatdown | `Iris_DL2_P`
 Forge | `Iris_DL3_P`
 Pyro Pete's Bar | `Iris_DL2_Interior_P`
 Southern Raceway | `Iris_Hub2_P`
+Torgue Arena *(final boss)* | `Iris_DL1_TAS_P`
+Torgue Arena *(normal)* | `Iris_DL1_P`
 
 ## Sir Hammerlock’s Big Game Hunt
 
