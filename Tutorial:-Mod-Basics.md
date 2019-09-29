@@ -1,3 +1,5 @@
+Note: this is an old tutorial. The information may still be useful, you will probably be better served by the new one, [[Tutorial: Getting Started Making Mods]].
+
 # Getting Started 
 To begin your project, first thing you must do is have a specific goal set out for your self. For this example we will simply be adding projectiles and mag size to the Norfleet, because it wasn't OP enough already ;D. 
 
