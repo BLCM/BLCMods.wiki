@@ -1,3 +1,5 @@
+Note: this is an old tutorial. The information may still be useful, you will probably be better served by the new one, [[Tutorial: Getting Started Making Mods]].
+
 ### BE FOREWARNED: HERE BE SMALL DRAGONS
 It is best to understand how to use normal set commands first before diving into hotfixes. [See Here](https://github.com/BLCM/BLCMods/wiki/Tutorial:-Mod-Basics)
 
