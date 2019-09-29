@@ -42,12 +42,11 @@
 ### Modder's Resources: Information/HOWTOs/Tutorials
 
 - [[Tutorial: Enabling Console]]
-- [[Tutorial: Getting started making your own mods|Tutorial:-Mod-Basics]]
-- [[Tutorial: Whats a Hotfix and why do we use it?|Tutorial:-Hotfix-Data]]
-- [[Tutorial: Map merging by LightChaosman|Tutorial:-Map-merging-by-LightChaosman]]
+- [[Tutorial: Getting Started Making Mods]]
+- [[Tutorial: Map merging by LightChaosman]]
 - [Tutorial: DAVE'S BL2 SKIN MODDING GUIDE](https://cdn.rawgit.com/BLCM/BLCMods/bb1933f7/Borderlands%202%20mods/Dave/DAVE%27S%20BL2%20SKIN%20MODDING%20GUIDE.pdf)
 - [Tutorial: How to commit a mod to github](https://github.com/BLCM/BLCMods/wiki/Contribution)
-- [[Tutorial: Text Formatting|Tutorial:-Text-Formatting]]
+- [[Tutorial: Text Formatting]]
 - [[Anatomy of a Patch/Mod File|Anatomy-of-a-Mod-File]]
 - [[Understanding Borderlands Weight and Probability Values]]
 - [[Understanding Item and Weapon Parts Definitions]]
