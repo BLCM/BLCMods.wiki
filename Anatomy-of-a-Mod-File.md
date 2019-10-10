@@ -60,7 +60,7 @@ Hotfixes also have an associated name, which must be unique for each hotfix, and
 
 Hotfix Type | Name Format
 --- | ---
-Patch | `SparkLevelPatchEntry-*`
+Patch | `SparkPatchEntry-*`
 OnDemand | `SparkOnDemandPatchEntry-*`
 Level | `SparkLevelPatchEntry-*`
 

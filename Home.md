@@ -87,3 +87,9 @@
 - [[Kismet Sequence and BehaviorProviderDefinition Basics]]
 - [[BPD Classroom]]
 - [apocalyptech's BPD/Kismet graph generator](http://apocalyptech.com/games/bl-bpd/) ([sourcecode](https://github.com/apocalyptech/borderlands-bpd))
+
+### Borderlands 3 Information
+
+**NOTE:** Borderlands 3 modding is not a thing yet, and there's no timeline for it.  Whatever information we have in here may not even end up being useful to whatever BL3 modding ends up looking like in the future.
+
+- [[Borderlands 3 Hotfixes]]
