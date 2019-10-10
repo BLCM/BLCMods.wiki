@@ -12,6 +12,9 @@ When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the packag
   * [Main Game](#main-game-1)
   * [Claptastic Voyage](#claptastic-voyage)
   * [Holodome Onslaught](#holodome-onslaught)
+* [Borderlands 3](#borderlands-3)
+  * [Main Game](#main-game-2)
+  * [Slaughters / Trials](#slaughters--trials)
 
 # Borderlands 2
 
@@ -181,3 +184,60 @@ Subconscious | `Ma_Subconscious_P`
 Level Name | Package Name
 --- | ---
 Holodome | `Eridian_Slaughter_P`
+
+# Borderlands 3
+
+**NOTE:** BL3 modding is not yet possible really, as of October 10, 2019.
+
+## Main Game
+
+Level Name | Package Name
+--- | ---
+(benchmark level) | `Benchmark_P`
+(main menu) | `MenuMap_P`
+Ambermire | `MarshFields_P`
+Anvil | `Prison_P`
+Ascension Bluff | `Sacrifice_P`
+Athenas | `Monastery_P`
+Atlas HQ | `AtlasHQ_P`
+Blackbarrel Cellars | `WetlandsVault_P`
+Carnivora | `MotorcadeFestival_P`
+Cathedral of the Twin Gods | `Desertvault_P`
+Covenant Pass | `Recruitment_P`
+Desolation's Edge | `Desolate_P`
+Destroyer's Rift | `FinalBoss_P`
+Devil's Razor | `Desert_P`
+Droughts | `Prologue_P`
+Floating Tomb | `WetlandsBoss_P`
+Floodmoor Basin | `Wetlands_P`
+Forgotten Basilica | `CityBoss_P`
+Great Vault | `DesertBoss_P`
+Guts of Carnivora | `MotorcadeInterior_P`
+Jakobs Estate | `Mansion_P`
+Konrad's Hold | `Mine_P`
+Lectra City | `Towers_P`
+Meridian Metroplex | `City_P`
+Meridian Outskirts | `Outskirts_P`
+Neon Arterial | `CityVault_P`
+Pyre of Stars | `Crypt_P`
+Sanctuary | `Sanctuary3_P`
+Sandblast Scar | `Convoy_P`
+Skywell-27 | `OrbitalPlatform_P`
+Splinterlands | `Motorcade_P`
+Tazendeer Ruins | `Beach_P`
+Voracious Canopy | `Watership_P`
+
+## Slaughters / Trials
+
+Level Name | Package Name
+--- | ---
+Cistern of Slaughter | `CreatureSlaughter_P`
+Ghostlight Beacon (Cunning) | `ProvingGrounds_Trial5_P`
+Gradient of Dawn (Survival) | `ProvingGrounds_Trial1_P`
+Hall Obsidian (Supremacy) | `ProvingGrounds_Trial6_P`
+Precipice Anchor (Discipline) | `ProvingGrounds_Trial7_P`
+Skydrowned Pulpit (Fervor) | `ProvingGrounds_Trial4_P`
+Slaughter Shaft | `COVSlaughter_P`
+Slaughterstar 3000 | `TechSlaughter_P`
+Wayward Tether (Instinct) | `ProvingGrounds_Trial8_P`
+
