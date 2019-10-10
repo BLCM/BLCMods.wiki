@@ -139,7 +139,7 @@ For instance, here's one currently-active hotfix:
 2. Object: `/Game/GameData/Modifiers/DataTable_Mayhem_CoreMods_Easy.DataTable_Mayhem_CoreMods_Easy`
 3. Row Name: `ExpGain_CombatOnly`
 4. Attribute: `MinValue`
-5. "From" Length: `8
+5. "From" Length: `8`
 6. "From" Value: `2.000000`
 7. "To" Value: `0.100000`
 
