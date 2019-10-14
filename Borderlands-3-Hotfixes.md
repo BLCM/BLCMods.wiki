@@ -33,7 +33,7 @@ BL2/TPS had three different hotfix key types: `SparkPatchEntry`,
 globally-applicable hotfixes, package-specific hotfixes (characters and
 vehicles), and levels-specific hotfixes, respectively.
 
-BL3 currently has at least four hotfix keys:
+BL3 currently has at least four hotfix keys which have been used in official hotfixes:
 
 - `SparkPatchEntry` - Globally-applicable hotfixes.  Interestingly, so far
   all the modifications to player characters have used *this* kind of
@@ -45,6 +45,11 @@ BL3 currently has at least four hotfix keys:
   exist on level-load, which is presumably why this one exists.
 - `SparkSaveGameEntry` - Presumably used to tweak incorrect values in
   savegames.
+
+Additionally, there appear to be two other kinds of hotfix keys which have not been seen yet, so it's a bit difficult to know exactly how they would be used:
+
+- `SparkPostLoadedEntry`
+- `SparkStreamedPackageEntry`
 
 Hotfix Values
 -------------
