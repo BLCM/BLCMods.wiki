@@ -169,6 +169,25 @@ mean:
 
 This type is unlikely to be useful to modders anyway, of course.
 
+### Hotfix Subtype 5: More Savegame Alteration?
+
+Like subtype 4, this has only been seen in conjunction with
+`SparkSaveGameEntry` hotfixes, so it's clearly something savegame-related.
+The currently-active one looks like:
+
+    (1,5,0,),/Game/Missions/Plot/Mission_Ep05_OvercomeHQBlockade.Mission_Ep05_OvercomeHQBlockade_C,1,/Game/Missions/Plot/Mission_Ep05_OvercomeHQBlockade.SET_ContactAtlas_RhysConversation_ObjectiveSet,53,1,/Game/Missions/Plot/Mission_Ep05_OvercomeHQBlockade.SET_TalkToLorelai_Monocycle_ObjectiveSet
+
+I haven't taken the time to try and figure out what most of those fields
+mean:
+
+1. Package
+2. Object Name
+3. Unknown Number 1
+4. Another Object Name?
+5. Unknown Number 2
+6. Unknown Number 3
+7. Yet another object name?
+
 ### Hotfix Subtype 6: Number Array Alterations?
 
 This subtype is somewhat mysterious as well.  All examples so far have
