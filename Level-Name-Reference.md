@@ -15,6 +15,7 @@ When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the packag
 * [Borderlands 3](#borderlands-3)
   * [Main Game](#main-game-2)
   * [Slaughters / Trials](#slaughters--trials)
+  * [Events](#events)
 
 # Borderlands 2
 
@@ -240,4 +241,10 @@ Skydrowned Pulpit (Fervor) | `ProvingGrounds_Trial4_P`
 Slaughter Shaft | `COVSlaughter_P`
 Slaughterstar 3000 | `TechSlaughter_P`
 Wayward Tether (Instinct) | `ProvingGrounds_Trial8_P`
+
+## Events
+
+Level Name | Package Name
+--- | ---
+Heck Hole | `BloodyHarvest_P`
 
