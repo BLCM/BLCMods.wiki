@@ -94,8 +94,8 @@ The first of the numbers has always been `1` so far, so it's difficult to
 tell what that number means.
 
 The second of the numbers determines the type of hotfix, and so far we've
-seen a few values for that: `1`, `2`, `4`, `6`, and `7`.  This number can
-have a big effect on anything looking to process hotfixes, and can alter
+seen a few values for that: `1`, `2`, `4`, `6`, `7`, and `11`.  This number
+can have a big effect on anything looking to process hotfixes, and can alter
 the number of fields that show up in the rest of the hotfixes.  I've been
 calling it a "subtype," though that term's unlikely to be what GBX calls
 it.  See the next section for information on that.
@@ -225,6 +225,22 @@ relates to guardian rank).  Here's an example:
    colon
 9. "To" Value, prefixed with the length of the "To" string by use of a
    colon
+
+### Hotfix Subtype: 11: ???
+
+This subtype was introduced with the 2019-11-21 patch, which in addition
+to the Maliwan Takedown added a "Hotfixes Applied" sign on the main menu,
+and so far the two subtype-11 hotfixes are related to that sign.  Here's
+the first example:
+
+    (1,11,0,MenuMap_P),/Game/Maps/MenuMap,/Game/Patch/MicropatchApplied,IO_MainMenu_HotfixIndicator,80,"0.000000,0.000000,0.000000|0.000000,0.000000,0.000000|1.000000,1.000000,1.000000"
+
+1. Package
+2. Map reference?
+3. Variable status check?
+4. Interactive object?
+5. Unknown Number 1
+6. Pipe-and-comma-delimited array of numbers
 
 Conclusion
 ----------
