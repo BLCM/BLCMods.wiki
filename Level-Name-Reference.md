@@ -228,7 +228,7 @@ Splinterlands | `Motorcade_P`
 Tazendeer Ruins | `Beach_P`
 Voracious Canopy | `Watership_P`
 
-## Slaughters / Trials
+## Slaughters / Trials / Takedowns
 
 Level Name | Package Name
 --- | ---
@@ -236,6 +236,7 @@ Cistern of Slaughter | `CreatureSlaughter_P`
 Ghostlight Beacon (Cunning) | `ProvingGrounds_Trial5_P`
 Gradient of Dawn (Survival) | `ProvingGrounds_Trial1_P`
 Hall Obsidian (Supremacy) | `ProvingGrounds_Trial6_P`
+Midnight's Cairn (Maliwan Takedown) | `Raid_P`
 Precipice Anchor (Discipline) | `ProvingGrounds_Trial7_P`
 Skydrowned Pulpit (Fervor) | `ProvingGrounds_Trial4_P`
 Slaughter Shaft | `COVSlaughter_P`
