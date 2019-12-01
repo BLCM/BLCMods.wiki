@@ -1,5 +1,5 @@
 Before we get into the format of Borderlands 3 hotfixes, one thing should
-be made clear: as of writing (October 10, 2019), there is no real viable
+be made clear: as of writing (December 1, 2019), there is no real viable
 method of modding for Borderlands 3, and knowledge about the hotfix syntax
 doesn't really help much.  If you're savvy enough to intercept BL3's hotfix
 transfer over the wire, and alter it before it gets to the game, then you
@@ -158,7 +158,7 @@ For instance, here's one currently-active hotfix:
 
 No official GBX-provided hotfix has been seen which uses this yet, but this
 hotfix type could theoretically be used to set engine-level CVars to alter
-how the game does its stuff.  The syntax is currently unknown
+how the game does its stuff.  The syntax is currently unknown.
 
 ### Hotfix Type 4: Savegame MissionObjective Alteration
 
@@ -253,12 +253,12 @@ though, whatever those might be.
 
 ### Hotfix Type 9: Unknown
 
-Nothing much to say about this, we don't even have a label for them,
+Nothing much to say about this.  We don't even have a label for them,
 let alone examples.
 
 ### Hotfix Type 10: Unknown
 
-Nothing much to say about this, we don't even have a label for them,
+Nothing much to say about this.  We don't even have a label for them,
 let alone examples.
 
 ### Hotfix Type: 11: Stream Blueprint Alterations
