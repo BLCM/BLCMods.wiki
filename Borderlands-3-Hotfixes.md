@@ -15,9 +15,10 @@ for Borderlands 3, a github repo was set up which checks for hotfixes
 hourly and uploads new versions where appropriate.  Feel free to check it
 out over here: https://github.com/BLCM/bl3hotfixes
 
-The hotfixes as of Oct 8, 2019 were uploaded to a Google Sheet, which makes
-analyzing some of their structure a bit more easily.  This may get updated
-over time, though no promises there: [BL3 Hotfixes on Google Sheets](https://docs.google.com/spreadsheets/d/1kfkC2hJs0hZSr12bvrQlY0GyEH4S_KAI_xIAqnGmKnQ/edit?usp=sharing).
+The official GBX hotfixes have been getting uploaded to a Google Sheet,
+which makes analyzing some of their structure a bit more easily.  This has
+been getting updated pretty regularly, at least as of Dec 1, 2019, though
+as always, there's no promises: [BL3 Hotfixes on Google Sheets](https://docs.google.com/spreadsheets/d/1kfkC2hJs0hZSr12bvrQlY0GyEH4S_KAI_xIAqnGmKnQ/edit?usp=sharing).
 
 It's also worth mentioning that it seems likely that this knowledge won't
 actually be useful for BL3 modding in the future -- BL3 doesn't natively
@@ -25,15 +26,15 @@ support the `set` command which made hotfix alteration possible in BL2/TPS,
 so my personal money is on the SDK work being the way forward.  Still,
 inquiring minds want to know...
 
-Hotfix Keys
------------
+Hotfix Keys/Operations
+----------------------
 
-BL2/TPS had three different hotfix key types: `SparkPatchEntry`,
+BL2/TPS had three different hotfix key operations: `SparkPatchEntry`,
 `SparkOnDemandPatchEntry`, and `SparkLevelPatchEntry`.  These were used for
 globally-applicable hotfixes, package-specific hotfixes (characters and
 vehicles), and levels-specific hotfixes, respectively.
 
-BL3 currently has at least four hotfix keys which have been used in official hotfixes:
+BL3 currently has at least four hotfix operations which have been used in official hotfixes:
 
 - `SparkPatchEntry` - Globally-applicable hotfixes.  Interestingly, so far
   all the modifications to player characters have used *this* kind of
@@ -46,8 +47,9 @@ BL3 currently has at least four hotfix keys which have been used in official hot
 - `SparkSaveGameEntry` - Presumably used to tweak incorrect values in
   savegames.
 
-Additionally, there appear to be two other kinds of hotfix keys which have not been seen yet, so it's a bit difficult to know exactly how they would be used:
+Additionally, there appear to be two other kinds of hotfix operations which have not been seen yet, so it's a bit difficult to know exactly how they would be used:
 
+- `SparkEarlyLevelPatchEntry`
 - `SparkPostLoadedEntry`
 - `SparkStreamedPackageEntry`
 
@@ -85,33 +87,37 @@ blank, as usual.
 
 The package field has been expanded to include quite a bit more
 information.  I've been calling it a "package
-[tuple](https://en.wikipedia.org/wiki/Tuple)".  Two of the elements
-inside the tuple still have an unknown purpose.  The package name,
+[tuple](https://en.wikipedia.org/wiki/Tuple)".  The package name,
 at the end, functions just like it always has - if it's empty inside
 a `SparkLevelPatchEntry` hotfix, it'll apply to all levels, etc. 
 
-The first of the numbers has always been `1` so far, so it's difficult to
-tell what that number means.
+The first of the numbers is always `1`, and the game will reject a
+hotfix which has any other value.
 
 The second of the numbers determines the type of hotfix, and so far we've
 seen a few values for that: `1`, `2`, `4`, `6`, `7`, and `11`.  This number
 can have a big effect on anything looking to process hotfixes, and can alter
 the number of fields that show up in the rest of the hotfixes.  I've been
-calling it a "subtype," though that term's unlikely to be what GBX calls
+calling it a "type," though that term's unlikely to be what GBX calls
 it.  See the next section for information on that.
 
-The third number has always been either `0` or `1` so far, and nobody's
-proposed any ideas as to what it means.
+The third number is technically a bitfield, though only bit 0 is being checked
+currently, so this value will always be `0` or `1` for the moment.  It's used
+internally to specify whether the modified object should be notified when the
+hotfix is applied or removed.  The circumstances under which you'd want to use
+one or the other remains fairly opaque.  In practice, `0` seems to work most of
+the time, though there are plenty of GBX-provided hotfixes which use `1`
 
-Hotfix Subtypes
----------------
+Hotfix Types
+------------
 
-The second number in the "package" field determines the subtype of the
+The second number in the "package" field determines the type of the
 hotfix, which will alter how the hotfix looks.
 
-### Hotfix Subtype 1: "Regular" Hotfixes
+### Hotfix Type 1: "Regular" Hotfixes - Property/Attribute in Object
 
-This is the most familiar-looking hotfix, such as the example above.  The
+This is the most familiar-looking hotfix, such as the example above.  It
+alters the named attribuet which exists right in the object in question.  The
 field list for this kind of hotfix is:
 
 1. Package Tuple
@@ -121,11 +127,11 @@ field list for this kind of hotfix is:
 5. "From" Value
 6. "To" Value
 
-### Hotfix Subtype 2: DataTable Alterations
+### Hotfix Type 2: DataTable Alterations
 
 BL3 has a new data structure used in a variety of circumstances which is
 called a DataTable.  These tables seem to have "rows" which can be
-referenced by name, and hotfix subtype 2 will let you specify which row to
+referenced by name, and hotfix type 2 will let you specify which row to
 act on.
 
 1. Package Tuple
@@ -148,32 +154,41 @@ For instance, here's one currently-active hotfix:
 6. "From" Value: `2.000000`
 7. "To" Value: `0.100000`
 
-### Hotfix Subtype 4: Savegame Alteration?
+### Hotfix Type 3: CVar Alterations
 
-This subtype has only been seen inside `SparkSaveGameEntry` hotfixes so
+No official GBX-provided hotfix has been seen which uses this yet, but this
+hotfix type could theoretically be used to set engine-level CVars to alter
+how the game does its stuff.  The syntax is currently unknown
+
+### Hotfix Type 4: Savegame MissionObjective Alteration
+
+This type has only been seen inside `SparkSaveGameEntry` hotfixes so
 far, of which we've only seen two examples.  The currently-active one looks
 like:
 
     (1,4,0,),/Game/Missions/Plot/Mission_Ep02_Sacrifice.Mission_Ep02_Sacrifice_C,1,/Game/Missions/Plot/Mission_Ep02_Sacrifice.Set_WatchMouthpieceMovie_ObjectiveSet,(8,9),(1,0),(2,2)
 
-I haven't taken the time to try and figure out what most of those fields
-mean:
+As suggested by the `MissionObjective` name, this is used to alter saved
+mission objectives, to tweak values which might have been blocking progress
+or something.  I haven't taken the time to try and figure out what most of
+those fields mean:
 
 1. Package
-2. Object Name
+2. Mission Object Name
 3. Unknown Number 1
-4. Another Object Name?
+4. Objective Object Name
 5. Unknown two-digit tuple 1
 6. Unknown two-digit tuple 2 ("from" value?)
 7. Unknown two-digit tuple 3 ("to" value?)
 
 This type is unlikely to be useful to modders anyway, of course.
 
-### Hotfix Subtype 5: More Savegame Alteration?
+### Hotfix Type 5: Savegame MissionObjectiveSet Alteration
 
-Like subtype 4, this has only been seen in conjunction with
-`SparkSaveGameEntry` hotfixes, so it's clearly something savegame-related.
-The currently-active one looks like:
+Like type 4, this has only been seen in conjunction with
+`SparkSaveGameEntry` hotfixes, so it's clearly something savegame-related,
+and additionally is also related to mission objectives.  The currently-active
+one looks like: 
 
     (1,5,0,),/Game/Missions/Plot/Mission_Ep05_OvercomeHQBlockade.Mission_Ep05_OvercomeHQBlockade_C,1,/Game/Missions/Plot/Mission_Ep05_OvercomeHQBlockade.SET_ContactAtlas_RhysConversation_ObjectiveSet,53,1,/Game/Missions/Plot/Mission_Ep05_OvercomeHQBlockade.SET_TalkToLorelai_Monocycle_ObjectiveSet
 
@@ -181,19 +196,19 @@ I haven't taken the time to try and figure out what most of those fields
 mean:
 
 1. Package
-2. Object Name
+2. Mission Object Name
 3. Unknown Number 1
-4. Another Object Name?
+4. ObjectiveSet Object Name
 5. Unknown Number 2
 6. Unknown Number 3
-7. Yet another object name?
+7. Another ObjectiveSet Object Name
 
-### Hotfix Subtype 6: Number Array Alterations?
+### Hotfix Type 6: SpawnMesh Alterations
 
-This subtype is somewhat mysterious as well.  All examples so far have
-included a pipe-and-comma-delimited array of numbers, but I'm currently at
-a loss to figure out what it's actually doing.  Here's one currently-active
-example:
+This hotfix type is used to alter some ingame mesh information, so these
+are altering level geometry in some ways.  The values set will include
+a pipe-and-comma-delimited array of numbers, but I don't know exactly what's
+being changed in them yet.  Here's one currently-active example:
 
     (1,6,0,AtlasHQ_P),/Game/Maps/Zone_1/AtlasHQ,/Game/LevelArt/Environments/Promethea/AtlasHQ/Architecture/Pillars/Model/Meshes,SM_AtlasHQ_Pillar_V1,90,"-9392.000000,-2797.000000,928.000000|0.000000,0.000319,0.000000|1.500000,0.750000,1.500000",0
 
@@ -204,13 +219,13 @@ example:
 5. Pipe-and-comma-delimited array of numbers
 6. A number.  In all observed examples so far, it's been either `0` or `1`
 
-All of these have so far involved level geometry.
+### Hotfix Type 7: Blueprint Bytecode Alterations
 
-### Hotfix Subtype 7: ???
-
-So far, the few examples we have of these have been editing some objects
-which are related to player character abilities (including one which
-relates to guardian rank).  Here's an example:
+This type apparently alters the bytecodes which are generated as
+the result of Unreal Engine Blueprint compilation.  So far, the few
+examples we have of these have been editing some objects which are
+related to player character abilities (including one which relates
+to guardian rank).  Here's an example:
 
     (1,7,0,),/Game/PlayerCharacters/Beastmaster/_Shared/_Design/Passives/Ranged1/Passive_Beastmaster_Ranged1.Passive_Beastmaster_Ranged1_C,0,1,ExecuteUbergraph_Passive_Beastmaster_Ranged1,1,312,8:0.100000,3:2.0
 
@@ -220,18 +235,39 @@ relates to guardian rank).  Here's an example:
 4. Unknown Number 2
 5. Attribute Name?
 6. Unknown Number 3
-7. Unknown Number 4
+7. Unknown Number 4 - bytecode offset, perhaps?
 8. "From" Value, prefixed with the length of the "From" string by use of a
    colon
 9. "To" Value, prefixed with the length of the "To" string by use of a
    colon
 
-### Hotfix Subtype: 11: ???
+Presumably, to use this hotfix type effectively, you'd need to be
+able to parse the existing blueprint bytecodes to figure out what
+exactly to change.
 
-This subtype was introduced with the 2019-11-21 patch, which in addition
+### Hotfix Type 8: Material Interface Alterations
+
+There have not been any GBX-provided hotfixes which use this type yet,
+so the syntax is unknown.  We do know that it deal with Material Interfaces,
+though, whatever those might be.
+
+### Hotfix Type 9: Unknown
+
+Nothing much to say about this, we don't even have a label for them,
+let alone examples.
+
+### Hotfix Type 10: Unknown
+
+Nothing much to say about this, we don't even have a label for them,
+let alone examples.
+
+### Hotfix Type: 11: Stream Blueprint Alterations
+
+This type was introduced with the 2019-11-21 patch, which in addition
 to the Maliwan Takedown added a "Hotfixes Applied" sign on the main menu,
-and so far the two subtype-11 hotfixes are related to that sign.  Here's
-the first example:
+and so far the two type-11 hotfixes are related to that sign.  These
+are pretty clearly closely related to types 6 and 7 as well, though the
+exact syntax hasn't really been worked out yet.  Here's the first example:
 
     (1,11,0,MenuMap_P),/Game/Maps/MenuMap,/Game/Patch/MicropatchApplied,IO_MainMenu_HotfixIndicator,80,"0.000000,0.000000,0.000000|0.000000,0.000000,0.000000|1.000000,1.000000,1.000000"
 
