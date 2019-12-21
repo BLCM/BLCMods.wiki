@@ -16,6 +16,7 @@ When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the packag
   * [Main Game](#main-game-2)
   * [Slaughters / Trials](#slaughters--trials)
   * [Events](#events)
+  * [Moxxi's Heist of the Handsome Jackpot](#moxxis-heist-of-the-handsome-jackpot)
 
 # Borderlands 2
 
@@ -248,4 +249,15 @@ Wayward Tether (Instinct) | `ProvingGrounds_Trial8_P`
 Level Name | Package Name
 --- | ---
 Heck Hole | `BloodyHarvest_P`
+
+## Moxxi's Heist of the Handsome Jackpot
+
+Level Name | Package Name
+--- | ---
+Compactor | `Trashtown_P`
+Grand Opening | `CasinoIntro_P`
+Impound Deluxe | `Impound_P`
+Jack's Secret | `Core_P`
+Spendopticon | `Strip_P`
+VIP Tower | `TowerLair_P`
 
