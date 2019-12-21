@@ -34,12 +34,15 @@ BL2/TPS had three different hotfix key operations: `SparkPatchEntry`,
 globally-applicable hotfixes, package-specific hotfixes (characters and
 vehicles), and levels-specific hotfixes, respectively.
 
-BL3 currently has at least four hotfix operations which have been used in official hotfixes:
+BL3 currently has had five hotfix operations which have been used in official hotfixes:
 
 - `SparkPatchEntry` - Globally-applicable hotfixes.  Interestingly, so far
   all the modifications to player characters have used *this* kind of
   hotfix, which is different from how BL2/TPS would've done it.
 - `SparkLevelPatchEntry` - Used just like BL2/TPS's version.
+- `SparkEarlyLevelPatchEntry` - Presumably used just like the non-Early version,
+  but happens earlier on in the level-loading sequence.  So far this has only
+  been used for a single hotfix setting some spawn parameters on an object.
 - `SparkCharacterLoadedEntry` - So far, all the GBX-provided hotfixes have
   used this to alter enemy data.  Data like enemies seems to be loaded much
   more on-demand than it was in BL2/TPS, so enemy data won't necessarily
@@ -49,7 +52,6 @@ BL3 currently has at least four hotfix operations which have been used in offici
 
 Additionally, there appear to be two other kinds of hotfix operations which have not been seen yet, so it's a bit difficult to know exactly how they would be used:
 
-- `SparkEarlyLevelPatchEntry`
 - `SparkPostLoadedEntry`
 - `SparkStreamedPackageEntry`
 
