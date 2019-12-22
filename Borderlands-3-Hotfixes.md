@@ -39,7 +39,10 @@ BL3 currently has had five hotfix operations which have been used in official ho
 - `SparkPatchEntry` - Globally-applicable hotfixes.  Interestingly, so far
   all the modifications to player characters have used *this* kind of
   hotfix, which is different from how BL2/TPS would've done it.
-- `SparkLevelPatchEntry` - Used just like BL2/TPS's version.
+- `SparkLevelPatchEntry` - Used basically just like BL2/TPS's version, with the
+  exception that the level name *must* be specified, otherwise the hotfix will
+  do nothing.  So level-based hotfixes can't be used as "globally-applied"
+  hotfixes anymore.
 - `SparkEarlyLevelPatchEntry` - Presumably used just like the non-Early version,
   but happens earlier on in the level-loading sequence.  So far this has only
   been used for a single hotfix setting some spawn parameters on an object.
