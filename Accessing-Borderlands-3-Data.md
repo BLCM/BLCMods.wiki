@@ -132,14 +132,14 @@ injector is the only one I've found which works reliably in that
 environment.
 
 Once you have an injection app, you need a DLL to inject which will unlock
-the console.  At the moment, I'm only aware of one which actually works,
+the console.  At the moment (Jan 12, 2020), I'm only aware of one which actually works,
 which is the [Universal Unreal Engine 4 Console
 Unlocker](https://framedsc.github.io/GeneralGuides/universal_ue4_consoleunlocker.htm) (UUU).
 As noted above, that comes with its own DLL injector as well, which is
 convenient.  There was also another console-unlocker DLL available at
 [fearlessrevolution.com](https://fearlessrevolution.com/viewtopic.php?f=4&t=10253),
-but that DLL stopped working with one of BL3's more recent patches, so at
-the moment you're better off with UUU.
+but that DLL stopped working with one of BL3's more recent patches, so as
+of writing, you're better off with UUU.
 
 To inject the DLL, regardless of injector, just start up BL3, wait until
 you're at the main menu, then launch the injector and use it on the BL3
