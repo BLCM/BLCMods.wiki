@@ -52,7 +52,7 @@ Then you'll unpack using the commandline:
 
     UnrealPak.exe filename.pak -extract extractdir -cryptokeys=crypto.json
 
-The pak file will get extraced into the `extractdir` directory.  The order
+The pak file will get extracted into the `extractdir` directory.  The order
 in which paks should be extracted is important in some cases.  The base
 game Pak files are all named like `pakchunk4-WindowsNoEditor.pak`.  A
 patch later added `pakchunk4-WindowsNoEditor_0_P.pak`, which should be
@@ -129,7 +129,8 @@ bundled with the [Universal Unreal Engine 4 Console
 Unlocker](https://framedsc.github.io/GeneralGuides/universal_ue4_consoleunlocker.htm) (UUU).
 For Linux users who run BL3 via Wine/Proton, note that the UUU-provided
 injector is the only one I've found which works reliably in that
-environment.
+environment ([see here](https://forum.winehq.org/viewtopic.php?f=8&t=33248)
+for my problems using CE with BL3, in Linux).
 
 Once you have an injection app, you need a DLL to inject which will unlock
 the console.  At the moment (Jan 12, 2020), I'm only aware of one which actually works,
