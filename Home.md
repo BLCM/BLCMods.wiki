@@ -93,3 +93,4 @@
 **NOTE:** Borderlands 3 modding is not a thing yet, and there's no timeline for it.  Whatever information we have in here may not even end up being useful to whatever BL3 modding ends up looking like in the future.
 
 - [[Borderlands 3 Hotfixes]]
+- [[Accessing Borderlands 3 Data]]
