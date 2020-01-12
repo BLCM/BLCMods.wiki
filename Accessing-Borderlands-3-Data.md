@@ -69,6 +69,9 @@ so that the directories match the objects, though it does assume you're
 running it on Linux.  [That script can be found here](https://gist.github.com/030ffc76961cabd409f2e2edda07f274).
 If you're using it, it'd be best to run it inbetween the various `*_P`
 extractions, so that the objects are sure to overwrite themselves properly.
+It's definitely not necessary to do that reorganization step; it just means
+that it might take more effort to track down the datafiles you're looking
+for, since the directories won't always match the filenames.
 
 Basic Raw Datafile Info
 =======================
