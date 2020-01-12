@@ -95,13 +95,18 @@ Advanced Raw Datafile Info (JohnWickParse)
 You can get even more info out of the datafiles by using a utility called
 [JohnWickParse](https://github.com/SirWaddles/JohnWickParse).  It's an
 asset parser for Fortnite, another UE4 game, but it can often work just
-fine on Borderlands 3 datafiles as well.  To use it, you'll need to clone
-the github repo first, compile it using `cargo build` from the commandline,
-and then execute the compiled binary by running
-`target/debug/john-wick-parse serialize <object_name>`.  You'll need to
-have the `.uasset` and `.uexp` file in the directory where you run it --
-the `object_name` should be the base filename without extension.
+fine on Borderlands 3 datafiles as well.  You should be able to download
+it from the "releases" page on its github site.  If you prefer to compile
+yourself: clone the github repo, compile it using `cargo build` from the
+commandline, and then execute the compiled binary which'll be found in
+`target/debug`.
 
+To actually run JWP to generate some human-readable data, run:
+
+    john-wick-parse serialize <object_name>
+
+You'll need to have the `.uasset` and `.uexp` file in the directory where
+you run it -- the `object_name` should be the base filename without extension.
 When you run the serialization process, it should hopefully output a new
 file named `object_name.json` in the same directory.  For some objects it
 won't work at all, unfortuantely -- for instance, you'll never be able to
