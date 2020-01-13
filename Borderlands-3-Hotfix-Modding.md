@@ -9,7 +9,7 @@ This page is intended to go over some of the basics of working with
 Borderlands 3 hotfixes, should you be in a position to be able to do some
 modding of your own using this kind of network injection.  This will be
 written primarily from the perspective of someone who's already reasonably
-familiar with modding in BL2/TPS.  That prior modding knowledge will serve
+familiar with modding in BL2/TPS.  Prior modding knowledge will serve
 you well, since a lot of it is fairly transferrable.  People who have some
 knowledge of Unreal Engine 4 may have a leg up as well -- there are various
 components here which will probably be familiar to someone with UE4
@@ -34,13 +34,13 @@ useful if we ever get *real* modding going on Borderlands 3.
 Getting Started
 ===============
 
-Here are some things which'll be good to have available before you actually
-get going with writing BL3 hotfixes:
+Here are some things which you should probably have available and be at least
+somewhat familiar with before you actually get going with writing BL3 hotfixes:
 
 - You'll want to be able to access as much BL3 data as possible.  The wiki
   page on [[Accessing Borderlands 3 Data]] details all the methods
   currently known for doing so.
-- As linked to above, Apocalyptech's put up a github project with some
+- As linked above, Apocalyptech's put up a github project with some
   information and helper scripts for one possible method of hotfix
   injection, using [mitmproxy](https://mitmproxy.org/).  Step-by-step
   instructions aren't available, but the general outline is available here: 
@@ -68,14 +68,19 @@ General Hotfix Info
 
 In BL2/TPS, `SparkPatchEntry` hotfixes don't work at all due to the nature
 of BL2/TPS hotfixing, but you'll want to use them if doing hotfix modding
-in BL3.  These will basically be your `set` statements which apply at the
-main menu, as the game loads in hotfixes.  Since we don't have `set`
-available to us on the BL3 console, that's the best we can do with those.
-Using `getall` on the console can help you determine if an object is loaded
-or not.
+in BL3.  These get applied as soon as the game loads in hotfixes, so
+they will basically be the equivalent of the BL2/TPS `set` command.  (BL3's
+console doesn't have `set`, so that's the best we can do.)  Using `getall`
+on the console can help you determine if an object is loaded or not.
 
-There are some noticeable differences in what data is available when,
-between BL2/TPS and BL3.  For instance:
+If you want to trigger a hotfix reload, simply go out to the main menu,
+select "Quit," and then choose "Title Screen" instead of "Desktop."  When
+the camera scrolls back down, a hotfix reload will be taking place in the
+background.
+
+There are some noticeable differences in what data is available at what
+point during the game, compared to BL2 and TPS.  This will affect what
+hotfix operation you'll use.  For instance:
 
 - Unlike in BL2/TPS, you cannot specify a "global" or "wildcard"
   level-based hotfix.  `SparkLevelPatchEntry` hotfixes which don't have a
@@ -85,17 +90,18 @@ between BL2/TPS and BL3.  For instance:
   The character data for all chars seems to be available right at the main
   menu, as opposed to having to use BL2/TPS's `OnDemand` hotfix type (which
   doesn't exist in BL3).
-- Hotfixes versus enemy data generally has to be done with a
+- Hotfixes on enemy data generally has to be done with a
   `SparkCharacterLoadedEntry` hotfix, keyed off of the enemy's `BPChar_*`
   name.  They're loaded on-demand as you progress through the level, so you
-  can't generally use `SparkLevelPatchEntry` for them.
+  can't generally use `SparkLevelPatchEntry` for them (and you won't even
+  see the objects in the console until they've been loaded dynamically).
 - Vehicle data doesn't load until you actually spawn the vehicles in
   question.  So far nobody's taken the time to track down exactly how to
   hotfix that data, but it seems possible that `SparkStreamedPackageEntry`
   could be used for that.  So far, no Gearbox-provided hotfix uses
   `SparkStreamedPackageEntry` though, so it's hard to tell.  Some
   vehicle-related objects tend to be loaded on level load, though, so they
-  can be hotfixed that way (such as the vehicle spawning parts lists).
+  can be hotfixed that way (such as the parts lists for spawned vehicles).
 - Very often, other objects which are referenced by characters/vehicles/etc
   are only loaded when they are, or on the levels in which they appear.
   This can be rather surprising sometimes.  For instance, the main
@@ -109,7 +115,7 @@ between BL2/TPS and BL3.  For instance:
     so you'll have to check.  For instance, basically all of the item pools
     referenced by that `ItemPoolList_StandardEnemyGunsandGear` object will
     exist right at the main menu, even if the ItemPoolList itself doesn't.
-    Once again, using `getall` from the console can help to figure that
+    Once again, using `getall` from the console helps to figure that
     out.
 - If you're looking to do map tweaks, remember that there are two types of
   level hotfixes: `SparkLevelPatchEntry` and `SparkEarlyLevelPatchEntry`.
@@ -120,9 +126,9 @@ between BL2/TPS and BL3.  For instance:
 Basic Object References
 =======================
 
-In UE4, objects are specified with a path-like object, such as the
-`/Game/GameData/Loot/ItemPools/ItemPoolList_StandardEnemyGunsandGear`
-object mentioned above.  When referencing these objects in hotfixes,
+In UE4, objects are specified with a path-like object, such as
+`/Game/GameData/Loot/ItemPools/ItemPoolList_StandardEnemyGunsandGear`.
+When referencing these objects in hotfixes,
 though, *just* that name isn't usually enough.  The system expects a second
 identifier after a dot in the name, so to edit that ItemPoolList, you'd
 need to reference it as
@@ -141,7 +147,9 @@ Violence" skill:
 
 Figuring out what exactly to use is a bit of a guessing game sometimes.
 All the various data introspection methods you have available might lead to
-clues.  If you're lucky, there will already be a working hotfix available
+clues.  The name to use should always show up in the `strings` output of the
+relevant `.uasset` file, so you can check that for ideas if you're otherwise
+lost.  If you're lucky, there will already be a working hotfix available
 (whether via Gearbox or Apoc's mods, for instance) which touches something
 similar to what you want to touch, and you can sort of go from there.
 
@@ -226,7 +234,7 @@ slightly altered.  A full structure in BL3 will look like so:
 
 As you can see, instead of an `InitializationDefinition` attribute, there's
 `AttributeInitializer`, and there's a brand new attribute called
-`DataTableValue`, which is what's used to look up data from tables.  The
+`DataTableValue`.  That's the one used to look up data from tables.  The
 `RowName` and `ValueName` attributes in there are what's used to look up
 the exact "cell" inside the DataTable that you're looking for.  The value
 taken from the DataTable will overwrite the `BaseValueConstant` entirely.
@@ -274,11 +282,11 @@ to find the main BPChar class for the Gunner class:
 
 Which will return `/Game/PlayerCharacters/Gunner/_Shared/_Design/Character/BPChar_Gunner.BPChar_Gunner_C`.
 That's not *actually* the BPChar which is in-use if you're playing the game
-as a Gunner, though.  Instead, you'd do a `getall` like so:
+as a Gunner, though.  Instead, you can do a `getall` like so:
 
     getall bpchar_gunner_c
 
-Which, if you're in Sanctuary, playing a Gunner, will return
+If you're in Sanctuary, playing a Gunner, that `getall` statement will return
 `/Game/Maps/Sanctuary3/Sanctuary3_P.Sanctuary3_P:PersistentLevel.BPChar_Gunner_C_0`.
 Presumably if you had a friend also playing a Gunner in the map with you,
 you'd also see a `_1` object as well.  So the blueprint was used to
@@ -286,21 +294,22 @@ generate the *real* objects used at the time.
 
 That's a little bit of an aside, really, but it does mean that generally
 when you want to edit those objects, you'll specify the Blueprint class
-itself, but use a very different-looking additional bit.  For instance, to
-edit the movement characteristics of any Gunner in your game, you'd
-reference the following object:
+itself, but use a very different-looking additional text on the object
+reference..  For instance, to edit the movement characteristics of any
+Gunner in your game, you'd reference the following object:
 
     /Game/PlayerCharacters/Gunner/_Shared/_Design/Character/BPChar_Gunner.Default__BPChar_Gunner_C:CharMoveComp
 
-Of note specifically there is the `Default__` prefix on the extra bit.  You
-won't always see a colon with extra text, as you do there, but the
+Of note specifically there is the `Default__` prefix on the extra
+bit, which is nearly always coupled with the `_C` suffix.  You
+won't always see a colon with extra text, as you do in this example, but the
 `Default__` is something you'll see pretty frequently.  This kind of thing
 is one of the hardest object reference names to figure out when modding,
 and you'll often end up needing to use a combination of JohnWickParse
 serializations (when possible), `strings` output (which can give you some
 name components that JWP won't), `getall` references from the console, and,
 if you're lucky, some already-existing hotfix from Gearbox or Apoc's mods
-will already be touching something very similar to what you're looking for.
+which already touch something very similar to what you're looking for.
 
 Reading JohnWickParse Serializations
 ====================================
