@@ -15,7 +15,7 @@ Welcome to the Unofficial Community Patch (UCP) Setup / Installation and Modding
 
 
 ## 1.2 How do I install the UCP / mods?
-- Download LightChaosman's [BLCMM](https://www.dropbox.com/sh/rsljh5c55s8e9ah/AABMuarIfYCxJb8GiSY1IF6La?dl=0) and install [Java 8](https://java.com/) if you don't have it yet.
+- Download LightChaosman's [BLCMM](https://www.dropbox.com/sh/rsljh5c55s8e9ah/AABMuarIfYCxJb8GiSY1IF6La?dl=0) (requires [Java 8](https://java.com/)) if you don't have it yet.
 - Start BLCMM and hit "Apply" for "Hexedit executable", and choose a console key with the "Console key" dropdown. *(you can skip this if you did it already)*
 - Place the mod file into your Borderlands 2 Binaries folder (`\SteamLibrary\steamapps\common\Borderlands 2\Binaries`), or save it there using BLCMM's shortcuts.
   - Note that if you're on Linux, the filename you use **must** be all lowercase.  See [[Linux and Mac Setup Gotchas]] for other circumstances which might affect you.
