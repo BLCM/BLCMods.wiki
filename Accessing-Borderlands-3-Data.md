@@ -194,6 +194,12 @@ names, so you can generally get them right from the object list itself.
 (Though again, in some cases you'll find that all the objects that show up
 share a common name, so you might be stuck anyway.)
 
+Note that when you use the `name=foo` construct at the end, you *need* to
+specify an attribute name as well, otherwise it won't work.  If you don't
+actually care about the attributes and you just want the object list, you
+can put in any bit of text for the attribute and you'll still get the
+object list.
+
 One final wrinkle that you'll have to contend with is that the BL3 console
 does *not* wrap text to the next line, if there's enough output to reach
 the righthand side of the screen.  Anything beyond that point will just be
