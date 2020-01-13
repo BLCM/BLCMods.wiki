@@ -1,0 +1,432 @@
+As of early January 2020, there is no viable modding platform for Borderlands 3,
+though intrepid and technically-skilled users [have some sneaky
+methods](https://github.com/apocalyptech/bl3hotfixmodding) to inject their
+own hotfixes into the network stream, alongside the ones sent by Gearbox
+themselves.  It's a fairly tricky setup which isn't suitable for actual mod
+dispersion, but it's the best we've got at the moment.
+
+This page is intended to go over some of the basics of working with
+Borderlands 3 hotfixes, should you be in a position to be able to do some
+modding of your own using this kind of network injection.  This will be
+written primarily from the perspective of someone who's already reasonably
+familiar with modding in BL2/TPS.  That prior modding knowledge will serve
+you well, since a lot of it is fairly transferrable.  People who have some
+knowledge of Unreal Engine 4 may have a leg up as well -- there are various
+components here which will probably be familiar to someone with UE4
+experience.  As always, clarifications and corrections to this wiki are
+welcomed, especially if we have any UE4 details wrong!
+
+Keep in mind that many of the specifics here might not end up being too
+useful if we ever get *real* modding going on Borderlands 3.
+
+- [Getting Started](#getting-started)
+- [General Hotfix Info](#general-hotfix-info)
+- [Basic Object References](#basic-object-references)
+  - [Attribute Array Double-References](#attribute-array-double-references)
+- [DataTables](#datatables)
+- [BaseValueConstant Differences](#basevalueconstant-differences)
+- [Implied/Default Values](#implieddefault-values)
+- [Blueprint Object References](#blueprint-object-references)
+- [Reading JohnWickParse Serializations](#reading-johnwickparse-serializations)
+- [Complex Object/Attribute References](#complex-objectattribute-references)
+  - [An Example](#an-example)
+
+Getting Started
+===============
+
+Here are some things which'll be good to have available before you actually
+get going with writing BL3 hotfixes:
+
+- You'll want to be able to access as much BL3 data as possible.  The wiki
+  page on [[Accessing Borderlands 3 Data]] details all the methods
+  currently known for doing so.
+- As linked to above, Apocalyptech's put up a github project with some
+  information and helper scripts for one possible method of hotfix
+  injection, using [mitmproxy](https://mitmproxy.org/).  Step-by-step
+  instructions aren't available, but the general outline is available here: 
+  https://github.com/apocalyptech/bl3hotfixmodding
+- The BL3 hotfix syntax differs from BL2/TPS in a number of ways.  You
+  should probably look over our page on [[Borderlands 3 Hotfixes]] to
+  familiarize yourself with them.
+- Looking through existing hotfixes is a great way to see what's possible,
+  and use as templates for making your own changes.  There's two good
+  sources for that at the moment:
+  - First, official Gearbox-provided hotfixes.  There's [a "bl3hotfixes" project on Github](https://github.com/BLCM/bl3hotfixes/)
+    which collects all the official hotfixes, and [a Google Sheets page](https://drive.google.com/open?id=1kfkC2hJs0hZSr12bvrQlY0GyEH4S_KAI_xIAqnGmKnQ)
+    which collates them all into a single spreadsheet.
+  - Secondly, Apocalyptech's been doing hotfix modding for some time now
+    and has [quite a few examples of working hotfix mods](https://github.com/apocalyptech/bl3hotfixmodding/tree/master/injectdata)
+    in his `bl3hotfixmodding` repo, in the `injectdata` directory.
+- Apocalyptech's [Borderlands 3 Object Refs](http://apocalyptech.com/games/bl3-refs/)
+  page can be handy for quickly figuring out how objects relate to each
+  other (though it doesn't replace other tricks like JohnWickParse, from
+  the Accessing Data page).
+- The [[Level Name Reference]] page has all the BL3 level names populated.
+
+General Hotfix Info
+===================
+
+In BL2/TPS, `SparkPatchEntry` hotfixes don't work at all due to the nature
+of BL2/TPS hotfixing, but you'll want to use them if doing hotfix modding
+in BL3.  These will basically be your `set` statements which apply at the
+main menu, as the game loads in hotfixes.  Since we don't have `set`
+available to us on the BL3 console, that's the best we can do with those.
+Using `getall` on the console can help you determine if an object is loaded
+or not.
+
+There are some noticeable differences in what data is available when,
+between BL2/TPS and BL3.  For instance:
+
+- Unlike in BL2/TPS, you cannot specify a "global" or "wildcard"
+  level-based hotfix.  `SparkLevelPatchEntry` hotfixes which don't have a
+  level name specified will simply never activate, so you may have to use a
+  longish list of otherwise-identical hotfixes to achieve similar ends.
+- All character-specific modding statements seem to use `SparkPatchEntry`.
+  The character data for all chars seems to be available right at the main
+  menu, as opposed to having to use BL2/TPS's `OnDemand` hotfix type (which
+  doesn't exist in BL3).
+- Hotfixes versus enemy data generally has to be done with a
+  `SparkCharacterLoadedEntry` hotfix, keyed off of the enemy's `BPChar_*`
+  name.  They're loaded on-demand as you progress through the level, so you
+  can't generally use `SparkLevelPatchEntry` for them.
+- Vehicle data doesn't load until you actually spawn the vehicles in
+  question.  So far nobody's taken the time to track down exactly how to
+  hotfix that data, but it seems possible that `SparkStreamedPackageEntry`
+  could be used for that.  So far, no Gearbox-provided hotfix uses
+  `SparkStreamedPackageEntry` though, so it's hard to tell.  Some
+  vehicle-related objects tend to be loaded on level load, though, so they
+  can be hotfixed that way (such as the vehicle spawning parts lists).
+- Very often, other objects which are referenced by characters/vehicles/etc
+  are only loaded when they are, or on the levels in which they appear.
+  This can be rather surprising sometimes.  For instance, the main
+  ItemPoolList used by standard enemies --
+  `/Game/GameData/Loot/ItemPools/ItemPoolList_StandardEnemyGunsandGear` --
+  does not exist until those enemies are loaded.  So if you want to edit
+  that particular ItemPoolList, you need to use a series of
+  otherwise-identical `SparkCharacterLoadedEntry` hotfixes keyed to every
+  enemy you want to apply it to.
+  - Other ItemPools and ItemPoolLists may be loaded all the time, though,
+    so you'll have to check.  For instance, basically all of the item pools
+    referenced by that `ItemPoolList_StandardEnemyGunsandGear` object will
+    exist right at the main menu, even if the ItemPoolList itself doesn't.
+    Once again, using `getall` from the console can help to figure that
+    out.
+- If you're looking to do map tweaks, remember that there are two types of
+  level hotfixes: `SparkLevelPatchEntry` and `SparkEarlyLevelPatchEntry`.
+  Some of the statements required to alter vehicle-spawning parts have to
+  use the `Early` version in order to work.  I'd recommend trying the
+  non-`Early` hotfix first, though, when testing out functionality.
+
+Basic Object References
+=======================
+
+In UE4, objects are specified with a path-like object, such as the
+`/Game/GameData/Loot/ItemPools/ItemPoolList_StandardEnemyGunsandGear`
+object mentioned above.  When referencing these objects in hotfixes,
+though, *just* that name isn't usually enough.  The system expects a second
+identifier after a dot in the name, so to edit that ItemPoolList, you'd
+need to reference it as
+`/Game/GameData/Loot/ItemPools/ItemPoolList_StandardEnemyGunsandGear.ItemPoolList_StandardEnemyGunsandGear`.
+
+For a lot of objects, it's that simple -- just repeat the very last path
+component.  There's also a lot of objects for which that's *not* the case,
+though, and only looking through similar hotfixes and doing experimentation
+will get you used to tracking down the correct syntax.
+
+One common reference you'll see is the addition of `_C` at the end of the
+"extra" object name, such as this object name related to Zane's "Violent
+Violence" skill:
+
+    /Game/PlayerCharacters/Operative/_Shared/_Design/Passives/DroneTree/ViolentViolence/Init_Operative_ViolentViolence_Calc.Init_Operative_ViolentViolence_Calc_C
+
+Figuring out what exactly to use is a bit of a guessing game sometimes.
+All the various data introspection methods you have available might lead to
+clues.  If you're lucky, there will already be a working hotfix available
+(whether via Gearbox or Apoc's mods, for instance) which touches something
+similar to what you want to touch, and you can sort of go from there.
+
+### Attribute Array Double-References
+
+One thing which I still don't have a great handle on is that when
+specifying a specific item in an array, as the attribute name, you'll often
+see the attribute name specified twice, such as this attribute referenced
+in a Gearbox hotfix:
+
+    Actions.Actions[0].bEnabled
+
+I believe that that double-reference may not be required, or at least may
+not be required in all cases, but it's something to take note of, in case
+an array reference you're trying to work with isn't working right.
+
+DataTables
+==========
+
+UE4 includes a new kind of object called a DataTable, which is essentially
+like little mini spreadsheets embedded in the data, which other objects can
+then reference.  They are super handy for modding purposes because they're
+easy to edit and can often let you make fairly sweeping changes to the game
+pretty easily.
+
+For instance, one of Apocalyptech's earliest BL3 hotfix mods was a version
+of Early Bloomer, which unlocks all weapon/item types and parts (including
+elements, etc) from the very beginning of the game.  In the BL2/TPS
+versions of that mod, all sorts of different objects had to be touched
+throughout the game's data, to reset `MinGameStage` attributes to `1` to
+unlock them.  In BL3, fortunately, it turned out that the vast majority
+of unlocks that were needed for the mod's functionality were just available
+inside a single DataTable,
+`/Game/GameData/Loot/LootSchedule/DataTable_GameStage_Schedule`.
+
+JWP can serialize DataTable objects really easily, so it's a simple matter
+to just loop through all the rows inside a DataTable making changes in one
+centralized location.  DataTables are used for a lot of weapon/item
+balancing, enemy stats, and all sorts of things.
+
+One weird thing about DataTables is that the "column" names are kind of
+strange, and include a random-looking 32-character string at the end.  For
+instance, in the Early Bloomer mod, editing the
+`DataTable_GameStage_Schedule` object, the column that was altered is named
+`MinGameStage_17_2500317646FAD2F4916D158835B29E83`.  You'll end up seeing
+the same column names used in various tables throughout the game -- for
+instance, other tables which deal with vehicle part locks will also use
+that exact same column name.  Functionally, that's not something you've got
+to worry about, though.  Just copy the whole column name when adding it to
+your hotfixes and you'll be golden.
+
+One final thing to note about DataTables is that they're not *always*
+consistently used by the game data.  For instance, there's a table which is
+used to specify drop rates for specific legendary item drops for bosses in
+the game, at
+`/Game/GameData/Loot/ItemPools/Table_LegendarySpecificLootOdds`.  This is
+used pretty consistently by the original base-game data, but when Gearbox
+added in drop sources for all legendary gear, basically none of enemies
+which acquired brand new legendary drops used a DataTable for those drop
+rates -- instead, they were just hardcoded by the addition objects.  So you
+can't always count on DataTables providing complete solutions to your
+problems.
+
+BaseValueConstant Differences
+=============================
+
+In BL2/TPS, a common structure to see when dealing with numbers was a
+collection of `BaseValueConstant`, `BaseValueAttribute`,
+`InitializationDefinition`, and `BaseValueScaleConstant`.  You can read
+about in our page on [[Understanding Borderlands Weight and Probability Values]].
+
+This structure makes an appearance in BL3 as well, though it's been
+slightly altered.  A full structure in BL3 will look like so:
+
+    (
+        BaseValueConstant=1.000000,
+        DataTableValue=(DataTable=None,RowName="",ValueName=""),
+        BaseValueAttribute=None,
+        AttributeInitializer=None,
+        BaseValueScale=1.000000
+    )
+
+As you can see, instead of an `InitializationDefinition` attribute, there's
+`AttributeInitializer`, and there's a brand new attribute called
+`DataTableValue`, which is what's used to look up data from tables.  The
+`RowName` and `ValueName` attributes in there are what's used to look up
+the exact "cell" inside the DataTable that you're looking for.  The value
+taken from the DataTable will overwrite the `BaseValueConstant` entirely.
+
+Implied/Default Values
+======================
+
+One thing you'll often see in existing hotfixes, *especially* when setting
+those `BaseValueConstant`-based structures, is that the game will often
+provide sensible defaults if you leave off various attributes.  For
+instance, when setting an object with a `BaseValueConstant`, you'll often
+see the data specified *just* like this:
+
+    (BaseValueConstant=5)
+
+So all the other attributes in there are left blank.
+`BaseValueScaleConstant` will be set to `1`, and the rest will be `None`
+and won't affect the math at all.
+
+It's worth noting that if you're setting an *existing* BVC structure, it's
+possible that specifying only a single attribute like that might only
+update the exact attribute you've specified, leaving all the others the way
+they were previously.  (The author has yet to do any tests to confirm/deny
+this.)  So in some cases you may want to specify the full structure
+regardless.
+ 
+Blueprint Object References
+===========================
+
+UE4 has the concept of a "Blueprint," which I have not investigated
+closely at all (someone familiar with UE4, feel free to expand on this
+section), but it seems to be a fancy way to generate objects using
+templates or code or something, and you'll see them used pretty frequently
+throughout the data.  All enemies are named like `BPChar_Foo` for instance,
+the `BP` in the name standing for Blueprint.  There are a *lot* of them
+out there; if you run a `getall blueprintgeneratedclass` ingame, you'll
+get thousands of results.
+
+How this often ends up looking in-game, is that you can find both the
+Blueprint object itself, and also all the objects which were generated
+*with* that blueprint.  For instance, you can run this `getall` statement
+to find the main BPChar class for the Gunner class:
+
+    getall blueprintgeneratedclass foo name=bpchar_gunner_c
+
+Which will return `/Game/PlayerCharacters/Gunner/_Shared/_Design/Character/BPChar_Gunner.BPChar_Gunner_C`.
+That's not *actually* the BPChar which is in-use if you're playing the game
+as a Gunner, though.  Instead, you'd do a `getall` like so:
+
+    getall bpchar_gunner_c
+
+Which, if you're in Sanctuary, playing a Gunner, will return
+`/Game/Maps/Sanctuary3/Sanctuary3_P.Sanctuary3_P:PersistentLevel.BPChar_Gunner_C_0`.
+Presumably if you had a friend also playing a Gunner in the map with you,
+you'd also see a `_1` object as well.  So the blueprint was used to
+generate the *real* objects used at the time.
+
+That's a little bit of an aside, really, but it does mean that generally
+when you want to edit those objects, you'll specify the Blueprint class
+itself, but use a very different-looking additional bit.  For instance, to
+edit the movement characteristics of any Gunner in your game, you'd
+reference the following object:
+
+    /Game/PlayerCharacters/Gunner/_Shared/_Design/Character/BPChar_Gunner.Default__BPChar_Gunner_C:CharMoveComp
+
+Of note specifically there is the `Default__` prefix on the extra bit.  You
+won't always see a colon with extra text, as you do there, but the
+`Default__` is something you'll see pretty frequently.  This kind of thing
+is one of the hardest object reference names to figure out when modding,
+and you'll often end up needing to use a combination of JohnWickParse
+serializations (when possible), `strings` output (which can give you some
+name components that JWP won't), `getall` references from the console, and,
+if you're lucky, some already-existing hotfix from Gearbox or Apoc's mods
+will already be touching something very similar to what you're looking for.
+
+Reading JohnWickParse Serializations
+====================================
+
+In general, having a JWP `.json` file is pretty easy to understand, though
+there's one bit of structure which might not be obvious but is pretty handy
+(especially if you start to dive into the next section).
+
+UE4 object files specify a list of "exports", which often correspond to the
+actual individual objects that you'll see in-game from the console.  The
+JWP JSON files will be a list/array at the top level, and each item in the
+array is an export provided by the object.  For instance, if you serialize
+any item pool with JWP, you'll see a serialization which looks a lot like
+this:
+
+```
+[
+  {
+    "export_type": "ItemPoolData",
+    "BalancedItems": [
+      ...
+    ]
+  }
+]
+```
+
+So there's one export, with a type of `ItemPoolData`, and a `BalancedItems`
+array which will look familiar to many BL2/TPS modders.  It's the
+`export_type` line in there that I wanted to draw specific attention to,
+because that will tell you the class of object which you'd want to use as
+part of a `getall` statement.  That'll tell you that you can run a `getall
+ItemPoolData` from the console, and this object should show up in the list
+so long as it's loaded into memory.
+
+Other objects more complex than item pools will often have more than one
+export, so you'll see multiple structures inside the top-level list, each
+with their own `export_type`.  I'm unsure how to tell which export is
+considered the "main" one, which doesn't require any extra shenanigans to
+reference in hotfixes.  When JWP reads in the data, there's an internal
+variable which flags whether or not an export is an "asset," and that does
+often line up with what the main export ends up being, but not always (and
+you can't see that variable in the serializations, anyway).
+
+Other non-main exports are often the sub-objects that you'll see with
+colons in their names, like you'd see in BL2 with an object like
+`GD_Weap_Pistol.A_Weapons_Legendary.Pistol_Bandit_5_Gub:WeaponPartListCollectionDefinition_100`,
+for the runtime part list collection for the Gub pistol.  If that were a
+BL3 object, I'm pretty sure that the main `Pistol_Bandit_5_Gub` would be
+the "main" export in the serialization, and then there would be another
+export in there for the `WeaponPartListCollectionDefinition`.
+
+In the end, there's still a number of unknowns (for myself, anyway), but
+that should hopefully help a bit.
+
+Complex Object/Attribute References
+===================================
+
+One thing you might notice in existing hotfixes is some fairly wild-looking
+attribute names such as the following:
+
+    AspectList.AspectList[0].Object..WeaponUseComponent.Object...RefundAmmoCount
+
+What in the world is going on there?  Well, I don't *absolutely* know for
+certain, but I suspect that it's related to tracing down into those sub-objects
+that we mentioned before.  I believe that this fancy `Object..` syntax is a way
+to get around having to reference the exact object name specifically.
+
+Namely, the main object you're referencing refers to one of those
+sub-objects in an attribute, and you can simply follow the object chain by
+using the `Object..` syntax, which happens to leap through the exports
+which are enumerated by a JWP serialization.  It would be like being able to
+reference something like `RuntimePartListCollection.Object..GripPartData` from
+that main Gub BalanceDefinition, to modify the Gub's possible grips, instead of
+having to know that the sub-object was named
+`WeaponPartListCollectionDefinition_100`.  This is all somewhat conjecture
+on my part, but I think it mostly works out.
+
+### An Example
+
+Constructing this kind of object reference chain yourself for modding can
+be quite tricky without the aid of JohnWickParse, whose serializations can
+often be real helpful.  By way of illustration, we'll walk through an
+object which controls whether or not the player is allowed to use the
+Eridian Resonator (the thing which lets you smash Eridium crystal growths),
+`/Game/Gear/Game/Resonator/_Design/MeleeData_Resonator`.  This is an object
+which JWP is able to fully serialize, which helps a lot.  Here's the
+serialization of that object, with some extra data manually added in using
+the prefix `_apoc`:
+[MeleeData_Resonator.json](https://github.com/BLCM/BLCMods/blob/master/wikiresources/bl3_hotfix_modding/MeleeData_Resonator.json)
+
+When looking at the serializations, you'd want to start numbering the
+exports starting with `1` from the top (as opposed to using `0`, which
+might come more naturally to someone used to programming).  I've numbered
+those with `_apoc_export_idx`.  Then whenever you see an `export` attribute
+in there, it'll be pointing to a number, which references the numbers that
+you assigned to those exports.  I've added in my own `_apoc_export_type`
+attribute in there which references the `export_type` of the export in
+question.
+
+In this object, the "main" export happens to be the very first one, so you
+can reference the `OverrideCondition` attribute in a hotfix directly,
+without any extra fuss.  That `OverrideCondition` points at export 5, which
+happens to be a `GbxCondition_List` object.  That export contains a
+`Conditions` array, which happens to define the conditions which are
+required in order to melee using the Resonator.  So, if you wanted to
+change that condition list in any way, you could reference this attribute
+in your hotfix:
+
+    OverrideCondition.Object..Conditions
+
+In fact, one simple way to make the Resonator available from the beginning
+of the game is to redefine that `Conditions` array to only include the
+`Condition_CompareDistance_C` condition.  You can see a hotfix which does
+that in Apocalyptech's [eridian_unlocks.txt](https://raw.githubusercontent.com/apocalyptech/bl3hotfixmodding/master/injectdata/eridian_unlocks.txt)
+mod.  (The absolute name of the `CompareDistance` comparison was discovered
+using a big chain of `getall` commands from the console.)
+
+You can trace the chain further along using the same trick, if you want.
+For instance, export 7 defines a specific mission objective which has to be
+complete in order to use the Resonator (specifically one from story mission
+chapter 10).  If you keep tracing through those export links in the
+serialization, you can successfully change the required mission objective
+by referencing the following attribute:
+
+    OverrideCondition.Object..Conditions[0].Object..Conditions[0].Object..ObjectiveRef
+
+Nothing to it, eh?  It's definitely a lot of trial and error, but if you've
+got a mostly-complete JWP serialization, you'll have a pretty decent chance
+of getting there in the end.

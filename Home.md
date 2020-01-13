@@ -94,3 +94,4 @@
 
 - [[Borderlands 3 Hotfixes]]
 - [[Accessing Borderlands 3 Data]]
+- [[Borderlands 3 Hotfix Modding]]
