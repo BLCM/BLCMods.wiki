@@ -27,6 +27,7 @@ useful if we ever get *real* modding going on Borderlands 3.
 - [BaseValueConstant Differences](#basevalueconstant-differences)
 - [Implied/Default Values](#implieddefault-values)
 - [BalancedItems Differences](#balanceditems-differences)
+- [ItemPoolList Differences](#itempoollist-differences)
 - [Blueprint Object References](#blueprint-object-references)
 - [Reading JohnWickParse Serializations](#reading-johnwickparse-serializations)
 - [Complex Object/Attribute References](#complex-objectattribute-references)
