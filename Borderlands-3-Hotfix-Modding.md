@@ -253,7 +253,7 @@ see the data specified *just* like this:
     (BaseValueConstant=5)
 
 So all the other attributes in there are left blank.
-`BaseValueScaleConstant` will be set to `1`, and the rest will be `None`
+`BaseValueScale` will be set to `1`, and the rest will be `None`
 and won't affect the math at all.
 
 It's worth noting that if you're setting an *existing* BVC structure, it's
