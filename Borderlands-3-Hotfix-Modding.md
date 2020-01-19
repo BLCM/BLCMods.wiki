@@ -235,7 +235,7 @@ slightly altered.  A full structure in BL3 will look like so:
 
 As you can see, instead of an `InitializationDefinition` attribute, there's
 `AttributeInitializer`, `BaseValueScaleConstant` has become just
-`BaseValue Scale`, and there's a brand new attribute called
+`BaseValueScale`, and there's a brand new attribute called
 `DataTableValue`.  That's the one used to look up data from tables.  The
 `RowName` and `ValueName` attributes in there are what's used to look up
 the exact "cell" inside the DataTable that you're looking for.  The value
