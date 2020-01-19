@@ -26,6 +26,7 @@ useful if we ever get *real* modding going on Borderlands 3.
 - [DataTables](#datatables)
 - [BaseValueConstant Differences](#basevalueconstant-differences)
 - [Implied/Default Values](#implieddefault-values)
+- [BalancedItems Differences](#balanceditems-differences)
 - [Blueprint Object References](#blueprint-object-references)
 - [Reading JohnWickParse Serializations](#reading-johnwickparse-serializations)
 - [Complex Object/Attribute References](#complex-objectattribute-references)
@@ -233,7 +234,8 @@ slightly altered.  A full structure in BL3 will look like so:
     )
 
 As you can see, instead of an `InitializationDefinition` attribute, there's
-`AttributeInitializer`, and there's a brand new attribute called
+`AttributeInitializer`, `BaseValueScaleConstant` has become just
+`BaseValue Scale`, and there's a brand new attribute called
 `DataTableValue`.  That's the one used to look up data from tables.  The
 `RowName` and `ValueName` attributes in there are what's used to look up
 the exact "cell" inside the DataTable that you're looking for.  The value
@@ -260,6 +262,56 @@ update the exact attribute you've specified, leaving all the others the way
 they were previously.  (The author has yet to do any tests to confirm/deny
 this.)  So in some cases you may want to specify the full structure
 regardless.
+
+BalancedItems Differences
+=========================
+
+`BalancedItems` still form the basis for weapon/item selection in the game,
+and they work pretty much just like their BL2/TPS counterparts, though
+there's one notable difference: they've got an additional
+`ResolvedInventoryBalanceData` attribute.  An entry in a `BalancedItems`
+array will look something like this:
+
+    (
+        InventoryBalanceData=/Game/Gear/Shields/_Design/_Uniques/Ward/Balance/InvBalD_Shield_Ward.InvBalD_Shield_Ward,
+        ResolvedInventoryBalanceData=InventoryBalanceData'"/Game/Gear/Shields/_Design/_Uniques/Ward/Balance/InvBalD_Shield_Ward.InvBalD_Shield_Ward"',
+        Weight=(BaseValueConstant=0.500000)
+    )
+
+As you can see, the `InventoryBalanceData` attribute is "bare" and just
+includes the path to the relevant balance.  The
+`ResolvedInventoryBalanceData` attribute is qualified with a class type
+(`InventoryBalanceData` in basically all cases).  So far, all the instances
+I've seen of this specify the same path in both attributes, so it's a
+simple matter of duplicating the balance in both.
+
+ItemPoolList Differences
+========================
+
+`ItemPoolList` objects are used in BL3 just like they were in BL2/TPS: to
+provide a list of `ItemPool` objects dropped by enemies and the like.  For
+instance, nearly every "standard" enemy references the object
+`/Game/GameData/Loot/ItemPools/ItemPoolList_StandardEnemyGunsandGear`.
+These structures are nearly identical to their BL2/TPS counterparts, but
+have one new handy attribte: `NumberOfTimesToSelectFromThisPool`.  For
+instance, if you wanted to drop three items from a given pool, you could
+do something like:
+
+    (
+        ItemPool=ItemPoolData'"/Game/PatchDLC/Raid1/GameData/Loot/ItemPools/ItemPool_IndoTyrant.ItemPool_IndoTyrant"',
+        PoolProbability=(BaseValueConstant=1),
+        NumberOfTimesToSelectFromThisPool=(BaseValueConstant=3)
+    )
+
+This effect is in addition to the `Quantity` attribute which still exists
+in the `ItemPool` objects themselves.  In BL2/TPS, to drop more than once
+from a given pool, you'd most likely use `Quantity`, but in BL3 you've got
+a choice of doing it this way as well.  The nice thing about
+`NumberOfTimesToSelectFromThisPool` is that it can be defined on a per-drop
+basis, so you can have one enemy drop 2 items from a pool, but another
+enemy might drop 4 from the same pool, whereas in BL2/TPS you'd have to set
+the `Quantity` on the pool itself, and both sources would drop the same
+amount.
  
 Blueprint Object References
 ===========================
