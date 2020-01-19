@@ -24,10 +24,11 @@ useful if we ever get *real* modding going on Borderlands 3.
 - [Basic Object References](#basic-object-references)
   - [Attribute Array Double-References](#attribute-array-double-references)
 - [DataTables](#datatables)
-- [BaseValueConstant Differences](#basevalueconstant-differences)
-- [Implied/Default Values](#implieddefault-values)
-- [BalancedItems Differences](#balanceditems-differences)
-- [ItemPoolList Differences](#itempoollist-differences)
+- [Specific Object Type Differences](#specific-object-type-differences)
+  - [BaseValueConstant Differences](#basevalueconstant-differences)
+    - [Implied/Default Values](#implieddefault-values)
+  - [BalancedItems Differences](#balanceditems-differences)
+  - [ItemPoolList Differences](#itempoollist-differences)
 - [Blueprint Object References](#blueprint-object-references)
 - [Reading JohnWickParse Serializations](#reading-johnwickparse-serializations)
 - [Complex Object/Attribute References](#complex-objectattribute-references)
@@ -215,8 +216,14 @@ rates -- instead, they were just hardcoded by the addition objects.  So you
 can't always count on DataTables providing complete solutions to your
 problems.
 
+Specific Object Type Differences
+================================
+
+Here are some objects which exist in BL2/TPS as well as BL3, and some
+differences between them
+
 BaseValueConstant Differences
-=============================
+-----------------------------
 
 In BL2/TPS, a common structure to see when dealing with numbers was a
 collection of `BaseValueConstant`, `BaseValueAttribute`,
@@ -242,8 +249,7 @@ As you can see, instead of an `InitializationDefinition` attribute, there's
 the exact "cell" inside the DataTable that you're looking for.  The value
 taken from the DataTable will overwrite the `BaseValueConstant` entirely.
 
-Implied/Default Values
-======================
+### Implied/Default Values
 
 One thing you'll often see in existing hotfixes, *especially* when setting
 those `BaseValueConstant`-based structures, is that the game will often
@@ -265,7 +271,7 @@ this.)  So in some cases you may want to specify the full structure
 regardless.
 
 BalancedItems Differences
-=========================
+-------------------------
 
 `BalancedItems` still form the basis for weapon/item selection in the game,
 and they work pretty much just like their BL2/TPS counterparts, though
@@ -287,7 +293,7 @@ I've seen of this specify the same path in both attributes, so it's a
 simple matter of duplicating the balance in both.
 
 ItemPoolList Differences
-========================
+------------------------
 
 `ItemPoolList` objects are used in BL3 just like they were in BL2/TPS: to
 provide a list of `ItemPool` objects dropped by enemies and the like.  For
