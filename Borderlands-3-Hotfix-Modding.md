@@ -28,6 +28,7 @@ useful if we ever get *real* modding going on Borderlands 3.
   - [BaseValueConstant Differences](#basevalueconstant-differences)
     - [Implied/Default Values](#implieddefault-values)
   - [BalancedItems Differences](#balanceditems-differences)
+  - [Quoting Objects](#quoting-objects)
   - [ItemPoolList Differences](#itempoollist-differences)
 - [Blueprint Object References](#blueprint-object-references)
 - [Reading JohnWickParse Serializations](#reading-johnwickparse-serializations)
@@ -291,6 +292,17 @@ includes the path to the relevant balance.  The
 (`InventoryBalanceData` in basically all cases).  So far, all the instances
 I've seen of this specify the same path in both attributes, so it's a
 simple matter of duplicating the balance in both.
+
+Quoting Objects
+---------------
+
+As seen in the `BalancedItems` entry above, there's one small difference in
+regards to quoting objects which include the object type.  In BL2/TPS, this
+was always just done with a single quote mark (`'`), but in many official
+GBX hotfixes you'll now see that there's an additional double-quote (`"`)
+inside that.  I think that that's not actually necessary most of the time,
+but I've continued to use it regardless, since that's what the GBX hotfixes
+do.
 
 ItemPoolList Differences
 ------------------------
