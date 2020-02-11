@@ -4,7 +4,7 @@ It's unfortunately not as straightforward as BL2 or TPS, where we had some
 relatively-easily-available tools to generate data dumps that are used in
 apps like BLCMM and FT/BLCMM Explorer.  This page will go over the various
 methods of retrieving data from BL3 that we've got available as of early
-January, 2020.
+February, 2020.
 
 * [Extracting Raw Datafiles](#extracting-raw-datafiles)
 * [Basic Raw Datafile Info](#basic-raw-datafile-info)
@@ -66,7 +66,7 @@ extracted in a similar way, though the extracted directories won't exactly
 match the object paths.  A Python script exists which generates the
 commands necessary to move the extracted objects to their "proper" location
 so that the directories match the objects, though it does assume you're
-running it on Linux.  [That script can be found here](https://gist.github.com/030ffc76961cabd409f2e2edda07f274).
+running it on Linux.  [That script can be found here](https://github.com/apocalyptech/bl3data/blob/master/gen_normalization_commands.py).
 If you're using it, it'd be best to run it inbetween the various `*_P`
 extractions, so that the objects are sure to overwrite themselves properly.
 It's definitely not necessary to do that reorganization step; it just means
@@ -132,16 +132,24 @@ into the running BL3 process.  Most Windows users will find it most
 convenient to do DLL injection via [Cheat Engine](https://www.cheatengine.org/),
 though any other DLL injector should also presumably do the trick, such as
 [Xenos](https://github.com/DarthTon/Xenos), [Extreme
-Injector](https://www.extreme-injector.com/), or the one which comes
-bundled with the [Universal Unreal Engine 4 Console
+Injector](https://www.extreme-injector.com/), [IGCS Injector](https://github.com/FransBouma/InjectableGenericCameraSystem/releases/tag/IGCSInjectorUI_102),
+or the one which comes bundled with the [Universal Unreal Engine 4 Console
 Unlocker](https://framedsc.github.io/GeneralGuides/universal_ue4_consoleunlocker.htm) (UUU).
-For Linux users who run BL3 via Wine/Proton, note that the UUU-provided
-injector is the only one I've found which works reliably in that
-environment ([see here](https://forum.winehq.org/viewtopic.php?f=8&t=33248)
-for my problems using CE with BL3, in Linux).
+
+For Linux users who run BL3 via Wine/Proton, note that most injection apps
+don't seem to work, but I've had great luck with [IGCS Injector](https://github.com/FransBouma/InjectableGenericCameraSystem/releases/tag/IGCSInjectorUI_102).
+UUU used to have an older package available with the filename
+`UniversalUE4Unlocker_v1016.zip`, which included both a bundled IGCS Injector,
+and a simple DLL for injection which just does the console unlock and provides
+some extra camera hotkeys and the like.  That setup works *great* in Wine,
+but unfortunately since then, UUU's taken down that old link.  The current
+UUU-provided custom injector doesn't seem to work so well in Wine, alas, and
+the current DLL providecd by UUU seems to require interaction with that
+injector to work properly.  So Linux users don't seem to have a great way to
+enable console that's publically-available at the moment.
 
 Once you have an injection app, you need a DLL to inject which will unlock
-the console.  At the moment (Jan 12, 2020), I'm only aware of one which actually works,
+the console.  At the moment (Feb 11, 2020), I'm only aware of one which actually works,
 which is the [Universal Unreal Engine 4 Console
 Unlocker](https://framedsc.github.io/GeneralGuides/universal_ue4_consoleunlocker.htm) (UUU).
 As noted above, that comes with its own DLL injector as well, which is
