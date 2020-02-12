@@ -145,8 +145,10 @@ some extra camera hotkeys and the like.  That setup works *great* in Wine,
 but unfortunately since then, UUU's taken down that old link.  The current
 UUU-provided custom injector doesn't seem to work so well in Wine, alas, and
 the current DLL providecd by UUU seems to require interaction with that
-injector to work properly.  So Linux users don't seem to have a great way to
-enable console that's publically-available at the moment.
+injector to work properly.  The [commit which removed the old links](https://github.com/framedsc/Sitesource/commit/6e635502d3fbc1548724f629882b150ab894e42f#diff-e9dc2b6a2591761d6df1dc3ffbb20751)
+can be viewed on Github, though, which will point you to [this mega.nz link](https://mega.nz/#!QVxCmIwQ!40fnUHK5Ai_rgXylzQZQ8yASpTOpGY3uCO2AVGhR3hg),
+which as of February 12, 2020, is still online.  So Linux users should
+check there for an injector/DLL which actually works.
 
 Once you have an injection app, you need a DLL to inject which will unlock
 the console.  At the moment (Feb 11, 2020), I'm only aware of one which actually works,
