@@ -331,6 +331,12 @@ basis, so you can have one enemy drop 2 items from a pool, but another
 enemy might drop 4 from the same pool, whereas in BL2/TPS you'd have to set
 the `Quantity` on the pool itself, and both sources would drop the same
 amount.
+
+Note that `NumberOfTimesToSelectFromThisPool` is processed *after* the
+`PoolProbability` is used to determine if the pool will be used or not.
+So an entry with `PoolProbability` of `0.5` and a `NumberOfTimesToSelectFromThisPool`
+of `2`, will only ever drop exactly two items from the pool, or exactly
+zero.
  
 Blueprint Object References
 ===========================
