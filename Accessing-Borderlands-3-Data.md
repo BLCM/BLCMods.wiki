@@ -48,7 +48,11 @@ actually) with contents that look like the following:
         "SecondaryEncryptionKeys": []
     }
 
-Then you'll unpack using the commandline:
+Note that the key parameter expects a base64 encoding of the key, so if
+you find the key as a string of hex digits, you'd want to plug those into
+a hex editor into a blank file, and base64-encode the contents to get
+the format that `crypto.json` expects.  Once that's in place, you'll
+unpack using the commandline:
 
     UnrealPak.exe filename.pak -extract extractdir -cryptokeys=crypto.json
 
