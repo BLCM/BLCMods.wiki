@@ -95,3 +95,5 @@
 - [[Borderlands 3 Hotfixes]]
 - [[Accessing Borderlands 3 Data]]
 - [[Borderlands 3 Hotfix Modding]]
+- [[Borderlands 3 Item and Weapon Parts]]
+
