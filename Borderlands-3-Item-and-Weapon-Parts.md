@@ -286,6 +286,12 @@ exactly 3 parts, and there are only 3 parts in that parts list.  If
 `bCanSelectMultipleParts` is `False` for a category, then this
 `MultiplePartSelectionRange` is ignored.
 
+Items which *do* show up as having more than one of the same part while
+in-game (such as grenade mods and shields) do this by actually specifying
+the same parts more than once in the category.  So a shield which has three
+"Brimming" aguments actually had that attribute three times in the part
+pool.
+
 Finally, there's a `bEnabled` flag to say whether or not the category is
 enabled.  In practice, the `Balance`'s `RuntimePartList.PartTypeTOC` will
 reflect this by having a `NumParts` of `0` for that category, even if the
