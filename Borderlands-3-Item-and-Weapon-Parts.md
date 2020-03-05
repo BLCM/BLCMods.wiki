@@ -523,3 +523,10 @@ found where the `PartSet` part lists were completely empty, so I was
 wondering if they were getting inherited from a base definition somehow.
 Turns out they weren't.)
 
+Also, as one more point of interest: this exact same system is what's used
+to spawn enemy vehicles in maps, though the actual object attributes are
+sometimes differently-named.  But, for instance, `SpawnOptions_CotV_Outrunner`
+has an associated `Outrunner_VehiclePartSet_Enemy_COTV`, and the relationship
+between the SpawnOptions' eventual `RuntimePartList` attribute and the
+PartSet `ActorPartLists` attribute is just the same as it is for items.
+
