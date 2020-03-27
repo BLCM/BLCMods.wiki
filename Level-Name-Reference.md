@@ -17,6 +17,7 @@ When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the packag
   * [Slaughters / Trials](#slaughters--trials)
   * [Events](#events)
   * [Moxxi's Heist of the Handsome Jackpot](#moxxis-heist-of-the-handsome-jackpot)
+  * [Guns, Love, and Tentacles](#guns-love-and-tentacles)
 
 # Borderlands 2
 
@@ -260,4 +261,16 @@ Impound Deluxe | `Impound_P`
 Jack's Secret | `Core_P`
 Spendopticon | `Strip_P`
 VIP Tower | `TowerLair_P`
+
+## Guns, Love, and Tentacles
+
+Level Name | Package Name
+--- | ---
+Cankerwood | `Woods_P`
+Cursehaven | `Village_P`
+Dustbound Archives | `Archives_P`
+Heart's Desire | `Venue_P`
+Lodge | `Bar_P`
+Negul Neshai | `Camp_P`
+Skittermaw Basin | `Lake_P`
 
