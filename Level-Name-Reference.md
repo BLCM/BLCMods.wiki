@@ -268,7 +268,7 @@ Level Name | Package Name
 --- | ---
 Cankerwood | `Woods_P`
 Cursehaven | `Village_P`
-Dustbound Archives | `Archives_P`
+Dustbound Archives | `Archive_P`
 Heart's Desire | `Venue_P`
 Lodge | `Bar_P`
 Negul Neshai | `Camp_P`
