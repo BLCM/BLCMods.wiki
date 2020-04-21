@@ -19,9 +19,17 @@ The first, and most straightforward thing you can do is unpack all the
 various `*.pak` files which live in `OakGame/Content/Paks` (and in
 `AdditionalContent/*/Paks` for DLCs).  These pak files are encrypted, so
 you'll need to find the encryption key online (it won't be listed on this
-page).  Unpacking the data can be done with the relevant version of the
-`UnrealPak` utility which comes with Unreal Engine.  You'll want to use the
-same version of the engine that BL3 uses, which is 4.20.3.
+page).  Unpacking the data can be done with the `UnrealPak` utility which
+comes with Unreal Engine, though you need to make sure to use a correct
+version.
+
+The version of UE4 which BL3 appears to use is 4.20.3, but the `UnrealPak.exe`
+bundled with UE 4.20.3 will *not* be able to unpack the pak files, because
+they state that they're version 6 paks, which 4.20.3's UnrealPak doesn't
+understand.  I believe that the best thing to do is probably to grab the
+most recent UE4 version and use that instead, which should do the trick.  If
+anyone knows exactly what version(s) of UE4 will work here, please let us
+know so that these docs can be updated.
 
 You'll first need to create a `crypto.json` file (named however you like,
 actually) with contents that look like the following:
