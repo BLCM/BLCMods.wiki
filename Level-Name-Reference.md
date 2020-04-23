@@ -250,6 +250,7 @@ Wayward Tether (Instinct) | `ProvingGrounds_Trial8_P`
 Level Name | Package Name
 --- | ---
 Heck Hole | `BloodyHarvest_P`
+Villa Ultraviolet | `Cartels_P`
 
 ## Moxxi's Heist of the Handsome Jackpot
 
