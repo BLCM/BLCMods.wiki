@@ -96,4 +96,5 @@
 - [[Accessing Borderlands 3 Data]]
 - [[Borderlands 3 Hotfix Modding]]
 - [[Borderlands 3 Item and Weapon Parts]]
+- [[Borderlands 3 Character Name Reference]]
 

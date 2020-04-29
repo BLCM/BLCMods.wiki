@@ -1,0 +1,177 @@
+This is a reference of the `BPChar_*` names which can be used to reference
+the various Borderlands 3 "named" characters, for use in [[Borderlands 3 Hotfixes]].
+
+# Main Game
+
+Name | Reference
+--- | ---
+Agonizer 9000 | `BPChar_Agonizer_9k`
+Anointed Alpha | `BPChar_AnointedJoe`
+Aurelia | `BPChar_AureliaBoss`
+Billy, the Anointed | `BPChar_Goliath_Anointed`
+Captain Traunt | `BPChar_Heavy_Traunt`
+Dinklebot | `BPChar_OversphereRare01`
+GenIVIV | `BPChar_MechEvilAI`
+General Traunt | `BPChar_HeavyDarkTraunt`
+Gigamind | `BPChar_NogChipHolder`
+Graveward | `BPChar_EdenBoss`
+Holder | `BPChar_PrisonerHugs`
+Holy Dumptruck | `BPChar_Enforcer_BountyPrologue`
+Katagawa Ball | `BPChar_Oversphere_KatagawaSphere`
+Katagawa Jr. | `BPChar_KJR`
+Killavolt | `BPChar_EnforcerKillavolt`
+Lagromar | `BPChar_TinkDemon`
+Mouthpiece | `BPChar_EnforcerSacrificeBoss`
+One Punch | `BPChar_OnePunch`
+Pain | `BPChar_Terror`
+Private Beans | `BPChar_NogBeans`
+Rampager | `BPChar_Rampager`
+Shiv | `BPChar_PsychoBadassPrologue`
+Terror | `BPChar_Pain`
+Troy Calypso | `BPChar_TroyBoss`
+Tyreen the Destroyer | `BPChar_FinalBoss`
+Warden | `BPChar_Goliath_CageArena`
+
+# Zer0's Targets of Opportunity
+
+Name | Reference
+--- | ---
+Atomic | `BPChar_Trooper_Bounty01`
+Baron Noggin | `BPChar_Nog01_Bounty`
+Crushjaw | `BPChar_GoonBounty01`
+DJ Deadsk4g | `BPChar_Enforcer_Bounty02`
+Handsome Jackie | `BPChar_PunkBounty02`
+Heckle | `BPChar_Goliath_Bounty01`
+Hot Karl | `BPChar_Enforcer_Bounty01`
+Judge Hightower | `BPChar_AtlasSoldier_Bounty01`
+Psychobillies - Billee | `BPChar_Punk_Bounty01d`
+Psychobillies - Billi | `BPChar_Punk_Bounty01c`
+Psychobillies - Billie | `BPChar_Punk_Bounty01b`
+Psychobillies - Billy | `BPChar_Punk_Bounty01a`
+Sky Bully | `BPChar_Tink_Bounty01`
+Sylestro | `BPChar_Heavy_Bounty01`
+
+# Hammerlock's Legendary Hunts
+
+Name | Reference
+--- | ---
+Antalope | `BPChar_Spiderant_Hunt01`
+Blinding Banshee | `BPChar_Nekrobug_Hunt01`
+Chonk Stomp | `BPChar_Saurian_Hunt01`
+Chupacabratch | `BPChar_Ratch_Hunt01`
+Crawly, Cybil | `BPChar_VarkidHunt02_LarvaA`
+Crawly, Edie | `BPChar_VarkidHunt02_LarvaB`
+Crawly, Martha | `BPChar_VarkidHunt02_LarvaC`
+Crawly, Matty | `BPChar_VarkidHunt02_LarvaD`
+Jabbermogwai | `BPChar_Ape_Hunt01`
+Manvark | `BPChar_VarkidHunt01`
+Phoenix | `BPChar_Rakk_Hunt01`
+Skrakk | `BPChar_Rakk_HuntSkrakk`
+Swarm Host / Brood Mother / Vanda | `BPChar_Nekrobug_HopperSwarm`
+
+# Base Game Rare Spawns
+
+Name | Reference
+--- | ---
+Borman Nates | `BPChar_PsychoRare02`
+Captain Thunk | `BPChar_TinkRare02`
+Demoskaggon | `BPChar_Skag_Rare01`
+El Dragón Jr. | `BPChar_Goliath_Rare03`
+Force Trooper Citrine | `BPChar_Trooper_Rare01b`
+Force Trooper Onyx | `BPChar_Trooper_Rare01a`
+Force Trooper Ruby | `BPChar_Trooper_Rare01c`
+Force Trooper Sapphire | `BPChar_Trooper_Rare01e`
+Force Trooper Tourmaline | `BPChar_Trooper_Rare01d`
+I'm Rakkman | `BPChar_Rakkman`
+IndoTyrant | `BPChar_Saurian_Rare01`
+Maxitrillion | `BPChar_ServiceBot_Rare01`
+Mother of Grogans | `BPChar_PunkMotherOfDragons`
+Princess Tarantella II | `BPChar_SpiderantTarantella`
+Red Jabber | `BPChar_TinkRedJabber`
+Road Dog | `BPChar_Goliath_Rare02`
+Sloth | `BPChar_Goon_Rare01`
+The Unstoppable | `BPChar_Goliath_Rare01`
+Urist McEnforcer | `BPChar_EnforcerUrist`
+Warty | `BPChar_Tink_Rare01`
+Wick | `BPChar_PsychoRare03`
+
+# Trials / Slaughters
+
+Name | Reference
+--- | ---
+Arbalest of Discipline | `BPChar_Mech_TrialBoss`
+Blue Fire | `BPChar_GiganticMech2`
+Hag of Fervor | `BPChar_Goon_TrialBoss`
+Mr. Titan | `BPChar_Goliath_SlaughterBoss`
+Red Rain | `BPChar_GiganticMech1`
+Sera of Supremacy | `BPChar_Guardian_TrialBoss`
+Skag of Survival | `BPChar_Skag_TrialBoss`
+Tink of Cunning | `BPChar_Tink_TrialBoss`
+Tremendous Rex | `BPChar_Saurian_SlaughterBoss`
+Tyrant of Instinct | `BPChar_Saurian_TrialBoss`
+
+# Limited-Time Events
+
+Name | Reference
+--- | ---
+Captain Haunt | `BPChar_HarvestBoss`
+FISH SLAP! | `BPChar_PsychoBadassTinyEvent2`
+Franco Firewall | `BPChar_CyberTrooperCapo`
+Joey Ultraviolet | `BPChar_CartelBoss`
+Josie Byte | `BPChar_PunkCyberLt`
+Roaster | `BPChar_Punk_Roaster`
+The Tenderizer | `BPChar_Tink_Tenderizer`
+Tyrone Smallums | `BPChar_TrooperBadassTinyEvent2`
+
+# Maliwan Takedown
+
+Name | Reference
+--- | ---
+Hildr | `BPChar_MechRaidBossC`
+Huskarl | `BPChar_RaidBossMini`
+Róta | `BPChar_MechRaidBossB`
+Sigrdrifa | `BPChar_MechRaidBossA`
+Valkyrie Squad | `BPChar_MechRaidBossBar`
+Wotan the Invincible | `BPChar_BehemothRaid`
+Wotan's Better Half | `BPChar_UpperHalf`
+Wotan's Brain | `BPChar_SpiderBrain`
+
+# DLC1 (Moxxi's Heist of the Handsome Jackpot)
+
+Name | Reference
+--- | ---
+DEGEN-3 | `BPChar_LoaderBadass_Venchy`
+Evil St. Lawrence | `BPChar_EnforcerBadass_Lawrence`
+Fabricator | `BPChar_FabrikatorBasic`
+Freddie the Traitor | `BPChar_TraitorEddie`
+Gorgeous Armada | `BPChar_TinkBadass_Giorgio`
+Jackpot the Jack's Bot | `BPChar_JackBot`
+Junpai Goat Eater | `BPChar_PunkBadass_Gaudy`
+Loco Chantelle | `BPChar_GoonBadass_Coco`
+Scraptrap Prime | `BPChar_ClaptrapQueen`
+
+# DLC2 (Guns, Love, and Tentacles)
+
+Name | Reference
+--- | ---
+Amach | `BPChar_ZealotPilfer_Child_Rare`
+DJ Spinsmouth | `BPChar_Spinsmouth`
+Eleanor and the Heart | `BPChar_HeartBoss`
+Empowered Grawn | `BPChar_LunaticPossessed`
+Empowered Scholar | `BPChar_MinionPossessed`
+Fungal Gorger | `BPChar_Lost_Mush_Child`
+Gideon | `BPChar_Gideon`
+Gmork | `BPChar_Gmork_B_Wolf_Child`
+Kratch | `BPChar_SlugBadass_Kratch`
+Kritchy | `BPChar_Hib_Hunt_Kritchy`
+Kukuwajack | `BPChar_Hib_Hunt_Hampton`
+Loot Skritaari | `BPChar_MinionLoot`
+Procurer | `BPChar_Zealot_Badass_Procurer`
+Shiverous the Unscathed | `BPChar_Rare_Frost_Dragon`
+Tom | `BPChar_LostTwo_BigBro`
+Vincent | `BPChar_Vincent`
+Voltborn | `BPChar_ZealotNightmareShocker_Rare`
+Wendigo | `BPChar_Wendigo`
+Xam | `BPChar_LostTwo_ToughBro`
+Yeti | `BPChar_Yeti`
+
