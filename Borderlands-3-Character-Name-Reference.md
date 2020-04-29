@@ -1,6 +1,9 @@
 This is a reference of the `BPChar_*` names which can be used to reference
 the various Borderlands 3 "named" characters, for use in [[Borderlands 3 Hotfixes]].
 
+Keep in mind that the Pain and Terror entries are *not* in error - they
+really are backwards like that.  Go figure!
+
 # Main Game
 
 Name | Reference
