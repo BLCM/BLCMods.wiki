@@ -17,8 +17,8 @@ out over here: https://github.com/BLCM/bl3hotfixes
 
 The official GBX hotfixes have been getting uploaded to a Google Sheet,
 which makes analyzing some of their structure a bit more easily.  This has
-been getting updated pretty regularly, at least as of Dec 1, 2019, though
-as always, there's no promises: [BL3 Hotfixes on Google Sheets](https://docs.google.com/spreadsheets/d/1kfkC2hJs0hZSr12bvrQlY0GyEH4S_KAI_xIAqnGmKnQ/edit?usp=sharing).
+been getting updated pretty regularly, though make sure you check the
+last-updated date in the document title: [BL3 Hotfixes on Google Sheets](https://docs.google.com/spreadsheets/d/1kfkC2hJs0hZSr12bvrQlY0GyEH4S_KAI_xIAqnGmKnQ/edit?usp=sharing).
 
 It's also worth mentioning that it seems likely that this knowledge won't
 actually be useful for BL3 modding in the future -- BL3 doesn't natively
@@ -92,9 +92,7 @@ blank, as usual.
 
 The package field has been expanded to include quite a bit more
 information.  I've been calling it a "package
-[tuple](https://en.wikipedia.org/wiki/Tuple)".  The package name,
-at the end, functions just like it always has - if it's empty inside
-a `SparkLevelPatchEntry` hotfix, it'll apply to all levels, etc. 
+[tuple](https://en.wikipedia.org/wiki/Tuple)".
 
 The first of the numbers is always `1`, and the game will reject a
 hotfix which has any other value.
@@ -112,6 +110,14 @@ internally to specify whether the modified object should be notified when the
 hotfix is applied or removed.  The circumstances under which you'd want to use
 one or the other remains fairly opaque.  In practice, `0` seems to work most of
 the time, though there are plenty of GBX-provided hotfixes which use `1`
+
+The fourth field in there is the "target" of the hotfix operation, and is
+generally only seen in `SparkLevelPatchEntry`, `SparkEarlyLevelPatchEntry`, and
+`SparkCharacterLoadedEntry` hotfixes.  This is where you specify the level in
+which to run the hotfix, or the character whose load will trigger the hotfix.
+Unlike in BL2/TPS, leaving this blank does *not* work as a wildcard, but you
+can instead use the special keyword `MatchAll` to have a hotfix operate on
+all level loads, or on all character loads.
 
 Hotfix Types
 ------------
