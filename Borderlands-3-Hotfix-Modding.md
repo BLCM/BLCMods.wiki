@@ -21,6 +21,7 @@ useful if we ever get *real* modding going on Borderlands 3.
 
 - [Getting Started](#getting-started)
 - [General Hotfix Info](#general-hotfix-info)
+- [Hotfix Target Wildcards](#hotfix-target-wildcards)
 - [Basic Object References](#basic-object-references)
   - [Attribute Array Double-References](#attribute-array-double-references)
 - [DataTables](#datatables)
@@ -114,7 +115,9 @@ hotfix operation you'll use.  For instance:
   does not exist until those enemies are loaded.  So if you want to edit
   that particular ItemPoolList, you need to use a series of
   otherwise-identical `SparkCharacterLoadedEntry` hotfixes keyed to every
-  enemy you want to apply it to.
+  enemy you want to apply it to.  You could alternatively use the special
+  target `MatchAll`, instead of the actual `BPChar_*` name, to have a
+  hotfix apply to all characters.
   - Other ItemPools and ItemPoolLists may be loaded all the time, though,
     so you'll have to check.  For instance, basically all of the item pools
     referenced by that `ItemPoolList_StandardEnemyGunsandGear` object will
@@ -126,6 +129,20 @@ hotfix operation you'll use.  For instance:
   Some of the statements required to alter vehicle-spawning parts have to
   use the `Early` version in order to work.  I'd recommend trying the
   non-`Early` hotfix first, though, when testing out functionality.
+
+Hotfix Target Wildcards
+=======================
+
+In BL2/TPS, if you were using a `Level` hotfix, you could leave the
+"target" blank to have it apply to all levels.  In BL3 hotfixes, that'd
+be the fourth and final field inside the opening parenthetical statement
+at the beginning of the hotifx, after the three numbers.
+
+In BL3, leaving that blank doesn't work for `SparkCharacterLoadedEntry`,
+`SparkLevelPatchEntry`, or `SparkEarlyLevelPatchEntry` hotfixes, but you
+*can* instead specify the special keyword `MatchAll`.  So, go ahead and
+use that when you need to apply the same hotfix to a number of levels or
+characters.
 
 Basic Object References
 =======================
