@@ -3,6 +3,37 @@ BLCMM Changelog
 
 This is a changelog for [[Borderlands Community Mod Manager]].  Note that the application updates itself automatically when you launch it, so updates should be downloaded automatically.  The changelog is also accessible from the Help menu inside BLCMM.  Note that this page may fall behind the actually-released versions, so the in-app Changelog is probably your best bet.
 
+**v1.2.0** May 22, 2020
+- Added the ability to drag-and-drop text around plenty of BLCMM's text boxes.
+- No more disabled dropdown on non-dev-mode. This was confusing people
+- Remove unneeded UI elements from the edit window
+- Offer to open last backup of file when booting after a crash
+- Offer to remove read-only flag when saving to read-only file
+- Fix Syntax Highlighting of some objects.
+- Added a way for plugins to open in non-modal windows
+- Object dumps can now be bookmarked
+- Added way to collapse multiline array fields in Object Explorer
+- Overhauled the Object explorer user interface. More compact
+- Add Regular expression, wrap around, and replace support for search windows.
+- Mouse changes back to normal after a plugin crash
+- A message is shown when trying to dump an object that is deemed unmoddable / useless
+- Plugins are now uninstallable
+- Launch button added for the current game (Windows only)
+- Update all the game's assets to incorporate DLC5 and UHD updates for BL2 / TPS
+- Fixed "Quicker Startup" INI Tweak to allow for recent patches
+- Will detect Wine/Proton usage when running on Linux
+- General bug fixes
+
+**v1.1.8** November 9, 2018
+- A few changes to the available datasets
+- Greatly improved data management library, paving the way to a public plugin API.
+- Improved plugin handling
+- Some more syntax checks
+- Various minor bug fixes
+- OE search panel is centered on screen
+- OE focuses on the search bar when opening a new tab
+- Removed the option to download multitool for mac and linux users to prevent confusion
+
 **v1.1.7** August 24, 2018
 - Allow viewing code in read-only mode when categories are locked
 - Import dialog titles now say "Import" instead of "Open"
