@@ -30,14 +30,9 @@ BLCMM is an incredibly helpful tool when it comes to making mods, so it's import
 
 ![BLCMM Options][01_BLCMM_Options]
 
-Next you'll want to download some of the object dumps for Object Explorer. If you switch to the autoupdate tab in the settings menu and expand some of the categories you'll be able to find these, but don't select them just yet. The more packages you download the slower Object Explorer will run, so you should really only get what you need, which for this tutorial will only be Basic. And another important note:
+Next you'll want to download some of the object dumps for Object Explorer. If you switch to the autoupdate tab in the settings menu and expand some of the categories you'll be able to find these, but don't select them just yet. The more packages you download the slower Object Explorer will run, so you should really only get what you need, which for this tutorial will only be Basic.
 
-**The BL2 dumps are outdated - they don't contain the Lilith DLC.**
-
-Apocalyptech put together an updated set of dumps along with instructions on how to install them here:    
-https://drive.google.com/open?id=1jbEE3neikjLr5iPl7Nk1x23797jIqI1g
-
-If you download TPS dumps, remember to let BLCMM update when it restarts, that's when it actually downloads them.
+Once you've selected your dumps, BLCMM will restart. Make sure to let it update, that's when they actually get downloaded, if you skip past you won't have them.
 
 ## Intro to Object Explorer
 So once you've got BLCMM restarted with the object dumps installed you're probably wondering how to use them. Go to the tools dropdown and open Object Explorer. This is the main tool you will be using to help develop your mods. When it opens you will be greeted with the following window.
