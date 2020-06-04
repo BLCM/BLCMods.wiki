@@ -10,7 +10,7 @@
 - [Unofficial Community Patch Setup / Installation FAQ](https://docs.google.com/document/d/17bwfQXWavBDiQuthxueXbRzB7LIx37Ki1a4-P-0qBW8)
 - [[Linux and Mac Setup Gotchas]]
 - [[Patching FaQ]]
-- [[Randomizer PyhonSDK FaQ]]
+- [[Randomizer PythonSDK FaQ]]
 
 ## Tools
 
