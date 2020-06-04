@@ -28,7 +28,7 @@ Make sure to follow instructions and import everything into a single file.
 - The Super Randomizer combines the UCP with all the major Randomizers in a single file.
 
 ***NOTES:***
-1. You need all story DLCs (*FFS included*) AND Ultimate Vault Hunter Pack 2 (*FFS and UVHM2 are not included in the GOTY version*). You also need a legit, non-cracked version of Borderlands 2.
+1. You need all story DLCs (*FFS not included*) AND Ultimate Vault Hunter Pack 2 (*FFS and UVHM2 are not included in the GOTY version*). You also need a legit, non-cracked version of Borderlands 2.
 2. The Headhunter Pack merges aren't enabled by default. You can enable them with BLCMM here (*Uncheck "No Headhunters" and check "Everything"*) https://i.imgur.com/s6mfh7B.png
 3. If the console outputs any errors, please re-download the Super Randomizer.
 4. This mod is very beefy and will take at least 15-30 seconds to load. If it takes longer than a minute or two, you're missing DLCs. 
