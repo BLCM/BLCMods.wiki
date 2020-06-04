@@ -11,11 +11,14 @@
 
 ## 1.3: Where can I find the Randomizer file(s)?
 [Enemy Randomizer](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/LightChaosman/Game%20overhauls/Enemy_Randomizer.txt)
-[Weapon & Item Randomizer](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/FromDarkHell/Weapons/CERandomizer.md)
-[4x Spawns](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/soze/4xspawns.txt)
-[No Spawn Limit](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/LightChaosman/NoSpawnLimit.txt)
-Skill Randomizer: Part of the PythonSDK (please check #2)
 
+[Weapon & Item Randomizer](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/FromDarkHell/Weapons/CERandomizer.md)
+
+[4x Spawns](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/soze/4xspawns.txt)
+
+[No Spawn Limit](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/LightChaosman/NoSpawnLimit.txt)
+
+Skill Randomizer: Part of the PythonSDK (please check #2)
 Make sure to follow instructions and import everything into a single file.
 
 ## 1.4: The Randomizer mods don't work in co-op, my friend keeps disconnecting / crashing or can't join at all.
