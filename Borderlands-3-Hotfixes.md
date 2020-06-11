@@ -98,7 +98,7 @@ The first of the numbers is always `1`, and the game will reject a
 hotfix which has any other value.
 
 The second of the numbers determines the type of hotfix, and so far we've
-seen a few values for that: `1`, `2`, `4`, `6`, `7`, and `11`.  This number
+seen a few values for that: `1`, `2`, `4`, `6`, `7`, `8`, and `11`.  This number
 can have a big effect on anything looking to process hotfixes, and can alter
 the number of fields that show up in the rest of the hotfixes.  I've been
 calling it a "type," though that term's unlikely to be what GBX calls
@@ -258,9 +258,17 @@ exactly to change.
 
 ### Hotfix Type 8: Material Interface Alterations
 
-There have not been any GBX-provided hotfixes which use this type yet,
-so the syntax is unknown.  We do know that it deal with Material Interfaces,
-though, whatever those might be.
+This type of hotfix was first seen on the June 11, 2020 hotfix update
+(which added the Guardian Takedown).  Its exact fields aren't known, but
+there aren't too many fields in there.  There's an example:
+
+    (1,8,1,GuardianTakedown_P),/Game/PatchDLC/Takedown2/Maps/GuardianTakedown_Temple.GuardianTakedown_Temple:PersistentLevel.IO_CryptPillar_2.StaticMesh1,0,/GbxSharedBlockoutAssets/_Shared/Model/Materials/Grayscale/MI_GrayScale_10.MI_GrayScale_10,MI_Eridian_Wall_Atlas_V2
+
+1. Package
+2. Object Name
+3. Unknown Number 1
+4. Material Interface Path
+5. material Interface Name
 
 ### Hotfix Type 9: Unknown
 
