@@ -239,6 +239,7 @@ Ghostlight Beacon (Cunning) | `ProvingGrounds_Trial5_P`
 Gradient of Dawn (Survival) | `ProvingGrounds_Trial1_P`
 Hall Obsidian (Supremacy) | `ProvingGrounds_Trial6_P`
 Midnight's Cairn (Maliwan Takedown) | `Raid_P`
+Minos Prime / The Shattered Tribunal | `GuardianTakedown_P`
 Precipice Anchor (Discipline) | `ProvingGrounds_Trial7_P`
 Skydrowned Pulpit (Fervor) | `ProvingGrounds_Trial4_P`
 Slaughter Shaft | `COVSlaughter_P`
