@@ -276,3 +276,14 @@ Lodge | `Bar_P`
 Negul Neshai | `Camp_P`
 Skittermaw Basin | `Lake_P`
 
+## Bounty of Blood
+
+Level Name | Package Name
+--- | ---
+Ashfall Peaks | `Lodge_P`
+Bloodsun Canyon | `Facility_P`
+Crater's Edge | `CraterBoss_P`
+Obsidian Forest | `Forest_P`
+The Blastplains | `Frontier_P`
+Vestige | `Town_P`
+
