@@ -517,7 +517,7 @@ in your hotfix:
 In fact, one simple way to make the Resonator available from the beginning
 of the game is to redefine that `Conditions` array to only include the
 `Condition_CompareDistance_C` condition.  You can see a hotfix which does
-that in Apocalyptech's [eridian_unlocks.txt](https://raw.githubusercontent.com/apocalyptech/bl3hotfixmodding/master/injectdata/eridian_unlocks.txt)
+that in Apocalyptech's [eridian_unlocks.txt](https://github.com/apocalyptech/bl3hotfixmodding/blob/master/injectdata/deprecated_or_broken/eridian_unlocks.txt)
 mod.  (The absolute name of the `CompareDistance` comparison was discovered
 using a big chain of `getall` commands from the console.)
 
