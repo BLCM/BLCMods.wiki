@@ -1,4 +1,4 @@
-Borderlands Community Mod Manager (BLCMM) is a mod management and authoring tool for Borderlands 2 and The Pre-Sequel.  It replaces [[UCP Filter Tool]], and for the most part it should feel very familiar to anyone who's already used FilterTool.
+Borderlands Community Mod Manager (BLCMM) is a mod management and authoring tool for Borderlands 2 and The Pre-Sequel.  It replaces the old "FilterTool" app, and for the most part it should feel very familiar to anyone who's already used FilterTool.
 
 BLCMM can be used to:
 * Hex-edit your executable and set up a hotkey for console access, to enable mod support
@@ -12,7 +12,7 @@ BLCMM can be used to:
 
 # Where to get BLCMM / Installation
 
-BLCMM is distributed via Dropbox found [here](https://www.dropbox.com/sh/rsljh5c55s8e9ah/AABMuarIfYCxJb8GiSY1IF6La?dl=0). 
+BLCMM is distributed via Nexus Mods found [here](https://www.nexusmods.com/borderlands2/mods/61).
 
 Updates are automatically distributed, so you only download it once and you're done.
 

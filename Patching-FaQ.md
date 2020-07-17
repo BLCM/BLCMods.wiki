@@ -15,7 +15,7 @@ Welcome to the Unofficial Community Patch (UCP) Setup / Installation and Modding
 
 
 ## 1.2 How do I install the UCP / mods?
-- Download LightChaosman's [BLCMM](https://www.dropbox.com/sh/rsljh5c55s8e9ah/AABMuarIfYCxJb8GiSY1IF6La?dl=0) (requires [Java 8](https://java.com/)) and [c0dycode's Hex-Multitool](https://github.com/c0dycode/Borderlands-Hex-Multitool) if you don't have these yet.
+- Download LightChaosman's [BLCMM](https://www.nexusmods.com/borderlands2/mods/61) (requires [Java 8](https://java.com/)) and [c0dycode's Hex-Multitool](https://github.com/c0dycode/Borderlands-Hex-Multitool) if you don't have these yet.
 - Launch the Hex Multitool and select the path to your games .exe (`\SteamLibrary\steamapps\common\Borderlands 2\Binaries\Win32`), then click the icon of the respective game. Make sure to enable "Console and Set Command" and choose a console key. Press "Apply" and your game is now hex-edited!
 - Place the mod file into your Borderlands 2 Binaries folder (`\SteamLibrary\steamapps\common\Borderlands 2\Binaries`), or save it there using BLCMM's shortcuts.
   - Note that if you're on Linux, the filename you use **must** be all lowercase.  See [[Linux and Mac Setup Gotchas]] for other circumstances which might affect you.
@@ -42,7 +42,7 @@ If you're on Mac / Linux, take a look at [[this guide|Linux-and-Mac-Setup-Gotcha
 - No. And it'll never happen either since it's against console ToS.
 
 ## 1.6 How do I know the UCP is running?
-- Go ingame and compare skills from your skill tree with the changes made by the UCP. Changelog can be found [here](https://www.dropbox.com/s/pxf45ah6ic5m18q/Full_UCP_Changelog.txt?dl=0)
+- Go ingame and compare skills from your skill tree with the changes made by the UCP. Changelog can be found [here](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Community%20Patch%20Team/Full%20UCP%20Changelog.txt)
 
 ## 1.7 Do I need to execute the UCP every time I go into the game?
 - You need to execute the UCP every time you start up Borderlands.

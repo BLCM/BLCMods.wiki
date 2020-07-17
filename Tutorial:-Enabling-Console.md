@@ -111,7 +111,7 @@ Should work for all platforms, you may need a different hex editor if on non-win
 #### Hex Multitool
 This method uses c0dycode's [Hex Multitool](https://github.com/c0dycode/Borderlands-Hex-Multitool) 
 ![](https://raw.githubusercontent.com/c0dycode/Borderlands-Hex-Multitool/master/Images/UI.png)   
-Does basically the same as the UCP Filter Tool but doesn't offer any mod organizing.   
+Does basically the same as BLCMM but doesn't offer any mod organizing.   
 Also has some additional patches like maximum currency, level and turning off sanity checks.   
 Run the Multiool executable, select your `Borderlands2.exe` and/or `BorderlandsPreSequel.exe`, select your prefered options and click apply.
 

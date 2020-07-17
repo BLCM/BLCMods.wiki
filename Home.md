@@ -31,7 +31,6 @@
 ### Deprecated Tools
 
 - [Behavior Parser](https://github.com/adudney/BL2_Behavior) - Utility to help parse `BehaviorProviderDefinition` structures inside Borderlands data.
-- [[UCP Filter Tool]] used to be the main mod management application for Borderlands 2/TPS, but has now been superceded by BLCMM.
 - [Hotfix Converter](https://github.com/adudney/BL2_Converter)
 - [Hotfix Unconverter](https://github.com/adudney/BL2_Unconverter) 
 - [Borderlands 2 exe Patcher](https://github.com/AnotherBugworm/Borderlands2Patcher) 
