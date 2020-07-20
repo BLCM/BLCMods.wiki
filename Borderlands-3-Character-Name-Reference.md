@@ -178,3 +178,32 @@ Wendigo | `BPChar_Wendigo`
 Xam | `BPChar_LostTwo_ToughBro`
 Yeti | `BPChar_Yeti`
 
+# DLC3 (Bounty of Blood)
+
+Name | Reference
+--- | ---
+Abbadoxis | `BPChar_GerSaurianGrogzilla`
+Adelai Bronson | `BPChar_GerSaurianHorsemen4`
+Bellik Primis | `BPChar_Biobeast_AlteredBeast`
+Caber Dowd | `BPChar_GerPunkLarry`
+Dickon Goyle | `BPChar_GerPunkGreg_Rakk`
+Garriden Loch | `BPChar_GerTinkProhibitor`
+Haddon Marr | `BPChar_GerEnforcerYarp`
+Hydragoian | `BPChar_Biobeast_CopyBeast`
+Ipswitch Dunne (v1) | `BPChar_GerEnforcerDispatcher`
+Ipswitch Dunne (v2) | `BPChar_GerSaurianDispatcher`
+Jerrick Logan | `BPChar_GerPsychoPhaserPete`
+Kormash | `BPChar_SploderBoss`
+Lani Dixon | `BPChar_GerPunkNumber`
+Lasodactyl | `BPChar_GerRakkLasodactyl`
+Lectrikor | `BPChar_Biobeast_PlasmaBeast`
+Loot Rustler / Loot Poke | `BPChar_GerTinkLoot`
+Minosaur | `BPChar_GerSaurianSaurtaur`
+Pterodomini | `BPChar_GerRakkRod`
+Quartermaster | `BPChar_Quartermaster_Tink`
+Ruiner | `BPChar_RuinerBoss`
+Slithermaw | `BPChar_GerRakkMother`
+Vorducken | `BPChar_GerSaurianDevourer_Pygmimus`
+Waylon Hurd | `BPChar_GerPsychoMoleMan`
+Wrendon Esk | `BPChar_GyroPainless`
+
