@@ -1,6 +1,11 @@
 This is a reference of the `BPChar_*` names which can be used to reference
 the various Borderlands 3 "named" characters, for use in [[Borderlands 3 Hotfixes]].
 
+This page is mostly only concerned with the named enemies/bosses who drop
+specific unique/legendary gear, and doesn't have any NPC type characters
+listed here (or "ordinary" enemies).  For a more-complete list which is a
+little less hand-curated, check out [this Google Sheet](https://docs.google.com/spreadsheets/d/1mJEohWGAvhdVxq55wACFZI0eqtsoUaTAZKMVj0AlgIk/edit?usp=sharing).
+
 Keep in mind that the Pain and Terror entries are *not* in error - they
 really are backwards like that.  Go figure!
 
