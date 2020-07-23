@@ -11,7 +11,7 @@ There are a few caveats which bear mentioning when using mods on Borderlands 2/T
 
 With the release of [[BLCMM|Borderlands Community Mod Manager]], this is now just as easy for Mac/Linux users as it is for Windows!  BLCMM can hex-edit your main game executable in the same way it used to for Windows, so the preferred method is to just use that.  The old-style version of altering your `engine.upk` file does still work, of course, and the two methods can coexist peacefully together, but BLCMM will offer to revert your `engine.upk` edit, if that's been found.
 
-Detailed information on the old methods *can* be found here: http://apocalyptech.com/games/bl-modding/ - though there's not much relevant info on there which isn't already found on this wiki, now.
+Detailed information on the old methods *can* be found here: https://apocalyptech.com/games/bl-modding/ - though there's not much relevant info on there which isn't already found on this wiki, now.
 
 # Linux/Mac: Run Mods From The "Title" Screen!
 

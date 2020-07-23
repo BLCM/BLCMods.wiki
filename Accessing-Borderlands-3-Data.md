@@ -96,7 +96,7 @@ found inside the `.uasset` files will include all the object names that
 that object references, so you can infer quite a bit of information about
 how objects relate to each other just by that method.  That's actually the
 basis for the interactive [Borderlands 3 Object
-Refs](http://apocalyptech.com/games/bl3-refs/) page, which is a very useful
+Refs](https://apocalyptech.com/games/bl3-refs/) page, which is a very useful
 resource for browsing around the data.
 
 Other useful information that can be found with `strings` includes the

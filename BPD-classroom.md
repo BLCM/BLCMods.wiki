@@ -31,8 +31,8 @@ There are a couple of tools which may come in useful as you start diving into BP
 
 - [[BLCMM|Borderlands Community Mod Manager]] is the main tool which you should already be quite familiar with.  Its Object Explorer will be invaluable in taking a look at BPDs and navigating around to find out how things work.  (And, of course, you'll be using it to make whatever changes you want to make.)
 - [FT/BLCMM Explorer](https://github.com/apocalyptech/ft-explorer) is a tree-based view into the same data available in BLCMM's Object Explorer, and is sometimes useful as a higher-level overview.  BLCMM's OE should still be your first stop for data, but it may be useful to have this as well (it's useful for getting a nice visual list of all the Behaviors inside a BPD, for instance)
-- [BPD/Kismet Grapher](http://apocalyptech.com/games/bl-bpd/) ([sourcecode](https://github.com/apocalyptech/borderlands-bpd)) is an online tool to generate nice visual graphs of BPDs (and Kismet sequences, though we won't be talking about those here).  These graphs are just about invaluable to get a feel for how a BPD actually flows, without having to do a ton of legwork yourself.
-- [BPD Number Calculator](http://apocalyptech.com/games/bl-bpdnumbers/) is a little page to automatically convert the strange numbers you'll encounter inside BPDs, which are talked about in Lesson Three.
+- [BPD/Kismet Grapher](https://apocalyptech.com/games/bl-bpd/) ([sourcecode](https://github.com/apocalyptech/borderlands-bpd)) is an online tool to generate nice visual graphs of BPDs (and Kismet sequences, though we won't be talking about those here).  These graphs are just about invaluable to get a feel for how a BPD actually flows, without having to do a ton of legwork yourself.
+- [BPD Number Calculator](https://apocalyptech.com/games/bl-bpdnumbers/) is a little page to automatically convert the strange numbers you'll encounter inside BPDs, which are talked about in Lesson Three.
 
 Additionally, some older tools are still available:
 
@@ -55,7 +55,7 @@ For example, for amp shields, the BPD more or less translates to:
     1. If the current shield value is at maximum, then damage the shield
     2. Play a sound effect.
 
-The graph for this, via the [BPD/Kismet Grapher](http://apocalyptech.com/games/bl-bpd/), looks like this:
+The graph for this, via the [BPD/Kismet Grapher](https://apocalyptech.com/games/bl-bpd/), looks like this:
 
 [![Amp Shield BPD Graph](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/amp_shield_graph.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/amp_shield_graph.png)
 
@@ -110,7 +110,7 @@ This would turn `0000000000000011 0000000000000001` into `11` and `1`, which are
 
 Combining this with the name `ArrayIndexAndLength`, it makes sense that it means that the number represents an `array index of 3`, and a `length of 1`, for whatever that may be used.
 
-There's a [custom-built calculator](http://apocalyptech.com/games/bl-bpdnumbers/) for doing these calculations both ways, which should greatly simplify the process.  If you want to take a look at the actual binary values involved, a more generic [calculator](http://www.convertforfree.com/twos-complement-calculator/) is available online as well.
+There's a [custom-built calculator](https://apocalyptech.com/games/bl-bpdnumbers/) for doing these calculations both ways, which should greatly simplify the process.  If you want to take a look at the actual binary values involved, a more generic [calculator](http://www.convertforfree.com/twos-complement-calculator/) is available online as well.
 
 ### Understanding LinkIdAndLinkedBehavior
 
@@ -118,7 +118,7 @@ There's another class of compound number which we haven't run into yet but will 
 
 A number that we'll see shortly is `-16777214`, which translates in two's-compliment binary to `11111111 00000000 00000000 00000010`.  If we chopped that directly in half like we did for `ArrayIndexAndLength`, we'd end up with a very weird `-256` on the left-hand side.  Instead, numbers in `LinkIdAndLinkedBehavior` seem to have the "Link ID" be *just* the first 8 bits, and then the "Linked Behavior" is the last 16.  That second byte in there just gets ignored (that's been confirmed for all data in BL2 and TPS).
 
-So, for `LinkIdAndLinkedBehavior`, you take the first byte for Link ID, as a signed two's compliment byte, which means the Link ID in this case is `-1`, and then the behavior is binary `10` in this case, which is `2`.  So `-1` and `2`.  As with `ArrayIndexAndLength`, you can use the [BPD Number Calculator](http://apocalyptech.com/games/bl-bpdnumbers/) online to do all these calculations for you.
+So, for `LinkIdAndLinkedBehavior`, you take the first byte for Link ID, as a signed two's compliment byte, which means the Link ID in this case is `-1`, and then the behavior is binary `10` in this case, which is `2`.  So `-1` and `2`.  As with `ArrayIndexAndLength`, you can use the [BPD Number Calculator](https://apocalyptech.com/games/bl-bpdnumbers/) online to do all these calculations for you.
 
 *("Two's Compliment" is the style of binary encoding which allows negative numbers.  The [two's compliment calculator](http://www.convertforfree.com/twos-complement-calculator/) mentioned above can show you the binary values involved, though the custom-build BPD Number Calculator means that you shouldn't have to actually care.  Be sure to use the `32 bit` options at the generic calculator, if you do use it.)*
 

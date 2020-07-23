@@ -62,7 +62,7 @@ somewhat familiar with before you actually get going with writing BL3 hotfixes:
   - Secondly, Apocalyptech's been doing hotfix modding for some time now
     and has [quite a few examples of working hotfix mods](https://github.com/apocalyptech/bl3hotfixmodding/tree/master/injectdata)
     in his `bl3hotfixmodding` repo, in the `injectdata` directory.
-- Apocalyptech's [Borderlands 3 Object Refs](http://apocalyptech.com/games/bl3-refs/)
+- Apocalyptech's [Borderlands 3 Object Refs](https://apocalyptech.com/games/bl3-refs/)
   page can be handy for quickly figuring out how objects relate to each
   other (though it doesn't replace other tricks like JohnWickParse, from
   the Accessing Data page).

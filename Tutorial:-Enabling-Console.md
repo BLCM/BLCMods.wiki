@@ -151,7 +151,7 @@ The BL2 UHD update has temporarily broken BLCMMs hex-editing. The old method of 
 
 On Mac, while on Finder, do the keyboard shortcut "CTRL/Command + Shift + G" and paste in `~/Library/Application Support/Steam/steamapps/common/Borderlands 2/Borderlands2.app/Contents/MacOS/`. You should see a Unix executable named `BL2`. Open this file in your preferred hex-editing tool (ex: Hex Fiend). Search for `73 00 00 00 61 00 00 00 79 00 00 00` using the "Find" function, and replace the 73, 61, and 79 with 00, then save. BL2 should now be ready to execute mods.
 
-~~As with Windows, [[BLCMM|Borderlands Community Mod Manager]] is the preferred method for doing this, but you can still use the old methods if you like.  Details are available on [apocalyptech's page](http://apocalyptech.com/games/bl-modding/), or via [this reddit post](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/).~~
+~~As with Windows, [[BLCMM|Borderlands Community Mod Manager]] is the preferred method for doing this, but you can still use the old methods if you like.  Details are available on [apocalyptech's page](https://apocalyptech.com/games/bl-modding/), or via [this reddit post](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/).~~
 
 # Part 3: File Execution
 
