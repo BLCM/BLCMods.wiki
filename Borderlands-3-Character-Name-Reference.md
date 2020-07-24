@@ -14,6 +14,7 @@ really are backwards like that.  Go figure!
 Name | Reference
 --- | ---
 Agonizer 9000 | `BPChar_Agonizer_9k`
+AMBER LAMPS | `BPChar_ServiceBot_LOOT`
 Anointed Alpha | `BPChar_AnointedJoe`
 Anointed X-2 | `BPChar_AnointedX2`
 Anointed X-3 | `BPChar_AnointedX3`
@@ -23,10 +24,13 @@ Aurelia | `BPChar_AureliaBoss`
 Azalea | `BPChar_PunkBrewHag`
 Big Donny | `BPChar_TinkMotorcadeBigD`
 Billy, the Anointed | `BPChar_Goliath_Anointed`
+Bloated Rakk / Engorged Rakk | `BPChar_RakkQueen`
 Bloodshine | `BPChar_PsychoBloodshine`
 Buttmunch | `BPChar_SkagButtmunch`
 Captain Traunt | `BPChar_Heavy_Traunt`
+Chubby Skag | `BPChar_SkagChubby`
 Dinklebot | `BPChar_OversphereRare01`
+Dreg / Rage | `BPChar_Rakk_Dragon`
 General Traunt | `BPChar_HeavyDarkTraunt`
 GenIVIV | `BPChar_MechEvilAI`
 Gigamind | `BPChar_NogChipHolder`
@@ -39,23 +43,34 @@ Killavolt | `BPChar_EnforcerKillavolt`
 King Bobo | `BPChar_ApeKingBobo`
 King Gnasher | `BPChar_ApeJungleMonarch`
 Lagromar | `BPChar_TinkDemon`
+Loot Tink | `BPChar_TinkLoot`
 Max | `BPChar_TrooperBounty03`
 Mouthpiece | `BPChar_EnforcerSacrificeBoss`
 One Punch | `BPChar_OnePunch`
 Pain | `BPChar_Terror`
+Pillaging Maniac / Loot Psycho | `BPChar_PsychoLoot`
 Preston | `BPChar_HeavyFootstepsOfGiants`
 Private Beans | `BPChar_NogBeans`
+Queen Ant Wanette | `BPChar_SpiderantCakeRoyalty`
+Rachael, the Anointed (and Anointed Hag) | `BPChar_GoonAnointed`
 Rampager | `BPChar_Rampager`
 Rax | `BPChar_TrooperBounty02`
 Rohner | `BPChar_PunkMovieGoer`
 Sheega | `BPChar_PunkSkagLady`
+Shiny Grog | `BPChar_SaurianShiny`
 Shiv | `BPChar_PsychoBadassPrologue`
 Terror | `BPChar_Pain`
 The Big-D (Big Donny's Turret) | `BPChar_Tink_SentryRocketPodBigD`
+The Tink-Train | `BPChar_GoonMonsterTrucker`
+Thieving Jabber | `BPChar_ApeLoot`
 Troy Calypso | `BPChar_TroyBoss`
 Trufflemunch | `BPChar_SkagTrufflemunch`
+Tumorhead | `BPChar_PunkBadass_Tumorhead`
+Turnkey Tim | `BPChar_EnforcerTurnkey`
 Tyreen the Destroyer | `BPChar_FinalBoss`
 Undertaker | `BPChar_TinkUndertaker`
+Vermilingua | `BPChar_SkagAntEater`
+Vice | `BPChar_Rakk_DragonCryo`
 Warden | `BPChar_Goliath_CageArena`
 
 # Zer0's Targets of Opportunity
