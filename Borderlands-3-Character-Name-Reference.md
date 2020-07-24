@@ -20,10 +20,11 @@ Anointed X-2 | `BPChar_AnointedX2`
 Anointed X-3 | `BPChar_AnointedX3`
 Anointed X-4 | `BPChar_PsychoAnointedX4`
 Archer Rowe | `BPChar_HeavyDinerBoss`
+Artemis *(uses generic BPChar)* | `BPChar_ApeBadass`
 Aurelia | `BPChar_AureliaBoss`
 Azalea | `BPChar_PunkBrewHag`
 Big Donny | `BPChar_TinkMotorcadeBigD`
-Billy, the Anointed | `BPChar_Goliath_Anointed`
+Billy, the Anointed *(partially uses a generic BPChar)* | `BPChar_MansionBoss`/`BPChar_Goliath_Anointed`
 Bloated Rakk / Engorged Rakk | `BPChar_RakkQueen`
 Bloodshine | `BPChar_PsychoBloodshine`
 Buttmunch | `BPChar_SkagButtmunch`
@@ -46,7 +47,9 @@ Lagromar | `BPChar_TinkDemon`
 Loot Tink | `BPChar_TinkLoot`
 Lt. Preston | `BPChar_HeavyFootstepsOfGiants`
 Max | `BPChar_TrooperBounty03`
+Mincemeat *(uses generic BPChar)* | `BPChar_PsychoBadass`
 Mouthpiece | `BPChar_EnforcerSacrificeBoss`
+Muldock, the Anointed *(uses generic BPChar)* | `BPChar_EnforcerAnointed`
 One Punch | `BPChar_OnePunch`
 Pain | `BPChar_Terror`
 Pillaging Maniac / Loot Psycho | `BPChar_PsychoLoot`
