@@ -144,6 +144,13 @@ Wotan the Invincible | `BPChar_BehemothRaid`
 Wotan's Better Half | `BPChar_UpperHalf`
 Wotan's Brain | `BPChar_SpiderBrain`
 
+# Guardian Takedown
+
+Name | Reference
+--- | ---
+Anathema the Relentless | `BPChar_GuardianBruteMiniboss`
+Scourge the Invincible Martyr | `BPChar_GuardianBruteBoss`
+
 # DLC1 (Moxxi's Heist of the Handsome Jackpot)
 
 Name | Reference
