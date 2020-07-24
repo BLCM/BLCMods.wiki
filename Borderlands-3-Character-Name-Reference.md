@@ -15,12 +15,20 @@ Name | Reference
 --- | ---
 Agonizer 9000 | `BPChar_Agonizer_9k`
 Anointed Alpha | `BPChar_AnointedJoe`
+Anointed X-2 | `BPChar_AnointedX2`
+Anointed X-3 | `BPChar_AnointedX3`
+Anointed X-4 | `BPChar_PsychoAnointedX4`
+Archer Rowe | `BPChar_HeavyDinerBoss`
 Aurelia | `BPChar_AureliaBoss`
+Azalea | `BPChar_PunkBrewHag`
+Big Donny | `BPChar_TinkMotorcadeBigD`
 Billy, the Anointed | `BPChar_Goliath_Anointed`
+Bloodshine | `BPChar_PsychoBloodshine`
+Buttmunch | `BPChar_SkagButtmunch`
 Captain Traunt | `BPChar_Heavy_Traunt`
 Dinklebot | `BPChar_OversphereRare01`
-GenIVIV | `BPChar_MechEvilAI`
 General Traunt | `BPChar_HeavyDarkTraunt`
+GenIVIV | `BPChar_MechEvilAI`
 Gigamind | `BPChar_NogChipHolder`
 Graveward | `BPChar_EdenBoss`
 Holder | `BPChar_PrisonerHugs`
@@ -28,16 +36,26 @@ Holy Dumptruck | `BPChar_Enforcer_BountyPrologue`
 Katagawa Ball | `BPChar_Oversphere_KatagawaSphere`
 Katagawa Jr. | `BPChar_KJR`
 Killavolt | `BPChar_EnforcerKillavolt`
+King Bobo | `BPChar_ApeKingBobo`
+King Gnasher | `BPChar_ApeJungleMonarch`
 Lagromar | `BPChar_TinkDemon`
+Max | `BPChar_TrooperBounty03`
 Mouthpiece | `BPChar_EnforcerSacrificeBoss`
 One Punch | `BPChar_OnePunch`
 Pain | `BPChar_Terror`
+Preston | `BPChar_HeavyFootstepsOfGiants`
 Private Beans | `BPChar_NogBeans`
 Rampager | `BPChar_Rampager`
+Rax | `BPChar_TrooperBounty02`
+Rohner | `BPChar_PunkMovieGoer`
+Sheega | `BPChar_PunkSkagLady`
 Shiv | `BPChar_PsychoBadassPrologue`
 Terror | `BPChar_Pain`
+The Big-D (Big Donny's Turret) | `BPChar_Tink_SentryRocketPodBigD`
 Troy Calypso | `BPChar_TroyBoss`
+Trufflemunch | `BPChar_SkagTrufflemunch`
 Tyreen the Destroyer | `BPChar_FinalBoss`
+Undertaker | `BPChar_TinkUndertaker`
 Warden | `BPChar_Goliath_CageArena`
 
 # Zer0's Targets of Opportunity
