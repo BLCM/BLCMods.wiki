@@ -44,12 +44,12 @@ King Bobo | `BPChar_ApeKingBobo`
 King Gnasher | `BPChar_ApeJungleMonarch`
 Lagromar | `BPChar_TinkDemon`
 Loot Tink | `BPChar_TinkLoot`
+Lt. Preston | `BPChar_HeavyFootstepsOfGiants`
 Max | `BPChar_TrooperBounty03`
 Mouthpiece | `BPChar_EnforcerSacrificeBoss`
 One Punch | `BPChar_OnePunch`
 Pain | `BPChar_Terror`
 Pillaging Maniac / Loot Psycho | `BPChar_PsychoLoot`
-Preston | `BPChar_HeavyFootstepsOfGiants`
 Private Beans | `BPChar_NogBeans`
 Queen Ant Wanette | `BPChar_SpiderantCakeRoyalty`
 Rachael, the Anointed (and Anointed Hag) | `BPChar_GoonAnointed`
