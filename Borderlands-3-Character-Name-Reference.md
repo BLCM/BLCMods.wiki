@@ -55,7 +55,7 @@ Pain | `BPChar_Terror`
 Pillaging Maniac / Loot Psycho | `BPChar_PsychoLoot`
 Private Beans | `BPChar_NogBeans`
 Queen Ant Wanette | `BPChar_SpiderantCakeRoyalty`
-Rachael, the Anointed (and Anointed Hag) | `BPChar_GoonAnointed`
+Rachael, the Anointed *(uses generic BPChar)* | `BPChar_GoonAnointed`
 Rampager | `BPChar_Rampager`
 Rax | `BPChar_TrooperBounty02`
 Rohner | `BPChar_PunkMovieGoer`
