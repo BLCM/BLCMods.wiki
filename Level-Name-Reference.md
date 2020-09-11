@@ -18,6 +18,8 @@ When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the packag
   * [Events](#events)
   * [Moxxi's Heist of the Handsome Jackpot](#moxxis-heist-of-the-handsome-jackpot)
   * [Guns, Love, and Tentacles](#guns-love-and-tentacles)
+  * [Bounty of Blood](#bounty-of-blood)
+  * [Psycho Krieg and the Fantastic Fustercluck](#psycho-krieg-and-the-fantastic-fustercluck)
 
 # Borderlands 2
 
@@ -286,4 +288,14 @@ Crater's Edge | `CraterBoss_P`
 Obsidian Forest | `Forest_P`
 The Blastplains | `Frontier_P`
 Vestige | `Town_P`
+
+## Psycho Krieg and the Fantastic Fustercluck
+
+Level Name | Package Name
+--- | ---
+Benediction of Pain | `Experiment_P`
+Castle Crimson | `Anger_P`
+Sapphire's Run  | `Chase_P`
+The Psychoscape | `Sanctum_P`
+Vaulthalla | `Eldorado_P`
 
