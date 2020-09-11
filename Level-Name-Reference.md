@@ -14,7 +14,7 @@ When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the packag
   * [Holodome Onslaught](#holodome-onslaught)
 * [Borderlands 3](#borderlands-3)
   * [Main Game](#main-game-2)
-  * [Slaughters / Trials](#slaughters--trials)
+  * [Slaughters / Trials / Takedowns](#slaughters--trials--takedowns)
   * [Events](#events)
   * [Moxxi's Heist of the Handsome Jackpot](#moxxis-heist-of-the-handsome-jackpot)
   * [Guns, Love, and Tentacles](#guns-love-and-tentacles)
