@@ -9,6 +9,7 @@ February, 2020.
 * [Extracting Raw Datafiles](#extracting-raw-datafiles)
 * [Basic Raw Datafile Info](#basic-raw-datafile-info)
 * [Advanced Raw Datafile Info (JohnWickParse)](#advanced-raw-datafile-info-johnwickparse)
+* [Alternate Object Access: FModel](#alternate-object-access-fmodel)
 * [Console Access in Borderlands 3 Itself](#console-access-in-borderlands-3-itself)
 * [Getting Data from the Console](#getting-data-from-the-console)
 
@@ -133,6 +134,20 @@ serializations with the `strings` output as well.  You'll want to edit
 the JSON using an editor which prettifies the output, or process it using
 an app like [jq](https://stedolan.github.io/jq/) or site like
 [jsonformatter.org](https://jsonformatter.org/), to make it easier to read.
+
+Alternate Object Access: FModel
+===============================
+
+Like JohnWickParse, [FModel](https://github.com/iAmAsval/FModel) is an app
+which can serialize Unreal objects usefully, though it primarily does so
+inside an interactive app, rather than being something you can automate from
+the commandline.  FModel might be able to serialize some objects that JWP
+can't, as well, so it might be worth a look.  Note that FModel operates
+directly on the pak files themselves, and you specify the encryption key
+right in the app's UI, so you don't have to extract the datafiles prior to
+using FModel.  JohnWickParse is probably a bit more convenient in terms of
+collecting multiple object serializations, but this would be a nice
+point-and-click interface to the data, as well.
 
 Console Access in Borderlands 3 Itself
 ======================================
