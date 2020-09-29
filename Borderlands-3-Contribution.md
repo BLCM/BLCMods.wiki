@@ -50,7 +50,7 @@ If you have a lot of mods, it might make sense to organize your mods into subfol
 
 - **While still on your personal fork**, send a `Pull Request` to `Compare` merge your fork to the `master` branch.
 ![Creating a Pull Request](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bl3githubinstructions/05-creating_pr.png)
-- Make sure that the `branch` of **your** `fork` that you wish to submit (#1) on the **right side** is correct, and `BLCM/BLCMods` `master` branch is on the **left**, then submit the request (#2).
+- Make sure that the `branch` of **your** `fork` that you wish to submit (#1) on the **right side** is correct, and `BLCM/bl3mods` `master` branch is on the **left**, then submit the request (#2).
 ![Confirming the Pull Request](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bl3githubinstructions/06-examining_pr.png)
 - Then wait for someone on [BLCM](https://github.com/BLCM) to accept, merge and commit your request for you, if it takes more than a week feel free to ping someone on the discord to let them know that you've been waiting an extended period of time for a pull request.
 
