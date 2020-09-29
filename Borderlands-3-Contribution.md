@@ -2,15 +2,15 @@ This is a guide to help new users contribute to the [bl3mods mod repository](htt
 
 # 1. Make sure your mod is set up to be included in the BL3 ModCabinet wiki
 
-The raw github checkout is a little difficult for users to find mods on, since they're only organized by user.  So, we've got a [BL3 ModCabinet wiki](https://github.com/BLCM/BL3ModCabinet/wiki/) which is organized in a way that should be much easier for users to find what they're using for.  That wiki is auto-updated every ten minutes, and if you're checking your mod into the bl3mods repo, it will automatically get picked up so long as it meets some criteria.
+The raw github checkout is a little difficult for users to find mods on, since they're only organized by user.  So, we've got a [BL3 ModCabinet wiki](https://github.com/BLCM/bl3mods/wiki/) which is organized in a way that should be much easier for users to find what they're using for.  That wiki is auto-updated every ten minutes, and if you're checking your mod into the bl3mods repo, it will automatically get picked up so long as it meets some criteria.
 
-The [Contributing to BL3 ModCabinet](https://github.com/BLCM/BL3ModCabinet/wiki/Contributing-to-BL3-ModCabinet) page has all of the information about ways to control how your mod shows up in the cabinet, but there's only a couple of hard dependencies:
+The [Contributing to BL3 ModCabinet](https://github.com/BLCM/bl3mods/wiki/Contributing-to-BL3-ModCabinet) page has all of the information about ways to control how your mod shows up in the cabinet, but there's only a couple of hard dependencies:
 
 1. Your mod must have a `.bl3hotfix` file extension
 2. In the comments at the very top of the file, your mod must contain a line like `Name: Mod Name`, and `Categories: (category)`
-3. The list of valid categories can be found oin the [Mod Categories](https://github.com/BLCM/BL3ModCabinet/wiki/Mod-Categories) page.
+3. The list of valid categories can be found oin the [Mod Categories](https://github.com/BLCM/bl3mods/wiki/Mod-Categories) page.
 
-For instance, here's the header from Apocalyptech's [Cheaper SDUs](https://github.com/BLCM/BL3ModCabinet/wiki/Cheaper%20SDUs) mod:
+For instance, here's the header from Apocalyptech's [Cheaper SDUs](https://github.com/BLCM/bl3mods/wiki/Cheaper%20SDUs) mod:
 
     ###
     ### Name: Cheaper SDUs
