@@ -96,4 +96,5 @@
 - [[Borderlands 3 Hotfix Modding]]
 - [[Borderlands 3 Item and Weapon Parts]]
 - [[Borderlands 3 Character Name Reference]]
+- [Committing a mod to the BL3 Mods Github](https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Contribution)
 
