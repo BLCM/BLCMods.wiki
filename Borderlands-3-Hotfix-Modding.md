@@ -59,9 +59,9 @@ somewhat familiar with before you actually get going with writing BL3 hotfixes:
   - First, official Gearbox-provided hotfixes.  There's [a "bl3hotfixes" project on Github](https://github.com/BLCM/bl3hotfixes/)
     which collects all the official hotfixes, and [a Google Sheets page](https://drive.google.com/open?id=1kfkC2hJs0hZSr12bvrQlY0GyEH4S_KAI_xIAqnGmKnQ)
     which collates them all into a single spreadsheet.
-  - Secondly, Apocalyptech's been doing hotfix modding for some time now
-    and has [quite a few examples of working hotfix mods](https://github.com/apocalyptech/bl3hotfixmodding/tree/master/injectdata)
-    in his `bl3hotfixmodding` repo, in the `injectdata` directory.
+  - Secondly, a new [bl3mods github repo](https://github.com/BLCM/bl3mods) has
+    been started to collect community mods.  Apocalyptech's large collection of
+    BL3 mods are already imported in there, and others' will likely follow.
 - Apocalyptech's [Borderlands 3 Object Refs](https://apocalyptech.com/games/bl3-refs/)
   page can be handy for quickly figuring out how objects relate to each
   other (though it doesn't replace other tricks like JohnWickParse, from
@@ -517,7 +517,7 @@ in your hotfix:
 In fact, one simple way to make the Resonator available from the beginning
 of the game is to redefine that `Conditions` array to only include the
 `Condition_CompareDistance_C` condition.  You can see a hotfix which does
-that in Apocalyptech's [eridian_unlocks.txt](https://github.com/apocalyptech/bl3hotfixmodding/blob/master/injectdata/deprecated_or_broken/eridian_unlocks.txt)
+that in Apocalyptech's [eridian_unlocks.txt](https://github.com/BLCM/bl3mods/blob/master/Apocalyptech/deprecated_or_broken/eridian_unlocks.txt)
 mod.  (The absolute name of the `CompareDistance` comparison was discovered
 using a big chain of `getall` commands from the console.)
 
