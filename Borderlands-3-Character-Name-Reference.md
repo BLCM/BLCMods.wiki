@@ -255,3 +255,16 @@ Vorducken | `BPChar_GerSaurianDevourer_Pygmimus`
 Waylon Hurd | `BPChar_GerPsychoMoleMan`
 Wrendon Esk | `BPChar_GyroPainless`
 
+# DLC4 (Psycho Krieg and the Fantastic Fustercluck)
+
+Name | Reference
+--- | ---
+Dr. Benedict | `BPChar_DrBenedict`
+Evil Brick | `BPChar_DarkBrick`
+Evil Lilith | `BPChar_DarkLilith`
+Evil Mordecai | `BPChar_DarkMordecai`
+Locomöbius | `BPChar_TrainBoss`
+Psychoreaver (phase 1) | `BPChar_Psychodin`
+Psychoreaver (phase 2) | `BPChar_PsychodinP2`
+SpongeBoss BulletPants | `BPChar_SpongeBoss`
+
