@@ -246,6 +246,7 @@ Precipice Anchor (Discipline) | `ProvingGrounds_Trial7_P`
 Skydrowned Pulpit (Fervor) | `ProvingGrounds_Trial4_P`
 Slaughter Shaft | `COVSlaughter_P`
 Slaughterstar 3000 | `TechSlaughter_P`
+Stormblind Complex | `FrostSite_P`
 Wayward Tether (Instinct) | `ProvingGrounds_Trial8_P`
 
 ## Events
