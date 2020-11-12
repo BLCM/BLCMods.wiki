@@ -268,3 +268,9 @@ Psychoreaver (phase 1) | `BPChar_Psychodin`
 Psychoreaver (phase 2) | `BPChar_PsychodinP2`
 SpongeBoss BulletPants | `BPChar_SpongeBoss`
 
+# DLC5 (Designer's Cut)
+
+Name | Reference
+--- | ---
+Heavyweight Harker | `BPChar_FrontRider_Rider`
+
