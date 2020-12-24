@@ -1,10 +1,9 @@
-Among the challenges of modding Borderlands 3, in addition to the fact that
-there's no viable modding platform yet, is getting data out of the game.
+Among the challenges of modding Borderlands 3 is getting data out of the game.
 It's unfortunately not as straightforward as BL2 or TPS, where we had some
 relatively-easily-available tools to generate data dumps that are used in
 apps like BLCMM and FT/BLCMM Explorer.  This page will go over the various
-methods of retrieving data from BL3 that we've got available as of early
-February, 2020.
+methods of retrieving data from BL3 that we've got available as of December
+2020.
 
 * [Extracting Raw Datafiles](#extracting-raw-datafiles)
 * [Basic Raw Datafile Info](#basic-raw-datafile-info)

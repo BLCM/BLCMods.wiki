@@ -4,6 +4,16 @@
 
 ***the wiki is ~~always~~ under heavy development, if you have any knowledge to share, please do so***
 
+This wiki attempts to serve as a central documentation point for dealing with Borderlands
+modding, specifically for Borderlands 2, The Pre-Sequel, and 3.  (For BL1, you'll have to
+look elsewhere, alas.)  There's information for people who just want to run mods, but the
+majority of the info is more geared towards folks who want to write mods themselves.
+
+Borderlands 3 modding is still in a very nascent state, but we've been developing documentation
+for that as well.  To prevent confusion, BL3 modding information is being kept on its own
+page, at [[Borderlands 3 Modding Info]].  The remainder of this page primarily just deals with
+Borderlands 2 and TPS.
+
 ## User Resources
 **Get started by installing the [[Borderlands Community Mod Manager]] (BLCMM), which is the new replacement for FilterTool!**
 - [[Functional Changes from FilterTool to BLCMM]]
@@ -87,14 +97,7 @@
 - [[BPD Classroom]]
 - [apocalyptech's BPD/Kismet graph generator](https://apocalyptech.com/games/bl-bpd/) ([sourcecode](https://github.com/apocalyptech/borderlands-bpd))
 
-### Borderlands 3 Information
+### Borderlands 3
 
-**NOTE:** Borderlands 3 modding is not a thing yet, and there's no timeline for it.  Whatever information we have in here may not even end up being useful to whatever BL3 modding ends up looking like in the future.
-
-- [[Borderlands 3 Hotfixes]]
-- [[Accessing Borderlands 3 Data]]
-- [[Borderlands 3 Hotfix Modding]]
-- [[Borderlands 3 Item and Weapon Parts]]
-- [[Borderlands 3 Character Name Reference]]
-- [Committing a mod to the BL3 Mods Github](https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Contribution)
+See [[Borderlands 3 Modding Info]] for our current BL3 documentation.
 

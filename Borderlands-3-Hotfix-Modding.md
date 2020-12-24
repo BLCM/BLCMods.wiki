@@ -1,13 +1,5 @@
-As of early January 2020, there is no viable modding platform for Borderlands 3,
-though intrepid and technically-skilled users [have some sneaky
-methods](https://github.com/apocalyptech/bl3hotfixmodding) to inject their
-own hotfixes into the network stream, alongside the ones sent by Gearbox
-themselves.  It's a fairly tricky setup which isn't suitable for actual mod
-dispersion, but it's the best we've got at the moment.
-
 This page is intended to go over some of the basics of working with
-Borderlands 3 hotfixes, should you be in a position to be able to do some
-modding of your own using this kind of network injection.  This will be
+Borderlands 3 hotfixes for modding purposes.  This will be
 written primarily from the perspective of someone who's already reasonably
 familiar with modding in BL2/TPS.  Prior modding knowledge will serve
 you well, since a lot of it is fairly transferrable.  People who have some
@@ -15,9 +7,6 @@ knowledge of Unreal Engine 4 may have a leg up as well -- there are various
 components here which will probably be familiar to someone with UE4
 experience.  As always, clarifications and corrections to this wiki are
 welcomed, especially if we have any UE4 details wrong!
-
-Keep in mind that many of the specifics here might not end up being too
-useful if we ever get *real* modding going on Borderlands 3.
 
 - [Getting Started](#getting-started)
 - [General Hotfix Info](#general-hotfix-info)
@@ -45,11 +34,14 @@ somewhat familiar with before you actually get going with writing BL3 hotfixes:
 - You'll want to be able to access as much BL3 data as possible.  The wiki
   page on [[Accessing Borderlands 3 Data]] details all the methods
   currently known for doing so.
-- As linked above, Apocalyptech's put up a github project with some
-  information and helper scripts for one possible method of hotfix
-  injection, using [mitmproxy](https://mitmproxy.org/).  Step-by-step
-  instructions aren't available, but the general outline is available here: 
-  https://github.com/apocalyptech/bl3hotfixmodding
+- The main method for running mods is [c0dycode's B3HM project](https://www.nexusmods.com/borderlands3/mods/244).
+  You can find plenty of information about how to run B3HM at
+  [borderlandsmodding.com](http://borderlandsmodding.com/bl3-running-mods/).
+  - A legacy version of hotfix injection (and the only real option for
+    users on Linux) uses [mitmproxy](https://mitmproxy.org/).  Some
+    information on that method can be found at [apocalyptech's
+    bl3hotfixmodding](https://github.com/apocalyptech/bl3hotfixmodding)
+    repo.
 - The BL3 hotfix syntax differs from BL2/TPS in a number of ways.  You
   should probably look over our page on [[Borderlands 3 Hotfixes]] to
   familiarize yourself with them.

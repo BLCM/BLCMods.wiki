@@ -1,30 +1,13 @@
-Before we get into the format of Borderlands 3 hotfixes, one thing should
-be made clear: as of writing (December 1, 2019), there is no real viable
-method of modding for Borderlands 3, and knowledge about the hotfix syntax
-doesn't really help much.  If you're savvy enough to intercept BL3's hotfix
-transfer over the wire, and alter it before it gets to the game, then you
-can technically inject your own hotfixes into the transfer.  Programs like
-[Charles](https://www.charlesproxy.com/) or [mitmproxy](https://mitmproxy.org/)
-can assist with that.  However, you're on your own for implementing that,
-if it's something you want to try -- you won't find support for it in the
-Borderlands modding community, because it's complex and not a good solution
-in the long term.
-
-If you're interested in tracking changes to the hotfixes that GBX provides
-for Borderlands 3, a github repo was set up which checks for hotfixes
-hourly and uploads new versions where appropriate.  Feel free to check it
-out over here: https://github.com/BLCM/bl3hotfixes
+This page intends to document what we know about the hotfix system in use
+by Borderlands 3.  If you're interested in tracking changes to the hotfixes
+that GBX provides for Borderlands 3, a github repo was set up which checks for
+hotfixes hourly and uploads new versions where appropriate.  Feel free to check
+it out over here: https://github.com/BLCM/bl3hotfixes
 
 The official GBX hotfixes have been getting uploaded to a Google Sheet,
 which makes analyzing some of their structure a bit more easily.  This has
 been getting updated pretty regularly, though make sure you check the
 last-updated date in the document title: [BL3 Hotfixes on Google Sheets](https://docs.google.com/spreadsheets/d/1kfkC2hJs0hZSr12bvrQlY0GyEH4S_KAI_xIAqnGmKnQ/edit?usp=sharing).
-
-It's also worth mentioning that it seems likely that this knowledge won't
-actually be useful for BL3 modding in the future -- BL3 doesn't natively
-support the `set` command which made hotfix alteration possible in BL2/TPS,
-so my personal money is on the SDK work being the way forward.  Still,
-inquiring minds want to know...
 
 Hotfix Keys/Operations
 ----------------------

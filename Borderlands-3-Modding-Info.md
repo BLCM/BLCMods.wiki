@@ -1,0 +1,19 @@
+This page serves as a home for the Borderlands 3 related modding documentation that
+we've accumulated so far.  As with the main BL2/TPS documentation here, this is
+mostly geared towards people *writing* BL3 mods, though it may acquire more
+end-user-oriented documentation over time.
+
+# For Users
+
+At the moment, the central source for user documentation on running BL3 mods
+can be found on [borderlandsmodding.com](http://borderlandsmodding.com/bl3-running-mods/).
+
+# For Modders
+
+- [[Borderlands 3 Hotfixes]]
+- [[Accessing Borderlands 3 Data]]
+- [[Borderlands 3 Hotfix Modding]]
+- [[Borderlands 3 Item and Weapon Parts]]
+- [[Borderlands 3 Character Name Reference]]
+- [Committing a mod to the BL3 Mods Github](https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Contribution)
+
