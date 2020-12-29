@@ -31,7 +31,27 @@ most recent UE4 version and use that instead, which should do the trick.  If
 anyone knows exactly what version(s) of UE4 will work here, please let us
 know so that these docs can be updated.
 
-You'll first need to create a `crypto.json` file (named however you like,
+The easiest way to extract these, by far, is using a script named
+[unpack_bl3.py](https://github.com/apocalyptech/bl3data/blob/master/unpack_bl3.py)
+in [Apocalyptech's "bl3data" github repo](https://github.com/apocalyptech/bl3data/).
+The script will attempt to autodetect your BL3 install directory (though you
+can specify it by hand on the commandline, or by editing a variable in
+the script), and will then loop through all relevant Pakfiles, moving
+them around so that their filesystem location perfectly matches their in-game
+object location.
+
+The script will end up asking you for an encryption key for the pakfiles.
+You should be able to find that online with a simple search for `borderlands
+3 pakfile aes key`.
+
+### Extraction Details (historical info)
+
+If you're using the `unpack_bl3.py` script above, you don't really have to
+worry about any of these details, but for historical purposes, here's what
+you'll have to think about if you want to do a mass BL3 data extraction by
+hand.
+
+First, You'll first need to create a `crypto.json` file (named however you like,
 actually) with contents that look like the following:
 
     {
@@ -56,34 +76,30 @@ actually) with contents that look like the following:
         "SecondaryEncryptionKeys": []
     }
 
-Note that the key parameter expects a base64 encoding of the key, so if
-you find the key as a string of hex digits, you'd want to plug those into
-a hex editor into a blank file, and base64-encode the contents to get
-the format that `crypto.json` expects.  Once that's in place, you'll
+The `Key` parameter in there is where to put in the encryption key for
+the pakfiles -- note that it should be a base64-encoded version of the
+*data* representation of the encryption key (not just the text hex
+strings that you'll find on the internet).  Once that's in place, you'll
 unpack using the commandline:
 
     UnrealPak.exe filename.pak -extract extractdir -cryptokeys=crypto.json
 
 The pak file will get extracted into the `extractdir` directory.  The order
-in which paks should be extracted is important in some cases.  The base
+in which paks should be extracted is important in many cases.  The base
 game Pak files are all named like `pakchunk4-WindowsNoEditor.pak`.  A
 patch later added `pakchunk4-WindowsNoEditor_0_P.pak`, which should be
 extracted *after* the original file.  Then there was a
 `pakchunk4-WindowsNoEditor_1_P.pak` in a patch after that, and so on.  So
 extract the ones without `_P` first, then extract all the `_0_P` files
-next, and so on.
+next, then `_1_P`, and so on.
 
 UE4 organizes its objects into directories, and the extracted data will be
 extracted in a similar way, though the extracted directories won't exactly
-match the object paths.  A Python script exists which generates the
-commands necessary to move the extracted objects to their "proper" location
-so that the directories match the objects, though it does assume you're
-running it on Linux.  [That script can be found here](https://github.com/apocalyptech/bl3data/blob/master/gen_normalization_commands.py).
-If you're using it, it'd be best to run it inbetween the various `*_P`
-extractions, so that the objects are sure to overwrite themselves properly.
-It's definitely not necessary to do that reorganization step; it just means
-that it might take more effort to track down the datafiles you're looking
-for, since the directories won't always match the filenames.
+match the object paths.  The `unpack_bl3.py` script takes care of shuffling
+all this around, so you'll have to look in there for details.  Without
+moving the files around to match their in-game object locations, you'll have
+a much harder time finding the objects you're looking for, since the
+references from the game won't match your filesystem.
 
 Basic Raw Datafile Info
 =======================
