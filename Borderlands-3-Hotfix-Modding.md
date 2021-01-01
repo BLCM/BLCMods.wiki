@@ -214,6 +214,13 @@ that exact same column name.  Functionally, that's not something you've got
 to worry about, though.  Just copy the whole column name when adding it to
 your hotfixes and you'll be golden.
 
+Sometimes you might come across a DataTable reference which does *not*
+specify a `ValueName` parameter.  In these cases, it seems to default to
+using the "column" name `Value` instead.  You can see this in a reference
+to `DataTable_Siren_ConstantValues` inside the object
+`/Game/PlayerCharacters/SirenBrawler/_Shared/_Design/Passives/BrawlTree/HelpingHands/PassiveSkill_Siren_HelpingHands`,
+for instance.
+
 One final thing to note about DataTables is that they're not *always*
 consistently used by the game data.  For instance, there's a table which is
 used to specify drop rates for specific legendary item drops for bosses in
