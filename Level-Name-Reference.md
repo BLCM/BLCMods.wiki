@@ -192,8 +192,6 @@ Holodome | `Eridian_Slaughter_P`
 
 # Borderlands 3
 
-**NOTE:** BL3 modding is not yet possible really, as of October 10, 2019.
-
 ## Main Game
 
 Level Name | Package Name
