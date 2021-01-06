@@ -18,3 +18,14 @@ can be found on [borderlandsmodding.com](http://borderlandsmodding.com/bl3-runni
 - [[Level Name Reference]] *(contains BL2/TPS info as well)*
 - [Committing a mod to the BL3 Mods Github](https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Contribution)
 
+### Useful BL2/TPS Docs
+
+There's some documentation on the wiki here which is specifically geared
+towards BL2/TPS, but nevertheless remains at least somewhat useful for
+folks doing BL3 modding, since the concepts remain the same, even if
+the specifics might be different.  So, take these pages with a grain of
+salt -- everything you read in them might not be the case for BL3, but
+they may be worth a readthrough anyway:
+
+- [[Understanding Borderlands Weight and Probability Values]]
+
