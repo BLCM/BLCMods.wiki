@@ -15,5 +15,6 @@ can be found on [borderlandsmodding.com](http://borderlandsmodding.com/bl3-runni
 - [[Borderlands 3 Hotfix Modding]]
 - [[Borderlands 3 Item and Weapon Parts]]
 - [[Borderlands 3 Character Name Reference]]
+- [[Level Name Reference]] *(contains BL2/TPS info as well)*
 - [Committing a mod to the BL3 Mods Github](https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Contribution)
 
