@@ -201,8 +201,8 @@ mean:
 
 This hotfix type is used to alter some ingame mesh information, so these
 are altering level geometry in some ways.  The values set will include
-a pipe-and-comma-delimited array of numbers, but I don't know exactly what's
-being changed in them yet.  Here's one currently-active example:
+a pipe-and-comma-delimited array of numbers. Here's one 
+currently-active example:
 
     (1,6,0,AtlasHQ_P),/Game/Maps/Zone_1/AtlasHQ,/Game/LevelArt/Environments/Promethea/AtlasHQ/Architecture/Pillars/Model/Meshes,SM_AtlasHQ_Pillar_V1,90,"-9392.000000,-2797.000000,928.000000|0.000000,0.000319,0.000000|1.500000,0.750000,1.500000",0
 
@@ -210,7 +210,8 @@ being changed in them yet.  Here's one currently-active example:
 2. Object Name
 3. Attribute name?
 4. Length of the next field
-5. Pipe-and-comma-delimited array of numbers
+5. Pipe-and-comma-delimited array of numbers. 
+   Format: `Location x,y,z|Rotation x,y,z|Scale x,y,z`
 6. A number.  In all observed examples so far, it's been either `0` or `1`
 
 ### Hotfix Type 7: Blueprint Bytecode Alterations
