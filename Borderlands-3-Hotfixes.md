@@ -212,7 +212,7 @@ currently-active example:
 4. Length of the next field
 5. Pipe-and-comma-delimited array of numbers. 
    Format: `Location x,y,z|Rotation x,y,z|Scale x,y,z`
-6. A number.  In all observed examples so far, it's been either `0` or `1`
+6. Seems to be opacity. `0` = visible or `1` = clear/see through.
 
 ### Hotfix Type 7: Blueprint Bytecode Alterations
 
