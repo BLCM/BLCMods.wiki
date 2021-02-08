@@ -9,6 +9,22 @@ which makes analyzing some of their structure a bit more easily.  This has
 been getting updated pretty regularly, though make sure you check the
 last-updated date in the document title: [BL3 Hotfixes on Google Sheets](https://docs.google.com/spreadsheets/d/1kfkC2hJs0hZSr12bvrQlY0GyEH4S_KAI_xIAqnGmKnQ/edit?usp=sharing).
 
+* [Hotfix Keys/Operations](#hotfix-keysoperations)
+* [Hotfix Values](#hotfix-values)
+* [Hotfix Types](#hotfix-types)
+  * [Type 1: Regular](#hotfix-type-1-regular)
+  * [Type 2: Datatable](#hotfix-type-2-datatable)
+  * [Type 3: CVar](#hotfix-type-3-cvar)
+  * [Type 4: Savegame MissionObjective](#hotfix-type-4-savegame-missionobjective)
+  * [Type 5: Savegame MissionObjectiveSet](#hotfix-type-5-savegame-missionobjectiveset)
+  * [Type 6: SpawnMesh](#hotfix-type-6-spawnmesh)
+  * [Type 7: Blueprint Bytecode](#hotfix-type-7-blueprint-bytecode)
+  * [Type 8: MaterialInterface](#hotfix-type-8-materialinterface)
+  * [Type 9: Unknown](#hotfix-type-9-unknown)
+  * [Type 10: Unknown](#hotfix-type-10-unknown)
+  * [Type 11: Stream Blueprint](#hotfix-type-11-stream-blueprint)
+* [Conclusion](#conclusion)
+
 Hotfix Keys/Operations
 ----------------------
 
@@ -108,7 +124,7 @@ Hotfix Types
 The second number in the "package" field determines the type of the
 hotfix, which will alter how the hotfix looks.
 
-### Hotfix Type 1: "Regular" Hotfixes - Property/Attribute in Object
+### Hotfix Type 1: Regular
 
 This is the most familiar-looking hotfix, such as the example above.  It
 alters the named attribuet which exists right in the object in question.  The
@@ -121,7 +137,7 @@ field list for this kind of hotfix is:
 5. "From" Value
 6. "To" Value
 
-### Hotfix Type 2: DataTable Alterations
+### Hotfix Type 2: DataTable
 
 BL3 has a new data structure used in a variety of circumstances which is
 called a DataTable.  These tables seem to have "rows" which can be
@@ -148,13 +164,13 @@ For instance, here's one currently-active hotfix:
 6. "From" Value: `2.000000`
 7. "To" Value: `0.100000`
 
-### Hotfix Type 3: CVar Alterations
+### Hotfix Type 3: CVar
 
 No official GBX-provided hotfix has been seen which uses this yet, but this
 hotfix type could theoretically be used to set engine-level CVars to alter
 how the game does its stuff.  The syntax is currently unknown.
 
-### Hotfix Type 4: Savegame MissionObjective Alteration
+### Hotfix Type 4: Savegame MissionObjective
 
 This type has only been seen inside `SparkSaveGameEntry` hotfixes so
 far, of which we've only seen two examples.  The currently-active one looks
@@ -177,7 +193,7 @@ those fields mean:
 
 This type is unlikely to be useful to modders anyway, of course.
 
-### Hotfix Type 5: Savegame MissionObjectiveSet Alteration
+### Hotfix Type 5: Savegame MissionObjectiveSet
 
 Like type 4, this has only been seen in conjunction with
 `SparkSaveGameEntry` hotfixes, so it's clearly something savegame-related,
@@ -197,7 +213,7 @@ mean:
 6. Unknown Number 3
 7. Another ObjectiveSet Object Name
 
-### Hotfix Type 6: SpawnMesh Alterations
+### Hotfix Type 6: SpawnMesh
 
 This hotfix type is used to alter some ingame mesh information, so these
 are altering level geometry in some ways.  The values set will include
@@ -214,7 +230,7 @@ currently-active example:
    Format: `Location x,y,z|Rotation x,y,z|Scale x,y,z`
 6. Seems to be opacity. `0` = visible or `1` = clear/see through.
 
-### Hotfix Type 7: Blueprint Bytecode Alterations
+### Hotfix Type 7: Blueprint Bytecode
 
 This type apparently alters the bytecodes which are generated as
 the result of Unreal Engine Blueprint compilation.  So far, the few
@@ -240,7 +256,7 @@ Presumably, to use this hotfix type effectively, you'd need to be
 able to parse the existing blueprint bytecodes to figure out what
 exactly to change.
 
-### Hotfix Type 8: Material Interface Alterations
+### Hotfix Type 8: MaterialInterface
 
 This type of hotfix was first seen on the June 11, 2020 hotfix update
 (which added the Guardian Takedown).  Its exact fields aren't known, but
@@ -264,7 +280,7 @@ let alone examples.
 Nothing much to say about this.  We don't even have a label for them,
 let alone examples.
 
-### Hotfix Type: 11: Stream Blueprint Alterations
+### Hotfix Type: 11: Stream Blueprint
 
 This type was introduced with the 2019-11-21 patch, which in addition
 to the Maliwan Takedown added a "Hotfixes Applied" sign on the main menu,
