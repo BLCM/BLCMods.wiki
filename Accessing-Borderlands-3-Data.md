@@ -124,19 +124,14 @@ Advanced Raw Datafile Info (JohnWickParse)
 ==========================================
 
 You can get even more info out of the datafiles by using a utility called
-[JohnWickParse](https://github.com/SirWaddles/JohnWickParse).  It's an
-asset parser for Fortnite, another UE4 game, but it can often work just
-fine on Borderlands 3 datafiles as well.  You should be able to download
-it from the "releases" page on its github site.
+JohnWickParse.  It's an asset parser originally written for Fortnite, by
+SirWaddles, but it worked just fine on many UE4-based games.  Apocalyptech's
+been maintaining a [BL3-modding-focused fork of JWP](https://github.com/apocalyptech/JohnWickParse),
+and we recommend using that instead of the original, because it includes
+various improvements which help with BL3 modding quite a bit.
 
-Apocalyptech has been maintaining a [BL3-modding-focused fork of JWP](https://github.com/apocalyptech/JohnWickParse)
-which might be more useful, though it's a bit harder to get going.  To
-compile it, you'll have to:
-
-1. [Install Rust](https://www.rust-lang.org/tools/install)
-2. Clone the [github repo](https://github.com/apocalyptech/JohnWickParse)
-3. Compile it using `cargo build` from the commandline
-4. Execute the compiled binary which'll be found in `target/debug`.
+* The latest BL3-focused JWP fork can be found here: https://github.com/apocalyptech/JohnWickParse/releases/latest
+* SirWaddles' original JohnWickParse can be found here: https://github.com/SirWaddles/JohnWickParse/releases/latest
 
 To actually run JWP to generate some human-readable data, run:
 
