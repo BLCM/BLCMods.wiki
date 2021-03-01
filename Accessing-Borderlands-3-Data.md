@@ -127,10 +127,16 @@ You can get even more info out of the datafiles by using a utility called
 [JohnWickParse](https://github.com/SirWaddles/JohnWickParse).  It's an
 asset parser for Fortnite, another UE4 game, but it can often work just
 fine on Borderlands 3 datafiles as well.  You should be able to download
-it from the "releases" page on its github site.  If you prefer to compile
-yourself: clone the github repo, compile it using `cargo build` from the
-commandline, and then execute the compiled binary which'll be found in
-`target/debug`.
+it from the "releases" page on its github site.
+
+Apocalyptech has been maintaining a [BL3-modding-focused fork of JWP](https://github.com/apocalyptech/JohnWickParse)
+which might be more useful, though it's a bit harder to get going.  To
+compile it, you'll have to:
+
+1. [Install Rust](https://www.rust-lang.org/tools/install)
+2. Clone the [github repo](https://github.com/apocalyptech/JohnWickParse)
+3. Compile it using `cargo build` from the commandline
+4. Execute the compiled binary which'll be found in `target/debug`.
 
 To actually run JWP to generate some human-readable data, run:
 
@@ -163,6 +169,14 @@ right in the app's UI, so you don't have to extract the datafiles prior to
 using FModel.  JohnWickParse is probably a bit more convenient in terms of
 collecting multiple object serializations, but this would be a nice
 point-and-click interface to the data, as well.
+
+One other thing to note with FModel is that there are a couple of BL3 pakfiles
+which are literally empty of data, and FModel doesn't like those.  If you
+have those pakfiles in FModel's list, it won't serialize *anything* for you.
+So, make sure you've omitted these two (as of March 1, 2021):
+
+ * `pakchunk12-WindowsNoEditor_8_P.pak`
+ * `pakchunk83-WindowsNoEditor_4_P.pak`
 
 Console Access in Borderlands 3 Itself
 ======================================
