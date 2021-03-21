@@ -231,6 +231,11 @@ currently-active example:
    Format: `Location x,y,z|Rotation x,y,z|Scale x,y,z`
 7. Opacity: `0` = visible, `1` = clear/see through.
 
+Note that using these hotfixes, you can only use meshes which are already
+loaded by the level, so you can't pull in entirely arbitrary meshes this way.
+If you can cause some new meshes to be referenced by other objects, though,
+before this hotfix is read, then you can pull in new meshes that way.
+
 ### Hotfix Type 7: Blueprint Bytecode
 
 This type apparently alters the bytecodes which are generated as
