@@ -223,12 +223,13 @@ currently-active example:
     (1,6,0,AtlasHQ_P),/Game/Maps/Zone_1/AtlasHQ,/Game/LevelArt/Environments/Promethea/AtlasHQ/Architecture/Pillars/Model/Meshes,SM_AtlasHQ_Pillar_V1,90,"-9392.000000,-2797.000000,928.000000|0.000000,0.000319,0.000000|1.500000,0.750000,1.500000",0
 
 1. Package
-2. Object Name
-3. Attribute name?
-4. Length of the next field
-5. Pipe-and-comma-delimited array of numbers. 
+2. Path to map where the hotfix will be applied, without the actual map object name
+3. Path to `SpawnMesh` object (without the actual mesh object name)
+4. Object name of the `SpawnMesh` object to add, without the path component
+5. Length of the next field
+6. Pipe-and-comma-delimited array of numbers.
    Format: `Location x,y,z|Rotation x,y,z|Scale x,y,z`
-6. Seems to be opacity. `0` = visible or `1` = clear/see through.
+7. Opacity: `0` = visible, `1` = clear/see through.
 
 ### Hotfix Type 7: Blueprint Bytecode
 
@@ -240,17 +241,38 @@ to guardian rank).  Here's an example:
 
     (1,7,0,),/Game/PlayerCharacters/Beastmaster/_Shared/_Design/Passives/Ranged1/Passive_Beastmaster_Ranged1.Passive_Beastmaster_Ranged1_C,0,1,ExecuteUbergraph_Passive_Beastmaster_Ranged1,1,312,8:0.100000,3:2.0
 
+The actual format does actually seem to diverge depending on a later
+value in the hotfix.  They all start off with the following syntax:
+
 1. Package
 2. Object Name
-3. Unknown Number 1
-4. Unknown Number 2
-5. Attribute Name?
-6. Unknown Number 3
+3. Unknown Number 1 - always `0` so far
+4. Unknown Number 2 - always `1` so far
+5. Export/sub-object in which to apply the hotfix
+6. Hotfix sub-type - Seen `1` or `2` so far.
+
+Hotfix sub-type `1` is the most common, and the fields after that number
+will be:
+
 7. Unknown Number 4 - bytecode offset, perhaps?
 8. "From" Value, prefixed with the length of the "From" string by use of a
    colon
 9. "To" Value, prefixed with the length of the "To" string by use of a
    colon
+
+Hotfix sub-type `2` will indicate there's an extra (similarly unknown)
+number there:
+
+7. Unknown Number 4
+8. Unknown Number 5 (one of these numbers is probably an offset of some sort)
+9. "From" Value, prefixed with the length of the "From" string by use of a
+   colon
+10. "To" Value, prefixed with the length of the "To" string by use of a
+   colon
+
+The single example of a subtype-2 hotfix is currently:
+
+    (1,7,0,),/Game/PatchDLC/Dandelion/Gear/Weapon/_Unique/IonLaser/BPWepFireBeam_IonLaser.BPWepFireBeam_IonLaser_C,0,1,ExecuteUbergraph_BPWepFireBeam_IonLaser,2,665,1249,1:6,1:8
 
 Presumably, to use this hotfix type effectively, you'd need to be
 able to parse the existing blueprint bytecodes to figure out what
