@@ -19,17 +19,12 @@ The first, and most straightforward thing you can do is unpack all the
 various `*.pak` files which live in `OakGame/Content/Paks` (and in
 `AdditionalContent/*/Paks` for DLCs).  These pak files are encrypted, so
 you'll need to find the encryption key online (it won't be listed on this
-page).  Unpacking the data can be done with the `UnrealPak` utility which
-comes with Unreal Engine, though you need to make sure to use a correct
-version.
+page, but a search for `borderlands 3 pakfile aes` should bring it up).
 
-The version of UE4 which BL3 appears to use is 4.20.3, but the `UnrealPak.exe`
-bundled with UE 4.20.3 will *not* be able to unpack the pak files, because
-they state that they're version 6 paks, which 4.20.3's UnrealPak doesn't
-understand.  I believe that the best thing to do is probably to grab the
-most recent UE4 version and use that instead, which should do the trick.  If
-anyone knows exactly what version(s) of UE4 will work here, please let us
-know so that these docs can be updated.
+Unpacking the data can be done with the `UnrealPak.exe` utility which comes
+with Unreal Engine, though you need to make sure to use a correct version.
+Version 4.23 should do the trick.  (Earlier versions might not like the
+"version 6" pakfiles which BL3 uses.)
 
 The easiest way to extract these, by far, is using a script named
 [unpack_bl3.py](https://github.com/apocalyptech/bl3data/blob/master/unpack_bl3.py)
@@ -38,11 +33,9 @@ The script will attempt to autodetect your BL3 install directory (though you
 can specify it by hand on the commandline, or by editing a variable in
 the script), and will then loop through all relevant Pakfiles, moving
 them around so that their filesystem location perfectly matches their in-game
-object location.
-
-The script will end up asking you for an encryption key for the pakfiles.
-You should be able to find that online with a simple search for `borderlands
-3 pakfile aes key`.
+object location.  The script will end up asking you for an encryption key for
+the pakfiles.  You should be able to find that online with that  search for
+`borderlands 3 pakfile aes key`.
 
 ### Extraction Details (historical info)
 
@@ -79,8 +72,12 @@ actually) with contents that look like the following:
 The `Key` parameter in there is where to put in the encryption key for
 the pakfiles -- note that it should be a base64-encoded version of the
 *data* representation of the encryption key (not just the text hex
-strings that you'll find on the internet).  Once that's in place, you'll
-unpack using the commandline:
+strings that you'll find on the internet).  You can use an [online
+converter like this one](https://base64.guru/converter/encode/hex) to
+do that conversion.  You'll have the right string if it starts with
+`EV7` and ends with `6c=`.
+
+Once that's in place, you'll unpack using the commandline:
 
     UnrealPak.exe filename.pak -extract extractdir -cryptokeys=crypto.json
 
