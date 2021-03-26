@@ -41,7 +41,8 @@ If you want to know which pakfiles contain which objects, you can take a look
 at [this Google Drive link](https://drive.google.com/drive/folders/1ptNlbvCc79X68j2VLqNPEUiP87JU4Nz7).
 Keep in mind that pakfile patches might overwrite objects found in earlier
 pakfiles -- see the "historical info" section below for some more info on
-that.
+that.  Note that searching the files *in* Google Drive might not work great; you'll
+be best off downloading the files and searching on your local copies.
 
 ### Extraction Details (historical info)
 
