@@ -177,6 +177,14 @@ So, make sure you've omitted these two (as of March 1, 2021):
  * `pakchunk12-WindowsNoEditor_8_P.pak`
  * `pakchunk83-WindowsNoEditor_4_P.pak`
 
+The other thing to watch out for with FModel is that even though it operates
+on pakfiles directly, and keeps the list of possible paks all in one unified
+list, it doesn't understand the pak-patching conventions used by UE4, so if
+an object is present in an early pakfile, and then overwritten by a later
+patch pakfile, you'll have to select which pakfile to look into.  So keep
+that in mind, to make sure you're looking at the most recent version of the
+objects in question!
+
 Console Access in Borderlands 3 Itself
 ======================================
 
