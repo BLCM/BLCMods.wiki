@@ -64,7 +64,7 @@ actually) with contents that look like the following:
         "$type": "2",
         "Name": null,
         "Guid": null,
-        "Key": "<encryption key found online>"
+        "Key": "<base64-encoded version of the encryption key found online>"
         },
         "SigningKey": null,
         "bEnablePakSigning": false,
