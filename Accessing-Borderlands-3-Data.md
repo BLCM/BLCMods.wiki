@@ -37,6 +37,12 @@ object location.  The script will end up asking you for an encryption key for
 the pakfiles.  You should be able to find that online with that  search for
 `borderlands 3 pakfile aes key`.
 
+If you want to know which pakfiles contain which objects, you can take a look
+at [this Google Drive link](https://drive.google.com/drive/folders/1ptNlbvCc79X68j2VLqNPEUiP87JU4Nz7).
+Keep in mind that pakfile patches might overwrite objects found in earlier
+pakfiles -- see the "historical info" section below for some more info on
+that.
+
 ### Extraction Details (historical info)
 
 If you're using the `unpack_bl3.py` script above, you don't really have to
