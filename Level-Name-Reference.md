@@ -20,6 +20,7 @@ When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the packag
   * [Guns, Love, and Tentacles](#guns-love-and-tentacles)
   * [Bounty of Blood](#bounty-of-blood)
   * [Psycho Krieg and the Fantastic Fustercluck](#psycho-krieg-and-the-fantastic-fustercluck)
+  * [Director's Cut](#directors-cut)
 
 # Borderlands 2
 
@@ -297,4 +298,14 @@ Castle Crimson | `Anger_P`
 Sapphire's Run  | `Chase_P`
 The Psychoscape | `Sanctum_P`
 Vaulthalla | `Eldorado_P`
+
+## Director's Cut
+
+Level Name | Package Name
+--- | ---
+Darkthirst Dominion | `SacrificeBoss_p`
+Enoch's Grove | `Cabin_P`
+Eschaton Row | `Noir_P`
+Karass Canyon | `PandoraMystery_p`
+Scryer's Crypt | `NekroMystery_p`
 
