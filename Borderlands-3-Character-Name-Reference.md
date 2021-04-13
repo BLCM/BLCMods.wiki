@@ -280,7 +280,7 @@ Name | Reference
 --- | ---
 Beef Plissken | `BPChar_Punk_BanditChief`
 Hemovorous the Invincible | `BPChar_Varkid_RaidBoss`
-Raging Sumo | `BPChar_Goliath_CyberpunkBouncer`
+Sumo | `BPChar_Goliath_CyberpunkBouncer`
 The Gravekeeper | `BPChar_Enforcer_Gravekeeper`
 The Seer | `BPChar_GuardianBrute_Redeemer`
 
