@@ -4,7 +4,7 @@ We will make an effort to ensure that changes in the Google Doc are propagated h
 
 ---
 
-Welcome to the Unofficial Community Patch (UCP) Setup / Installation and Modding FAQ! Below, the most asked questions are answered. If you read through everything and still have problems, please let us know in `#patch-mod-troubleshooting` on the [Discord](https://discord.gg/shadowevil) or create an issue on the github 
+Welcome to the Unofficial Community Patch (UCP) Setup / Installation and Modding FAQ! Below, the most asked questions are answered. If you read through everything and still have problems, please let us know in the [community Discords](http://borderlandsmodding.com/community/).
 
 # UCP Related FAQ
 
