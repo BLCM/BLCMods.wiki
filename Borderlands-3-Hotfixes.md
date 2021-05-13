@@ -228,13 +228,20 @@ currently-active example:
 4. Object name of the `SpawnMesh` object to add, without the path component
 5. Length of the next field
 6. Pipe-and-comma-delimited array of numbers.
-   Format: `Location x,y,z|Rotation x,y,z|Scale x,y,z`
+   Format: `Location x,y,z|Rotation pitch,yaw,roll|Scale x,y,z`
 7. Opacity: `0` = visible, `1` = clear/see through.
 
+For the rotation values, positive X is considered "forward," so `pitch` will
+rotate around the Y axis, `yaw` will rotate around the Z axis, and `roll` will
+rotate around the X axis.  Many (though not all) StaticMeshes visually "look"
+like they're facing positive X, which is a help.
+
 Note that using these hotfixes, you can only use meshes which are already
-loaded by the level, so you can't pull in entirely arbitrary meshes this way.
-If you can cause some new meshes to be referenced by other objects, though,
-before this hotfix is read, then you can pull in new meshes that way.
+loaded by the level, so you can't pull in entirely arbitrary meshes using
+*only* this hotfix type.  If you can cause some new meshes to be referenced
+by other objects, though, before this hotfix is read, you can pull in
+arbitrary meshes.  The `bl3hotfixmod` hotfix-writing helper library now
+includes a method to do this transparently in the background.
 
 ### Hotfix Type 7: Blueprint Bytecode
 
