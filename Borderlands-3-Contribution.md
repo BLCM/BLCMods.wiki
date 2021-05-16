@@ -18,8 +18,11 @@ For instance, here's the header from Apocalyptech's [Cheaper SDUs](https://githu
     ### Author: Apocalyptech
     ### Categories: cheat, economy
     ###
+    ### License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+    ### License URL: https://creativecommons.org/licenses/by-sa/4.0/
+    ###
 
-This step is optional -- if you don't care about having your mod in the ModCabinet, you can feel free to format it however you like.
+This step is optional -- if you don't care about having your mod in the ModCabinet, you can feel free to format it however you like.  Likewise, specifying a license is technically optional, though if you don't include one, you can expect Apocalyptech to ask you if you wanted to include one, before it's merged in.
 
 # 2. Create a personal fork of the main repository
 
