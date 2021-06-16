@@ -47,7 +47,9 @@ BL3 currently has had five hotfix operations which have been used in official ho
 - `SparkCharacterLoadedEntry` - Hotfixes which activate when a `BPChar` loads,
   primarily used for enemy modifications.  Enemies tend to get loaded dynamically
   as the engine requires them, so hotfixes to enemy data often can't use patch
-  or level-based hotfixes.
+  or level-based hotfixes.  Requires specifying a `BPChar_*` name, though like
+  level-based hotfixes, you can use `MatchAll` to have it run for any character
+  load.
 - `SparkSaveGameEntry` - Used to tweak incorrect values in savegames.  This syntax
   hasn't really been fully investigated, since it's of more use to GBX than
   ourselves.
@@ -112,12 +114,12 @@ one or the other remains fairly opaque.  In practice, `0` seems to work most of
 the time, though there are plenty of GBX-provided hotfixes which use `1`
 
 The fourth field in there is the "target" of the hotfix operation, and is
-generally only seen in `SparkLevelPatchEntry`, `SparkEarlyLevelPatchEntry`, and
+only seen in `SparkLevelPatchEntry`, `SparkEarlyLevelPatchEntry`, and
 `SparkCharacterLoadedEntry` hotfixes.  This is where you specify the level in
 which to run the hotfix, or the character whose load will trigger the hotfix.
-Unlike in BL2/TPS, leaving this blank does *not* work as a wildcard, but you
-can instead use the special keyword `MatchAll` to have a hotfix operate on
-all level loads, or on all character loads.
+You can use the special keyword `MatchAll` to have a hotfix operate on all
+level loads, or on all character loads.  (The BL2/TPS method of leaving that
+identifier *blank* does not work in BL3.)
 
 Hotfix Types
 ------------
