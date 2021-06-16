@@ -16,6 +16,7 @@ For instance, here's the header from Apocalyptech's [Cheaper SDUs](https://githu
     ### Name: Cheaper SDUs
     ### Version: 1.0.0
     ### Author: Apocalyptech
+    ### Contact: https://apocalyptech.com/contact.php
     ### Categories: cheat, economy
     ###
     ### License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
@@ -23,6 +24,8 @@ For instance, here's the header from Apocalyptech's [Cheaper SDUs](https://githu
     ###
 
 This step is optional -- if you don't care about having your mod in the ModCabinet, you can feel free to format it however you like.  Likewise, specifying a license is technically optional, though if you don't include one, you can expect Apocalyptech to ask you if you wanted to include one, before it's merged in.
+
+If you want to specify contact information, you can use the label `Contact`, `Contact (Email)`, `Contact (URL)`, or `Contact (Discord)`, or any combination of those.  Keep in mind that this information will be posted on the wiki, so only put contact info in there that you're comfortable being public!
 
 # 2. Create a personal fork of the main repository
 
