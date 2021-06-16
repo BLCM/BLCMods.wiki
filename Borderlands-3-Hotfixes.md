@@ -7,7 +7,8 @@ it out over here: https://github.com/BLCM/bl3hotfixes
 The official GBX hotfixes have been getting uploaded to a Google Sheet,
 which makes analyzing some of their structure a bit more easily.  This has
 been getting updated pretty regularly, though make sure you check the
-last-updated date in the document title: [BL3 Hotfixes on Google Sheets](https://docs.google.com/spreadsheets/d/1kfkC2hJs0hZSr12bvrQlY0GyEH4S_KAI_xIAqnGmKnQ/edit?usp=sharing).
+last-updated date in the document title:
+[BL3 Hotfixes on Google Sheets](https://docs.google.com/spreadsheets/d/1kfkC2hJs0hZSr12bvrQlY0GyEH4S_KAI_xIAqnGmKnQ/edit?usp=sharing).
 
 * [Hotfix Keys/Operations](#hotfix-keysoperations)
 * [Hotfix Values](#hotfix-values)
@@ -28,31 +29,31 @@ last-updated date in the document title: [BL3 Hotfixes on Google Sheets](https:/
 Hotfix Keys/Operations
 ----------------------
 
-BL2/TPS had three different hotfix key operations: `SparkPatchEntry`,
-`SparkOnDemandPatchEntry`, and `SparkLevelPatchEntry`.  These were used for
-globally-applicable hotfixes, package-specific hotfixes (characters and
-vehicles), and levels-specific hotfixes, respectively.
-
 BL3 currently has had five hotfix operations which have been used in official hotfixes:
 
-- `SparkPatchEntry` - Globally-applicable hotfixes.  Interestingly, so far
-  all the modifications to player characters have used *this* kind of
-  hotfix, which is different from how BL2/TPS would've done it.
-- `SparkLevelPatchEntry` - Used basically just like BL2/TPS's version, with the
-  exception that the level name *must* be specified, otherwise the hotfix will
-  do nothing.  So level-based hotfixes can't be used as "globally-applied"
-  hotfixes anymore.
-- `SparkEarlyLevelPatchEntry` - Presumably used just like the non-Early version,
-  but happens earlier on in the level-loading sequence.  So far this has only
-  been used for a single hotfix setting some spawn parameters on an object.
-- `SparkCharacterLoadedEntry` - So far, all the GBX-provided hotfixes have
-  used this to alter enemy data.  Data like enemies seems to be loaded much
-  more on-demand than it was in BL2/TPS, so enemy data won't necessarily
-  exist on level-load, which is presumably why this one exists.
-- `SparkSaveGameEntry` - Presumably used to tweak incorrect values in
-  savegames.
+- `SparkPatchEntry` - Globally-applicable hotfixes which get applied at the main
+  menu, when hotfixes are loaded.  This hotfix type should be all right for most
+  objects which already exist at the main menu.  Unlike in BL2/TPS, most Player
+  Character related objects can make use of this type.
+- `SparkLevelPatchEntry` - Hotfixes which activate on level load.  This hotfix
+  type requires specifying a level name, but you can also use `MatchAll` to
+  apply to all levels.  (`MatchAll` is equivalent to the BL2/TPS method of
+  leaving the level name blank.)
+- `SparkEarlyLevelPatchEntry` - This is similar to `SparkLevelPatchEntry`, but
+  kicks off earlier in the level-loading sequence.  This is required for some
+  kinds of map-related edits, such as altering container contents and the like.
+  It's also needed for some Mayhem Modifier changes.  In *general*, though, this
+  hotfix type isn't necessary, and a `SparkLevelPatchEntry` would be sufficient.
+- `SparkCharacterLoadedEntry` - Hotfixes which activate when a `BPChar` loads,
+  primarily used for enemy modifications.  Enemies tend to get loaded dynamically
+  as the engine requires them, so hotfixes to enemy data often can't use patch
+  or level-based hotfixes.
+- `SparkSaveGameEntry` - Used to tweak incorrect values in savegames.  This syntax
+  hasn't really been fully investigated, since it's of more use to GBX than
+  ourselves.
 
-Additionally, there appear to be two other kinds of hotfix operations which have not been seen yet, so it's a bit difficult to know exactly how they would be used:
+Additionally, there appear to be two other kinds of hotfix operations which have not
+been seen yet, so it's a bit difficult to know exactly how they would be used:
 
 - `SparkPostLoadedEntry`
 - `SparkStreamedPackageEntry`
