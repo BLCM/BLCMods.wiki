@@ -52,8 +52,9 @@ somewhat familiar with before you actually get going with writing BL3 hotfixes:
     which collects all the official hotfixes, and [a Google Sheets page](https://drive.google.com/open?id=1kfkC2hJs0hZSr12bvrQlY0GyEH4S_KAI_xIAqnGmKnQ)
     which collates them all into a single spreadsheet.
   - Secondly, a new [bl3mods github repo](https://github.com/BLCM/bl3mods) has
-    been started to collect community mods.  Apocalyptech's large collection of
-    BL3 mods are already imported in there, and others' will likely follow.
+    been started to collect community mods.  There's also a
+    [ModCabinet wiki](https://github.com/BLCM/bl3mods/wiki) which organizes
+    those mods in a slightly easier-to-browse way.
 - Apocalyptech's [Borderlands 3 Object Refs](https://apocalyptech.com/games/bl3-refs/)
   page can be handy for quickly figuring out how objects relate to each
   other (though it doesn't replace other tricks like JohnWickParse, from
