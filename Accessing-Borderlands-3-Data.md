@@ -44,7 +44,7 @@ Version 4.23 should do the trick.  (Earlier versions might not like the
 "version 6" pakfiles which BL3 uses.)
 
 The easiest way to extract these, by far, is using a script named
-[unpack_bl3.py](https://github.com/apocalyptech/bl3data/blob/master/unpack_bl3.py)
+[`unpack_bl3.py`](https://github.com/apocalyptech/bl3data/blob/master/unpack_bl3.py)
 in [Apocalyptech's "bl3data" github repo](https://github.com/apocalyptech/bl3data/).
 The script will attempt to autodetect your BL3 install directory (though you
 can specify it by hand on the commandline, or by editing a variable in
@@ -53,6 +53,11 @@ them around so that their filesystem location perfectly matches their in-game
 object location.  The script will end up asking you for an encryption key for
 the pakfiles.  You should be able to find that online with that  search for
 `borderlands 3 pakfile aes key`.
+
+**Note:** Running `unpack_bl3.py` from inside VSCode can lead to errors, as VSCode
+can end up holding on to locks of the files that the script is working on.  If
+you're running it in VSCode and seeing errors, you might want to try doing it
+outside that app, instead.
 
 If you want to know which pakfiles contain which objects, you can take a look
 at [Apocalyptech's Pakfile Contents lookup page](https://apocalyptech.com/games/bl3-pakfile/),
