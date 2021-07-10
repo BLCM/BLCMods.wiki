@@ -6,6 +6,9 @@ methods of retrieving data from BL3 that we've got available as of December
 2020.
 
 * [Extracting Raw Datafiles](#extracting-raw-datafiles)
+  * [Shortcut](#shortcut)
+  * [Data Extraction](#data-extraction)
+  * [Extraction Details (historical info)](#extraction-details-historical-info)
 * [Basic Raw Datafile Info](#basic-raw-datafile-info)
 * [Advanced Raw Datafile Info (JohnWickParse)](#advanced-raw-datafile-info-johnwickparse)
 * [Alternate Object Access: FModel](#alternate-object-access-fmodel)
@@ -14,6 +17,20 @@ methods of retrieving data from BL3 that we've got available as of December
 
 Extracting Raw Datafiles
 ========================
+
+### Shortcut
+
+Community member Grimm has uploaded an [archive of pre-serialized BL3 data](https://www.nexusmods.com/borderlands3/mods/247)
+to Nexus Mods.  As new patches get released (and as JohnWickParse functionality
+gets extended) these pre-serialized objects might lag behind the capabilities,
+and it's worth noting that there are some objects which we still can't serialize
+at all, so you may want to go through the full extraction anyway (since the
+un-serialized datafiles can still give you some info about the game data, even
+if we can't look into them too far).  Still, it's a useful resource and should
+save you some time and hard drive space, if you don't care about extracting
+the data yourself.
+
+### Data Extraction
 
 The first, and most straightforward thing you can do is unpack all the
 various `*.pak` files which live in `OakGame/Content/Paks` (and in
@@ -47,10 +64,10 @@ be best off downloading the files and searching on your local copies.
 
 ### Extraction Details (historical info)
 
-If you're using the `unpack_bl3.py` script above, you don't really have to
-worry about any of these details, but for historical purposes, here's what
-you'll have to think about if you want to do a mass BL3 data extraction by
-hand.
+**Note:** If you're using the `unpack_bl3.py` script above, or using Grimm's
+pre-serialized data, you don't have to worry about any of these details.  I'm
+leaving this information here for historical purposes, though.  If you wanted
+to extract all this data by hand, this is what you'll have to do:
 
 First, You'll first need to create a `crypto.json` file (named however you like,
 actually) with contents that look like the following:
