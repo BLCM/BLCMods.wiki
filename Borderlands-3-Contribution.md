@@ -7,7 +7,11 @@ The raw github checkout is a little difficult for users to find mods on, since t
 The [Contributing to BL3 ModCabinet](https://github.com/BLCM/bl3mods/wiki/Contributing-to-BL3-ModCabinet) page has all of the information about ways to control how your mod shows up in the cabinet, but there's only a couple of hard dependencies:
 
 1. Your mod must have a `.bl3hotfix` file extension
-2. In the comments at the very top of the file, your mod must contain a line like `Name: Mod Name`, and `Categories: (category)`
+2. In the comments at the very top of the file, your mod must contain the following fields:
+  * `Name`
+  * `Author`
+  * `Categories`
+  * `License`
 3. The list of valid categories can be found oin the [Mod Categories](https://github.com/BLCM/bl3mods/wiki/Mod-Categories) page.
 
 For instance, here's the header from Apocalyptech's [Cheaper SDUs](https://github.com/BLCM/bl3mods/wiki/Cheaper%20SDUs) mod:
@@ -23,7 +27,7 @@ For instance, here's the header from Apocalyptech's [Cheaper SDUs](https://githu
     ### License URL: https://creativecommons.org/licenses/by-sa/4.0/
     ###
 
-This step is optional -- if you don't care about having your mod in the ModCabinet, you can feel free to format it however you like.  Likewise, specifying a license is technically optional, though if you don't include one, you can expect Apocalyptech to ask you if you wanted to include one, before it's merged in.
+This step is optional -- if you don't care about having your mod in the ModCabinet, you can feel free to format it however you like.
 
 If you want to specify contact information, you can use the label `Contact`, `Contact (Email)`, `Contact (URL)`, or `Contact (Discord)`, or any combination of those.  Keep in mind that this information will be posted on the wiki, so only put contact info in there that you're comfortable being public!
 
