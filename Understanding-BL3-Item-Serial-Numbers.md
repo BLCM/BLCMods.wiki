@@ -96,16 +96,16 @@ logically you can think of it like this:
 Say you've got four total bytes of data, which in binary look like
 this:
 
-    11111111 00000001 11110000 00001111
+    11111110 00000001 11110000 00001111
 
 Pretend that you write out those bytes in *reverse* order, and smoosh
 them all together so you're ignoring the byte boundaries:
 
-    00001111111100000000000111111111
+    00001111111100000000000111111110
 
 Now, if you need to read *nine* bytes from this structure, chop off
 the *last* nine bytes and treat them as an unsigned number.  In this
-case, those nine bytes would be `111111111` (or 511 in decimal).  The
+case, those nine bytes would be `111111110` (or 510 in decimal).  The
 remaining data would then look like:
 
     00001111111100000000000
