@@ -21,6 +21,7 @@ you're looking to write a new editor of some sort.
 * [Reading the Arbitrary-Bit-Length Data](#reading-the-arbitrary-bit-length-data)
 * [Initial Data and the Inventory Serial Number Database](#initial-data-and-the-inventory-serial-number-database)
 * [Finally, On To Some Real Data](#finally-on-to-some-real-data)
+* [Summary](#summary)
 * [That's It!](#thats-it)
 
 Getting Raw Serial Numbers
@@ -287,6 +288,39 @@ read in the serial, and that all of the bits remaining are zeroes.  That has
 been the case for all serials that I've personally come across, but if that's
 ever not the case, then something odd might be going on.
 
+Summary
+=======
+
+Okay, a much-more-condensed version follows:
+
+0. Read in Serial Database, make a note of the maximum version found
+   across all categories.
+1. 1 byte: Serial Version (`3` or `4`, currently)
+2. 4 bytes: Encryption Seed
+  * If this isn't `0`, apply decryption to the rest of the serial
+3. 2 bytes: Checksum of the decrypted version, with `0xFFFF` in place
+   of the checksum
+4. 1 byte: Always `128`
+5. 7 bits: Database Version
+  * If this is higher than the version you found in step 0, abort.
+6. n bits: `InventoryBalanceData` category
+7. n bits: `InventoryData` category
+8. n bits: `ManufacturerData` category
+9. 7 bits: Item Level
+10. 6 bits: Number of parts
+11. Read that number of parts, from the proper category
+12. 4 bits: Number of "generic" parts
+13. Read that number of parts, from the `InventoryGenericPartData` category
+14. 8 bits: Number of extra data bytes
+15. Read that number of 8-bit values *(unknown contents)*
+16. 4 bits: Should always be `0`
+  * If this isn't `0`, abort processing here; we don't know how to interpret
+    it, otherwise.
+17. If the Serial Version (from step 1) is `4`, read 8 bits, for the number
+    of times this item's had its anointment rerolled.
+18. Check that you have fewer than 8 bits remaining, and that they are all
+    zeroes.
+
 That's It!
 ==========
 
@@ -295,7 +329,16 @@ won't have to think about it much anymore.
 
 Reversing the process is pretty straightforward, and I'll leave that as an
 exercise for the reader.  You can find some code examples for doing so in
-the various projects that we've linked to already.
+the various projects that we've linked to already.  I will recommend that
+you set the encryption seed to `0` when writing out serials -- that way,
+they'd even be readable (albiet with a lot of effort) by a human just looking
+at a hex/binary dump.  The seeds chosen by the engine aren't in any way
+important; they get randomzed with literally every save.  With a seed of
+`0`, it's more likely that identical items will have identical serials,
+which is nice (although updates to the serial DB, or that mysterious
+"wear and tear" data might still get in the way of that).
+
+Regardless, that's all!
 
 Cheers!
 
