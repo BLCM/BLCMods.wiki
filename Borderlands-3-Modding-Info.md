@@ -19,7 +19,7 @@ can be found on [borderlandsmodding.com](http://borderlandsmodding.com/bl3-runni
 - [[Make every gun an Alien barrel]]
 - [Committing a mod to the BL3 Mods Github](https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Contribution)
 
-# Modding-Adjacent Docs
+### Modding-Adjacent Docs
 
 Docs which aren't specifically for modding, but may be of interest anyway.
 
