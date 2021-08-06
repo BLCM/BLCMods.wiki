@@ -63,6 +63,10 @@ examples of doing this in [gibbed's BL2 editor](https://github.com/gibbed/Gibbed
 [HackerSmacker's editor](https://github.com/HackerSmacker/CSave/blob/0576c84475fad3a0ccab58b58de9e3a4ee66eed5/ItemCode.c#L165-L178) (in C),
 or [apocalyptech's editor](https://github.com/apocalyptech/bl3-cli-saveedit/blob/eac617541bfc39e3a17a51bbf3e6fe5b8a9e290c/bl3save/datalib.py#L168-L201) (in Python).
 
+Keep in mind that in addition to the main XOR-based loop, there's
+also a "rotation" at the end which shifts the data around a bit so
+that it starts in the correct spot.
+
 Post-Decryption Checksum
 ========================
 
@@ -90,8 +94,10 @@ Now that you've decrypted the serial and your checksum matches, the
 remainder of the data is ready to be read.  One wrinkle here is that
 the data you'll be reading has arbitrary bit lengths which will
 rarely (if ever) line up with byte boundaries.  Implementations for
-this will vary *(need to find some decent examples codewise)* but
-logically you can think of it like this:
+this will vary -- the one [used by Gibbed's editors](https://github.com/gibbed/Gibbed.Gearbox/blob/cdb03b048e4989c2272162ebc40f5f34f14712fd/Gibbed.Gearbox.Common/BitReader.cs)
+is probably a good place to start for an implementation based on
+bit shifting and the like.  Logically, though, you can think of it
+like this:
 
 Say you've got four total bytes of data, which in binary look like
 this:
@@ -123,8 +129,7 @@ Now if you need to read a five-byte value, that'll give you `11000`, or
 And so on.  As I say, there's plenty of ways to implement this.  For
 Apocalyptech's bl3-cli-saveedit, what I just described was
 [basically used verbatim](https://github.com/apocalyptech/bl3-cli-saveedit/blob/eac617541bfc39e3a17a51bbf3e6fe5b8a9e290c/bl3save/datalib.py#L35).
-Raptor's and gibbed's handling of the algorithm is probably far more
-efficient and less... weird.  Blame Python, maybe.
+Gibbed's, linked above, is probably a lot more efficient and fast.
 
 Regardless, from now on, that's how you'll be reading data from the
 serial.
