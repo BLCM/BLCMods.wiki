@@ -13,6 +13,8 @@ you're looking to write a new editor of some sort.
   value (so: 0 to 255).
 - *... I guess that's it, really.*
 
+**Table of Contents**
+
 * [Getting Raw Serial Numbers](#getting-raw-serial-numbers)
 * [Initial Header And Encryption/Obfuscation](#initial-header-and-encryptionobfuscation)
 * [Post-Decryption Checksum](#post-decryption-checksum)
