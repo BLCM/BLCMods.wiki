@@ -13,6 +13,14 @@ you're looking to write a new editor of some sort.
   value (so: 0 to 255).
 - *... I guess that's it, really.*
 
+* [Getting Raw Serial Numbers](#getting-raw-serial-numbers)
+* [Initial Header And Encryption/Obfuscation](#initial-header-and-encryptionobfuscation)
+* [Post-Decryption Checksum](#post-decryption-checksum)
+* [Reading the Arbitrary-Bit-Length Data](#reading-the-arbitrary-bit-length-data)
+* [Initial Data and the Inventory Serial Number Database](#initial-data-and-the-inventory-serial-number-database)
+* [Finally, On To Some Real Data](#finally-on-to-some-real-data)
+* [That's It!](#thats-it)
+
 Getting Raw Serial Numbers
 ==========================
 
