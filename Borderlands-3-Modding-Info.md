@@ -19,6 +19,12 @@ can be found on [borderlandsmodding.com](http://borderlandsmodding.com/bl3-runni
 - [[Make every gun an Alien barrel]]
 - [Committing a mod to the BL3 Mods Github](https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Contribution)
 
+# Modding-Adjacent Docs
+
+Docs which aren't specifically for modding, but may be of interest anyway.
+
+- [[Understanding BL3 Item Serial Numbers]]
+
 ### Useful BL2/TPS Docs
 
 There's some documentation on the wiki here which is specifically geared
