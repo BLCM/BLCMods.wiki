@@ -5,7 +5,7 @@
 - [Frequently Asked Questions](https://github.com/BLCM/BLCMods/wiki/Patching-FaQ) 
 
 ### BL3
-- [Borderland 3 Modding](https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Modding-Info)
+- [Borderlands 3 Modding](https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Modding-Info)
 - [B3HM](http://borderlandsmodding.com/bl3-running-mods/)
 
 ### General
