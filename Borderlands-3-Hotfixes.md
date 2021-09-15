@@ -319,20 +319,71 @@ let alone examples.
 
 ### Hotfix Type: 11: Stream Blueprint
 
-This type was introduced with the 2019-11-21 patch, which in addition
-to the Maliwan Takedown added a "Hotfixes Applied" sign on the main menu,
-and so far the two type-11 hotfixes are related to that sign.  These
-are pretty clearly closely related to types 6 and 7 as well, though the
-exact syntax hasn't really been worked out yet.  Here's the first example:
+This is used to add new streaming Blueprint based objects to the map, which
+includes things like Interactive Objects -- its use for some time has been
+to just add in the "Hotfixes Applied" sign on the main menu, but it's
+theoretically possible to add things like vending machines, resepc machines,
+and maybe even Catch-A-Rides.
+
+This type comes with a bunch of caveats, though, and seems to be pretty
+fragile.  Apart from the "Hotfixes Applied" hotfixes (added on 2019-11-21),
+GBX attempted to use it to add another Black Market machine to Neon Arterial
+on the 2021-09-09 hotfix update, which didn't actually work properly.  The
+main limitation is that objects added via this method will always end up at
+the "origin" point on the map, or `(0, 0, 0)`, and must be moved to their
+proper place via other methods.  Those methods seem to not always work properly,
+though, and not in ways which are yet predictable.
+
+Still, here's an example of the hotfix in action.  It follows an extremely
+similar syntax to Type 6 hotfixes (SpawnMesh additions):
 
     (1,11,0,MenuMap_P),/Game/Maps/MenuMap,/Game/Patch/MicropatchApplied,IO_MainMenu_HotfixIndicator,80,"0.000000,0.000000,0.000000|0.000000,0.000000,0.000000|1.000000,1.000000,1.000000"
 
 1. Package
-2. Map reference?
-3. Variable status check?
-4. Interactive object?
-5. Unknown Number 1
-6. Pipe-and-comma-delimited array of numbers
+2. Path to map where the hotfix will be applied, without the actual map object name
+3. Path to object to add (without the actual object name)
+4. Object name of the object to add, without the path component
+5. Length of the next field
+6. Pipe-and-comma-delimited array of numbers.  This is theoretically a
+   compilation of location, rotation, and scale, like the Type 6 hotfix
+   type, but these values appear to be *ignored* when placing the object.
+   It will instead always appear at the origin, with no rotation or scaling.
+
+In order to move placed objects around, you'll have to hotfix their location
+after the fact, using their dynamically-generated object names to get at the
+location parameters.  For instance, you can use this to add a new Black Market
+machine to The Droughts:
+
+    SparkEarlyLevelPatchEntry,(1,11,0,Prologue_P),/Game/Maps/Zone_0/Prologue,/Game/PatchDLC/Ixora2/InteractiveObjects/GameSystemMachines/VendingMachine/_Shared,BP_VendingMachine_BlackMarket,80,"0.000000,0.000000,0.000000|0.000000,0.000000,0.000000|1.000000,1.000000,1.000000"
+
+The machine itself will end up with an object path of `/Game/Maps/Zone_0/Prologue/Prologue_P.Prologue_P:PersistentLevel.BP_VendingMachine_BlackMarket_C_0`.
+The name appears to be pretty deterministic -- it should live under the map
+object specified in the hotfix, with its eventual last component of the name
+suffixed by `_C_0`, with `0` being the first one added, `_1` being the next,
+etc.  These numbers might be placed *before* any already-existing objects of
+that sort on the map.  For instance, adding that Black Market machine will push
+the existing machines in The Droughts up to `_1`, `_2`, etc.  Note that this
+has implications for having multiple mods editing the same maps -- if more than
+one mod adds the same kind of object to the same map, neither will be able
+to know what suffixes to properly use.
+
+Regardless, to move the machine to a location near the "Highway" fast travel
+in that map, you could try a hotfix like:
+
+    SparkEarlyLevelPatchEntry,(1,1,1,Prologue_P),/Game/Maps/Zone_0/Prologue/Prologue_P.Prologue_P:PersistentLevel.BP_VendingMachine_BlackMarket_C_0.RootComponent,RelativeLocation,0,,(X=46488.000000,Y=22942.000000,Z=-3379.000000)
+
+Specifically, going after its `RootComponent` subobject, and setting the
+`RelativeLocation` attribute in there.  Unfortunately, it looks like the object
+itself might not *exist* yet, when that hotfix is activated.  Sometimes,
+depending on placement, you might end up with a machine where you expect it,
+but other times it appears that the object's created after the hotfix fires, so
+its `RelativeLocation` remains just at the origin.  It seems to be a bit of
+a crapshoot as to whether or not it'll work -- the exact same hotfix ordering
+might result in a success or failure, with unknown causation.
+
+Anyway, all of this is to say that there's still some unknowns with this hotfix
+type, and it's possible that it's not really suitable for modding in the end,
+if you care about mod stability.
 
 Conclusion
 ----------
