@@ -322,7 +322,7 @@ let alone examples.
 This is used to add new streaming Blueprint based objects to the map, which
 includes things like Interactive Objects -- its use for some time has been
 to just add in the "Hotfixes Applied" sign on the main menu, but it's
-theoretically possible to add things like vending machines, resepc machines,
+theoretically possible to add things like vending machines, respec machines,
 and maybe even Catch-A-Rides.
 
 This type comes with a bunch of caveats, though, and seems to be pretty
