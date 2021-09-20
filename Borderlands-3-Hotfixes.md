@@ -377,9 +377,15 @@ Specifically, going after its `RootComponent` subobject, and setting the
 itself might not *exist* yet, when that hotfix is activated.  Sometimes,
 depending on placement, you might end up with a machine where you expect it,
 but other times it appears that the object's created after the hotfix fires, so
-its `RelativeLocation` remains just at the origin.  It seems to be a bit of
-a crapshoot as to whether or not it'll work -- the exact same hotfix ordering
-might result in a success or failure, with unknown causation.
+its `RelativeLocation` remains just at the origin.  This appears to be a timing
+issue - if the positioning hotfix happens too soon, the object doesn't actually
+exist yet.  One way to introduce some artificial timing is to force some SpawnMeshes
+to load inbetween the Type 11 hotfix and the positioning one; in testing, it looks
+like two SpawnMesh loads are often enough to get it to work.
+
+One other caveat: it looks like this hotfix *might* only work with Blueprint types
+which are *not* already in the map.  So you can't add another ammo vending machine
+to a map which already has an ammo vending machine, for instance.
 
 Anyway, all of this is to say that there's still some unknowns with this hotfix
 type, and it's possible that it's not really suitable for modding in the end,
