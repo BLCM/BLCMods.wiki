@@ -383,9 +383,12 @@ exist yet.  One way to introduce some artificial timing is to force some SpawnMe
 to load inbetween the Type 11 hotfix and the positioning one; in testing, it looks
 like two SpawnMesh loads are often enough to get it to work.
 
-One other caveat: it looks like this hotfix *might* only work with Blueprint types
-which are *not* already in the map.  So you can't add another ammo vending machine
-to a map which already has an ammo vending machine, for instance.
+One other caveat: the created Blueprints will always live inside the "basic"
+`Levelname_P` object, but it will *not* work if there are already objects of that
+type living inside `Levelname_P`.  For instance, if you want to spawn in a new
+ammo vending machine, and the existing machines all live inside `Levelname_Dynamic`
+or `Levelname_Combat`, for instance, you'll be good to go.  If there are any
+inside `Levelname_P`, though, it just doesn't seem possible.
 
 Anyway, all of this is to say that there's still some unknowns with this hotfix
 type, and it's possible that it's not really suitable for modding in the end,
