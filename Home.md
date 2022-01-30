@@ -16,7 +16,7 @@ Borderlands 2 and TPS.
 
 ## Finding Mods
 
-- [borderlandsmodding.com](borderlandsmodding.com) has a page on [finding BL2/TPS mods](https://borderlandsmodding.com/finding-mods/).
+- [borderlandsmodding.com](https://borderlandsmodding.com/) has a page on [finding BL2/TPS mods](https://borderlandsmodding.com/finding-mods/).
 
 ## User Modding Resources
 **Get started by installing the [[Borderlands Community Mod Manager]] (BLCMM), which is the new replacement for FilterTool!**
