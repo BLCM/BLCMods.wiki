@@ -14,7 +14,11 @@ for that as well.  To prevent confusion, BL3 modding information is being kept o
 page, at [[Borderlands 3 Modding Info]].  The remainder of this page primarily just deals with
 Borderlands 2 and TPS.
 
-## User Resources
+## Finding Mods
+
+- [borderlandsmodding.com](borderlandsmodding.com) has a page on [finding BL2/TPS mods](https://borderlandsmodding.com/finding-mods/).
+
+## User Modding Resources
 **Get started by installing the [[Borderlands Community Mod Manager]] (BLCMM), which is the new replacement for FilterTool!**
 - [[Functional Changes from FilterTool to BLCMM]]
 - [Unofficial Community Patch Setup / Installation FAQ](https://docs.google.com/document/d/17bwfQXWavBDiQuthxueXbRzB7LIx37Ki1a4-P-0qBW8)
