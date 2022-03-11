@@ -75,6 +75,7 @@ Borderlands 2 and TPS.
 - Data Reference Pages
   - [[Level Name Reference]] *(for use in `SparkLevelPatchEntry` hotfixes)*
   - [[GameStage Scheduling Reference]]
+  - [[Skill HUD Slot Reference]]
   - Container Reference
     - [[Borderlands 2 Container Reference]]
     - [[Pre-Sequel Container Reference]]
