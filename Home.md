@@ -18,7 +18,7 @@ Borderlands 2 and TPS.
 
 - [borderlandsmodding.com](https://borderlandsmodding.com/) has a page on [finding and downloading BL2/TPS mods](https://borderlandsmodding.com/finding-mods/).
 
-Or you can jump straight to the mod cabinets here
+Or you can jump straight to the mod cabinets here:
 - [Borderlands 2/TPS Cabinet](https://github.com/BLCM/ModCabinet/wiki).
 - [Borderlands 3 Cabinet](https://github.com/BLCM/bl3mods/wiki).
 
