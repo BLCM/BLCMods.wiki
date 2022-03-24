@@ -110,3 +110,7 @@ Or you can jump straight to the mod cabinets here:
 
 See [[Borderlands 3 Modding Info]] for our current BL3 documentation.
 
+### Wonderlands
+
+See [[Wonderlands Modding Info]] for our current Wonderlands documentation.
+

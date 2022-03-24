@@ -8,6 +8,9 @@
 - [Borderlands 3 Modding](https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Modding-Info)
 - [B3HM](http://borderlandsmodding.com/bl3-running-mods/)
 
+### Wonderlands
+- [Wonderlands Modding](https://github.com/BLCM/BLCMods/wiki/Wonderlands-Modding-Info)
+
 ### General
 - [borderlandsmodding.com](http://borderlandsmodding.com/)
 - [Gearbox Forums](https://forums.gearboxsoftware.com/t/unofficial-community-patch-thread/1557735)
