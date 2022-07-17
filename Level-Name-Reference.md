@@ -21,6 +21,13 @@ When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the packag
   * [Bounty of Blood](#bounty-of-blood)
   * [Psycho Krieg and the Fantastic Fustercluck](#psycho-krieg-and-the-fantastic-fustercluck)
   * [Director's Cut](#directors-cut)
+* [Tiny Tina's Wonderlands](#tiny-tinas-wonderlands)
+  * [Main Maps](#main-maps)
+  * [Random Encounters](#random-encounters)
+  * [Dungeons](#dungeons)
+  * [Coiled Captors](#coiled-captors)
+  * [Glutton's Gamble](#gluttons-gamble)
+  * [Molten Mirrors](#molten-mirrors)
 
 # Borderlands 2
 
@@ -308,4 +315,190 @@ Enoch's Grove | `Cabin_P`
 Eschaton Row | `Noir_P`
 Karass Canyon | `PandoraMystery_p`
 Scryer's Crypt | `NekroMystery_p`
+
+# Tiny Tina's Wonderlands
+
+## Main Maps
+
+Level Name | Package Name
+--- | ---
+(benchmark level) | `Benchmark_P`
+(main menu) | `MenuMap_P`
+Brighthoof | `Hubtown_P`
+Crackmast Cove | `Pirate_P`
+Crest of Fate | `PyramidBoss_P`
+Dreamveil Overlook | `Ind_CaravanHub_01_P`
+Drowned Abyss | `Abyss_P`
+Karnok's Wall | `Climb_P`
+Loot of Chaos | `D_LootRoom_P`
+Mount Craw | `Goblin_P`
+Ossu-Gol Necropolis | `Sands_P`
+Overworld | `Overworld_P`
+Queen's Gate | `Intro_P`
+Shattergrave Barrow | `Graveyard_P`
+Snoring Valley | `Tutorial_P`
+Sunfang Oasis | `Oasis_P`
+Tangledrift | `Beanstalk_P`
+The Chaos Chamber | `EndlessDungeon_P`
+The Fearamid | `Pyramid_P`
+The Godswell | `AbyssBoss_P`
+Wargtooth Shallows | `SeaBed_P`
+Weepwild Dankness | `Mushroom_P`
+
+## Random Encounters
+
+Level Name | Package Name
+--- | ---
+Canyon Encounter 1 | `RE_DeepCanyon_01_P`
+Canyon Encounter 2 | `RE_DeepCanyon_02_P`
+Canyon Encounter 3 | `RE_DeepCanyon_03_P`
+Desert Encounter 1 | `RE_Desert_01_P`
+Desert Encounter 2 | `RE_Desert_02_P`
+Desert Encounter 3 | `RE_Desert_03_P`
+Winter Encounter 1 | `RE_FrozenWastes_01_P`
+Winter Encounter 2 | `RE_FrozenWastes_02_P`
+Winter Encounter 3 | `RE_FrozenWastes_03_P`
+Grasslands Encounter 1 | `RE_Grasslands_01_P`
+Grasslands Encounter 2 | `RE_Grasslands_02_P`
+Grasslands Encounter 3 | `RE_Grasslands_03_P`
+Grasslands Encounter 4 | `RE_Grasslands_04_P`
+Oasis Encounter 1 | `RE_Oasis_01_P`
+Oasis Encounter 2 | `RE_Oasis_02_P`
+Oasis Encounter 3 | `RE_Oasis_03_P`
+Seabed Encounter 1 | `RE_Seabed_01_P`
+Seabed Encounter 2 | `RE_Seabed_02_P`
+Seabed Encounter 3 | `RE_Seabed_03_P`
+
+## Dungeons
+
+Level Name | Package Name
+--- | ---
+Boss Dungeon: Banshee | `D_Boss_Mushroom_P`
+Boss Dungeon: Chaos Chamber | `D_Boss_EndlessBoss_P`
+Boss Dungeon: Dragon Lord | `D_Boss_DragonLord_P`
+Boss Dungeon: Dry'l | `D_Boss_AbyssBoss_P`
+Boss Dungeon: Knight Mare | `D_SandBoss_P`
+Boss Dungeon: LeChance | `D_Boss_SeaBed_P`
+Boss Dungeon: Parasite | `D_Boss_BeanStalk_P`
+Boss Dungeon: Queen's Gate | `D_Boss_Intro_P`
+Boss Dungeon: Salissa | `D_Boss_Oasis_P`
+Boss Dungeon: Vorcanar | `D_Boss_Goblin_P`
+Brighthoof Area Dungeon 2 | `D_Hubtown_02_P`
+Brighthoof Area Dungeon 3 | `D_Hubtown_03_P`
+Brighthoof Area Dungeon Special | `D_HubtownRare_P`
+Caves Dungeon 1 | `D_Caves_01_P`
+Caves Dungeon 2 | `D_Caves_02_P`
+Caves Dungeon 3 | `D_Caves_03_P`
+Caves Dungeon 4 | `D_Caves_04_P`
+Caves Dungeon 5 | `D_Caves_05_P`
+Caves Dungeon 6 | `D_Caves_06_P`
+Crackmast Cove Area Dungeon 1 | `D_Pirate_01_P`
+Crackmast Cove Area Dungeon 2 | `D_Pirate_02_P`
+Crackmast Cove Area Dungeon 3 | `D_Pirate_03_P`
+Crackmast Cove Area Dungeon Miniboss | `D_Pirate_MB_01_P`
+Desert Slums Dungeon 1 | `D_DesertSlums_01_P`
+Desert Slums Dungeon 2 | `D_DesertSlums_02_P`
+Desert Slums Dungeon 3 | `D_DesertSlums_03_P`
+Desert Slums Dungeon 4 | `D_DesertSlums_04_P`
+Desert Slums Dungeon 5 | `D_DesertSlums_05_P`
+Desert Slums Dungeon 6 | `D_DesertSlums_06_P`
+Desert Temple Dungeon 1 | `D_DesertTemple_01_P`
+Desert Temple Dungeon 2 | `D_DesertTemple_02_P`
+Desert Temple Dungeon 3 | `D_DesertTemple_03_P`
+Desert Temple Dungeon Miniboss | `D_DesertTemple_MB_01_P`
+Drowned Abyss Area Dungeon 1 | `D_AbyssTemple_01_P`
+Drowned Abyss Area Dungeon 2 | `D_AbyssTemple_02_P`
+Drowned Abyss Area Dungeon 3 | `D_AbyssTemple_03_P`
+Drowned Abyss Area Dungeon 4 | `D_AbyssTemple_04_P`
+Drowned Abyss Area Dungeon Miniboss | `D_AbyssTemple_MB_01_P`
+Grassland Ruins Dungeon 1 | `D_Ruins_01_P`
+Grassland Ruins Dungeon 2 | `D_Ruins_02_P`
+Grassland Ruins Dungeon 3 | `D_Ruins_03_P`
+Grassland Ruins Dungeon Miniboss | `D_Ruins_MB_01_P`
+Karnok's Wall Area Dungeon 1 | `D_Climb_01_P`
+Karnok's Wall Area Dungeon 2 | `D_Climb_02_P`
+Karnok's Wall Area Dungeon 3 | `D_Climb_03_P`
+Sunfang Oasis Area Dungeon 1 | `D_Oasis_01_P`
+Sunfang Oasis Area Dungeon 2 | `D_Oasis_02_P`
+Sunfang Oasis Area Dungeon 3 | `D_Oasis_03_P`
+Sunfang Oasis Area Dungeon Miniboss | `D_Oasis_MB_01_P`
+Wargtooth Shallows Area Dungeon 1 | `D_Seabed_01_P`
+Wargtooth Shallows Area Dungeon 2 | `D_Seabed_02_P`
+Wargtooth Shallows Area Dungeon 3 | `D_Seabed_03_P`
+Wargtooth Shallows Area Dungeon 4 | `D_Seabed_04_P`
+Wargtooth Shallows Area Dungeon 5 | `D_Seabed_05_P`
+Wargtooth Shallows Area Dungeon Miniboss | `D_Seabed_MB_01_P`
+Weepwild Dankness Area Dungeon 1 | `D_Mushroom_01_P`
+Weepwild Dankness Area Dungeon 2 | `D_Mushroom_02_P`
+Weepwild Dankness Area Dungeon 3 | `D_Mushroom_03_P`
+Weepwild Dankness Area Dungeon Miniboss | `D_Mushroom_MB_01_P`
+
+## Coiled Captors
+
+*(Note: there's a bit of guesswork here about which maps do what.
+I think that the levels prefixed with `Ind_` are only seen in
+the "actual" DLC, whereas the `D_` and `ED_` versions are the
+ones which show up in the Chaos Chamber.)*
+
+Level Name | Package Name
+--- | ---
+Intro Level | `Ind_Shark_Intro_P`
+Chamber 1 | `Ind_Shark_01_P`
+Chamber 2 | `Ind_Shark_02_P`
+Chamber 3 | `Ind_Shark_03_P`
+Chamber 4 | `Ind_Shark_04_P`
+Boss v1 | `Ind_Shark_Boss_P`
+Boss v2 | `Ind_Shark_Boss_V2_P`
+Boss v3 | `Ind_Shark_Boss_V3_P`
+Boss v4 | `Ind_Shark_Boss_V4_P`
+Dungeon Chamber 1 | `D_Shark_01_P`
+Dungeon Chamber 2 | `D_Shark_02_P`
+Dungeon Chamber 3 | `D_Shark_03_P`
+Dungeon Chamber 4 | `D_Shark_04_P`
+Chaos Chamber Boss v1 | `ED_Shark_Boss_V1_P`
+Chaos Chamber Boss v2 | `ED_Shark_Boss_V2_P`
+Chaos Chamber Boss v3 | `ED_Shark_Boss_V3_P`
+Chaos Chamber Boss v4 | `ED_Shark_Boss_V4_P`
+
+## Glutton's Gamble
+
+*(Note: there's a bit of guesswork here about which maps do what.
+I think that the levels prefixed with `Ind_` are only seen in
+the "actual" DLC, whereas the `D_` versions are the ones which
+show up in the Chaos Chamber.)*
+
+Level Name | Package Name
+--- | ---
+Intro Level | `Ind_Witch_Intro_P`
+Chamber 1 | `Ind_Witch_01_P`
+Chamber 2 | `Ind_Witch_02_P`
+Chamber 3 | `Ind_Witch_03_P`
+Chamber 4 | `Ind_Witch_04_P`
+Boss | `Ind_Witch_Boss_P`
+Dungeon Chamber 1 | `D_Witch_01_P`
+Dungeon Chamber 2 | `D_Witch_02_P`
+Dungeon Chamber 3 | `D_Witch_03_P`
+Dungeon Chamber 4 | `D_Witch_04_P`
+Dungeon Boss Chamber | `D_Witch_Boss_P`
+
+## Molten Mirrors
+
+*(Note: there's a bit of guesswork here about which maps do what.
+I think that the levels prefixed with `Ind_` are only seen in
+the "actual" DLC, whereas the `D_` versions are the ones which
+show up in the Chaos Chamber.)*
+
+Level Name | Package Name
+--- | ---
+Intro Level | `Ind_Smith_Intro_P`
+Chamber 1 | `Ind_Smith_01_P`
+Chamber 2 | `Ind_Smith_02_P`
+Chamber 3 | `Ind_Smith_03_P`
+Chamber 4 | `Ind_Smith_04_P`
+Boss | `Ind_Smith_Boss_P`
+Dungeon Chamber 1 | `D_Smith_01_P`
+Dungeon Chamber 2 | `D_Smith_02_P`
+Dungeon Chamber 3 | `D_Smith_03_P`
+Dungeon Chamber 4 | `D_Smith_04_P`
+Dungeon Boss Chamber | `D_Smith_Boss_P`
 
