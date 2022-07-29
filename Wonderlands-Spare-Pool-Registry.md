@@ -14,8 +14,8 @@ Pool Name | Used In
 --- | ---
 `/Game/Automation/BVT/_Shared/StandardLoadout/MainWeapon/ItemPool_TEST_DONOTUSE_MW_Base` | 
 `/Game/Automation/Maps/DPS/ItemPools/ItemPool_TESTONLY_CircleOfProtection_Base` | Apocalyptech's "Starting Gear" mods
-`/Game/Automation/Maps/DPS/ItemPools/ItemPool_TESTONLY_CircleOfProtection_Mod1` | 
-`/Game/Automation/Maps/DPS/ItemPools/ItemPool_TESTONLY_CircleOfProtection_Mod2` | 
+`/Game/Automation/Maps/DPS/ItemPools/ItemPool_TESTONLY_CircleOfProtection_Mod1` | Apocalyptech's "Expanded Legendary Pools" mod
+`/Game/Automation/Maps/DPS/ItemPools/ItemPool_TESTONLY_CircleOfProtection_Mod2` | Apocalyptech's "Expanded Legendary Pools" mod
 `/Game/Automation/Maps/DPS/ItemPools/ItemPool_TESTONLY_CircleOfProtection_Mod3` | 
 `/Game/Automation/Maps/DPS/ItemPools/ItemPool_TESTONLY_CircleOfProtection_Mod4` | 
 `/Game/Automation/Maps/DPS/ItemPools/ItemPool_TESTONLY_ElementalHawk_Base` | 
