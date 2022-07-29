@@ -11,4 +11,5 @@ that there is not yet any actual modding capability in Wonderlands.
 # For Modders
 
 - [[Wonderlands Hotfixes]]
+- [[Wonderlands Spare Pool Registry]]
 
