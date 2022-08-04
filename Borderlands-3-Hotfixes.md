@@ -248,50 +248,56 @@ includes a method to do this transparently in the background.
 
 ### Hotfix Type 7: Blueprint Bytecode
 
-This type apparently alters the bytecodes which are generated as
-the result of Unreal Engine Blueprint compilation.  So far, the few
-examples we have of these have been editing some objects which are
-related to player character abilities (including one which relates
-to guardian rank).  Here's an example:
+This type alters the bytecodes which are generated as the result of Unreal
+Engine Blueprint compilation, which is responsible for some of the fancier
+behavior in objects in the game.  Here's an example of a hotfix from GBX:
 
     (1,7,0,),/Game/PlayerCharacters/Beastmaster/_Shared/_Design/Passives/Ranged1/Passive_Beastmaster_Ranged1.Passive_Beastmaster_Ranged1_C,0,1,ExecuteUbergraph_Passive_Beastmaster_Ranged1,1,312,8:0.100000,3:2.0
 
-The actual format does actually seem to diverge depending on a later
-value in the hotfix.  They all start off with the following syntax:
+The fields found in the hotfix:
 
 1. Package
-2. Object Name
+2. Object Name (basically always with a `_C` suffix)
 3. Unknown Number 1 - always `0` so far
 4. Unknown Number 2 - always `1` so far
-5. Export/sub-object in which to apply the hotfix
-6. Hotfix sub-type - Seen `1` or `2` so far.
-
-Hotfix sub-type `1` is the most common, and the fields after that number
-will be:
-
-7. Unknown Number 4 - bytecode offset, perhaps?
+5. Export/function/sub-object in which to apply the hotfix
+6. Number of indexes/offsets to alter in the hotfix -- most often just `1`
+7. *(can be repeated if #6 is more than 1!)* Index/Offset(s) to alter
 8. "From" Value, prefixed with the length of the "From" string by use of a
    colon
 9. "To" Value, prefixed with the length of the "To" string by use of a
    colon
 
-Hotfix sub-type `2` will indicate there's an extra (similarly unknown)
-number there:
-
-7. Unknown Number 4
-8. Unknown Number 5 (one of these numbers is probably an offset of some sort)
-9. "From" Value, prefixed with the length of the "From" string by use of a
-   colon
-10. "To" Value, prefixed with the length of the "To" string by use of a
-   colon
-
-The single example of a subtype-2 hotfix is currently:
+An example of a hotfix which alters more than one index, from GBX:
 
     (1,7,0,),/Game/PatchDLC/Dandelion/Gear/Weapon/_Unique/IonLaser/BPWepFireBeam_IonLaser.BPWepFireBeam_IonLaser_C,0,1,ExecuteUbergraph_BPWepFireBeam_IonLaser,2,665,1249,1:6,1:8
 
-Presumably, to use this hotfix type effectively, you'd need to be
-able to parse the existing blueprint bytecodes to figure out what
-exactly to change.
+The main challenge with using this hotfix type is data inspection -- neither
+JohnWickParse nor FModel report anything about blueprint bytecode.  Fortunately,
+a project called [UAssetGUI/UAssetAPI](https://github.com/atenfyr/UAssetGUI)
+does this handily.  When serializing the data, UAssetGUI will show you the
+bytecode contents as some fairly straightforward JSON, including reporting of
+statement/hotfix indexes which you can use in this hotfix type.
+
+If UAssetGUI isn't showing you the exact index that you need (or if you wanted to
+doublecheck the indexes yourself), [UAssetAPI's `KismetSerializer.cs` source](https://github.com/atenfyr/UAssetAPI/blob/master/UAssetAPI/Kismet/KismetSerializer.cs)
+is what you'd want to look at -- specifically the `SerializeExpression` method.
+Keep track of changes to the `index` variable (keeping in mind that recursive
+calls to `SerializeExpression` may do their own `index` increments) to keep track
+of the "current" index as you walk through the serialization.
+
+Note that it seems we can probably only edit "data" values in the bytecode.
+You should be able to edit raw numbers (like changing `0.1` to `2.0` in the
+first example, or `6` to `8` in the second), or change which object is being
+referenced, but we don't seem to be able to edit things like local variables,
+or completely overwrite raw bytecode opcodes.
+
+There seems to be some weirdness with doing multiple bytecode edits to the
+same function, as well.  If you're modifying the same from/to values more than
+once in a single function, you may need to do so with the "combined" multi-index
+syntax, rather than doing separate hotfixes.  In some circumstances it might
+not work even with that.  Some creativity in figuring out what works and what
+doesn't will be required.
 
 ### Hotfix Type 8: MaterialInterface
 
