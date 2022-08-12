@@ -28,6 +28,7 @@ When writing a `SparkLevelPatchEntry` hotfix, you may want to specify the packag
   * [Coiled Captors](#coiled-captors)
   * [Glutton's Gamble](#gluttons-gamble)
   * [Molten Mirrors](#molten-mirrors)
+  * [Shattering Spectreglass](#shattering-spectreglass)
 
 # Borderlands 2
 
@@ -501,4 +502,25 @@ Dungeon Chamber 2 | `D_Smith_02_P`
 Dungeon Chamber 3 | `D_Smith_03_P`
 Dungeon Chamber 4 | `D_Smith_04_P`
 Dungeon Boss Chamber | `D_Smith_Boss_P`
+
+## Shattering Spectreglass
+
+*(Note: there's a bit of guesswork here about which maps do what.
+I think that the levels prefixed with `Ind_` are only seen in
+the "actual" DLC, whereas the `D_` versions are the ones which
+show up in the Chaos Chamber.)*
+
+Level Name | Package Name
+--- | ---
+Intro Level | `Ind_Wyvern_Intro_P`
+Chamber 1 | `Ind_Wyvern_01_P`
+Chamber 2 | `Ind_Wyvern_02_P`
+Chamber 3 | `Ind_Wyvern_03_P`
+Chamber 4 | `Ind_Wyvern_04_P`
+Boss | `IND_Wyvern_Boss_P`
+Dungeon Chamber 1 | `D_Wyvern_01_P`
+Dungeon Chamber 2 | `D_Wyvern_02_P`
+Dungeon Chamber 3 | `D_Wyvern_03_P`
+Dungeon Chamber 4 | `D_Wyvern_04_P`
+Dungeon Boss Chamber | `D_Wyvern_Boss_P`
 
