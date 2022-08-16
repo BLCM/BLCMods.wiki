@@ -8,28 +8,26 @@ The [Contributing to BL3 ModCabinet](https://github.com/BLCM/bl3mods/wiki/Contri
 
 1. Your mod must have a `.bl3hotfix` file extension
 2. In the comments at the very top of the file, your mod must contain the following fields:
-  * `Name`
-  * `Author`
-  * `Categories`
-  * `License`
+  * `@title`
+  * `@author`
+  * `@categories`
+  * `@license`
 3. The list of valid categories can be found oin the [Mod Categories](https://github.com/BLCM/bl3mods/wiki/Mod-Categories) page.
 
 For instance, here's the header from Apocalyptech's [Cheaper SDUs](https://github.com/BLCM/bl3mods/wiki/Cheaper%20SDUs) mod:
 
-    ###
-    ### Name: Cheaper SDUs
-    ### Version: 1.0.0
-    ### Author: Apocalyptech
-    ### Contact: https://apocalyptech.com/contact.php
-    ### Categories: cheat, economy
-    ###
-    ### License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
-    ### License URL: https://creativecommons.org/licenses/by-sa/4.0/
-    ###
+    @title Cheaper SDUs
+    @version 1.0.0
+    @author Apocalyptech
+    @contact https://apocalyptech.com/contact.php
+    @categories cheat, economy
+    
+    @license Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+    @license-url https://creativecommons.org/licenses/by-sa/4.0/
 
 This step is optional -- if you don't care about having your mod in the ModCabinet, you can feel free to format it however you like.
 
-If you want to specify contact information, you can use the label `Contact`, `Contact (Email)`, `Contact (URL)`, or `Contact (Discord)`, or any combination of those.  Keep in mind that this information will be posted on the wiki, so only put contact info in there that you're comfortable being public!
+If you want to specify contact information, you can use the label `@contact`, `@contact-email`, or `@contact-discord`, or any combination of those.  Keep in mind that this information will be posted on the wiki, so only put contact info in there that you're comfortable being public!
 
 # 2. Create a personal fork of the main repository
 
