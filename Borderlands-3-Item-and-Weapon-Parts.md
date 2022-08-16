@@ -29,6 +29,9 @@ obvious, though, so it makes sense to go through it all anyway.
   - [Finding the PartSet Objects To Use](#finding-the-partset-objects-to-use)
   - [Processing the PartSet Objects](#processing-the-partset-objects)
   - [Final Considerations](#final-considerations)
+- [Wonderlands Expansion Objects](#wonderlands-expansion-objects)
+  - [InventoryExcludersExpansionData Objects](#inventoryexcludersexpansiondata-objects)
+  - [InventoryPartSetExpansionData Objects](#inventorypartsetexpansiondata-objects)
 - [Miscellaneous](#miscellaneous)
 
 # Accessing this Data
@@ -654,6 +657,96 @@ construction process, nearly all of those errors will be fixed, except for
 two artifacts: Unleash the Dragon and Phoenix Tears.  Something inside the game
 engine "fixes" those dynamically, though, to include the `_2` suffix.  So that's
 one hardcoded fix you'll have to remember to make.
+
+# Wonderlands Expansion Objects
+
+Tiny Tina's Wonderlands introduces one further wrinkle to the gear-construction
+system, namely `InventoryPartSetExpansionData` and `InventoryExcludersExpansionData`
+objects.  These were introduced with DLC4 (Shattering Spectreglass), to handle
+the new parts required to support the Blightcaller class (specifically for Armor
+and Amulets).
+
+These expansion objects aren't actually linked-to by anything; the engine must just
+know to load them and process them dynamically, which means that anyone looking
+through game data for Balance/PartSet info just has to be aware that they exist.
+As of August 2022, all known examples of these objects start with `EXPD_` in their
+object name, and live under one of these four paths:
+
+ * `/Game/PatchDLC/Indigo4/Gear/_Design/Amulets/_Shared/_Design/PartSet/ExpansionData`
+ * `/Game/PatchDLC/Indigo4/Gear/Pauldrons/_Shared/_Design/Parts/Passive/Other/Skills`
+ * `/Game/PatchDLC/Indigo4/Gear/Pauldrons/_Shared/_Design/Parts/PlayerStat/Other`
+ * `/Game/PatchDLC/Indigo4/Gear/Pauldrons/_Shared/_Design/PartSet/ExpansionData`
+
+There are also some `ItemPoolExpansionData` objects which are prefixed by `EXPD_`,
+which have been used across all Wonderlands DLC to expand itempools, but those
+obviously don't have any bearing on gear construction.
+
+### InventoryExcludersExpansionData Objects
+
+These objects are straightforward enough -- they simply add more Dependencies or
+Excluders to a specified set of parts.  These expansion objects will have an array
+named `TargetParts` which defines which parts the expansion applies to, and then
+a `Dependencies` and/or `Excluders` attribute which lists the extra constraints.
+As mentioned above, there's no link from the Balance/PartSet/Part over to these
+expansion objects, so you'll just have to look through them to find out if any
+of them apply.
+
+### InventoryPartSetExpansionData Objects
+
+These are objects which alter the part selection for gear, and they end up having
+a pretty noticeable change on gear definitions, for modders.  They're basically
+used to add in the necessary Blightcaller parts to existing armor and amulets.
+As with `InventoryExcludersExpansionData` objects, there isn't a link from the
+Balance/PartSet over to these expansion objects, so you'll just have to look through
+them all to know whether one applies or not.
+
+The objects themselves look fairly innocuous -- there's a top-level `InventoryPartSet`
+attribute which defines which PartSet the expansion acts on, and then a `PartLists`
+structure which is identical to the `ActorPartLists` structure found in regular
+PartSet objects.  Inside each of the categories is a `Parts` array which might define
+more parts to be added in to that category.  The structure does include all the other
+usual `ActorPartLists` attributes like `bCanSelectMultipleParts`, `MultiplePartSelectionRange`,
+etc, but those appear to be ignored by the game.  Some attributes like `PartTypeEnum`
+and `PartType` might still be required for the structure to work properly, but the only
+one that's important to look at for our purposes is `Parts`.
+
+The main wrinkle that these introduce is that for objects with `InventoryPartSetExpansionData`
+expansions, the `Balance` itself ends up being useless for hotfix modding (as opposed
+to ordinarily, where the `Balance` is the *only* thing useful for hotfix modding, for
+part lists).  Basically, the early object-loading workflow ends up looking like this:
+
+1. Objects get loaded by the game, and the PartSet's `ActorPartLists` struct gets
+   processed over to the Balance's `RuntimePartList` struct as usual.
+2. Hotfixes are processed
+3. `InventoryPartSetExpansionData` objects get processed, which has the following
+   effects:
+    1. The PartSet's `ActorPartLists[x].Parts` structures are merged with the
+       expansion object's `PartLists[x].Parts` into the a new
+       `ActorPartLists[x].RuntimeParts` on the PartSet itself
+    2. The Balance's `RuntimePartList` *might* be updated as well, again, but
+       that sort of doesn't matter anymore.
+4. When gear is dropped, if `ActorPartLists[x].RuntimeParts` exists on the
+   PartSet, the Balance is *completely* ignored for part-picking purposes, and
+   only the PartSet's `ActorpartLists[x].RuntimeParts` is used.  (If `RuntimeParts`
+   is absent, then the Balance is used for part lists, as described above.)
+
+It's actually a more sensible approach than the usual method -- this way, *all*
+the decisions about which parts to spawn on a bit of gear come from the PartSet,
+instead of splitting it up between the Balance (for the part list) and PartSet
+(for all the "meta" params about how to pick the parts).  It does lead for a
+somewhat frustrating situation where the behavior depends entirely on whether
+or not one of these expansion objects is in effect, though, and there's no way
+to really know that without looping through all available expansion objects to
+find out if any apply.
+
+In terms of modding, for `InventoryPartSetExpansionData`-expanded gear, you can
+use hotfixes on both the PartSet and InventoryPartSetExpansionData objects
+themselves without problems, due to the order of operations when applying
+hotfixes.  So the `Balance` object can be completely ignored for these.  One
+potential wrinkle is that you might have to set the *entire* `ActorPartLists`
+structure rather than cherry-picking individual components.  Some testing
+indicates that drilling in too far might lead to the changes not applying
+properly.
 
 # Miscellaneous
 
