@@ -9,10 +9,11 @@ modding, specifically for Borderlands 2, The Pre-Sequel, and 3.  (For BL1, you'l
 look elsewhere, alas.)  There's information for people who just want to run mods, but the
 majority of the info is more geared towards folks who want to write mods themselves.
 
-Borderlands 3 modding is still in a very nascent state, but we've been developing documentation
-for that as well.  To prevent confusion, BL3 modding information is being kept on its own
-page, at [[Borderlands 3 Modding Info]].  The remainder of this page primarily just deals with
-Borderlands 2 and TPS.
+Most of the links down below are BL2/TPS-specific; we've got pages set up for Borderlands 3
+and Tiny Tina's Wonderlands here:
+
+- [[Borderlands 3 Modding Info]]
+- [[Wonderlands Modding Info]]
 
 ## Finding Mods
 
@@ -21,6 +22,7 @@ Borderlands 2 and TPS.
 Or you can jump straight to the mod cabinets here:
 - [Borderlands 2/TPS Cabinet](https://github.com/BLCM/ModCabinet/wiki).
 - [Borderlands 3 Cabinet](https://github.com/BLCM/bl3mods/wiki).
+- [Wonderlands Cabinet](https://github.com/BLCM/wlmods/wiki).
 
 ## User Modding Resources
 **Get started by installing [Python SDK](https://bl-sdk.github.io/) to set up the game for modding and allow the use of SDK mods.**
