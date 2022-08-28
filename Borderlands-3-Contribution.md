@@ -12,7 +12,7 @@ The [Contributing to BL3 ModCabinet](https://github.com/BLCM/bl3mods/wiki/Contri
   * `@author`
   * `@categories`
   * `@license`
-3. The list of valid categories can be found oin the [Mod Categories](https://github.com/BLCM/bl3mods/wiki/Mod-Categories) page.
+3. The list of valid categories can be found on the [Mod Categories](https://github.com/BLCM/bl3mods/wiki/Mod-Categories) page.
 
 For instance, here's the header from Apocalyptech's [Cheaper SDUs](https://github.com/BLCM/bl3mods/wiki/Cheaper%20SDUs) mod:
 

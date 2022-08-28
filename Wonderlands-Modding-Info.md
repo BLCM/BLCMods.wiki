@@ -12,4 +12,5 @@ that there is not yet any actual modding capability in Wonderlands.
 
 - [[Wonderlands Hotfixes]]
 - [[Wonderlands Spare Pool Registry]]
+- [Committing a mod to the WL Mods Github](https://github.com/BLCM/BLCMods/wiki/Wonderlands-Contribution)
 
