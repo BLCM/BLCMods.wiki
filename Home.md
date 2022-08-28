@@ -5,9 +5,10 @@
 ***the wiki is ~~always~~ under heavy development, if you have any knowledge to share, please do so***
 
 This wiki attempts to serve as a central documentation point for dealing with Borderlands
-modding, specifically for Borderlands 2, The Pre-Sequel, and 3.  (For BL1, you'll have to
-look elsewhere, alas.)  There's information for people who just want to run mods, but the
-majority of the info is more geared towards folks who want to write mods themselves.
+modding, specifically for Borderlands 2, The Pre-Sequel, Borderlands 3, and Tiny Tina's
+Wonderlands.  (For BL1, you'll have to look elsewhere, alas.)  There's information for
+people who just want to run mods, but the majority of the info is more geared towards
+folks who want to write mods themselves.
 
 Most of the links down below are BL2/TPS-specific; we've got pages set up for Borderlands 3
 and Tiny Tina's Wonderlands here:
