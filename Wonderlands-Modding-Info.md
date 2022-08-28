@@ -1,16 +1,33 @@
-This page will serve as a home for the Wonderlands related modding documentation that
+This page serves as a home for the Wonderlands related modding documentation that
 we've accumulated so far.  As with the main BL2/TPS/BL3 documentation here, this is
 mostly geared towards people *writing* Wonderlands mods, though it may acquire more
 end-user-oriented documentation over time.
 
-Also, as of writing (March 24, 2022), Wonderlands has been officially released on PC
-for about six minutes.  There's not a lot of information yet.  :)  It's likely that
-nearly all the advice about BL3 modding will apply to Wonderlands already, but note
-that there is not yet any actual modding capability in Wonderlands.
+# For Users
+
+At the moment, the central source for user documentation on running Wonderlands mods
+can be found on [borderlandsmodding.com](http://borderlandsmodding.com/bl3-running-mods/).
 
 # For Modders
 
 - [[Wonderlands Hotfixes]]
 - [[Wonderlands Spare Pool Registry]]
 - [Committing a mod to the WL Mods Github](https://github.com/BLCM/BLCMods/wiki/Wonderlands-Contribution)
+
+### Modding-Adjacent Docs
+
+Docs which aren't specifically for modding, but may be of interest anyway.
+
+- [[Understanding BL3 Item Serial Numbers]]
+
+### Useful BL2/TPS Docs
+
+There's some documentation on the wiki here which is specifically geared
+towards BL2/TPS, but nevertheless remains at least somewhat useful for
+folks doing WL modding, since the concepts remain the same, even if
+the specifics might be different.  So, take these pages with a grain of
+salt -- everything you read in them might not be the case for WL, but
+they may be worth a readthrough anyway:
+
+- [[Understanding Borderlands Weight and Probability Values]]
 
