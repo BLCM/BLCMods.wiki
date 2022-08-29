@@ -5,7 +5,9 @@ vagaries of time, let's get it documented here.
 
 This document assumes a certain amount of prior knowledge of dealing with
 data in code, and knowing how to read into the BL3 protobuf structures, if
-you're looking to write a new editor of some sort.
+you're looking to write a new editor of some sort.  Note that the serial
+structure is nearly identical between BL3 and Wonderlands -- there's just
+one extra bit of data in the Wonderlands serials.
 
 **Conventions:**
 
@@ -42,10 +44,10 @@ Initial Header And Encryption/Obfuscation
 
 The very first byte of the serial will be `3` for savegames saved
 prior to the 2021-04-08 patch, and `4` for savegames written from
-that point forward.  (As of August 5, 2021, those are the only two
-options.)  I refer to this as the "Serial Version" -- keep track
-of it, but you won't need to refer to it until basically the very
-end of this.
+that point forward.  Wonderlands serials will always have a version
+of `5`.  (As of August 28, 2022, those are the only options.)  I
+refer to this as the "Serial Version" -- keep track of it, but you
+won't need to refer to it until basically the very end of this.
 
 The next four bytes are an unsigned 32-bit integer which is the
 random "seed" used to encrypt/obfuscate the rest of the serial number.
@@ -278,11 +280,18 @@ determined wich category to pull from, so continuing:
     number.  If you ever get anything other than `0`, you may want to abort
     processing, since we have no idea what kind of bit lengths might follow.
 12. Now, remember the "serial" version from the *very* beginning of this
-    process, which was either a `3` or a `4`?  Well, if that value is `4`,
-    then read an additional 8 bits, which will tell you how many times this
-    item has had its anointment rerolled by the machine in Sanctuary.  This
-    value does *not* overflow past 8 bits; if it reaches 255 and more
+    process, which was either a `3`, `4`, or `5`?  Well, if that value is `4`
+    or `5`, read an additional 8 bits, which will tell you how many times this
+    item has had its anointment/enchantment rerolled (either by the machine in
+    Sanctuary for BL3, or the machine in Brighthoof / Chaos Chamber in WL).
+    This value does *not* overflow past 8 bits; if it reaches 255 and more
     rerolls happen, the value just stays at 255.
+13. Finally, if the serial version was `5` (which will only be the case for
+    Wonderlands serials), read an additional 7 bits.  This will tell you
+    the "chaos level" of the item - `0` for regular, `1` for Chaotic, `2`
+    for Volatile, `3` for Primordial, and `4` for Ascended.  (7 bits is an
+    awful lot for a number that only goes up to 4, but that seems to be
+    what's being used.)
 
 Now, you've finally reached the end of the serial processing!  There's one
 more bit of verification I'd recommend you do at this point, though it's
@@ -321,9 +330,11 @@ Okay, a much-more-condensed version follows:
 16. 4 bits: Should always be `0`
   * If this isn't `0`, abort processing here; we don't know how to interpret
     it, otherwise.
-17. If the Serial Version (from step 1) is `4`, read 8 bits, for the number
+17. If the Serial Version (from step 1) is `4` or `5`, read 8 bits, for the number
     of times this item's had its anointment rerolled.
-18. Check that you have fewer than 8 bits remaining, and that they are all
+18. If the Serial Version (from step 1) is `5`, read 7 bits, for the chaos
+    level of the gear.
+19. Check that you have fewer than 8 bits remaining, and that they are all
     zeroes.
 
 That's It!
