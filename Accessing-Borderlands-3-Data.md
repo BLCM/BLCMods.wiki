@@ -1,10 +1,11 @@
-Among the challenges of modding Borderlands 3 is getting data out of the game.
+Among the challenges of modding Borderlands 3 / Wonderlands is getting data out of the game.
 It's unfortunately not as straightforward as BL2 or TPS, where we had some
 relatively-easily-available tools to generate data dumps that are used in
 apps like BLCMM and FT/BLCMM Explorer.  This page will go over the various
-methods of retrieving data from BL3 that we've got available as of December
+methods of retrieving data from BL3/WL that we've got available as of December
 2020.
 
+* [Game Compatibility](#game-compatibility)
 * [Extracting Raw Datafiles](#extracting-raw-datafiles)
   * [Shortcut](#shortcut)
   * [Data Extraction](#data-extraction)
@@ -14,6 +15,14 @@ methods of retrieving data from BL3 that we've got available as of December
 * [Alternate Object Access: FModel](#alternate-object-access-fmodel)
 * [Console Access in Borderlands 3 Itself](#console-access-in-borderlands-3-itself)
 * [Getting Data from the Console](#getting-data-from-the-console)
+
+Game Compatibility
+==================
+
+The methods described here basically all work equally well in both Borderlands
+3 and Tiny Tina's Wonderlands.  There's occasionally some slight differences
+in download locations, so look out for that, but the general advice is the
+same for both games.  They even both share the same encryption keys, etc!
 
 Extracting Raw Datafiles
 ========================
@@ -46,6 +55,8 @@ Version 4.23 should do the trick.  (Earlier versions might not like the
 The easiest way to extract these, by far, is using a script named
 [`unpack_bl3.py`](https://github.com/apocalyptech/bl3data/blob/master/unpack_bl3.py)
 in [Apocalyptech's "bl3data" github repo](https://github.com/apocalyptech/bl3data/).
+(For Wonderlands, the script is [`unpack_wl.py`](https://github.com/apocalyptech/wldata/blob/master/unpack_wl.py)
+in [Apocalyptech's "wldata" github repo](https://github.com/apocalyptech/wldata/).)
 The script will attempt to autodetect your BL3 install directory (though you
 can specify it by hand on the commandline, or by editing a variable in
 the script), and will then loop through all relevant Pakfiles, moving
@@ -62,6 +73,8 @@ outside that app, instead.
 If you want to know which pakfiles contain which objects, you can take a look
 at [Apocalyptech's Pakfile Contents lookup page](https://apocalyptech.com/games/bl3-pakfile/),
 or [this Google Drive link](https://drive.google.com/drive/folders/1ptNlbvCc79X68j2VLqNPEUiP87JU4Nz7).
+(Wonderlands versions: [Pakfile Lookup](https://apocalyptech.com/games/wl-pakfile/),
+[Google Drive](https://drive.google.com/drive/folders/1LZpMrunKHhjd2Fep14LT6KXYvtHAy9_l).)
 Keep in mind that pakfile patches might overwrite objects found in earlier
 pakfiles -- see the "historical info" section below for some more info on
 that.  Note that searching the files *in* Google Drive might not work great; you'll
@@ -69,7 +82,7 @@ be best off downloading the files and searching on your local copies.
 
 ### Extraction Details (historical info)
 
-**Note:** If you're using the `unpack_bl3.py` script above, or using Grimm's
+**Note:** If you're using the `unpack_bl3.py`/`unpack_wl.py` script above, or using Grimm's
 pre-serialized data, you don't have to worry about any of these details.  I'm
 leaving this information here for historical purposes, though.  If you wanted
 to extract all this data by hand, this is what you'll have to do:
@@ -139,8 +152,8 @@ found inside the `.uasset` files will include all the object names that
 that object references, so you can infer quite a bit of information about
 how objects relate to each other just by that method.  That's actually the
 basis for the interactive [Borderlands 3 Object
-Refs](https://apocalyptech.com/games/bl3-refs/) page, which is a very useful
-resource for browsing around the data.
+Refs](https://apocalyptech.com/games/bl3-refs/)/[Wonderlands Object Refs](https://apocalyptech.com/games/wl-refs/) pages,
+which are very useful resources for browsing around the data.
 
 Other useful information that can be found with `strings` includes the
 attribute names which can be found in the object.  You can also find ingame
