@@ -14,46 +14,54 @@ Banshee *(plot)* | `BPChar_BansheeBoss`
 Banshee *(runnable)* | `BPChar_BansheeBoss_Runnable`
 Bernadette the Dracolich *(plot)* | `BPChar_WyvernDraco`
 Bernadette the Dracolich *(runnable)* | `BPChar_WyvernDracoRun`
-Blue Hat Monstrosity | `BPChar_Cyclops_BlueHat`
-Da King | `BPChar_Cyclops_DaCyclops`
 Dragon Lord *(plot, phase 1)* | `BPChar_FinalBossStage1`
 Dragon Lord *(plot, phase 2)* | `BPChar_FinalBossStage2`
 Dragon Lord *(runnable, phase 1)* | `BPChar_FinalBossS1_Run`
 Dragon Lord *(runnable, phase 2)* | `BPChar_FinalBossS2_Run`
-Dread Lord | `BPChar_DreadLord`
 Dry'l *(plot, phase 1)* | `BPChar_Colossus1`
 Dry'l *(plot, phase 2)* | `BPChar_Colossus2`
 Dry'l *(plot, phase 3)* | `BPChar_Colossus3`
 Dry'l *(runnable, phase 1)* | `BPChar_Colossus1_Runnable`
 Dry'l *(runnable, phase 2)* | `BPChar_Colossus2_Runnable`
 Dry'l *(runnable, phase 3)* | `BPChar_Colossus3_Runnable`
-Freezicles | `BPChar_BoneArmy_FrostKing`
-Garglesnot | `BPChar_GargleSnot`
 Kastor The Normal-Sized Skeleton | `BPChar_SkeletonBoss`
-King Archer | `BPChar_BoneArmy_KingArcher`
 Knight Mare *(plot)* | `BPChar_BoneArmy_Knightmare`
 Knight Mare *(runnable)* | `BPChar_BoneArmy_Knightmare_Runnable`
 LeChance *(plot)* | `BPChar_BonePirate_LeChance`
 LeChance *(runnable)* | `BPChar_BonePirate_LeChance_Runnable`
-Llance | `BPChar_BoneArmy_LanceBro`
-Master Tonhammer | `BPChar_Troll_Blacksmith`
 Mike (Mushroom Healer) | `BPChar_MushroomHealer`
-Monstrosity | `BPChar_Cyclops_Monstrosity`
 Parasite *(plot)* | `BPChar_CorruptBoss`
 Parasite *(runnable)* | `BPChar_CorruptBoss_Runnable`
 Ribula *(plot)* | `BPChar_BoneArmy_Ribula`
 Ribula *(runnable)* | `BPChar_BoneArmy_Ribula_Runnable`
 Salissa *(plot)* | `BPChar_Naga_WaterGoddess`
 Salissa *(runnable)* | `BPChar_Naga_WaterGoddess_Run`
-Taskmaster | `BPChar_Troll__Taskmaster`
-Tooth Fairy | `BPChar_GoblinToothFairy`
-Troll Jailer | `BPChar_Troll_Jailer`
 Vorcanar *(plot)* | `BPChar_DragonMech`
 Vorcanar *(runnable)* | `BPChar_DragonMech_Runnable`
 Wastard *(plot)* | `BPChar_WastardBoss`
 Wastard (Son of a Witch) *(runnable)* | `BPChar_WastardBoss_Runnable`
 Zomboss *(plot)* | `BPChar_BoneArmy_ZombieQueen`
 Zomboss *(runnable)* | `BPChar_BoneArmy_ZombieQueen_Runnable`
+
+# Drops In Chaos Chamber Only
+
+These minibosses are part of the main plot of the game, but without mods
+they only drop unique gear when found inside the Chaos Chamber.
+
+Name | Reference
+--- | ---
+Blue Hat Monstrosity | `BPChar_Cyclops_BlueHat`
+Da King | `BPChar_Cyclops_DaCyclops`
+Dread Lord | `BPChar_DreadLord`
+Freezicles | `BPChar_BoneArmy_FrostKing`
+Garglesnot | `BPChar_GargleSnot`
+King Archer | `BPChar_BoneArmy_KingArcher`
+Llance | `BPChar_BoneArmy_LanceBro`
+Master Tonhammer | `BPChar_Troll_Blacksmith`
+Monstrosity | `BPChar_Cyclops_Monstrosity`
+Taskmaster | `BPChar_Troll__Taskmaster`
+Tooth Fairy | `BPChar_GoblinToothFairy`
+Troll Jailer | `BPChar_Troll_Jailer`
 
 # Obelisk Minibosses
 
@@ -85,6 +93,8 @@ Thorne Shadow | `BPChar_ThorneShadow`
 
 # Chaos Chamber Bosses
 
+Name | Reference
+--- | ---
 Barkenstein, Keeper of Nature | `BPChar_NatureAspect`
 Bunnidhogg, Keeper of the Sands | `BPChar_DesertAspect`
 Dgonk | `BPChar_Troll_Dgonk`
