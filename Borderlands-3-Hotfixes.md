@@ -286,11 +286,31 @@ Keep track of changes to the `index` variable (keeping in mind that recursive
 calls to `SerializeExpression` may do their own `index` increments) to keep track
 of the "current" index as you walk through the serialization.
 
-Note that it seems we can probably only edit "data" values in the bytecode.
-You should be able to edit raw numbers (like changing `0.1` to `2.0` in the
-first example, or `6` to `8` in the second), or change which object is being
-referenced, but we don't seem to be able to edit things like local variables,
-or completely overwrite raw bytecode opcodes.
+Note that it seems we can probably only edit "literal" values in the bytecode.
+Specifically, it looks like the following data types are what we've got to work
+with:
+
+ - ByteConst
+ - False
+ - FloatConst
+ - InstanceDelegate
+ - Int64Const
+ - IntConst
+ - IntConstByte
+ - IntOne
+ - IntZero
+ - NameConst
+ - ObjectConst
+ - RotationConst
+ - TransformConst
+ - True
+ - UInt64Const
+ - VectorConst
+
+So, in general, raw numbers (like changing `0.1` to `2.0` in the first example, or
+`6` to `8` in the second), or change which object is being referenced, but we don't
+seem to be able to edit things like local variables, "Jump" offsets, or completely
+overwrite raw bytecode opcodes.
 
 There seems to be some weirdness with doing multiple bytecode edits to the
 same function, as well.  If you're modifying the same from/to values more than
