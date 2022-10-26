@@ -1,5 +1,5 @@
 This page is intended to go over some of the basics of working with
-Borderlands 3 hotfixes for modding purposes.  This will be
+Borderlands 3 and Wonderlands hotfixes for modding purposes.  This will be
 written primarily from the perspective of someone who's already reasonably
 familiar with modding in BL2/TPS.  Prior modding knowledge will serve
 you well, since a lot of it is fairly transferrable.  People who have some
@@ -31,18 +31,23 @@ Getting Started
 Here are some things which you should probably have available and be at least
 somewhat familiar with before you actually get going with writing BL3 hotfixes:
 
-- You'll want to be able to access as much BL3 data as possible.  The wiki
+- You'll want to be able to access as much BL3/WL data as possible.  The wiki
   page on [[Accessing Borderlands 3 Data]] details all the methods
   currently known for doing so.
-- The main method for running mods is [c0dycode's B3HM project](https://www.nexusmods.com/borderlands3/mods/244).
-  You can find plenty of information about how to run B3HM at
-  [borderlandsmodding.com](http://borderlandsmodding.com/bl3-running-mods/).
+- A method of running mods:
+  - [apple1417's OpenHotfixLoader](https://github.com/apple1417/OpenHotfixLoader) is
+    the latest method, and as of Oct 26, 2022, is the only method to support Tiny
+    Tina's Wonderlands.
+  - [c0dycode's B3HM project](https://www.nexusmods.com/borderlands3/mods/244) has
+    been around for longer, and still works fine for most BL3 mods.
+  - You can find plenty of information about how to run both at
+    [borderlandsmodding.com](http://borderlandsmodding.com/bl3-running-mods/).
   - A legacy version of hotfix injection (and the only real option for
     users on Linux) uses [mitmproxy](https://mitmproxy.org/).  Some
     information on that method can be found at [apocalyptech's
     bl3hotfixmodding](https://github.com/apocalyptech/bl3hotfixmodding)
     repo.
-- The BL3 hotfix syntax differs from BL2/TPS in a number of ways.  You
+- The BL3/WL hotfix syntax differs from BL2/TPS in a number of ways.  You
   should probably look over our page on [[Borderlands 3 Hotfixes]] to
   familiarize yourself with them.
 - Looking through existing hotfixes is a great way to see what's possible,
@@ -51,22 +56,26 @@ somewhat familiar with before you actually get going with writing BL3 hotfixes:
   - First, official Gearbox-provided hotfixes.  There's [a "bl3hotfixes" project on Github](https://github.com/BLCM/bl3hotfixes/)
     which collects all the official hotfixes, and [a Google Sheets page](https://drive.google.com/open?id=1kfkC2hJs0hZSr12bvrQlY0GyEH4S_KAI_xIAqnGmKnQ)
     which collates them all into a single spreadsheet.
+    - Wonderlands versions: [wlhotfixes project at Github](https://github.com/BLCM/wlhotfixes/)
   - Secondly, a new [bl3mods github repo](https://github.com/BLCM/bl3mods) has
     been started to collect community mods.  There's also a
     [ModCabinet wiki](https://github.com/BLCM/bl3mods/wiki) which organizes
     those mods in a slightly easier-to-browse way.
+    - Wonderlands versions: [wlmods github repo](https://github.com/BLCM/wlmods), and
+      [Wonderlands ModCabinet](https://github.com/BLCM/wlmods/wiki).
 - Apocalyptech's [Borderlands 3 Object Refs](https://apocalyptech.com/games/bl3-refs/)
+  (and [Wonderlands Object Refs](https://apocalyptech.com/games/wl-refs/))
   page can be handy for quickly figuring out how objects relate to each
   other (though it doesn't replace other tricks like JohnWickParse, from
   the Accessing Data page).
-- The [[Level Name Reference]] page has all the BL3 level names populated.
+- The [[Level Name Reference]] page has all the BL3/WL level names populated.
 
 General Hotfix Info
 ===================
 
 In BL2/TPS, `SparkPatchEntry` hotfixes don't work at all due to the nature
 of BL2/TPS hotfixing, but you'll want to use them if doing hotfix modding
-in BL3.  These get applied as soon as the game loads in hotfixes, so
+in BL3/WL.  These get applied as soon as the game loads in hotfixes, so
 they will basically be the equivalent of the BL2/TPS `set` command.  (BL3's
 console doesn't have `set`, so that's the best we can do.)  Using `getall`
 on the console can help you determine if an object is loaded or not.
@@ -127,7 +136,7 @@ Hotfix Target Wildcards
 =======================
 
 In BL2/TPS, if you were using a `Level` hotfix, you could leave the
-"target" blank to have it apply to all levels.  In BL3 hotfixes, that'd
+"target" blank to have it apply to all levels.  In BL3/WL hotfixes, that'd
 be the fourth and final field inside the opening parenthetical statement
 at the beginning of the hotifx, after the three numbers.
 
@@ -492,7 +501,7 @@ Eridian Resonator (the thing which lets you smash Eridium crystal growths),
 which JWP is able to fully serialize, which helps a lot.  Here's the
 serialization of that object, with some extra data manually added in using
 the prefix `_apoc`:
-[MeleeData_Resonator.json](https://github.com/BLCM/BLCMods/blob/master/wikiresources/bl3_hotfix_modding/MeleeData_Resonator.json)
+[`MeleeData_Resonator.json`](https://github.com/BLCM/BLCMods/blob/master/wikiresources/bl3_hotfix_modding/MeleeData_Resonator.json)
 
 When looking at the serializations, you'd want to start numbering the
 exports starting with `1` from the top (as opposed to using `0`, which
@@ -517,7 +526,7 @@ in your hotfix:
 In fact, one simple way to make the Resonator available from the beginning
 of the game is to redefine that `Conditions` array to only include the
 `Condition_CompareDistance_C` condition.  You can see a hotfix which does
-that in Apocalyptech's [eridian_unlocks.txt](https://github.com/BLCM/bl3mods/blob/master/Apocalyptech/deprecated_or_broken/eridian_unlocks.txt)
+that in Apocalyptech's [`eridian_unlocks.txt`](https://github.com/BLCM/bl3mods/blob/master/Apocalyptech/deprecated_or_broken/eridian_unlocks.txt)
 mod.  (The absolute name of the `CompareDistance` comparison was discovered
 using a big chain of `getall` commands from the console.)
 
