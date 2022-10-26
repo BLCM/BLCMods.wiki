@@ -276,17 +276,21 @@ The main challenge with using this hotfix type is data inspection -- neither
 JohnWickParse nor FModel report anything about blueprint bytecode.  Fortunately,
 a project called [UAssetGUI/UAssetAPI](https://github.com/atenfyr/UAssetGUI)
 does this handily.  When serializing the data, UAssetGUI will show you the
-bytecode contents as some fairly straightforward JSON, including reporting of
-statement/hotfix indexes which you can use in this hotfix type.
+bytecode contents as some fairly straightforward JSON, which takes a bit of
+getting used to, but isn't awful once you're used to it.
 
-If UAssetGUI isn't showing you the exact index that you need (or if you wanted to
-doublecheck the indexes yourself), [UAssetAPI's `KismetSerializer.cs` source](https://github.com/atenfyr/UAssetAPI/blob/master/UAssetAPI/Kismet/KismetSerializer.cs)
-is what you'd want to look at -- specifically the `SerializeExpression` method.
-Keep track of changes to the `index` variable (keeping in mind that recursive
-calls to `SerializeExpression` may do their own `index` increments) to keep track
-of the "current" index as you walk through the serialization.
+[Apocalyptech's fork of UAssetAPI](https://github.com/apocalyptech/UAssetAPI)
+is recommended because it includes the indexes/offsets usable in hotfixes,
+next to any data structures which we're capable of modifying with hotfixes.
+You can download an updated `UAssetAPI.dll` from that fork and then copy it
+over the "vanilla" one in your UAssetGUI installation, if you're using the
+GUI to look at the serializations.  Alternatively, that fork also includes
+a CLI utility to do serializations without a GUI (very similarly to how
+[JohnWickParse](https://github.com/apocalyptech/JohnWickParse) is used for
+"regular" serializations), and another to generate graphs of the bytecode
+structure.
 
-Note that it seems we can probably only edit "literal" values in the bytecode.
+Note that we can probably only edit "literal" values in the bytecode.
 Specifically, it looks like the following data types are what we've got to work
 with:
 
