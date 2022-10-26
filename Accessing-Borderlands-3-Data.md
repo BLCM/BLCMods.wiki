@@ -13,6 +13,7 @@ methods of retrieving data from BL3/WL that we've got available as of December
 * [Basic Raw Datafile Info](#basic-raw-datafile-info)
 * [Advanced Raw Datafile Info (JohnWickParse)](#advanced-raw-datafile-info-johnwickparse)
 * [Alternate Object Access: FModel](#alternate-object-access-fmodel)
+* [Ubergraph Bytecode Info (UAssetGUI)](#ubergraph-bytecode-info-uassetgui)
 * [Console Access in Borderlands 3 Itself](#console-access-in-borderlands-3-itself)
 * [Getting Data from the Console](#getting-data-from-the-console)
 
@@ -220,6 +221,33 @@ an object is present in an early pakfile, and then overwritten by a later
 patch pakfile, you'll have to select which pakfile to look into.  So keep
 that in mind, to make sure you're looking at the most recent version of the
 objects in question!
+
+Ubergraph Bytecode Info (UAssetGUI)
+===================================
+
+One area of data which has eluded us for quite awhile, until September/October
+2022 or so, was the Ubergraph Bytecode which glues a lot of the fancier object
+logic together in BL3/WL.  This is essentially the BL3/WL version of BL2/TPS's
+BehaviorProviderDefinitions and Kismets.  It turns out that there's at least
+one super-handy application which lets us get to this data, though:
+[UAssetGUI/UAssetAPI](https://github.com/atenfyr/UAssetGUI).
+
+UAssetGUI lets you click through all the various exports, getting very low-level
+and in-depth information about them.  Exports which have Ubergraph Bytecode
+attached to them will also have an element in the tree which provides full JSON
+serializations of the bytecode.
+
+The "vanilla" UAssetAPI code isn't *immediately* useful for BL3/WL modders,
+because we need to know the indexes/offsets to use in our
+[type 7 hotfixes](https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Hotfixes#hotfix-type-7-blueprint-bytecode),
+but [Apocalyptech's fork of UAssetAPI](https://github.com/apocalyptech/UAssetAPI)
+contains that functionality.
+
+To use Apocalyptech's fork, download an updated `UAssetAPI.dll` from its
+github, and copy it over the "vanilla" one in your UAssetGUI installation.
+Alternatively, the fork also includes a CLI utility to do serializations without
+a GUI (very similarly to how JWP works), and another to generate graphs of the
+bytecode structure.  See the README of Apocalyptech's fork for more details!
 
 Console Access in Borderlands 3 Itself
 ======================================
