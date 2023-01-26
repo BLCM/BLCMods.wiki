@@ -1,5 +1,5 @@
 The majority of BL2/TPS/BL3/WL modding in this scene has tended to be focused
-around the UE `set` command, and taking advantage of Gearbox's micropath/hotfix
+around the UE `set` command, and taking advantage of Gearbox's micropatch/hotfix
 system to make changes to existing game objects.  BL2/TPS additionally has the
 option to use PythonSDK to do much fancier things inside the UE engine itself.
 BL3/WL's move to Unreal Engine 4 has opened up a newer method of modding, though,
@@ -18,7 +18,7 @@ Pakfile Modding Tools
 The foundation of pakfile modding is that UE4 will happily load in any `.pak`
 files that it finds in the pakfile directory, so long as they're unencrypted,
 or use the same encryption key as the main game's pakfiles.  It'll also look
-through directories in the pakfile dir, which allows for some nice mod
+through subdirectories in the pakfile dir, which allows for some nice mod
 organization.  Custom pakfiles can be used to both modify existing objects,
 and also create brand new ones.
 
