@@ -98,9 +98,13 @@ Standard Pakfile Patching
 
 Looking through the game's pakfile directory (`OakGame/Content/Paks`), you can
 see that they use a patching system where there's a collection of "base" pakfiles
-which then get patched by a series of new pakfiles, as updates to the game are
-released.  For instance, in Borderlands 3, all the pakfiles starting with `pakchunk2`
-store the main game audio, like music, sound effects, and the like:
+which then get overridden by a series of new pakfiles as updates to the game are
+released.  The pakfiles are effectively added-to based on the "priority" of the
+new pakfiles, indicated with a suffix like `_2_P`.
+
+For instance, in Borderlands 3, all the pakfiles starting with `pakchunk2`
+store the main game audio, like music, sound effects, and the like, and the
+release order of some of the pakfiles in that series are:
 
  - `pakchunk2-WindowsNoEditor.pak` - The original pakfile from the game launch
  - `pakchunk2-WindowsNoEditor_0_P.pak` - The first patch to base-game audio data,
@@ -119,6 +123,13 @@ which lets you search in pakfile contents.  For instance,
 shows that it first showed up in the DLC1 support patch (`pakchunk2-WindowsNoEditor_2_P.pak`,
 and was later altered in the Guardian Takedown patch (`pakchunk2-WindowsNoEditor_6_P.pak`).
 
+When the game engine wants to load up a file from the collected group of pakfiles, it
+will take the version found in the pakfile with the *highest* priority.  So if a file
+is found in both `pakchunk2-WindowsNoEditor.pak` and `pakchunk2-WindowsNoEditor_1_P.pak`,
+it'll take the version from that latter pakfile.  It effectively feels like "patching"
+the pakfiles, though technically it's just a pakfile with higher priority, which happens
+to contain some of the same files.
+
 It's worth at least mentioning that many of the pakfiles are language or level
 depdendent, so may not always be loaded.  For instance, in BL3, `pakchunk3-*`
 is English audio (dialogue, etc), whereas `pakchunk85-*` through `pakchunk91-*`
@@ -131,48 +142,48 @@ system.
 Pakfile Load Order
 ==================
 
-The patching system described above might make it seem like they'd load all the
-`pakchunk2-*` files at once, in the correct order, and then move on to (perhaps)
-`pakchunk3-*` or the like.  It turns out that that's *not* actually quite what
-happens, and this has implications for how you might want to name your own mod
-files.
-
-Basically, the game loads in pakfiles in "waves," based off the specified patch
-level of the files.  So *first*, the game loads all the relevant "base" pakfiles:
+It's not quite correct to think of the pakfile processing as being a "load order,"
+really, but it might be helpful to think of it that way.  If you *do* think of it
+as a load order, here's basically how it would look: First, the game loads all
+the relevant "base" pakfiles:
 
  - `pakchunk0-WindowsNoEditor.pak`
  - `pakchunk1-WindowsNoEditor.pak`
  - `pakchunk2-WindowsNoEditor.pak`
  - ...
 
-Any custom pakfiles put in the same directory alongside the base-game pakfiles
-would get sorted alphanumerically and loaded in that order.  For instance, the
-order would look something like:
+Any custom (mod) pakfiles put in the same directory alongside the base-game
+pakfiles would get sorted and loaded in that order.  For instance, if we pretend
+there's a couple of mods in that dir, the order would look something like this:
 
  - `AAA_Mod_To_Load_First.pak`
  - `pakchunk0-WindowsNoEditor.pak`
  - `pakchunk1-WindowsNoEditor.pak`
  - `pakchunk2-WindowsNoEditor.pak`
- - ...
  - `ZZZ_Mod_To_Load_Last.pak`
 
-*Then*, the engine will load the first patch paks, for each of those:
+*Then*, effectively, the engine would load all pakfiles with a priority of `0`:
 
  - `pakchunk0-WindowsNoEditor_0_P.pak`
  - `pakchunk1-WindowsNoEditor_0_P.pak`
  - `pakchunk2-WindowsNoEditor_0_P.pak`
  - ...
 
-...and then it'll load the next set of patches:
+...and then it'd load all pakfiles with a priority of `1`:
 
  - `pakchunk0-WindowsNoEditor_1_P.pak`
  - `pakchunk1-WindowsNoEditor_1_P.pak`
  - `pakchunk2-WindowsNoEditor_1_P.pak`
  - ...
 
+... and then onto `2`, and so on.  Really what's happening is that the files
+in those other pakfiles just take priority over what was stored in the previous
+versions, but you can think of it as if they're loading and "overwriting" the
+old contents.
+
 If we pretend that the game only has `pakchunk0-*` and `pakchunk1-*` pakfiles,
-with our two pretend mod pakfiles above, the full load order would end up
-looking like:
+with our two pretend mod pakfiles above, our hypothetical full load order would
+end up looking like:
 
  - `AAA_Mod_To_Load_First.pak`
  - `pakchunk0-WindowsNoEditor.pak`
