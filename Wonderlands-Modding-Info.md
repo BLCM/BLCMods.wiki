@@ -23,6 +23,7 @@ can be found on [borderlandsmodding.com](http://borderlandsmodding.com/bl3-runni
 - [[Wonderlands Spare Pool Registry]]
 - [[Wonderlands Character Name Reference]]
 - [Committing a mod to the WL Mods Github](https://github.com/BLCM/BLCMods/wiki/Wonderlands-Contribution)
+- [[Pakfile Modding]]
 
 ### Modding-Adjacent Docs
 

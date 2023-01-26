@@ -18,6 +18,7 @@ can be found on [borderlandsmodding.com](http://borderlandsmodding.com/bl3-runni
 - [[Level Name Reference]] *(contains BL2/TPS info as well)*
 - [[Make every gun an Alien barrel]]
 - [Committing a mod to the BL3 Mods Github](https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Contribution)
+- [[Pakfile Modding]]
 
 ### Modding-Adjacent Docs
 
