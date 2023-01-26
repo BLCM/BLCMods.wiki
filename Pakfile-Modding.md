@@ -202,10 +202,11 @@ files/objects inside the base-game pakfiles.  For instance, the soundbank
 `3471258537.bnk`, mentioned above, was introduced in `pakchunk2-WindowsNoEditor_2_P.pak`
 and then patched in `pakchunk2-WindowsNoEditor_6_P.pak`.  If a mod wanted to
 alter that soundbank, it would *need* to specify a patch level of 6 or higher
-(and be named so that it comes after `pakchunk2`), otherwise the version from
-`pakchunk2-WindowsNoEditor_6_P.pak` would overwrite the mod.  So, for instance,
-a modfile named `Sound_Bank_Fix_999_P.pak` would work just fine, because the
-relevant load order would look like:
+(ideally 7 or higher, unless you want to make sure its name sorts after
+`pakchunk2`).  Otherwise the version from `pakchunk2-WindowsNoEditor_6_P.pak`
+would overwrite the mod.  So, for instance, a modfile named
+`Sound_Bank_Fix_999_P.pak` would work just fine, because the relevant load
+order would look like:
 
  - ...
  - `pakchunk2-WindowsNoEditor_2_P.pak`
