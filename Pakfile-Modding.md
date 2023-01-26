@@ -205,16 +205,27 @@ alter that soundbank, it would *need* to specify a patch level of 6 or higher
 (ideally 7 or higher, unless you want to make sure its name sorts after
 `pakchunk2`).  Otherwise the version from `pakchunk2-WindowsNoEditor_6_P.pak`
 would overwrite the mod.  So, for instance, a modfile named
-`Sound_Bank_Fix_999_P.pak` would work just fine, because the relevant load
+`Audio_Fix_999_P.pak` would work just fine, because the relevant load
 order would look like:
 
- - ...
  - `pakchunk2-WindowsNoEditor_2_P.pak`
- - ...
  - `pakchunk2-WindowsNoEditor_6_P.pak`
- - ...
- - `Sound_Bank_Fix_999_P.pak`
- - ...
+ - `Audio_Fix_999_P.pak`
+
+A modfile named `Audio_Fix_6_P.pak` wouldn't work right, because the relevant
+load order would be:
+
+ - `pakchunk2-WindowsNoEditor_2_P.pak`
+ - `Audio_Fix_6_P.pak`
+ - `pakchunk2-WindowsNoEditor_6_P.pak`
+
+Or if it were just `Audio_Fix.pak`, the load order would be:
+
+ - `Audio_Fix.pak`
+ - `pakchunk2-WindowsNoEditor_2_P.pak`
+ - `pakchunk2-WindowsNoEditor_6_P.pak`
+
+Best to stick with a high patch number so that it always ends up at the end!
 
 Of course, keeping a bunch of mod pakfiles right in the same dir as the base
 game pakfiles seems a little messy.  Fortunately, the engine also supports
