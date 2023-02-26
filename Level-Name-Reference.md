@@ -331,7 +331,6 @@ Crest of Fate | `PyramidBoss_P`
 Dreamveil Overlook | `Ind_CaravanHub_01_P`
 Drowned Abyss | `Abyss_P`
 Karnok's Wall | `Climb_P`
-Loot of Chaos | `D_LootRoom_P`
 Mount Craw | `Goblin_P`
 Ossu-Gol Necropolis | `Sands_P`
 Overworld | `Overworld_P`
@@ -421,6 +420,7 @@ Grassland Ruins Dungeon Miniboss | `D_Ruins_MB_01_P`
 Karnok's Wall Area Dungeon 1 | `D_Climb_01_P`
 Karnok's Wall Area Dungeon 2 | `D_Climb_02_P`
 Karnok's Wall Area Dungeon 3 | `D_Climb_03_P`
+Loot of Chaos | `D_LootRoom_P`
 Sunfang Oasis Area Dungeon 1 | `D_Oasis_01_P`
 Sunfang Oasis Area Dungeon 2 | `D_Oasis_02_P`
 Sunfang Oasis Area Dungeon 3 | `D_Oasis_03_P`
