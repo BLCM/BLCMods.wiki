@@ -149,7 +149,7 @@ To use [C0dyCode's Autohotkey Script](https://github.com/c0dycode/BL2ModStuff/tr
 
 The BL2 UHD update has temporarily broken BLCMMs hex-editing. The old method of editing/replacing `engine.upk` doesn't work anymore, but Mac can still be patched (not sure about Linux)
 
-On Mac, while on Finder, do the keyboard shortcut "CTRL/Command + Shift + G" and paste in `~/Library/Application Support/Steam/steamapps/common/Borderlands 2/Borderlands2.app/Contents/MacOS/`. You should see a Unix executable named `BL2`. Open this file in your preferred hex-editing tool (ex: Hex Fiend). Search for `73 00 00 00 61 00 00 00 79 00 00 00` using the "Find" function, and replace the 73, 61, and 79 with 00, then save. BL2 should now be ready to execute mods.
+On Mac, while on Finder, do the keyboard shortcut "CTRL/Command + Shift + G" and paste in `~/Library/Application Support/Steam/steamapps/common/Borderlands 2/Borderlands2.app/Contents/MacOS/`. You should see a Unix executable named `BL2`. Open this file in your preferred hex-editing tool (ex: Hex Fiend). Search for `73 00 00 00 61 00 00 00 79 00 00 00` using the "Find" function, and replace the 73, 61, and 79 with 00, (need double zero not just one zero) then save. BL2 should now be ready to execute mods.
 
 ~~As with Windows, [[BLCMM|Borderlands Community Mod Manager]] is the preferred method for doing this, but you can still use the old methods if you like.  Details are available on [apocalyptech's page](https://apocalyptech.com/games/bl-modding/), or via [this reddit post](https://www.reddit.com/r/Borderlands/comments/5y35js/community_patch_for_linuxand_probably_mac/).~~
 
@@ -159,7 +159,9 @@ On Mac, while on Finder, do the keyboard shortcut "CTRL/Command + Shift + G" and
 
 Place any mods you want to use inside "BORDERLANDSGAME/Binaries" (more specifically for Mac, `Borderlands 2/Contents/GameData/Binaries`)
 
-Launch the game and once you are at the main menu (past any loading screens) run `exec FileName`. (including the extension at the end, such as `.txt` or `.blcm`  
+On Windows launch the game and once you are at the main menu (past any loading screens) run `exec FileName`. (including the extension at the end, such as `.txt` or `.blcm`  
+
+On Mac there is a small difference where you need to go to the main menu and then go back to the "Title" Screen to run `exec FileName` from that screen. It is outlined here [Linux and Mac Setup Gotchas](https://github.com/BLCM/BLCMods/wiki/Linux-and-Mac-Setup-Gotchas#linuxmac-run-mods-from-the-title-screen)
   
 The extension must also be included (usually `.txt` or `.blcm`, sometimes there is no extension)  
 You will need to do this every time you launch the game.
