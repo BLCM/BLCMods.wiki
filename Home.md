@@ -33,6 +33,7 @@ If you need to configure text mods you want to use the [[Borderlands Community M
 - [[Linux and Mac Setup Gotchas]]
 - [[Patching FaQ]]
 - [[Randomizer PythonSDK FaQ]]
+- [[Hex Edits]] (mostly unnecessary since PythonSDK exists)
 
 ## Tools
 

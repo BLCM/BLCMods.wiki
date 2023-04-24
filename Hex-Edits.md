@@ -1,4 +1,4 @@
-Hex Edits were the required method of enabling moddingr in Borderlands 2
+Hex Edits were the required method of enabling modding in Borderlands 2
 and The Pre-Sequel for most of those games' modding lifecycles.  Eventually,
 however, hex edits were supplanted by using [PythonSDK](https://borderlandsmodding.com/sdk-mods/)
 instead.
