@@ -1,7 +1,7 @@
 Among the challenges of modding Borderlands 3 / Wonderlands is getting data out of the game.
 It's unfortunately not as straightforward as BL2 or TPS, where we had some
 relatively-easily-available tools to generate data dumps that are used in
-apps like BLCMM and FT/BLCMM Explorer.  This page will go over the various
+apps like OpenBLCMM and FT/BLCMM Explorer.  This page will go over the various
 methods of retrieving data from BL3/WL that we've got available as of December
 2020.
 

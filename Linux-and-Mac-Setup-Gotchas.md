@@ -1,4 +1,4 @@
-There are a few caveats which bear mentioning when using mods on Borderlands 2/TPS under Linux and Mac.
+There are a few caveats which bear mentioning when using mods on native versions of Borderlands 2/TPS under Linux and Mac.
 
 * [Linux/Mac: Game Patching](#linuxmac-game-patching)
 * [Linux/Mac: Run Mods From The "Title" Screen!](#linuxmac-run-mods-from-the-title-screen)
@@ -7,11 +7,21 @@ There are a few caveats which bear mentioning when using mods on Borderlands 2/T
 * [Linux: Problems with connecting to SHIFT](#linux-problems-with-connecting-to-shift)
 * [Linux and Mac: Bypassing the Sanity Check](#linux-and-mac-bypassing-the-sanity-check)
 
+**Note:** The info on this page basically only applies if you're running the
+actually-"native" versions on Linux and Mac, as ported by Aspyr.  It's
+recommended you use the Windows versions whenever possible, instead!
+
 # Linux/Mac: Game Patching
 
-With the release of [[BLCMM|Borderlands Community Mod Manager]], this is now just as easy for Mac/Linux users as it is for Windows!  BLCMM can hex-edit your main game executable in the same way it used to for Windows, so the preferred method is to just use that.  The old-style version of altering your `engine.upk` file does still work, of course, and the two methods can coexist peacefully together, but BLCMM will offer to revert your `engine.upk` edit, if that's been found.
+Linux users are *strongly* encouraged to use the Windows version of BL2/TPS,
+via Wine/Proton, rather than the outdated native ports.  That will also permit
+you to install PythonSDK, which will take care of enabling text-based mods for
+you.  Mac users are encouraged to do the same, too, though we've never gotten
+much feedback from Mac users on exactly how to do that.
 
-Detailed information on the old methods *can* be found here: https://apocalyptech.com/games/bl-modding/ - though there's not much relevant info on there which isn't already found on this wiki, now.
+If you want information on the legacy hex edits which have been used in the
+past, see the [[Hex Edits]] page -- you'll need to fire up a hex editor and
+take care of them yourself.
 
 # Linux/Mac: Run Mods From The "Title" Screen!
 

@@ -27,7 +27,7 @@ There are 3 types of hotfix: Patch, On Demand, and Level.
 
 # How do I create a hotfix?
 
-[[BLCMM|Borderlands Community Mod Manager]] makes it very easy to create a hotfix: just click the "Hotfix" checkbox at the top of the code edit window.  You can use the dropdown to choose whether to create a Patch, On Demand, or Level hotfix, choose the level name or package name, and optionally give the hotfix a descriptive name.  The code you write continues to look just like a regular `set` command that you're already familiar with.
+[[OpenBLCMM|Borderlands Community Mod Manager]] makes it very easy to create a hotfix: just click the "Hotfix" checkbox at the top of the code edit window.  You can use the dropdown to choose whether to create a Patch, On Demand, or Level hotfix, choose the level name or package name, and optionally give the hotfix a descriptive name.  The code you write continues to look just like a regular `set` command that you're already familiar with.
 
 # Extra Hotfix Functionality
 
@@ -76,7 +76,7 @@ Which adds the pool `GD_Itempools.Runnables.Pool_ScavBadassSpacemanMidget` to Sw
 
 # Internal structure
 
-FilterTool already abstracted hotfixes so that you don't need to know what they *actually* look like in the file, and [[BLCMM|Borderlands Community Mod Manager]] takes it further.  When constructing hotfixes in BLCMM, you just write `set` statements like you're used to doing, just with an extra checkbox selected at the top of the window.  So, keep in mind that you should never have to actually know any of the information in this section.
+FilterTool already abstracted hotfixes so that you don't need to know what they *actually* look like in the file, and [[OpenBLCMM|Borderlands Community Mod Manager]] takes it further.  When constructing hotfixes in OpenBLCMM, you just write `set` statements like you're used to doing, just with an extra checkbox selected at the top of the window.  So, keep in mind that you should never have to actually know any of the information in this section.
 
 If you ever do look into the actual files themselves, though, hotfixes are structured as such:
 

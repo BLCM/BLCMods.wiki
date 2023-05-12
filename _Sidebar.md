@@ -1,5 +1,5 @@
 ### BL2/TPS
-- [BLCMM](https://github.com/BLCM/BLCMods/wiki/Borderlands-Community-Mod-Manager)
+- [OpenBLCMM](https://github.com/BLCM/BLCMods/wiki/Borderlands-Community-Mod-Manager)
 - [Hex Multitool](https://github.com/c0dycode/Borderlands-Hex-Multitool)
 - [c0dycode's Stuff](https://github.com/c0dycode/BL2ModStuff)
 - [Frequently Asked Questions](https://github.com/BLCM/BLCMods/wiki/Patching-FaQ) 

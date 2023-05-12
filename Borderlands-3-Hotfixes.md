@@ -89,7 +89,7 @@ without having to worry about quoting the values properly, etc.  If the
 game knows the string length, it can just read that many bytes and then
 proceed to process the rest of the hotfix.  To construct a hotfix which
 doesn't check for existing values (ie: a `set` rather than `set_cmp`, in
-BLCMM parlance), set the "from" length to zero and leave the next field
+OpenBLCMM parlance), set the "from" length to zero and leave the next field
 blank, as usual.
 
 The package field has been expanded to include quite a bit more

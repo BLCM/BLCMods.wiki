@@ -29,8 +29,8 @@ Welcome to the BPD-classroom. Here we will be explaining how BPDs (Behavior Prov
 
 There are a couple of tools which may come in useful as you start diving into BPDs.
 
-- [[BLCMM|Borderlands Community Mod Manager]] is the main tool which you should already be quite familiar with.  Its Object Explorer will be invaluable in taking a look at BPDs and navigating around to find out how things work.  (And, of course, you'll be using it to make whatever changes you want to make.)
-- [FT/BLCMM Explorer](https://github.com/apocalyptech/ft-explorer) is a tree-based view into the same data available in BLCMM's Object Explorer, and is sometimes useful as a higher-level overview.  BLCMM's OE should still be your first stop for data, but it may be useful to have this as well (it's useful for getting a nice visual list of all the Behaviors inside a BPD, for instance)
+- [[OpenBLCMM|Borderlands Community Mod Manager]] is the main tool which you should already be quite familiar with.  Its Object Explorer will be invaluable in taking a look at BPDs and navigating around to find out how things work.  (And, of course, you'll be using it to make whatever changes you want to make.)
+- [FT/BLCMM Explorer](https://github.com/apocalyptech/ft-explorer) is a tree-based view into the same data available in OpenBLCMM's Object Explorer, and is sometimes useful as a higher-level overview.  OpenBLCMM's OE should still be your first stop for data, but it may be useful to have this as well (it's useful for getting a nice visual list of all the Behaviors inside a BPD, for instance)
 - [BPD/Kismet Grapher](https://apocalyptech.com/games/bl-bpd/) ([sourcecode](https://github.com/apocalyptech/borderlands-bpd)) is an online tool to generate nice visual graphs of BPDs (and Kismet sequences, though we won't be talking about those here).  These graphs are just about invaluable to get a feel for how a BPD actually flows, without having to do a ton of legwork yourself.
 - [BPD Number Calculator](https://apocalyptech.com/games/bl-bpdnumbers/) is a little page to automatically convert the strange numbers you'll encounter inside BPDs, which are talked about in Lesson Three.
 
@@ -71,9 +71,9 @@ Alright, so we know it does cool stuff, but what does it actually look like?
 
 We'll be using one main BPD during this tutorial -- the BPD for amp shields: `GD_Shields.Skills.Impact_Shield_Skill:BehaviorProviderDefinition_0`
 
-Dumping that object name inside BLCMM's Object Explorer will yield:
+Dumping that object name inside OpenBLCMM's Object Explorer will yield:
 
-[![BPD Dump inside BLCMM's Object Explorer](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/bpd_dump.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/bpd_dump.png)
+[![BPD Dump inside OpenBLCMM's Object Explorer](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/bpd_dump.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/wikiresources/bpdclassroom/bpd_dump.png)
 
 All BPDs contain an array `BehaviorSequence`.  For simpler BPDs, this array will usually only contain a single entry, which is the actual `BehaviorSequence` we're interested in.  More complicated BPDs may have many more.
 
@@ -331,7 +331,7 @@ To add a new behavior to the BPD, the first step is to add it to the `BehaviorDa
 
 As mentioned above, when adding a new behavior, the cleanest way to do it is to leave `LinkedVariables` and `OutputLinks` both being equal to `(ArrayIndexAndLength=0)`, and give them the proper values in a later hotfix.  That way your edits can be as small as possible, and organized neatly in your mod, with comments and categories to make it clear what you're changing and where.
 
-For this it is important to realize that, just like regular set commands, the order of hotfixes do matter.  Hotfixes are executed in the order they are shown in BLCMM. (top -> down)
+For this it is important to realize that, just like regular set commands, the order of hotfixes do matter.  Hotfixes are executed in the order they are shown in OpenBLCMM. (top -> down)
    
 This means you can first create a big `array`, and in a later hotfix, modifify what you just created.
 

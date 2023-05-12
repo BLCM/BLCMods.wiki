@@ -66,7 +66,7 @@ In practice, you'll generally set BVC to the number you want, and leave the BVSC
 
 # InitializationDefinition
 
-The next most common thing you'll find in loot pools is the use of the various `GD_Balance.Weighting.Weight_*` values, set in the ID of the stanza.  In our example at the top, Pistols are using Uncommon, and SMGs are using the amusingly-named "Uncommoner."  You can take a look at these weights using `obj dump` from the console, or from FilterTool/BLCMM's Object Explorer, but the important bits of those objects are these, taken for example from `Weight_1_Common`:
+The next most common thing you'll find in loot pools is the use of the various `GD_Balance.Weighting.Weight_*` values, set in the ID of the stanza.  In our example at the top, Pistols are using Uncommon, and SMGs are using the amusingly-named "Uncommoner."  You can take a look at these weights using `obj dump` from the console, or from OpenBLCMM's Object Explorer, but the important bits of those objects are these, taken for example from `Weight_1_Common`:
 
     BaseValueMode=BASEVALUE_InitializationDefSetsBaseValue
     ValueFormula=(

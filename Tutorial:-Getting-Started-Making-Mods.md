@@ -25,17 +25,15 @@ So to recap:
 - We can't practically modify dynamically generated objects.
 - **We can't add or remove anything, only change stuff that already exists.**
 
-## Setting up BLCMM
-BLCMM is an incredibly helpful tool when it comes to making mods, so it's important you set it up right. First you'll want to go to tools -> settings and turn on structural edits and developer mode.
+## Setting up OpenBLCMM
+OpenBLCMM is an incredibly helpful tool when it comes to making mods, so it's important you set it up right. First you'll want to go to tools -> settings and turn on developer mode.
 
 ![BLCMM Options][01_BLCMM_Options]
 
-Next you'll want to download some of the object dumps for Object Explorer. If you switch to the autoupdate tab in the settings menu and expand some of the categories you'll be able to find these, but don't select them just yet. The more packages you download the slower Object Explorer will run, so you should really only get what you need, which for this tutorial will only be Basic.
-
-Once you've selected your dumps, BLCMM will restart. Make sure to let it update, that's when they actually get downloaded, if you skip past you won't have them.
+Next you'll want to download the object dumps for Object Explorer.  Head to the [OpenBLCMM Datapack Download Site](https://github.com/BLCM/OpenBLCMM-Data/releases) and download whatever game you're interested in.  Save the `.jar` file in the same directory which contains `OpenBLCMM.jar` or `OpenBLCMM.exe`.  When you next start up OpenBLCMM, the data should be found and available for use.  You can check the datapack status in the `Help -> About` menu.
 
 ## Intro to Object Explorer
-So once you've got BLCMM restarted with the object dumps installed you're probably wondering how to use them. Go to the tools dropdown and open Object Explorer. This is the main tool you will be using to help develop your mods. When it opens you will be greeted with the following window.
+So once you've got OpenBLCMM restarted with the object dumps installed you're probably wondering how to use them. Go to the tools dropdown and open Object Explorer. This is the main tool you will be using to help develop your mods. When it opens you will be greeted with the following window.
 
 ![OE Overview][02_OE_Overview]
 
@@ -52,7 +50,7 @@ If you just press enter in the search bar it will attempt to dump, followed by s
 
 The searchbar does have autocomplete bound to Ctrl+Space. If you want to you can use this to try find objects, but getting used to the different search types will help you find them much quicker.
 
-Under the searchbar on the left you can see the logo for the game it's currently searching through. This is based on the game of your currently open file in the main BLCMM window, you can adjust it from the dropdown in the bottom-left.
+Under the searchbar on the left you can see the logo for the game it's currently searching through. This is based on the game of your currently open file in the main OpenBLCMM window, you can adjust it from the dropdown in the bottom-left.
 
 Now as a demo let's actually try search for something. Let's search for everyone's favourite weapon, the grog nozzle. The previously empty panel should fill up with something like the following.
 
@@ -100,9 +98,9 @@ We found the object we wanted in the first search so this doesn't really matter,
 
 ![Top of UH Name Part dump][08_UH_Name]
 
-So now we know where the game stores what we want to modify, but how do we actually change it? Go back to the main BLCMM window and create a new file (you don't want to have existing mods conflict while testing). Right click the header and click insert (or just press insert) and a new window will open up. This is where you will type your commands.
+So now we know where the game stores what we want to modify, but how do we actually change it? Go back to the main OpenBLCMM window and create a new file (you don't want to have existing mods conflict while testing). Right click the header and click insert (or just press insert) and a new window will open up. This is where you will type your commands.
 
-Technically BLCMM does support a few different commands, but all you're ever going to need is the set command. For simplicity's sake you can assume that anything you type that doesn't start with `set` will end up as a comment. So what exactly is the set command? It's just a regular Unreal Engine console command. A mod file is just a list of console commands that the game runs one by one. Now what does this command do? Let's check the UE3 documentation:
+Technically OpenBLCMM does support a few different commands, but all you're ever going to need is the set command. For simplicity's sake you can assume that anything you type that doesn't start with `set` will end up as a comment. So what exactly is the set command? It's just a regular Unreal Engine console command. A mod file is just a list of console commands that the game runs one by one. Now what does this command do? Let's check the UE3 documentation:
 
 >**SET** - this one is the most powerful of them all. It takes as the first parameter string a class name, the second string a variable name, and the third string, a value. All objects of the given class (including subclasses) will have the given variable set to the given value. For example "set Pawn CollisionRadius 200" will make all pawns have a collision radius of 200. (See PawnTricksAndTips? for more details). In v3323 the set command has limited functionality when using online, this is to limit cheating.
 
@@ -117,7 +115,7 @@ Now hit OK, enable the new command you added, save the file, go in game and exec
 ![It did][10_Working_Demo]
 
 ## Troubleshooting
-So your mod isn't quite working and you want to make sure you haven't gotten your command wrong. How can you do that? BLCMM will warn you for some more obvious errors, but it won't do everything. The answer is to check the object in game, using another console command.
+So your mod isn't quite working and you want to make sure you haven't gotten your command wrong. How can you do that? OpenBLCMM will warn you for some more obvious errors, but it won't do everything. The answer is to check the object in game, using another console command.
 
 > **OBJ DUMP** - Dump all variable values for the specified object, supports specifying categories to hide or show (hide=movement,collision)    
 > - **[class]** - plain name or CLASS= or NAME=    
@@ -135,7 +133,7 @@ The console will get spammed with a lot of data that you might recognise. Use Pa
 
 It worked (as we already saw). If you don't see what you expected then your command is wrong somewhere. The game will try to guess what to fill it in with, so if half of the value looks fine then check about where it breaks in the command, the error is likely around there.
 
-If you're dealing with a much more complicated command that spills over multiple lines you might find it hard to read. If this is the case, run the command `flushlog`, then open up `Documents\My Games\Borderlands 2\WillowGame\Logs\Launch.log`. From this file you can copy paste the output back into a BLCMM window, then use the deformatter to make it more readable.
+If you're dealing with a much more complicated command that spills over multiple lines you might find it hard to read. If this is the case, run the command `flushlog`, then open up `Documents\My Games\Borderlands 2\WillowGame\Logs\Launch.log`. From this file you can copy paste the output back into a OpenBLCMM window, then use the deformatter to make it more readable.
 
 ## Formatting Issues
 So at this point you know how to create a basic mod. The exact same concept extends out for all mods, but there are a few common formatting issues you might run into.
@@ -152,11 +150,11 @@ Sometimes you may come across values that looks a little like the following.
 
 This is a struct. Structs are surrounded by brackets, and contain more `field = value` pairs.
 
-Now let's say you wanted to modify this to use the purple rarity object instead, how would you go about that? Well you can start it just like normal, but when it comes to the value you're going to have to copy the entire line (remember it was one line before BLCMM deformatted it). If you don't copy everything the game will try to guess the other values, which may have unintended results.
+Now let's say you wanted to modify this to use the purple rarity object instead, how would you go about that? Well you can start it just like normal, but when it comes to the value you're going to have to copy the entire line (remember it was one line before OpenBLCMM deformatted it). If you don't copy everything the game will try to guess the other values, which may have unintended results.
 
 ![Struct set command example][13_Struct_Command]
 
-BLCMM will deal with all the formatting so you can safely leave it on multiple lines like that.
+OpenBLCMM will deal with all the formatting so you can safely leave it on multiple lines like that.
 
 Now that you have a command ready you can modify it's fields - autocomplete (Ctrl + Space) works in the set window too. Let's change it to use `ItemRarity4_VeryRare`, then exec the file and check out our work.
 
@@ -231,11 +229,11 @@ But now how can you make a mod that modifies these objects? You don't want users
 
 Hotfixes are a system Gearbox implemented to let them make small adjustments to the game without releasing a whole new patch. They publish some changes on the SHiFT servers, your game downloads them, then as needed it makes the adjustments. If you were around near the game's release you may remember some of the things they used these for. And because Gearbox wanted to modify some of these objects that aren't always loaded, they gave the system the ability to change them.
 
-So when the game downloads hotfixes where are they stored? As it turns out, they store it in an array on an object we can access. This means we can add our own hotfixes, and use their system to modify these objects that aren't always modified. BLCMM abstracts out a lot of the hotfix formatting, so you can keep writing normal set commands, you just need to fill out some extra info. Let's start by ticking the hotfix box.
+So when the game downloads hotfixes where are they stored? As it turns out, they store it in an array on an object we can access. This means we can add our own hotfixes, and use their system to modify these objects that aren't always modified. OpenBLCMM abstracts out a lot of the hotfix formatting, so you can keep writing normal set commands, you just need to fill out some extra info. Let's start by ticking the hotfix box.
 
 ![Edit command window with the hotfix box ticked][24_Hotfix_Options]
 
-This adds three new fields you'll want to fill out. The Name field is functionally useless, as BLCMM with deal with the formatting anyway. The Type field affects when exactly the hotfix modifies the object. There are three types:
+This adds three new fields you'll want to fill out. The Name field is functionally useless, as OpenBLCMM with deal with the formatting anyway. The Type field affects when exactly the hotfix modifies the object. There are three types:
 
 **Level**: These hotfixes are run every time you load a level. You can give it a specific level, in which case they will only be run when you load that specific level. Unsurprisingly, these are used for things specific to levels. Most of the time you need a hotfix these will do.    
 **OnDemand**: These hotfixes are run every time the specified package is loaded. You will have to specify a package, you can't just leave it as "None". These are used for character specific stuff as well as vehicles.    
@@ -274,7 +272,7 @@ Remember the original purpose of hotfixes? Gearbox wanted to be able to make cha
 
 Essentially, you can tell a hotfix to only apply if it's field is current at a certain value. If it's a different value then it won't be changed. Gearbox's hotfixes use this extensively, though it is less common in modding.
 
-So how do you use comparison edits? BLCMM created a special syntax for these, the `set_cmp` command.
+So how do you use comparison edits? OpenBLCMM created a special syntax for these, the `set_cmp` command.
 
 ```
 set_cmp <obj> <field> <expected value> <new value>

@@ -16,9 +16,9 @@ DON'T FREAK OUT, I know it looks like a lot of stuff but it gets easier and easi
 
 For our purposes we are looking for the `"weapon attribute effects"` (Shown Below) this is what controls how the gun fires compared to its non unique counterpart.![WIKI](http://i.imgur.com/er1NHfT.png)
 
-## Getting Object information from BLCMM
+## Getting Object information from OpenBLCMM
 
-[[BLCMM|Borderlands Community Mod Manager]] includes an "Object Explorer" which can be used to view object dumps as well.  Obviously its data has been pre-dumped from Borderlands, so it won't contain any changes made by mods, but it's a very useful tool to know you can use.  Access it via BLCMM's `Tools` menu.
+[[OpenBLCMM|Borderlands Community Mod Manager]] includes an "Object Explorer" which can be used to view object dumps as well.  Obviously its data has been pre-dumped from Borderlands, so it won't contain any changes made by mods, but it's a very useful tool to know you can use.  Access it via OpenBLCMM's `Tools` menu.
 
 ## Modifying Attributes
  When modifying Weapon attributes the easiest way to do things is to keep the various modifiers handy in a separate file, for convenience they will be provided here and can be copied into whatever text editor you are using.

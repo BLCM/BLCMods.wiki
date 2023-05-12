@@ -6,7 +6,7 @@
 ## 1.2: The Enemy Randomizer doesn't work for me.
 - Very first thing, make sure other mods work which include hotfixes (*eg. UCP, make sure you're connected to Steam / SHiFT etc*)
 - IMPORT ALL MODS YOU USE INTO A SINGLE FILE, INCLUDING THE ENEMY RANDOMIZER.
-- If it still doesn't work, make sure you have all story DLCs and UVHM Pack 2 (*Digistruct Peak*). You also need the Headhunter Packs OR disable them in the Enemy Randomizer with BLCMM ([Click me to see!](https://i.imgur.com/i2mPHym.png))
+- If it still doesn't work, make sure you have all story DLCs and UVHM Pack 2 (*Digistruct Peak*). You also need the Headhunter Packs OR disable them in the Enemy Randomizer with OpenBLCMM ([Click me to see!](https://i.imgur.com/i2mPHym.png))
 - The Enemy Randomizer requires a lot of computer resources, if you have a below average computer you might run into loading issues.
 
 ## 1.3: Where can I find the Randomizer file(s)?
@@ -29,7 +29,7 @@ Make sure to follow instructions and import everything into a single file.
 
 ***NOTES:***
 1. You need all story DLCs (*FFS not included*) AND Ultimate Vault Hunter Pack 2 (*FFS and UVHM2 are not included in the GOTY version*). You also need a legit, non-cracked version of Borderlands 2.
-2. The Headhunter Pack merges aren't enabled by default. You can enable them with BLCMM here (*Uncheck "No Headhunters" and check "Everything"*) https://i.imgur.com/s6mfh7B.png
+2. The Headhunter Pack merges aren't enabled by default. You can enable them with OpenBLCMM here (*Uncheck "No Headhunters" and check "Everything"*) https://i.imgur.com/s6mfh7B.png
 3. If the console outputs any errors, please re-download the Super Randomizer.
 4. This mod is very beefy and will take at least 15-30 seconds to load. If it takes longer than a minute or two, you're missing DLCs. 
 5. If you're crashing randomly during gameplay or running out of memory, your PC might not be able to handle the Super Randomizer (*even if you have a beast of a computer*). 

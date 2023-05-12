@@ -8,7 +8,7 @@ Kismet Sequences and BehaviorProviderDefinition (BPD) objects serve some pretty 
 
 # Tools
 
-The best tool at the moment for visualizing what both Kismets and BPDs look like is [Apocalyptech's BPD/Kismet Grapher](https://apocalyptech.com/games/bl-bpd/) ([sourcecode at github](https://github.com/apocalyptech/borderlands-bpd)).  In its simplest form, just visit the page, plug in the variable name that you want to investigate, and see what comes up.  For browsing through the object data itself, [[BLCMM|Borderlands Community Mod Manager]]'s Object Explorer is, of course, the usual first stop.  Apocalyptech's [FT/BLCMM Explorer Project](https://github.com/apocalyptech/ft-explorer) is pretty useful too, since it provides a simple tree-based view into the data.
+The best tool at the moment for visualizing what both Kismets and BPDs look like is [Apocalyptech's BPD/Kismet Grapher](https://apocalyptech.com/games/bl-bpd/) ([sourcecode at github](https://github.com/apocalyptech/borderlands-bpd)).  In its simplest form, just visit the page, plug in the variable name that you want to investigate, and see what comes up.  For browsing through the object data itself, [[OpenBLCMM|Borderlands Community Mod Manager]]'s Object Explorer is, of course, the usual first stop.  Apocalyptech's [FT/BLCMM Explorer Project](https://github.com/apocalyptech/ft-explorer) is pretty useful too, since it provides a simple tree-based view into the data.
 
 # Kismet Sequences
 

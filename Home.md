@@ -27,7 +27,7 @@ Or you can jump straight to the mod cabinets here:
 
 ## User Modding Resources
 **Get started by installing [Python SDK](https://bl-sdk.github.io/) to set up the game for modding and allow the use of SDK mods.**
-If you need to configure text mods you want to use the [[Borderlands Community Mod Manager]] (BLCMM), which is the new replacement for FilterTool!
+If you need to configure text mods you want to use the [[Borderlands Community Mod Manager]] (OpenBLCMM), which is the new replacement for FilterTool!
 - [[Functional Changes from FilterTool to BLCMM]]
 - [Unofficial Community Patch Setup / Installation FAQ](https://docs.google.com/document/d/17bwfQXWavBDiQuthxueXbRzB7LIx37Ki1a4-P-0qBW8)
 - [[Linux and Mac Setup Gotchas]]
@@ -38,7 +38,7 @@ If you need to configure text mods you want to use the [[Borderlands Community M
 ## Tools
 
 ### General-Purpose Tools
-- [[Borderlands Community Mod Manager]] (BLCMM) - Highly recommended mod management tool.  You want to be using this to manage your mods, both for authors and users.
+- [[Borderlands Community Mod Manager]] (OpenBLCMM) - Highly recommended mod management tool.  You want to be using this to manage your mods, both for authors and users.
 - [Borderlands Hex Multitool](https://github.com/c0dycode/Borderlands-Hex-Multitool) - Patches Borderlands to do things like raise the maximum character level, backpack size, money, etc.  
 - [BL2 Gibbed save editor](https://github.com/gibbed/Gibbed.Borderlands2/releases) - savegame editor for BL2 saves
 - [TPS Gibbed save editor](https://github.com/gibbed/Gibbed.BorderlandsOz/releases) - savegame editor for TPS saves
@@ -48,7 +48,7 @@ If you need to configure text mods you want to use the [[Borderlands Community M
 
 - [Unreal Package Decompressor](https://www.gildor.org/downloads) - Required if you want to dig into Borderlands's UPK content directly
 - [UE Explorer](http://eliotvu.com/portfolio/view/21/ue-explorer) - Lets you browse around Borderlands UPK files directly; very useful if the data you're looking for isn't already bundled with FilterTool.  Requires that the UPKs be decompressed with the Unreal Package Decompressor first.
-- [FilterTool Explorer](https://github.com/apocalyptech/ft-explorer) - Provides a tree-like view into BLCMM's bundled object information, like UE Explorer does, but without needing to deal with UPKs.
+- [FilterTool Explorer](https://github.com/apocalyptech/ft-explorer) - Provides a tree-like view into OpenBLCMM's bundled object information, like UE Explorer does, but without needing to deal with UPKs.
 - [Balanced Items Generator](https://github.com/apocalyptech/balanced) - Little utility to help visualize BalancedItems probabilities, and assist in figuring out the values you might want to change, for a mod.
 
 ### Deprecated Tools
