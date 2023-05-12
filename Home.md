@@ -29,7 +29,7 @@ Or you can jump straight to the mod cabinets here:
 **Get started by installing [Python SDK](https://bl-sdk.github.io/) to set up the game for modding and allow the use of SDK mods.**
 If you need to configure text mods you want to use the [[Borderlands Community Mod Manager]] (OpenBLCMM), which is the new replacement for FilterTool!
 - [[Functional Changes from FilterTool to BLCMM]]
-- [Unofficial Community Patch Setup / Installation FAQ](https://docs.google.com/document/d/17bwfQXWavBDiQuthxueXbRzB7LIx37Ki1a4-P-0qBW8)
+- [Text Mod Setup Guide](https://borderlandsmodding.com/running-mods/)
 - [[Linux and Mac Setup Gotchas]]
 - [[Patching FaQ]]
 - [[Randomizer PythonSDK FaQ]]
