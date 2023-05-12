@@ -1,39 +1,35 @@
-Borderlands Community Mod Manager (BLCMM) is a mod management and authoring tool for Borderlands 2 and The Pre-Sequel.  It replaces the old "FilterTool" app, and for the most part it should feel very familiar to anyone who's already used FilterTool.
+OpenBLCMM (Borderlands Community Mod Manager) is a mod management and authoring
+tool for Borderlands 2, The Pre-Sequel, and the standalone Assault on Dragon
+Keep.  OpenBLCMM is a 100% opensource fork of the original BLCMM written by
+LightChaosman.
 
-BLCMM can be used to:
-* Hex-edit your executable and set up a hotkey for console access, to enable mod support
-* Enable various performance-optimizing tweaks to your INI files.
+OpenBLCMM is primarily used to:
 * Import mods and keep them organized in a nice tree
 * Customize features of the UCP and other mods by allowing categories to be enabled or disabled easily
 * Set up "profiles" to have different sets of mod configuration available via a simple dropdown
 * Edit and create mods directly
-* Browse Borderlands 2 / TPS object data, via the "Object Explorer"
+* Browse Borderlands 2 / TPS / AoDK object data, via the "Object Explorer"
 * Will make your coffee for you in the morning<sup>*</sup>
 
-# Where to get BLCMM / Installation
+# Where to get OpenBLCMM / Installation
 
-BLCMM is distributed via Nexus Mods found [here](https://www.nexusmods.com/borderlands2/mods/61).
+OpenBLCMM is distributed at Github: <https://github.com/BLCM/OpenBLCMM/releases>.
 
-Updates are automatically distributed, so you only download it once and you're done.
+Windows users are encouraged to use the Installer, which will provide you
+with a handy icon in your start menu.  Users on other platforms should
+[install Java](https://adoptium.net/temurin/), download the appropriate archive,
+unpack it, and then double-click the launcher script to run.
 
-Windows users should download the EXE found in the Windows folder.  Linux and Mac users should download the `.jar` file found in the Mac/Linux folder.  Store the file anywhere you like (it does **not** have to be in a Borderlands `Binaries` directory like FilterTool required) and double-click to launch the launcher.  The launcher will retreive the latest version of BLCMM and auto-update when launched, if needed.
+Note that OpenBLCMM does *not* auto-update itself.  When new updates are
+available, the app will let you know about the new version, but you'll have
+to download and install it yourself.
 
-For Mac/Linux users, if double-clicking on the Jar file doesn't work, try running `java -jar BLCMM_Launcher.jar` from the commandline/terminal.
+The original BLCMM app can still be [found at Nexus Mods](https://www.nexusmods.com/borderlands2/mods/61),
+should you wish to run that instead.
 
 # Changelog
 
-A changelog can be found in the `Help` menu inside BLCMM itself, but a mirror is also kept at the [[BLCMM Changelog]] page.
-
-# Requirements
-
-BLCMM requires the latest verison of Java 8, available [here](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
-
-# Intro Video
-
-[![LightChaosman's Intro Video](https://i1.ytimg.com/vi/VkRgUqru3oU/hqdefault.jpg)](https://www.youtube.com/watch?v=VkRgUqru3oU)
-
-# Other Documentation
-
-More official documentation is forthcoming.  For now, if you're familiar with FilterTool already, you may want to look at the page about [[Functional Changes from FilterTool to BLCMM]], which talks about some of the changes which might not be immediately apparent.
+A changelog can be found in the `Help` menu inside OpenBLCMM itself,
+but can also be found [at the OpenBLCMM Github](https://github.com/BLCM/OpenBLCMM/blob/main/src/CHANGELOG.md).
 
 <i>* Will not actually make coffee for you</i>
