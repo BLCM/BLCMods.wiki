@@ -283,5 +283,5 @@ Hemovorous the Invincible | `BPChar_Varkid_RaidBoss`
 Sumo | `BPChar_Goliath_CyberpunkBouncer`
 The Gravekeeper | `BPChar_Enforcer_Gravekeeper`
 The Seer | `BPChar_GuardianBrute_Redeemer`
-Vermivorous the Invincible | BPChar_Varkid_LesserBoss
+Vermivorous the Invincible | `BPChar_Varkid_LesserBoss`
 
