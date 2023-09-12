@@ -66,7 +66,7 @@ If you need to configure text mods you want to use the [[Borderlands Community M
 - [[Tutorial: Enabling Console]]
 - [[Tutorial: Getting Started Making Mods]]
 - [[Tutorial: Map merging by LightChaosman]]
-- [Tutorial: DAVE'S BL2 SKIN MODDING GUIDE](https://cdn.rawgit.com/BLCM/BLCMods/bb1933f7/Borderlands%202%20mods/Dave/DAVE%27S%20BL2%20SKIN%20MODDING%20GUIDE.pdf)
+- [Tutorial: TOFU'S BL2 SKIN MODDING GUIDE](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Tofu/TOFU'S%20BL2%20SKIN%20MODDING%20GUIDE.pdf)
 - [Tutorial: How to commit a mod to github](https://github.com/BLCM/BLCMods/wiki/Contribution)
 - [[Tutorial: Text Formatting]]
 - [[Anatomy of a Patch/Mod File|Anatomy-of-a-Mod-File]]
