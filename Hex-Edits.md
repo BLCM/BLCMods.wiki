@@ -14,6 +14,7 @@ filling in, but it should be reasonably complete.
 - [Array Limit Disabling](#array-limit-disabling)
 - [Disable Sanity Check](#disable-sanity-check)
 - [Offline-Only Mode](#offline-only-mode)
+- [Level 1 UVHM](#level-1-uvhm)
 
 General Info
 ============
@@ -518,4 +519,20 @@ At the address `0x00B3B988`, you should find this pattern:
 Replace with:
 
     90 90 90 90 90
+
+Level 1 UVHM
+============
+
+This edit allows UVHM to start from level 1, intended basically just for
+use with [Kumakobi's Level 1 UVHM mod](https://www.nexusmods.com/borderlands2/mods/56).  Note that the hex edit in the description of that mod page is *not* correct, as of Feb 2024.
+
+### BL2 (Windows)
+
+At the address `0xB4C14F`, you should find this pattern:
+
+    E8 CC FD FF FF 83 FE 32
+
+Replace the last `32` with `01`, like so:
+
+    E8 CC FD FF FF 83 FE 01
 
