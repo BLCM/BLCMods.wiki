@@ -131,7 +131,7 @@ Level Name | Package Name
 Backburner | `Backburner_P`
 Burrows | `Sandworm_P`
 Dahl Abandon | `OldDust_P`
-Fallen Helios | `Helios_P`
+Helios Fallen | `Helios_P`
 Fight for Sanctuary *(intro map)* | `SanctIntro_P`
 Mt. Scarab Research Center | `ResearchCenter_P`
 Paradise Sanctum | `GaiusSanctuary_P`
