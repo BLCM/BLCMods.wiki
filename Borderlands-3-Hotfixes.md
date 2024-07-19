@@ -169,9 +169,21 @@ For instance, here's one currently-active hotfix:
 
 ### Hotfix Type 3: CVar
 
-No official GBX-provided hotfix has been seen which uses this yet, but this
-hotfix type could theoretically be used to set engine-level CVars to alter
-how the game does its stuff.  The syntax is currently unknown.
+This hotfix type is used to set engine-level CVars.  It's unknown what kinds
+of things can usefully be edited with these.  Gearbox themselves never used
+this hotfix type until November 2023.  As of July 2024, the two Gearbox
+examples we have are:
+
+    (1,3,1,),0,UnlockWarchestHeroes,0,1
+    (1,3,1,),0,UnlockWarchestVillains,0,1
+
+The syntax is technically unknown, though we can make a few guesses:
+
+1. Package: `(1,3,1,)`
+2. Unknown Number: `0`
+3. CVar name: `UnlockWarchestHeroes`
+4. "From" value, maybe?: `0`
+5. "To" value, probably: `1`
 
 ### Hotfix Type 4: Savegame MissionObjective
 
