@@ -130,7 +130,7 @@ hotfix, which will alter how the hotfix looks.
 ### Hotfix Type 1: Regular
 
 This is the most familiar-looking hotfix, such as the example above.  It
-alters the named attribuet which exists right in the object in question.  The
+alters the named attribute which exists right in the object in question.  The
 field list for this kind of hotfix is:
 
 1. Package Tuple
