@@ -452,6 +452,7 @@ When changing what enemies spawn in a PopulationOpportunityDen you might not kno
         * PopulationOpportunityDen'Stockade_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_2'
 <img width="800" height="600" alt="Screenshot (265)" src="https://github.com/user-attachments/assets/e11af0bd-3657-4f74-9cae-1451be8dc73c" />
 <img width="800" height="600" alt="Screenshot (266)" src="https://github.com/user-attachments/assets/6d003b1f-9c8f-4a63-8cda-b5a6e5e5491d" />
+
 ## Captain Scarlett and Her Pirate's Booty
 ## Mr. Torgue's Campaign of Carnage
 ## Sir Hammerlock’s Big Game Hunt
