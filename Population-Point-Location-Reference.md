@@ -1,14 +1,13 @@
 When changing what enemies spawn in a PopulationOpportunityDen you might not know where in the map they are without manually teleporting to the location(s) of the WillowPopulationPoint(s) used in that PopulationOpportunityDen. So, this is a reference for where in the map those WillowPopulationPoint's are and what PopulationOpportunityDen(s) use them.
 
-* [Borderlands](https://github.com/BLCM/BLCMods/wiki/_new#borderlands-2)
-    * [Main Game](https://github.com/BLCM/BLCMods/wiki/_new#main-game)
+* [Borderlands](https://github.com/BLCM/BLCMods/wiki/Population-Point-Location-Reference#borderlands-2)
+    * [Main Game](https://github.com/BLCM/BLCMods/wiki/Population-Point-Location-Reference#main-game)
     * [Captain Scarlett and Her Pirate's Booty]()
     * [Mr. Torgue's Campaign of Carnage]()
     * [Sir Hammerlock’s Big Game Hunt]()
     * [Tiny Tina's Assault on Dragon Keep]()
     * [Commander Lilith and the Fight for Sanctuary]()
     * [Headhunter / UVHM2 Packs]()
-
 
 
 # Borderlands 2
@@ -453,3 +452,9 @@ When changing what enemies spawn in a PopulationOpportunityDen you might not kno
         * PopulationOpportunityDen'Stockade_Dynamic.TheWorld:PersistentLevel.PopulationOpportunityDen_2'
 <img width="800" height="600" alt="Screenshot (265)" src="https://github.com/user-attachments/assets/e11af0bd-3657-4f74-9cae-1451be8dc73c" />
 <img width="800" height="600" alt="Screenshot (266)" src="https://github.com/user-attachments/assets/6d003b1f-9c8f-4a63-8cda-b5a6e5e5491d" />
+## Captain Scarlett and Her Pirate's Booty
+## Mr. Torgue's Campaign of Carnage
+## Sir Hammerlock’s Big Game Hunt
+## Tiny Tina's Assault on Dragon Keep
+## Commander Lilith and the Fight for Sanctuary
+## Headhunter / UVHM2 Packs
