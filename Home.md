@@ -83,6 +83,7 @@ If you need to configure text mods you want to use the [[Borderlands Community M
   - [[TPS Custom Skin and Head Pool Registry]]
 - Data Reference Pages
   - [[Level Name Reference]] *(for use in `SparkLevelPatchEntry` hotfixes)*
+  - [Population Point Location Reference](https://github.com/BLCM/BLCMods/wiki/Population-Point-Location-Reference)
   - [[GameStage Scheduling Reference]]
   - [[Skill HUD Slot Reference]]
   - Container Reference
