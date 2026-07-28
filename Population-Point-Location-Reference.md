@@ -1,13 +1,13 @@
-When changing what enemies spawn in a PopulationOpportunityDen you might not know where in the map they are without manually teleporting to the location(s) of the WillowPopulationPoint(s) used in that PopulationOpportunityDen. So, this is a reference for where in the map those WillowPopulationPoint's are and what PopulationOpportunityDen(s) use them.
+When changing what enemies spawn in a PopulationOpportunityDen you might not know where in the map they are without manually teleporting to the location(s) of the WillowPopulationPoint(s) used in that PopulationOpportunityDen. So, this is a reference for where in the map those WillowPopulationPoint's are and what PopulationOpportunityDen(s) use them. This is a work in progress, not every map is done yet.
 
 * [Borderlands](https://github.com/BLCM/BLCMods/wiki/Population-Point-Location-Reference#borderlands-2)
     * [Main Game](https://github.com/BLCM/BLCMods/wiki/Population-Point-Location-Reference#main-game)
-    * [Captain Scarlett and Her Pirate's Booty]()
-    * [Mr. Torgue's Campaign of Carnage]()
-    * [Sir Hammerlock’s Big Game Hunt]()
-    * [Tiny Tina's Assault on Dragon Keep]()
-    * [Commander Lilith and the Fight for Sanctuary]()
-    * [Headhunter / UVHM2 Packs]()
+    * [Captain Scarlett and Her Pirate's Booty](https://github.com/BLCM/BLCMods/wiki/Population-Point-Location-Reference#captain-scarlett-and-her-pirates-booty)
+    * [Mr. Torgue's Campaign of Carnage](https://github.com/BLCM/BLCMods/wiki/Population-Point-Location-Reference#mr-torgues-campaign-of-carnage)
+    * [Sir Hammerlock’s Big Game Hunt](https://github.com/BLCM/BLCMods/wiki/Population-Point-Location-Reference#mr-torgues-campaign-of-carnage)
+    * [Tiny Tina's Assault on Dragon Keep](https://github.com/BLCM/BLCMods/wiki/Population-Point-Location-Reference#mr-torgues-campaign-of-carnage)
+    * [Commander Lilith and the Fight for Sanctuary](https://github.com/BLCM/BLCMods/wiki/Population-Point-Location-Reference#mr-torgues-campaign-of-carnage)
+    * [Headhunter / UVHM2 Packs](https://github.com/BLCM/BLCMods/wiki/Population-Point-Location-Reference#mr-torgues-campaign-of-carnage)
 
 
 # Borderlands 2
